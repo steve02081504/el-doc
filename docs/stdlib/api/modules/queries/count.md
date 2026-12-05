@@ -1,0 +1,35 @@
+# queries/count.el
+
+本页由源码注释生成；示例未运行验证。
+
+[库分类](../../categories/queries.md) · [模块索引](../../modules.md) · [符号索引](../../symbols.md)
+
+## 查询结果计数 {#api-34c6b0ccc84898d12fbc}
+
+源码：`src/stdlib/queries/count.el:1` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/queries/count.el#L1)
+
+
+
+## count {#api-b010bd01efcf6b524a8b}
+
+源码：`src/stdlib/queries/count.el:15` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/queries/count.el#L15)
+
+返回行集合中的行数，包括字段值为 nil 的行。
+
+```el-signature
+export fn count(rows: any): Number
+```
+
+**返回类型**：[`Number`](../number/number.md#api-3cc24d3ef702e8652fb4)
+
+**参数**：rows 支持 count 属性的有限行集合。
+
+**返回值**：行集合的行数。
+
+### 示例：统计记录数
+
+```el
+import { count } from "el:queries/count.el"
+let rows = @[1, 2, 3]
+let total = count(rows)
+```

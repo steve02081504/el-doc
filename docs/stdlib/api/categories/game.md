@@ -1,0 +1,31 @@
+# game
+
+[标准库分类](../index.md) · [模块索引](../modules.md) · [符号索引](../symbols.md)
+
+本页按源码模块组织已标注接口；未标注部分不在此列表中。
+
+| 模块 | 接口 |
+| --- | --- |
+| [game/action-map-config.el](../modules/game/action-map-config.md) | 模块说明 |
+| [game/chip-memory.el](../modules/game/chip-memory.md) | [PagedMemory](../modules/game/chip-memory.md#api-88c193a077805bfc0809)、[PagedMemory.snapshot](../modules/game/chip-memory.md#api-0a703c59219b03b60f58)、[PagedMemory.writeBytes](../modules/game/chip-memory.md#api-27a70f8227013f0d6019)、[ClockedMemoryWrite](../modules/game/chip-memory.md#api-d0f7e8001fe8577ef21a)、[ClockedPagedMemory](../modules/game/chip-memory.md#api-560698af58b41d1c8860)、[ClockedCircuitMemory](../modules/game/chip-memory.md#api-0de08e61f7a705256047) |
+| [game/circuit-buses.el](../modules/game/circuit-buses.md) | [CircuitBus](../modules/game/circuit-buses.md#api-a45d1ec52d36f1691546)、[ClockedBusCircuit](../modules/game/circuit-buses.md#api-cffd5138cae62313fccc) |
+| [game/circuits.el](../modules/game/circuits.md) | [CircuitOperation](../modules/game/circuits.md#api-82ad24a1ad74d47e72ab)、[CircuitGate](../modules/game/circuits.md#api-8a0a465d4962cf4e8aac)、[CombinationalCircuitInstance](../modules/game/circuits.md#api-155e927f67b2a53e1a0f)、[CombinationalCircuit](../modules/game/circuits.md#api-29e0452944cef243dc55)、[CircuitRegister](../modules/game/circuits.md#api-b48486952d990ac17762)、[ClockedCircuitInstance](../modules/game/circuits.md#api-7681f724532e71d256bb)、[ClockedCircuit](../modules/game/circuits.md#api-c542a927ee91ad7e4e2d) |
+| [game/deformable-bounds.el](../modules/game/deformable-bounds.md) | [SurfaceBounds](../modules/game/deformable-bounds.md#api-3a3ab55fba6dd056be26)、[deformableFaceBounds](../modules/game/deformable-bounds.md#api-f53d51330592d4309cbf)、[deformablePointBounds](../modules/game/deformable-bounds.md#api-b3ccdaa400b5c14d4d4e)、[DeformableBoundsHierarchy](../modules/game/deformable-bounds.md#api-f64dd1950884bec9d1df)、[DeformableBoundsHierarchy.candidates](../modules/game/deformable-bounds.md#api-071d22bebef06187258c) |
+| [game/deformable-contact.el](../modules/game/deformable-contact.md) | [recoverInitialDeformableOverlap](../modules/game/deformable-contact.md#api-fb66fa3ccbc1571dc4de)、[solveDeformableMaterial](../modules/game/deformable-contact.md#api-ea25f739302f387e9b64)、[DeformableImpact](../modules/game/deformable-contact.md#api-4e959c6d229ee586b649)、[DeformableImpact.apply](../modules/game/deformable-contact.md#api-00515eba52fadb604898)、[findDeformableImpact](../modules/game/deformable-contact.md#api-e1645b9b2888419a68c9)、[solveDeformableContact](../modules/game/deformable-contact.md#api-7362a0c0ee49d777979d) |
+| [game/deformable-edge-sweep.el](../modules/game/deformable-edge-sweep.md) | 模块说明 |
+| [game/deformable-material.el](../modules/game/deformable-material.md) | 模块说明 |
+| [game/deformable-point-edge-sweep.el](../modules/game/deformable-point-edge-sweep.md) | 模块说明 |
+| [game/deformable-polynomials.el](../modules/game/deformable-polynomials.md) | 模块说明 |
+| [game/deformable-tetra-containment.el](../modules/game/deformable-tetra-containment.md) | [DeformableVolumeContainment](../modules/game/deformable-tetra-containment.md#api-32cb0e6962dd82ef6257)、[DeformableVolumeContainment.complete](../modules/game/deformable-tetra-containment.md#api-24a468c5e99ae6236da7)、[DeformableVolumeContainment.adjacentConsistent](../modules/game/deformable-tetra-containment.md#api-46bf6e98e120abc4ca80) |
+| [game/deformable.el](../modules/game/deformable.md) | [DeformableSpec](../modules/game/deformable.md#api-138a9acb934b5d049228) |
+| [game/geometry-3d.el](../modules/game/geometry-3d.md) | [Vec3](../modules/game/geometry-3d.md#api-c2b766897515d547b014)、[Rotation](../modules/game/geometry-3d.md#api-1aec5f9ef54dd1da4110)、[RotationPath](../modules/game/geometry-3d.md#api-4b6360e8321ff5f3f885)、[RotationPath.sample](../modules/game/geometry-3d.md#api-5620dbc0333c14593393)、[RotationPath.angularVelocity](../modules/game/geometry-3d.md#api-2004bf43dc97c05006e7)、[RotationPath.chordDeviation](../modules/game/geometry-3d.md#api-8e5c7d4ad8721a43c5a6)、[Pose](../modules/game/geometry-3d.md#api-eb5bcee154da09e0a13a)、[Ray](../modules/game/geometry-3d.md#api-e4b1fff82bc09b6b9e5d) |
+| [game/haptics.el](../modules/game/haptics.md) | 模块说明 |
+| [game/input-browser.el](../modules/game/input-browser.md) | 模块说明 |
+| [game/input-linux.el](../modules/game/input-linux.md) | 模块说明 |
+| [game/input-window.el](../modules/game/input-window.md) | 模块说明 |
+| [game/input.el](../modules/game/input.md) | 模块说明 |
+| [game/reference-frame.el](../modules/game/reference-frame.md) | [FrameMotion](../modules/game/reference-frame.md#api-04a43fbb8dbf1abc0171) |
+| [game/reference-raster-3d.el](../modules/game/reference-raster-3d.md) | [Camera3D](../modules/game/reference-raster-3d.md#api-1639f5b40c14f3432cab) |
+| [game/tick-runner.el](../modules/game/tick-runner.md) | [GameRunner](../modules/game/tick-runner.md#api-1140191ac02e3a70c511)、[GameRunner.frame](../modules/game/tick-runner.md#api-301c16cce4595bc29ab3)、[GameRunner.compareReplay](../modules/game/tick-runner.md#api-fdc7c6b3ec6eac5750d1)、[GameRunner.deliverOne](../modules/game/tick-runner.md#api-dbd567433efbe3a04bb2) |
+| [game/tick-window.el](../modules/game/tick-window.md) | [GameWindowTickInput](../modules/game/tick-window.md#api-a208846d364518a0b597)、[GameWindowTickInput.sample](../modules/game/tick-window.md#api-a30231b5c68d1fa08152)、[GameWindowTickInput.rebase](../modules/game/tick-window.md#api-1333882ffc7056926b11) |
+| [game/world-3d.el](../modules/game/world-3d.md) | [SceneConnection](../modules/game/world-3d.md#api-8889b5751b67a093ff79)、[SceneTemplate](../modules/game/world-3d.md#api-4cacd23b71bdf5390e6e)、[SceneInstance](../modules/game/world-3d.md#api-65e323cd4b86954427ab)、[QueryFilter](../modules/game/world-3d.md#api-aad94b3fa3f176d817ab)、[WorldSnapshot](../modules/game/world-3d.md#api-db90523e1d6796eafb2e)、[raycast](../modules/game/world-3d.md#api-02a91393f55dde37a9a2)、[overlapSphere](../modules/game/world-3d.md#api-e27d328fcbddd8838a72)、[overlapBox](../modules/game/world-3d.md#api-d035b1eed181f63ad1b4)、[World](../modules/game/world-3d.md#api-6a7e17b88f2d29115073)、[World.restore](../modules/game/world-3d.md#api-7e050334fbff28e97bf4)、[instantiate](../modules/game/world-3d.md#api-5330ef3d847b99c90c40) |

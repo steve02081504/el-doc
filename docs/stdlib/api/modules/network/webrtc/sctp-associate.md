@@ -1,0 +1,9 @@
+# network/webrtc/sctp-associate.el
+
+本页由源码注释生成；示例未运行验证。
+
+[库分类](../../../categories/network.md) · [模块索引](../../../modules.md) · [符号索引](../../../symbols.md)
+
+## DTLS 上单路径 SCTP 关联建立 {#api-9f80602571727302ef77}
+
+源码：`src/stdlib/network/webrtc/sctp-associate.el:1` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/webrtc/sctp-associate.el#L1)
