@@ -96,7 +96,8 @@ import /.*/ as backend from @{
 @{
 	entry: "src/main.el",
 	imports: {
-		"app/": "./src/"
+		"app/": ["./src/"],
+		"vendor/": ["https://cdn-a.example.test/el/", "https://cdn-b.example.test/el/"]
 	},
 	tests: {
 		include: ["tests/**/*.test.el"],
@@ -106,7 +107,7 @@ import /.*/ as backend from @{
 ```
 
 - `entry`：规范约定的默认入口（当前发行不读，见上）。
-- `imports`：说明符前缀到目录的映射，路径相对**项目根**而非进程 cwd；编译器从入口位置向上找到项目文件后应用。
+- `imports` 将一个说明符或前缀映射到非空来源数组。相对路径以项目配置所在目录为基准。前缀映射会将余下的路径拼到每个候选目录，候选按[镜像来源](reference/language/modules.md#mirror-sources)规则获取。
 - `tests`：测试发现范围，见[测试](stdlib/testing.md)。
 - `dependencies`、`targets`、`updates`、`cache`、`permissions`：规范定义的依赖、目标、更新策略、缓存与权限分区；当前构建路径不用 `targets` 切换目标，未知字段定位报错。
 - 内部格式不加版本号，也不读旧格式；项目文件是数据，不是 EL 源码。

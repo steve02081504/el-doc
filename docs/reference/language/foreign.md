@@ -22,6 +22,35 @@ import extern {
 
 这是声明形状示例，`NativeStatResult` 须另行定义为符合真实原生签名的类型；它不证明该库在当前目标存在。省略返回类型表示没有 C 结果，`: void` 也只表示无结果。
 
+<a id="remote-libraries"></a>
+
+## 远端原生库
+
+下面的声明为 Windows x64 选择一组 DLL 镜像，为 Linux x64 选择部署在本地的共享库。
+
+```el
+import extern { Ping(): void } from @{
+	windows-x64: @["https://cdn1.example.test/native/ping.dll", "https://cdn2.example.test/native/ping.dll"];
+	linux-x64: "./ping.so"
+}
+```
+
+编译器在构建期选定目标和 ABI。执行到远端导入时，标准库按来源协议获取字节，将本次取得的版本物化为本机库文件，再由系统加载器打开并解析整组符号。获取、物化、装载或符号解析失败报告 `ImportError`。声明的签名和调用处的 `unsafe` 要求与本地库相同。
+
+HTTP(S) 使用标准请求缓存。下次加载库时可直接使用仍新鲜的响应，过期后按服务器提供的验证信息重新校验，必要时下载新版。已打开的库保留当前版本，仍被函数值引用的映像继续有效。网络库本身若作为远端 DLL 分发，也在下次加载时采用获取到的版本，启动时的首次获取由本地可用的网络实现完成。
+
+在 `from` 后可列出同一原生库的镜像。平台映射的值同样可以写成来源数组。整组符号使用同一次装载得到的库，获取遵循[镜像来源](modules.md#mirror-sources)规则。
+
+```el
+import extern { Ping(): void } from @[
+	"https://cdn-a.example.test/native/ping.dll",
+	"https://cdn-b.example.test/native/ping.dll"
+]
+```
+
+!!! note "实现状态"
+    远端原生库接线以 Windows DLL 为当前目标。具体协议仍由运行环境的读取 provider 提供。示例中的 CDN 地址用于说明写法。
+
 ## 原生类型与布局
 
 签名依据解析后的真实类型身份、显式 RIS 标量合同或受检布局确定表示，不按类型名字猜测 ABI。普通 `Number`、`Text`、`Array` 不会自动获得 C 标量或结构体布局。

@@ -90,10 +90,15 @@ export extern fn echo(value: ptr): ptr { return value }
 
 ```el
 @abi(abi.system)
-import extern { Ping(): void } from @{ windows-x64: "https://cdn/a.dll"; linux-x64: "./a.so" }
+import extern { Ping(): void } from @{
+	windows-x64: @["https://cdn1.example.test/native/ping.dll", "https://cdn2.example.test/native/ping.dll"];
+	linux-x64: "./ping.so"
+}
 ```
 
 平台映射只决定取哪个来源；`@abi(abi.system)` 选择当前系统后端的 ABI 对象，未命中会在编译期报错、不静默回落。ABI 在编译期选定并随声明保存；运行期动态加载只决定符号地址，不会重选 ABI，也不能从符号名猜签名。
+
+Windows 分支列出同一个 DLL 的两个镜像，运行期获取成功后用该版本解析整组符号。缓存和重新加载规则见[远端原生库](../reference/language/foreign.md#remote-libraries)。
 
 标准库把 ABI 描述对象放在外部接口模块里：`abi.system`、`abi.windows64`、`abi.sysv.amd64`、`abi.x86.cdecl` 等，以及按目标事实选择的 `abi.forTarget(facts)`。调用方选对描述对象并给出正确签名即可；布局、方向或目标能力不匹配时会拒绝，而不是退回默认约定。
 

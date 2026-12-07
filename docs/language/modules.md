@@ -90,6 +90,8 @@ import /.*/ from "https://example.com/lib.el"     // HTTPS 来源
 import /.*/ from "el:filesystem/"                 // 标准库来源
 ```
 
+上面的 HTTPS 导入在构建期取得并编译源码。FTP 与 EL 网络的 `evil:` 位置也可以作为来源，所需 provider 由工具环境提供。程序需要在执行中再决定加载哪个 EL 模块时，使用标准库函数 `import(source)`。获取时机和当前实现见[网络导入](../reference/language/modules.md#network-imports)。
+
 `file:` 相对路径以引用它的模块文件所在目录解析，不受进程工作目录影响。`el:` 是标准库前缀，背后是一张统一的来源映射表（项目配置的 `imports` 可以覆盖它），并不给标准库任何类型或初始化特权。
 
 `file:` 来源指向一个目录时，等价于该目录下的 `index.el`：`import /.*/ from "file:./physics"` 与 `import /.*/ from "file:./physics/index.el"` 是同一个模块。目录里没有 `index.el` 时报读不到并给出它找的路径。
@@ -101,6 +103,8 @@ import /.*/ as backend from @{ windows-x64: "file:./backend-win.el"; linux-x64: 
 ```
 
 未命中任何键会在编译期报错并列出映射里已有的键，不会静默挑一项。
+
+同一个文件发布在多个镜像时，用 `from @["https://cdn-a.example.test/util.el", "https://cdn-b.example.test/util.el"]` 把来源列在同一条导入上。通常优先尝试数组前面的地址，也可以并行请求后选先成功的。镜像提供相同内容，程序才能在换镜像时得到同一模块。见[多个来源提供同一文件](../reference/language/modules.md#mirror-sources)。
 
 ## `lazy import`：用到才装载
 
@@ -129,7 +133,7 @@ console.stdout.writeLine(greeting())
 ```eol
 @{
 	entry: "src/main.els",
-	imports: { "app/": "./src/" },
+	imports: { "app/": ["./src/"] },
 	tests: {
 		include: ["tests/**/*.test.el"],
 		sources: ["src/**/*.el", "src/**/*.els"],
