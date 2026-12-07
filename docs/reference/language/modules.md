@@ -69,7 +69,7 @@ import { calculate } from "https://example.test/tools/calculator.el"
 
 这是编译期源码导入。编译器获取源码、跟进其静态依赖、解析并检查接口，然后把引用到的代码编进产物。已编入可执行文件的部分在启动和初始化时使用产物中的代码。块内声明也在构建期准备源码，初始化发生在执行到该声明时。
 
-标准库函数 `import(source)` 接收运行期计算的来源，供执行中选择 EL 模块。真正装载新源码时，获取、编译和接口检查都发生在调用处，失败可在那里捕获。原生库使用带签名的 `import extern`，可在运行时通过同一套逻辑位置读取 DLL。见[远端原生库](foreign.md#remote-libraries)。
+标准库函数 `import(source)` 接收运行期计算的来源。它需要宿主安装模块加载后端；通用源码后端接通后，才支持在调用时获取、编译和检查新的 EL 源码。原生库使用带签名的 `import extern`，可在运行时通过同一套逻辑位置读取 DLL。见[远端原生库](foreign.md#remote-libraries)。
 
 !!! note "实现状态"
     编译器的源码获取已接入 HTTP(S)、FTP 和显式注册的读取 provider。`evil:` 依赖宿主提供相应注册与会话。运行期 `import(source)` 已有公开入口和生命周期管理，通用共享运行时源码编译后端仍待接通。

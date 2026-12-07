@@ -49,7 +49,7 @@ import extern { Ping(): void } from @[
 ```
 
 !!! note "实现状态"
-    远端原生库接线以 Windows DLL 为当前目标。具体协议仍由运行环境的读取 provider 提供。示例中的 CDN 地址用于说明写法。
+    当前实现面向 Windows DLL；实际协议由运行环境的读取 provider 决定。DLL 与本地库一样会在进程内执行，只使用你信任的来源。示例地址不可直接运行。
 
 ## 原生类型与布局
 
