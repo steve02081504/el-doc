@@ -73,6 +73,23 @@ spec.loader.exec_module(module)
 		code_targets(code, self.catalog, report=lambda offset, message: problems.append((code[offset:], message)))
 		self.assertEqual([spelling for spelling, _ in problems], ["unknown"])
 
+	def test_import_target_keys_are_not_library_names(self):
+		code = (
+			'import extern { Ping(): void } from @{\n'
+			'\twindows-x64: @["https://first.invalid/ping.dll", "https://second.invalid/ping.dll"];\n'
+			'\tlinux: @{ linux-x64-gnu: [missingSource]; linux-arm64: "./ping.so" }\n'
+			'}\n'
+			'import { answer } from @{ windows-x64: @["file:./answer.el"] }\n'
+			'Ping()\nanswer\nwindows - otherValue'
+		)
+		problems = []
+		code_targets(code, self.catalog, report=lambda _, message: problems.append(message))
+		self.assertEqual(problems, [
+			"'missingSource' is not exported by the standard library",
+			"'windows' is not exported by the standard library",
+			"'otherValue' is not exported by the standard library",
+		])
+
 	def test_directory_import_requires_a_real_directory_entry(self):
 		for uri in ("el:console/", "el:console", "el:console/index.el"):
 			with self.subTest(uri=uri):

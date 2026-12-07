@@ -309,6 +309,8 @@ def code_imports(stream):
 			continue
 		kind, path, _, end = code[position + 1]
 		uri = path[1:-1] if kind == "literal" and path.startswith(('"', "'")) else None
+		if path == "@":
+			end = code[position][2]  # Leave "from" and the composite delimiter to the source-map scanner.
 		yield Import(start, end, uri, tuple(names), pattern, namespace)
 
 
@@ -330,6 +332,31 @@ def paired_tokens(tokens, ignored):
 			pairs[opening] = index
 			pairs[index] = opening
 	return pairs
+
+
+def import_target_key_offsets(tokens, pairs, ignored):
+	"""Yield source-map key positions, not names used in the mapped values."""
+	def keys(opening):
+		end = pairs[opening]
+		position = opening + 1
+		while position < end:
+			start = position
+			while position < end and (tokens[position][2].isidentifier() or tokens[position][2] == "-"):
+				position += 1
+			if position == start or position >= end or tokens[position][2] != ":":
+				return
+			yield from (tokens[index][0] for index in range(start, position))
+			position += 1
+			if position in pairs and tokens[position][2] == "@{":
+				yield from keys(position)
+			position = max(position, pairs.get(position, position)) + 1
+			if position < end and tokens[position][2] in (";", ","):
+				position += 1
+
+	for index, (offset, _, value) in enumerate(tokens):
+		opening = index + 1
+		if value == "from" and offset not in ignored and opening in pairs and tokens[opening][2] == "@{":
+			yield from keys(opening)
 
 
 def binding_indices(tokens, pairs, start, end, *, object_pattern=False):
@@ -738,6 +765,7 @@ def code_targets(code, catalog, source=None, *, report=None, setup="", check_mar
 		if definition:
 			bindings[definition[1]] = None
 	pairs = paired_tokens(tokens, ignored)
+	ignored.update(import_target_key_offsets(tokens, pairs, ignored))
 	for position, type_name in local_declarations(code, tokens, ignored, pairs):
 		offset, _, name = tokens[position]
 		bindings[name] = None
@@ -810,9 +838,6 @@ def code_targets(code, catalog, source=None, *, report=None, setup="", check_mar
 		elif (kind in Name and kind not in Name.Decorator) or kind in Keyword.Constant:
 			if value in ("noescape", "noescape_when_void") and index >= 2 and previous == "<" and tokens[index - 2][2] == "ptr":
 				continue
-			if following == "-" and code[offset + len(value):].startswith("-"):
-				if re.match(r"-\w+:\s*[\"']", code[offset + len(value):]):
-					continue
 			if previous in (".", "?."):
 				receiver = tokens[index - 2][2] if index >= 2 else None
 				if receiver in namespaces and receiver not in local_types:
