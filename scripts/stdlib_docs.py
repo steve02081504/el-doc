@@ -713,7 +713,7 @@ def parse_comment(lines, first_line):
 				fence = None
 		if line.startswith("@") and fence is None:
 			tag, _, value = line[1:].partition(" ")
-			if tag not in ("param", "returns", "throws", "complexity", "note", "example", "see"):
+			if tag not in ("param", "returns", "throws", "note", "example", "see"):
 				raise DocumentationError(f"unknown documentation tag @{tag}")
 			if not value.strip():
 				raise DocumentationError(f"@{tag} requires text")
@@ -739,6 +739,84 @@ def parse_comment(lines, first_line):
 	if kind == "api" and not any(section["tag"] == "example" for section in sections):
 		raise DocumentationError("each API requires a concrete @example")
 	return {"kind": kind, "name": name, "sections": sections}
+
+
+def labeled_attribute_fields(stream):
+	"""Split named fields at the group's own comma and colon delimiters."""
+	parts, field_start, depth = [], 0, []
+	pairs = {"(": ")", "[": "]", "{": "}"}
+	for index, (_, value, _, _) in enumerate(stream):
+		if value in pairs:
+			depth.append(pairs[value])
+		elif value in pairs.values():
+			if not depth or depth.pop() != value:
+				raise DocumentationError("unbalanced @bounded field")
+		elif value == "," and not depth:
+			parts.append(stream[field_start:index])
+			field_start = index + 1
+	if depth:
+		raise DocumentationError("unbalanced @bounded field")
+	if field_start < len(stream):
+		parts.append(stream[field_start:])
+	fields = {}
+	for part in parts:
+		if len(part) < 3 or not part[0][1].isidentifier() or part[1][1] != ":":
+			raise DocumentationError("@bounded fields must have a name and value")
+		name = part[0][1]
+		if name in fields:
+			raise DocumentationError(f"duplicate @bounded field {name}")
+		fields[name] = part[2:]
+	return fields
+
+
+def declared_bounds(sig):
+	"""Read lexical budget fields on the declaration, without resolving or proving them."""
+	stream = type_tokens(sig)
+	values = [token[1] for token in stream]
+	bounds = {}
+	index = 0
+	while index < len(values):
+		if values[index] in ("export", "static", "virtual", "override", "implicit"):
+			index += 1
+			continue
+		if values[index] != "@" or index + 1 >= len(values):
+			break
+		name = values[index + 1]
+		index += 2
+		while index + 1 < len(values) and values[index] == ":":
+			name += ":" + values[index + 1]
+			index += 2
+		if index >= len(values) or values[index] != "(":
+			if name == "bounded":
+				raise DocumentationError("@bounded requires a budget argument list")
+			continue
+		end = after_group(values, index, "(", ")")
+		if name == "bounded":
+			fields = labeled_attribute_fields(stream[index + 1:end - 1])
+			if not fields.keys() & {"time", "memory"}:
+				raise DocumentationError("@bounded requires a time or memory budget")
+			for field, value in fields.items():
+				if field in bounds:
+					raise DocumentationError(f"duplicate @bounded field {field}")
+				if field in ("time", "memory"):
+					if (
+						len(value) < 4 or value[0][1] != "O" or value[1][1] != "("
+						or after_group([token[1] for token in value], 1, "(", ")") != len(value)
+						or value[-1][1] != ")"
+					):
+						raise DocumentationError(f"@bounded {field} requires O(...)")
+					bounds[field] = " ".join(sig[value[0][2]:value[-1][3]].split())
+				elif field == "sizes":
+					if value[0][1] != "{" or value[-1][1] != "}":
+						raise DocumentationError("@bounded sizes requires a record")
+					bounds[field] = {
+						name: "".join(token[1] for token in path)
+						for name, path in labeled_attribute_fields(value[1:-1]).items()
+					}
+				else:
+					raise DocumentationError(f"unknown @bounded field {field}")
+		index = end
+	return bounds
 
 
 def extract(source, path):
@@ -784,6 +862,9 @@ def extract(source, path):
 					raise DocumentationError("@api name does not match the following declaration")
 				entry["id"] = path.removesuffix(".el") + "::" + entry["name"]
 				entry.update(declaration_metadata(entry["signature"], source, entry["declaration_line"], entry["name"]))
+				bounds = declared_bounds(entry["signature"])
+				if bounds:
+					entry["bounds"] = bounds
 				entry["initializer"] = initializer_expression(entry["signature"], source, entry["declaration_line"], entry["name"])
 			else:
 				entry["id"] = path.removesuffix(".el")
@@ -1318,7 +1399,7 @@ def render(model, source_url=SOURCE_URL):
 		label = "类型参数" if item["kind"] == "type" else "值参数"
 		type_lines += [f"## {item['name']} · {item['source']} {{#{item['anchor']}}}", "", f"{label}，位于 `{item['source']}:{item['line']}`。", "", "```el-signature", item["signature"], "```", ""]
 	pages["types.md"] = "\n".join(type_lines)
-	labels = {"param": "参数", "returns": "返回值", "throws": "失败与异常", "complexity": "复杂度", "note": "注意", "example": "示例"}
+	labels = {"param": "参数", "returns": "返回值", "throws": "失败与异常", "note": "注意", "example": "示例"}
 	for source, entries in grouped.items():
 		path = page_path(source)
 		lines = [f"# {source}", "", "本页由源码注释生成；示例未运行验证。", ""]
@@ -1374,6 +1455,11 @@ def render(model, source_url=SOURCE_URL):
 				pieces.append(expression[offset:])
 				lines += [f"**{label}**：" + "".join(pieces), ""]
 				if unresolved: lines += ["未解析：" + "、".join(f"`{name}`" for name in dict.fromkeys(unresolved)), ""]
+			if bounds := entry.get("bounds"):
+				costs = [f"{label} `{bounds[field]}`" for field, label in (("time", "时间"), ("memory", "空间")) if field in bounds]
+				lines += ["**复杂度预算（声明值，未验证）**：" + "；".join(costs), ""]
+				if sizes := bounds.get("sizes"):
+					lines += ["规模：" + "、".join(f"`{name} = {path}`" for name, path in sizes.items()), ""]
 			for section in entry["sections"]:
 				tag, value = section["tag"], section["value"]
 				if tag == "description":

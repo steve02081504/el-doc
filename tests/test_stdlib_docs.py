@@ -87,10 +87,45 @@ class ExtractionTests(unittest.TestCase):
 				self.assertEqual(extract(source, "sample.el"), [])
 
 	def test_multiline_signature_with_attributes_and_defaults(self):
-		source = DOCUMENT.replace("export fn increment(value: Number): Number => value + 1", '@bounded(time: "O(1)")\nexport fn increment(\n\tvalue = @{ number: 2 }\n): Number { return value.number + 1 }')
+		source = DOCUMENT.replace("export fn increment(value: Number): Number => value + 1", '@bounded(time: O(1))\nexport fn increment(\n\tvalue = @{ number: 2 }\n): Number { return value.number + 1 }')
 		entry, = extract(source, "math.el")
 		self.assertTrue(entry["signature"].endswith("): Number"))
-		self.assertIn('@bounded(time: "O(1)")', entry["signature"])
+		self.assertIn('@bounded(time: O(1))', entry["signature"])
+
+	def test_declared_complexity_splits_groups_and_accumulates_fields(self):
+		source = DOCUMENT.replace("export fn", (
+			'@other(value: "@bounded(time: O(fake))", fields: @{ time: O(fake) })\n'
+			'@bounded(sizes: {n: values.count, m: matrix.shape.width},\n'
+			'	time: O(n * log(m) + (n + m)^2),)\n'
+			'export @bounded(memory: O(1)) fn'
+		))
+		entry, = extract(source, "sample.el")
+		self.assertEqual(entry["bounds"], {
+			"sizes": {"n": "values.count", "m": "matrix.shape.width"},
+			"time": "O(n * log(m) + (n + m)^2)",
+			"memory": "O(1)",
+		})
+
+	def test_complexity_does_not_publish_defaults_or_nested_syntax(self):
+		source = DOCUMENT.replace("export fn", '@custom("@bounded(time: O(1))")\nexport fn')
+		source = source.replace("value: Number", 'value: Number = @bounded(time: O(1)) () => 1')
+		entry, = extract(source, "sample.el")
+		self.assertNotIn("bounds", entry)
+
+	def test_legacy_complexity_comment_is_no_longer_a_tag(self):
+		source = DOCUMENT.replace("/// Add one.", "/// Add one.\n/// @complexity O(1)")
+		with self.assertRaisesRegex(DocumentationError, "unknown documentation tag @complexity"):
+			extract(source, "sample.el")
+
+	def test_invalid_budget_fields_fail(self):
+		for attribute in (
+			'@bounded(time: "O(1)")',
+			'@bounded(time: O(1), time: O(n))',
+			'@bounded(sizes: {n: value.count})',
+			'@bounded(memory: O(1), unknown: O(1))',
+		):
+			with self.subTest(attribute=attribute), self.assertRaisesRegex(DocumentationError, "sample.el:1: .*@bounded"):
+				extract(DOCUMENT.replace("export fn", attribute + "\nexport fn"), "sample.el")
 
 	def test_syntax_declaration(self):
 		source = DOCUMENT.replace("export fn increment(value: Number): Number => value + 1", 'export syntax increment { category: Expr }')
@@ -142,6 +177,17 @@ class GenerationTests(unittest.TestCase):
 
 	def write_document(self, name, source, encoding="utf-8"):
 		(self.stdlib / name).write_text(source.rstrip() + "\n\n//! @module Sample\n//! Sample utilities.\n", encoding=encoding)
+
+	def test_budget_is_rendered_as_an_unverified_declaration(self):
+		source = DOCUMENT.replace("export fn", "@bounded(time: O(n), sizes: {n: value.count})\nexport fn")
+		self.write_document("math.el", source)
+		pages = render(collect(self.root))
+		model = json.loads(pages["api.json"])
+		entry = next(entry for entry in model["entries"] if entry["kind"] == "api")
+		self.assertEqual(entry["bounds"], {"time": "O(n)", "sizes": {"n": "value.count"}})
+		self.assertIn("**复杂度预算（声明值，未验证）**：时间 `O(n)`", pages["modules/math.md"])
+		self.assertIn("规模：`n = value.count`", pages["modules/math.md"])
+		self.assertNotIn("空间 `O(n)`", pages["modules/math.md"])
 
 	def test_documented_members_require_module_documentation(self):
 		(self.stdlib / "math.el").write_text(DOCUMENT, encoding="utf-8")
@@ -457,11 +503,11 @@ class GenerationTests(unittest.TestCase):
 
 	def test_reference_leads_with_description_and_folds_long_attributes(self):
 		attribute = '@policy(data: @{\n' + '\n'.join(f'\tfield{i}: {i},' for i in range(8)) + '\n})\n'
-		self.write_document("math.el", DOCUMENT.replace("export fn", attribute + '@bounded(time: "O(1)")\nexport fn'))
+		self.write_document("math.el", DOCUMENT.replace("export fn", attribute + '@bounded(time: O(1))\nexport fn'))
 		page = render(collect(self.root))["modules/math.md"]
 		self.assertLess(page.index("Add one."), page.index("```el"))
 		visible = page[page.index("```el"):page.index("??? note")]
-		self.assertIn('@bounded(time: "O(1)")', visible)
+		self.assertIn('@bounded(time: O(1))', visible)
 		self.assertNotIn("field7", visible)
 		self.assertIn("\t@policy(data:", page)
 
