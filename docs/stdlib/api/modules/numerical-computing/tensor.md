@@ -192,7 +192,7 @@ let first = tensor.flat(0)
 ### 示例：用范围保留矩阵的列轴
 
 ```el
-let selected = matrix.select(@[1, 0..3])
+let selected = matrix.select(@[1, (0..3)])
 ```
 
 ## Tensor.transpose {#api-7e4fb4ba61b8777c2bf6}

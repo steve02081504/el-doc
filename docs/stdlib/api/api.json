@@ -433189,8 +433189,8 @@
 				{
 					"tag": "example",
 					"value": "用范围保留矩阵的列轴",
-					"markdown": "```el\nlet selected = matrix.select(@[1, 0..3])\n```",
-					"code": "let selected = matrix.select(@[1, 0..3])\n",
+					"markdown": "```el\nlet selected = matrix.select(@[1, (0..3)])\n```",
+					"code": "let selected = matrix.select(@[1, (0..3)])\n",
 					"expected_stdout": null,
 					"source_line": 224,
 					"external": [],
