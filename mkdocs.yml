@@ -208,6 +208,7 @@ nav:
               - 标准库总览: stdlib/index.md
               - Console 与日志: stdlib/console.md
               - 集合与文本: stdlib/collections.md
+              - 不存歌单，也能随机播放不重样: stdlib/random.md
               - 用推导式列出组合: stdlib/comprehensions.md
               - 从遍历到函数组合: stdlib/function-composition.md
               - 文件与网络: stdlib/files-network.md
@@ -220,5 +221,7 @@ nav:
               - 测试: stdlib/testing.md
           - 从其他语言过来: appendix/coming-from.md
           - 常见问题: appendix/faq.md
+  - 整活区:
+      - 如何写出史上最烂的代码: appendix/worst-code.md
   - 文档维护:
       - 文档注释与生成: stdlib/documentation-comments.md

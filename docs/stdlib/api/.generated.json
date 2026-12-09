@@ -471,7 +471,7 @@
 	"modules/numerical-computing/quadrature.md": "e68cd70bb2819c94790fabdcbfd181e9c5bfb28889651ec9760177d8b6dfcf1d",
 	"modules/numerical-computing/reductions.md": "dcf206b4f7269a62db37b252c858d0b574a6714341d63e8c1ebb549afd2858cc",
 	"modules/numerical-computing/tensor-file.md": "4a5040649617dbe55cd773d7bf7a7add0fc77b98e3d5460f8909bd74d1639543",
-	"modules/numerical-computing/tensor.md": "47425f380c919460738d04b895354f57e635f34fed47668510a92dbf2f2f1982",
+	"modules/numerical-computing/tensor.md": "d71b309882ddcc89cc5433a923435ad90d446b735faab52725b516a95e6522db",
 	"modules/operating-system/arguments/index.md": "571c83162d72fa7bf2b1c664ee5654493b1cda25eb463e807c6c2cce2794833e",
 	"modules/operating-system/paths/index.md": "c90adbab73ad38906c57b10451be2c482840f12603631407f8128c300dd2cd45",
 	"modules/operating-system/paths/path.md": "93216d593022bda8cd4102f31041c21cda1a1c7494636961c6cd4b3f4a8a214b",
@@ -570,5 +570,5 @@
 	"modules/user-interface/virtual-table.md": "feb66982ec1388d3464a09a667b4bb4e64b15fbdec4d9225da50b011d6e627ec",
 	"modules/user-interface/window.md": "15e00e78a3f1672a541a354cfe4ee7c0183c533de758ee578758230f63946240",
 	"index.md": "c207f2ad429d7261606e776c45f7d2df80ae40972bf1863cfa661ef7d8b8edfb",
-	"api.json": "dd0bc07e3d1a7d149f12efa1620517f7d78ffed6f06ddd0820f499684308d05a"
+	"api.json": "33e6a3e5703c063939e66786dc0f4aa260c70e942b7b2ed5fb34a5a2a080f313"
 }
