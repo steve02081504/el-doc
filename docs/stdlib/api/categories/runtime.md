@@ -6,4 +6,7 @@
 
 | 模块 | 接口 |
 | --- | --- |
+| [runtime/compute-offload/device.el](../modules/runtime/compute-offload/device.md) | 模块说明 |
+| [runtime/compute-offload/index.el](../modules/runtime/compute-offload/index.md) | 模块说明 |
+| [runtime/compute-offload/settings.el](../modules/runtime/compute-offload/settings.md) | 模块说明 |
 | [runtime/native-types.el](../modules/runtime/native-types.md) | [NativeSignedWord](../modules/runtime/native-types.md#api-b33b987a810fb17f83e0)、[NativeStorageSize](../modules/runtime/native-types.md#api-56e936010cbf9fb04ba1) |

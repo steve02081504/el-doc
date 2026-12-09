@@ -12,7 +12,7 @@
 
 ## readStandardImage {#api-daab2a7b5b399b519a17}
 
-源码：`src/stdlib/multimedia/image/files.el:23` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/image/files.el#L23)
+源码：`src/stdlib/multimedia/image/files.el:25` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/image/files.el#L25)
 
 显式读取标准协议图像，按文件签名选择 PNG、JPEG 或 AVIF。
 
@@ -30,7 +30,7 @@ let image = readStandardImage("exchange.png")
 
 ## readImage {#api-02c43208de8a6f510847}
 
-源码：`src/stdlib/multimedia/image/files.el:47` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/image/files.el#L47)
+源码：`src/stdlib/multimedia/image/files.el:49` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/image/files.el#L49)
 
 按所选的基数配置读取数位图像。
 
@@ -48,7 +48,7 @@ let image = readImage("photo.png")
 
 ## inspectImageFile {#api-2654a5ecb339f5011269}
 
-源码：`src/stdlib/multimedia/image/files.el:57` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/image/files.el#L57)
+源码：`src/stdlib/multimedia/image/files.el:59` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/image/files.el#L59)
 
 校验数位图像文件并返回格式、尺寸和帧数。
 
@@ -66,7 +66,7 @@ let info = inspectImageFile("photo.png")
 
 ## writeImage {#api-87b76e06cc8ca0f1ad9d}
 
-源码：`src/stdlib/multimedia/image/files.el:68` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/image/files.el#L68)
+源码：`src/stdlib/multimedia/image/files.el:70` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/image/files.el#L70)
 
 以所选的数位格式标识写出无损 RGBA8 图像。
 

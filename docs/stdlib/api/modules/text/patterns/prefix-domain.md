@@ -12,7 +12,7 @@
 
 ## textPrefix {#api-c7d3735f6503085affdf}
 
-源码：`src/stdlib/text/patterns/prefix-domain.el:125` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/prefix-domain.el#L125)
+源码：`src/stdlib/text/patterns/prefix-domain.el:185` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/prefix-domain.el#L185)
 
 返回接受该 Unicode 前缀及其所有扩展的不可变域。
 
@@ -30,4 +30,25 @@ export fn textPrefix(prefix: Text): TextPrefixDomain
 import { textPrefix } from "el:text/patterns/"
 let assets = textPrefix("assets/")
 console.stdout.writeLine(assets.contains("assets/icon.png"))
+```
+
+## textKey {#api-a107e89b7f86f58dba4c}
+
+源码：`src/stdlib/text/patterns/prefix-domain.el:196` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/prefix-domain.el#L196)
+
+返回仅接受指定 Unicode 标量序列的不可变域。
+
+```el-signature
+export fn textKey(key: Text): TextPrefixDomain
+```
+
+**返回类型**：[`TextPrefixDomain`](../../../types.md#api-6171e27e40da95440b03)
+
+### 示例：匹配完整键，不接受更长的键
+
+```el
+import { textKey } from "el:text/patterns/prefix-domain.el"
+let target = textKey("theme")
+console.stdout.writeLine(target.contains("theme"))
+console.stdout.writeLine(target.contains("theme.dark"))
 ```

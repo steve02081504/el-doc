@@ -12,7 +12,7 @@
 
 ## spawn {#api-54380b40af09da4dcbfe}
 
-源码：`src/stdlib/concurrency/promises.el:248` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/promises.el#L248)
+源码：`src/stdlib/concurrency/promises.el:247` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/promises.el#L247)
 
 提交无参数工作函数，返回代表其结果或异常的 Promise；可选参数指定调度上下文。
 
@@ -29,7 +29,7 @@ let value = result.get()
 
 ## all {#api-e49ec99da7f01ad520e4}
 
-源码：`src/stdlib/concurrency/promises.el:365` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/promises.el#L365)
+源码：`src/stdlib/concurrency/promises.el:366` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/promises.el#L366)
 
 组合 Promise；全部成功时按输入顺序返回结果数组，任一失败时传播失败，空输入产生空数组。
 

@@ -42,7 +42,7 @@ console.stdout.writeLine(index.contains(0, 2))
 
 ## subtree_interval_bounds {#api-58102f2d42f76134f8dc}
 
-源码：`src/stdlib/collections/trees/subtree-intervals.el:72` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/trees/subtree-intervals.el#L72)
+源码：`src/stdlib/collections/trees/subtree-intervals.el:70` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/trees/subtree-intervals.el#L70)
 
 直接构建调用方拥有的稠密子树区间表，不经索引包装和数组复制。
 

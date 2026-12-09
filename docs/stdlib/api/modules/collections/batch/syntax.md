@@ -8,11 +8,11 @@
 
 源码：`src/stdlib/collections/batch/syntax.el:1` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/batch/syntax.el#L1)
 
-提供数组按元素投影执行的 batch 块，以及在块内丢弃当前元素的 keep。
+提供按元素投影执行的 batch 块，以及在块内丢弃当前元素的 keep。
 
 ## keepElement {#api-c5174b75e0d42f4f9356}
 
-源码：`src/stdlib/collections/batch/syntax.el:56` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/batch/syntax.el#L56)
+源码：`src/stdlib/collections/batch/syntax.el:70` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/batch/syntax.el#L70)
 
 batch 块中的局部语法 `keep(...)` 按条件保留当前元素；条件为假时丢弃该元素。
 
@@ -35,9 +35,9 @@ console.stdout.writeLine(selected.join(", "))
 
 ## batch {#api-5c14c93c3afb46cd3f53}
 
-源码：`src/stdlib/collections/batch/syntax.el:88` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/batch/syntax.el#L88)
+源码：`src/stdlib/collections/batch/syntax.el:102` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/batch/syntax.el#L102)
 
-将块内使用的变化数组绑定映射到对应元素，并收集逐元素求值结果。可用 `batch (index) { ... }` 读取当前下标。
+将块内使用的变化绑定映射到对应元素，并收集逐元素求值结果。可用 `batch (index) { ... }` 读取当前下标或键。
 
 ```el-signature
 export syntax batch

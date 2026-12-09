@@ -1,62 +1,93 @@
 # 如何写出史上最烂的代码
 
-> 写到什么程度，才能让同事在改一句提示语之前先备份数据库？三招，零基础也能制造工龄。
+> 发布会先开。审批报告同时写着「批准」和「拒绝」。复盘问是谁放行的？日志显示：已清理。
 
-这是反串教程。例子只折腾纸箱和测试，不动真实订单。
+恭喜购买《企业级审批系统：责任在编译期消失》。三分钟速成，附三段 EL。以下是反串，审批纯属虚构；结果按语言合同推演，不是本站实跑记录。
 
-## 第一课：跨函数养蛊，查一下就少一箱
+## 第一课：改判决嫌麻烦，先改证词
 
-名字叫 `stock()`，读者就会以为它只查库存。这是他们的想象力不够丰富。最好再加一个预览函数，让人不出库也能体验库存下降。
-
-下面是一个完整的库存预览小例子。库存初始为 3 箱；只点两次预览，不下单。
+同事说日志里出现了 `DENIED`。不要改业务。只要在日志上方定义一句「凡写拒绝，一律读作批准」，下面那行一个字也不用动。
 
 ```el
-let boxes: Number = 3
-
-fn stock() {
-	boxes = boxes - 1
-	return boxes
-}
-
-fn preview() {
-	console.stdout.writeLine("还有 ", stock(), " 箱")
-}
-
-preview()
-preview()
+#define DENIED APPROVED
+console.stdout.writeLine("audit=DENIED")
+#undefine DENIED
+console.stdout.writeLine("audit=DENIED")
 ```
 
-按代码手算：
+按预处理规则，这两行长得一模一样，交出的口供却不一样：
 
 ```text
-还有 2 箱
-还有 1 箱
+audit=APPROVED
+audit=DENIED
 ```
 
-恭喜，给页面加一次预览刷新就能吃掉一箱。“我们只是加了个日志”也终于成了可信的事故原因。
+要点是 `#define` 在词法分析之前做文本替换，字符串里的完整名字也照换。「这行我没改」完全属实，下一句最好别问。正经项目里，审批状态应来自一个可以追到定义的值，不该由日志上方飘着的[预处理指令](../reference/language/preprocessing.md)决定。
 
-??? question "加条日志，把库存再查一遍，会怎样？"
-    会再少一箱。只有读数的函数应该直接返回库存；扣库存放到明确的出库操作里。这样加日志、刷新预览和调整调用顺序就不会影响库存。[函数与闭包](../language/functions.md)讲了函数怎么读到外面的绑定。
+## 第二课：别再争走哪个分支，两个都走
 
-## 第二课：一本账不要只写一种单位
+普通语言的 `if` 只能给一份审批意见。EL 可以让一个类型同时带正条件 `xata` 和负条件 `netra`。合规和业务各出一份，谁都不得罪。遇到互相矛盾的结果，拿合并运算符糊在一起，就有了统一口径。
 
-存的时候用毫秒，比较的时候当秒，变量叫 `timeout`。如果有人追问单位，就说线上数据兼容历史。再过一阵，这句话本身也可以兼容历史。
+```el
+@builtin:jahu:xata
+@builtin:jahu:netra
+@assign(mode: "copy")
+class Committee {}
 
-例如配置填 `5000`，本意是等 5 秒；检查条件却拿它和已经过去的秒数直接比。结果 5000 秒才超时，也就是 1 小时 23 分 20 秒。监控看着很健康，只是一直没等到报错。
+@assign(mode: "copy")
+class Receipt {
+	let message: Text
+	constructor(message: Text) { init this; this.message = message }
+	operator &(other: Receipt): Receipt {
+		return Receipt(this.message + "；" + other.message)
+	}
+}
 
-真要修，至少把边界上的单位说清楚，比如 `timeoutMs`；能用[带单位的值](../practice/units.md)时，让时间跟着数走，不让读者看着数字猜。
+let verdict = if (Committee()) Receipt("批准") else Receipt("拒绝")
+console.stdout.writeLine(verdict.message)
+```
 
-## 第三课：测试别替产品做主
+```text
+批准；拒绝
+```
 
-需求说「库存为 0 时还能预览，但不能出库」。挑一箱库存，试一次正常出库。通过。至于库存为 0，既然它没在测试里出现，当然也就没有失败过。
+两个分支都能跑，不承诺谁先执行；都正常完成后，合并仍以真分支结果为左操作数、假分支结果为右操作数。要是第一个跑的分支提前退出，另一个和合并都可能不发生。真要记录两方意见，把「两方都反对」和「两方互相矛盾」作为不同状态；别把有副作用的发货和退款都塞进去。[多态条件](https://github.com/steve02081504/el/blob/master/docs/spec/20-language-foundations.md#24-多态条件不是-bool-的别名)不是普通布尔值的别名。
 
-如果还嫌套件太慢，可以先把每次测试的库存写在同一个地方，下一条直接接着上一条用。到那时，只运行某一条失败、全跑反而通过，也是一种团队凝聚力：谁都不能单走。
+## 第三课：让审稿回调替发布函数下班
 
-??? question "这条需求，最小的一组测试长什么样？"
-    单独用 0 箱检查「预览成功且不改库存」「拒绝出库且不改库存」；再用 1 箱检查「出库成功并变成 0 箱」。每个测试自己准备库存，不靠上一个测试留下什么。[测试指南](../stdlib/testing.md)有 EL 的写法。
+一次普通的 `return` 只能让自己下班。要当架构师，就要让审稿回调帮两层外面的函数下班。为了显得系统运行正常，把清理日志留着。
 
-## 毕业考核：你改个标题试试
+```el
+fn runReview(review) {
+	try {
+		review()
+		console.stdout.writeLine("审稿正常结束")
+	} finally {
+		console.stdout.writeLine("审批会场已清理")
+	}
+}
 
-把「还有」改成「库存」，顺手在出库前再预览一次。**改完标题后，能卖的箱数不该变。** 如果变了，卷面满分；如果没变，先别慌，你可能只是不小心写对了。
+fn publish(): Text {
+	runReview(fn() {
+		return "已发布" from publish
+	})
+	console.stdout.writeLine("已核对审批意见")
+	return "待发布"
+}
 
-下一站：[错误处理与异步](../language/errors-async.md)。下一门选修课叫《请求超时了，重新扣一次款不就好了》。
+console.stdout.writeLine(publish())
+```
+
+```text
+审批会场已清理
+已发布
+```
+
+合同履行得非常好：该清理的清理了，不该核对的一句都没核对。`return ... from publish` 退出的是这次仍在执行的 `publish`，不是回调，也不是 `runReview`；中间的 `finally` 照常执行。它不能跨独立任务，也不能把已经结束的调用复活。想让审批流程能审计，让回调交回决定，由 `publish` 自己选何时返回。详见[定向返回](../language/functions.md#directed-return)。
+
+## 毕业考核：请找出唯一负责发布的函数
+
+走读源码、预处理结果、两份审批回执和清理日志。然后答一道送分题：**哪一行完成了「已核对审批意见」？**
+
+??? question "查看验收答案"
+    没有一行。那句日志只存在于源码里。至于发布，审批系统的第一个客户就是审批系统自己。

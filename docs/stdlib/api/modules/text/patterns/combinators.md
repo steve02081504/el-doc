@@ -138,7 +138,7 @@ let escape = anyOf(sequence("\\", chars("nrt")), sequence("\\", chars("\\\"")))
 重复匹配一个文本或模式，并可指定最少与最多次数。
 
 ```el-signature
-export fn many(element, min: Number = 0, max: Number = -1, greedy: Bool = t)
+export fn many(element, min: Number<min: 0, integer> = 0, max: Number<min: min, integer> | nil_t = nil, greedy: Bool = t)
 ```
 
 **参数**：element 要重复的文本或模式。
@@ -165,7 +165,7 @@ let spaces = many(chars(" "))
 构造恰好重复指定次数的模式。
 
 ```el-signature
-export fn exactly(count: Number, element)
+export fn exactly(count: Number<min: 0, integer>, element)
 ```
 
 **参数**：count 匹配次数。

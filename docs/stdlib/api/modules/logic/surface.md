@@ -6,7 +6,7 @@
 
 ## 逻辑规则语法 {#api-8ed19a71b970b41fa647}
 
-源码：`src/stdlib/logic/surface.el:24` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/surface.el#L24)
+源码：`src/stdlib/logic/surface.el:25` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/surface.el#L25)
 
 提供 rules 与 search 语法入口，将关系声明、逻辑变量和目标组合展开为普通 EL 逻辑库调用。
 

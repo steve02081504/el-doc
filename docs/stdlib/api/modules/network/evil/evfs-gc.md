@@ -33,7 +33,7 @@ export fn mapEvilEvfsGarbage(root: Location, manifests: any[]): Text[]
 ### 示例：查看无保留清单的存储中的候选块
 
 ```el
-import { resolvePath } from "el:filesystem/"
+import { resolvePath } from "el:filesystem/paths.el"
 import { mapEvilEvfsGarbage } from "el:network/evil/"
 let candidates = mapEvilEvfsGarbage(resolvePath("./empty-store"), @[])
 console.stdout.writeLine(candidates.count)
@@ -66,7 +66,7 @@ export fn reclaimEvilEvfsGarbage(root: Location, manifests: any[], approved: Tex
 ### 示例：在独占的空存储上核对空批准列表
 
 ```el
-import { resolvePath } from "el:filesystem/"
+import { resolvePath } from "el:filesystem/paths.el"
 import { reclaimEvilEvfsGarbage } from "el:network/evil/"
 let removed = reclaimEvilEvfsGarbage(resolvePath("./empty-store"), @[], @[], (location) => f)
 console.stdout.writeLine(removed.count)

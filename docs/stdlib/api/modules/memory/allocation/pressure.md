@@ -99,7 +99,7 @@ pressure.close()
 
 ## MemoryPressure.install {#api-bd17e2436ac452296350}
 
-源码：`src/stdlib/memory/allocation/pressure.el:150` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/pressure.el#L150)
+源码：`src/stdlib/memory/allocation/pressure.el:147` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/pressure.el#L147)
 
 安装进程压力回调；已关闭、正在关闭、已安装或安装失败时抛出 MemoryPressureStateError。
 
@@ -118,7 +118,7 @@ pressure.close()
 
 ## MemoryPressure.register_reclaimer {#api-d793fcf9bb26d2c0a1b1}
 
-源码：`src/stdlib/memory/allocation/pressure.el:174` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/pressure.el#L174)
+源码：`src/stdlib/memory/allocation/pressure.el:171` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/pressure.el#L171)
 
 注册接收请求字节数并返回是否取得进展的回调；保留返回的注册句柄以维持注册。回调异常记录在 last_failure。
 
@@ -140,7 +140,7 @@ pressure.close()
 
 ## MemoryPressure.needs_refill {#api-5170bd3e63658901a65d}
 
-源码：`src/stdlib/memory/allocation/pressure.el:236` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/pressure.el#L236)
+源码：`src/stdlib/memory/allocation/pressure.el:233` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/pressure.el#L233)
 
 查询储备是否需要且可以尝试补充。
 
@@ -161,7 +161,7 @@ pressure.close()
 
 ## MemoryPressure.refill {#api-afd4944353952e9a493a}
 
-源码：`src/stdlib/memory/allocation/pressure.el:254` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/pressure.el#L254)
+源码：`src/stdlib/memory/allocation/pressure.el:251` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/pressure.el#L251)
 
 尝试补充一个储备块；成功返回 t，无法补充时返回 f。
 
@@ -182,7 +182,7 @@ pressure.close()
 
 ## MemoryPressure.reclaim {#api-23f93e549cc1866c7906}
 
-源码：`src/stdlib/memory/allocation/pressure.el:298` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/pressure.el#L298)
+源码：`src/stdlib/memory/allocation/pressure.el:293` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/pressure.el#L293)
 
 释放至多一个储备块并依次调用当前登记的回收器；任一操作有进展时返回 t。回调异常记录在 last_failure。
 
@@ -204,7 +204,7 @@ pressure.close()
 
 ## MemoryPressure.close {#api-0c5a84044c0742c3b9ba}
 
-源码：`src/stdlib/memory/allocation/pressure.el:358` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/pressure.el#L358)
+源码：`src/stdlib/memory/allocation/pressure.el:353` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/pressure.el#L353)
 
 卸载进程回调、等待进行中的回收或补充并释放储备和注册。平台拒绝释放的储备保留供再次关闭。在自身回收回调中调用会抛出 MemoryPressureStateError。
 

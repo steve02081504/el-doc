@@ -12,7 +12,7 @@
 
 ## integrateAdaptive {#api-7035d8c6f89cc522098b}
 
-源码：`src/stdlib/numerical-computing/quadrature.el:160` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/quadrature.el#L160)
+源码：`src/stdlib/numerical-computing/quadrature.el:159` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/quadrature.el#L159)
 
 在有限区间上应用 7/15 点 Gauss–Kronrod 求积，优先平分经验误差最大的区间。
 容差判据为 max(absoluteTolerance, relativeTolerance * abs(estimate))。

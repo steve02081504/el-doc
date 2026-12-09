@@ -16,7 +16,7 @@
 
 ## SurfaceBounds {#api-3a3ab55fba6dd056be26}
 
-源码：`src/stdlib/game/deformable-bounds.el:25` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/deformable-bounds.el#L25)
+源码：`src/stdlib/game/deformable-bounds.el:26` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/deformable-bounds.el#L26)
 
 用各轴最小坐标和最大坐标表示轴对齐包围盒。调用方应确保每轴的最小值不大于最大值。
 
@@ -34,7 +34,7 @@ let bounds = SurfaceBounds(Vec3(0, 0, 0), Vec3(1, 1, 1))
 
 ## deformableFaceBounds {#api-f53d51330592d4309cbf}
 
-源码：`src/stdlib/game/deformable-bounds.el:79` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/deformable-bounds.el#L79)
+源码：`src/stdlib/game/deformable-bounds.el:80` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/deformable-bounds.el#L80)
 
 覆盖三个顶点分别在两个端点间线性变化时的整个三角面。
 
@@ -54,7 +54,7 @@ let bounds = deformableFaceBounds(Vec3(0, 0, 1), Vec3(1, 0, 1), Vec3(0, 1, 1), V
 
 ## deformablePointBounds {#api-b3ccdaa400b5c14d4d4e}
 
-源码：`src/stdlib/game/deformable-bounds.el:95` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/deformable-bounds.el#L95)
+源码：`src/stdlib/game/deformable-bounds.el:96` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/deformable-bounds.el#L96)
 
 按接触厚度扩张点在线性运动两端的包围盒。
 
@@ -74,7 +74,7 @@ let bounds = deformablePointBounds(Vec3(1, 0, 0), Vec3(0, 0, 0), 1 / 10)
 
 ## DeformableBoundsHierarchy {#api-f64dd1950884bec9d1df}
 
-源码：`src/stdlib/game/deformable-bounds.el:175` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/deformable-bounds.el#L175)
+源码：`src/stdlib/game/deformable-bounds.el:176` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/deformable-bounds.el#L176)
 
 输入包围盒的快照，用于重复查询同一批面。
 
@@ -93,7 +93,7 @@ let hierarchy = DeformableBoundsHierarchy(@[bounds])
 
 ## DeformableBoundsHierarchy.candidates {#api-071d22bebef06187258c}
 
-源码：`src/stdlib/game/deformable-bounds.el:203` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/deformable-bounds.el#L203)
+源码：`src/stdlib/game/deformable-bounds.el:204` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/deformable-bounds.el#L204)
 
 返回重叠叶子的输入下标，按确定的树遍历顺序排列。
 

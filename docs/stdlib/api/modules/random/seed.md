@@ -12,7 +12,7 @@
 
 ## generateSeed {#api-36d3ff723851611bfabb}
 
-源码：`src/stdlib/random/seed.el:29` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/seed.el#L29)
+源码：`src/stdlib/random/seed.el:30` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/seed.el#L30)
 
 从当前平台的系统熵来源取得随机种子。
 
@@ -34,7 +34,7 @@ let seed = generateSeed()
 
 ## automaticSeed {#api-4425691b7b12732b9f8a}
 
-源码：`src/stdlib/random/seed.el:41` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/seed.el#L41)
+源码：`src/stdlib/random/seed.el:42` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/seed.el#L42)
 
 优先取得系统随机种子；熵不可用时使用当前墙上时间纳秒构造种子。
 

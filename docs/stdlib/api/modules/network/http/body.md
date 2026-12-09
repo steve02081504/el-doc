@@ -16,7 +16,7 @@
 
 ## HttpResponseBody {#api-2533a737c4fff330d051}
 
-源码：`src/stdlib/network/http/body.el:93` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/body.el#L93)
+源码：`src/stdlib/network/http/body.el:94` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/body.el#L94)
 
 打开 HTTP 响应的顺序字节流。响应头在构造时取得，正文按需读取。
 保留所有最终响应的状态，包括非成功状态。调用方显式关闭，可在 EOF 前关闭。
@@ -44,7 +44,7 @@ try {
 
 ## HttpResponseBody.read {#api-b4286a9de3b92ac11985}
 
-源码：`src/stdlib/network/http/body.el:138` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/body.el#L138)
+源码：`src/stdlib/network/http/body.el:140` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/body.el#L140)
 
 读取至多指定字节数，空数组表示已经到达正文结束。
 

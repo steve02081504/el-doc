@@ -25,6 +25,6 @@ export fn readRegistryValue(reference, name: Text = ""): WindowsRegistryValue
 ### 示例：读取 Windows 当前用户控制台的字号值
 
 ```el
-import { readRegistryValue } from "el:filesystem/"
+import { readRegistryValue } from "el:filesystem/registry-values.el"
 let fontSize = readRegistryValue("registry://HKCU/Console", "FontSize")
 ```

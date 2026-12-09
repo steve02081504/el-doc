@@ -743,6 +743,12 @@ pre {
   text-decoration: underline dotted;
 }
 
+@media (hover: none) {
+  .highlight .el-code-link {
+    text-decoration: underline dotted;
+  }
+}
+
 .el-code-preview {
   position: fixed;
   z-index: 20;

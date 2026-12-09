@@ -6,13 +6,13 @@
 
 ## macOS 原生窗口 {#api-26aedcdb857c3ff99e82}
 
-源码：`src/stdlib/user-interface/platform/macos/window.el:2` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/platform/macos/window.el#L2)
+源码：`src/stdlib/user-interface/platform/macos/window.el:3` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/platform/macos/window.el#L3)
 
 提供 macOS 原生窗口和事件循环。
 
 ## runWindow {#api-53fcc931b59bf0bc7698}
 
-源码：`src/stdlib/user-interface/platform/macos/window.el:650` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/platform/macos/window.el#L650)
+源码：`src/stdlib/user-interface/platform/macos/window.el:648` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/platform/macos/window.el#L648)
 
 运行单个窗口的事件循环，并在退出时关闭窗口。
 

@@ -11,13 +11,13 @@
 
 ## 逻辑搜索计划与游标 {#api-9d1814bb150c9a4284a6}
 
-源码：`src/stdlib/logic/search.el:19` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/search.el#L19)
+源码：`src/stdlib/logic/search.el:20` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/search.el#L20)
 
 将规则快照和查询准备为可复用搜索计划，并通过游标逐项获取答案或完整地面项。
 
 ## PreparedSearch {#api-903be40199787b3f4b1f}
 
-源码：`src/stdlib/logic/search.el:566` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/search.el#L566)
+源码：`src/stdlib/logic/search.el:598` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/search.el#L598)
 
 持有已准备的不可变规则快照及查询，可创建答案游标或地面答案游标。
 
@@ -35,7 +35,7 @@ let step = cursor.next()
 
 ## GroundSearch {#api-7a238a9cc648b83300d3}
 
-源码：`src/stdlib/logic/search.el:855` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/search.el#L855)
+源码：`src/stdlib/logic/search.el:886` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/search.el#L886)
 
 将 PreparedSearch 的答案按需转换为必须无逻辑变量的地面 Term。
 
@@ -53,7 +53,7 @@ let step = cursor.next()
 
 ## GroundCursor {#api-5942ab836ae0713bf70d}
 
-源码：`src/stdlib/logic/search.el:874` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/search.el#L874)
+源码：`src/stdlib/logic/search.el:905` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/search.el#L905)
 
 按需返回 GroundSearch 的地面项结果；完成时返回 done 标记。
 
@@ -72,7 +72,7 @@ if (!step.done) consume(step.value)
 
 ## GroundCursor.next {#api-9a2563bdfb8e857f0b0f}
 
-源码：`src/stdlib/logic/search.el:900` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/search.el#L900)
+源码：`src/stdlib/logic/search.el:932` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/search.el#L932)
 
 继续搜索并返回下一项地面 Term；耗尽时返回 done 步骤。
 
@@ -80,7 +80,7 @@ if (!step.done) consume(step.value)
 fn next(): IterationStep<element: Term>
 ```
 
-**返回类型**：[`IterationStep`](../../types.md#api-e4b3e3cc13c7cec14564)<element: [`Term`](term.md#api-7560e808aaee9c6517d2)>
+**返回类型**：[`IterationStep`](../collections/sequences/iteration-step.md#api-e4b3e3cc13c7cec14564)<element: [`Term`](term.md#api-7560e808aaee9c6517d2)>
 
 **返回值**：包含地面 Term 的迭代步骤，或表示结束的步骤。
 
@@ -96,7 +96,7 @@ if (!step.done) consume(step.value)
 
 ## SearchCursor {#api-09b5771e54c5c1923052}
 
-源码：`src/stdlib/logic/search.el:917` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/search.el#L917)
+源码：`src/stdlib/logic/search.el:949` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/search.el#L949)
 
 逐项推进逻辑搜索的游标。提前停止读取时，可用 `close()` 释放搜索会话。
 
@@ -113,7 +113,7 @@ let cursor = plan.iterator()
 
 ## SearchCursor.next {#api-d6a4b9be8fcbef392bec}
 
-源码：`src/stdlib/logic/search.el:980` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/search.el#L980)
+源码：`src/stdlib/logic/search.el:1018` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/search.el#L1018)
 
 推进搜索并返回下一项结果。没有下一项时返回 `done`。推进期间发生的搜索中断会向调用者传播。
 
@@ -121,7 +121,7 @@ let cursor = plan.iterator()
 fn next(): IterationStep<element: Answer>
 ```
 
-**返回类型**：[`IterationStep`](../../types.md#api-e4b3e3cc13c7cec14564)<element: [`Answer`](../../types.md#api-4e552bfbd023969638c0)>
+**返回类型**：[`IterationStep`](../collections/sequences/iteration-step.md#api-e4b3e3cc13c7cec14564)<element: [`Answer`](../../types.md#api-4e552bfbd023969638c0)>
 
 ### 示例：读取一个搜索结果
 

@@ -4,9 +4,12 @@
 
 ## archives
 
+- [archives/binary.el](modules/archives/binary.md)（1 个 API）
 - [archives/codec.el](modules/archives/codec.md)（4 个 API）
+- [archives/deflate.el](modules/archives/deflate.md)（3 个 API）
 - [archives/gzip.el](modules/archives/gzip.md)（2 个 API）
 - [archives/model.el](modules/archives/model.md)（1 个 API）
+- [archives/pkzip.el](modules/archives/pkzip.md)（2 个 API）
 - [archives/radix-archive.el](modules/archives/radix-archive.md)（2 个 API）
 - [archives/tar.el](modules/archives/tar.md)（2 个 API）
 - [archives/zip.el](modules/archives/zip.md)（2 个 API）
@@ -41,22 +44,50 @@
 
 ## collections
 
-- [collections/arrays/dynamic.el](modules/collections/arrays/dynamic.md)（28 个 API）
+- [collections/arrays/dynamic.el](modules/collections/arrays/dynamic.md)（35 个 API）
 - [collections/arrays/fixed.el](modules/collections/arrays/fixed.md)（2 个 API）
 - [collections/arrays/lazy.el](modules/collections/arrays/lazy.md)（1 个 API）
-- [collections/arrays/operations.el](modules/collections/arrays/operations.md)（23 个 API）
+- [collections/arrays/operations.el](modules/collections/arrays/operations.md)（6 个 API）
 - [collections/arrays/plus-minus-rmq.el](modules/collections/arrays/plus-minus-rmq.md)（1 个 API）
 - [collections/arrays/positional.el](modules/collections/arrays/positional.md)（1 个 API）
 - [collections/arrays/sparse-argmin.el](modules/collections/arrays/sparse-argmin.md)（1 个 API）
+- [collections/arrays/view.el](modules/collections/arrays/view.md)（1 个 API）
+- [collections/batch/compute-offload.el](modules/collections/batch/compute-offload.md)（0 个 API）
 - [collections/batch/syntax.el](modules/collections/batch/syntax.md)（2 个 API）
+- [collections/graphs/bipartite-matching.el](modules/collections/graphs/bipartite-matching.md)（1 个 API）
+- [collections/graphs/canonical.el](modules/collections/graphs/canonical.md)（1 个 API）
+- [collections/graphs/connectivity.el](modules/collections/graphs/connectivity.md)（3 个 API）
+- [collections/graphs/euler.el](modules/collections/graphs/euler.md)（1 个 API）
+- [collections/graphs/index.el](modules/collections/graphs/index.md)（0 个 API）
+- [collections/graphs/internal/adjacency.el](modules/collections/graphs/internal/adjacency.md)（1 个 API）
+- [collections/graphs/internal/min-heap.el](modules/collections/graphs/internal/min-heap.md)（0 个 API）
+- [collections/graphs/internal/ordered-adjacency.el](modules/collections/graphs/internal/ordered-adjacency.md)（0 个 API）
+- [collections/graphs/maximum-flow.el](modules/collections/graphs/maximum-flow.md)（4 个 API）
+- [collections/graphs/rewrite.el](modules/collections/graphs/rewrite.md)（4 个 API）
+- [collections/graphs/shortest-path.el](modules/collections/graphs/shortest-path.md)（3 个 API）
+- [collections/graphs/signed-paths.el](modules/collections/graphs/signed-paths.md)（3 个 API）
+- [collections/graphs/spanning-forest.el](modules/collections/graphs/spanning-forest.md)（2 个 API）
+- [collections/graphs/subgraph.el](modules/collections/graphs/subgraph.md)（2 个 API）
+- [collections/graphs/traversal.el](modules/collections/graphs/traversal.md)（0 个 API）
+- [collections/graphs/weighted-path.el](modules/collections/graphs/weighted-path.md)（1 个 API）
 - [collections/grids.el](modules/collections/grids.md)（1 个 API）
+- [collections/internal/extrema.el](modules/collections/internal/extrema.md)（0 个 API）
+- [collections/internal/ring-deque.el](modules/collections/internal/ring-deque.md)（0 个 API）
 - [collections/maps/base.el](modules/collections/maps/base.md)（12 个 API）
 - [collections/maps/hash-map.el](modules/collections/maps/hash-map.md)（6 个 API）
+- [collections/optimization/index.el](modules/collections/optimization/index.md)（5 个 API）
 - [collections/ranges.el](modules/collections/ranges.md)（1 个 API）
 - [collections/sequences/comprehension-iteration.el](modules/collections/sequences/comprehension-iteration.md)（3 个 API）
 - [collections/sequences/comprehension.el](modules/collections/sequences/comprehension.md)（1 个 API）
-- [collections/sequences/demand.el](modules/collections/sequences/demand.md)（9 个 API）
+- [collections/sequences/cursor-hint.el](modules/collections/sequences/cursor-hint.md)（1 个 API）
+- [collections/sequences/demand.el](modules/collections/sequences/demand.md)（14 个 API）
 - [collections/sequences/enumerate.el](modules/collections/sequences/enumerate.md)（1 个 API）
+- [collections/sequences/iteration-step.el](modules/collections/sequences/iteration-step.md)（1 个 API）
+- [collections/sequences/recurrences.el](modules/collections/sequences/recurrences.md)（3 个 API）
+- [collections/sequences/remaining-count.el](modules/collections/sequences/remaining-count.md)（1 个 API）
+- [collections/sequences/sliding-extrema.el](modules/collections/sequences/sliding-extrema.md)（2 个 API）
+- [collections/sets/bloom-filter.el](modules/collections/sets/bloom-filter.md)（4 个 API）
+- [collections/sets/bloom-storage.el](modules/collections/sets/bloom-storage.md)（0 个 API）
 - [collections/sets/dit-set.el](modules/collections/sets/dit-set.md)（4 个 API）
 - [collections/sets/hash-set.el](modules/collections/sets/hash-set.md)（13 个 API）
 - [collections/sets/index.el](modules/collections/sets/index.md)（0 个 API）
@@ -64,8 +95,13 @@
 - [collections/sorting/copy.el](modules/collections/sorting/copy.md)（3 个 API）
 - [collections/sorting/errors.el](modules/collections/sorting/errors.md)（1 个 API）
 - [collections/sorting/insertion.el](modules/collections/sorting/insertion.md)（1 个 API）
+- [collections/spatial/barnes-hut.el](modules/collections/spatial/barnes-hut.md)（4 个 API）
+- [collections/spatial/grid.el](modules/collections/spatial/grid.md)（5 个 API）
+- [collections/spatial/index.el](modules/collections/spatial/index.md)（0 个 API）
+- [collections/spatial/internal/cell-index.el](modules/collections/spatial/internal/cell-index.md)（0 个 API）
 - [collections/trees/euler-tour.el](modules/collections/trees/euler-tour.md)（1 个 API）
 - [collections/trees/lca.el](modules/collections/trees/lca.md)（1 个 API）
+- [collections/trees/range-extrema.el](modules/collections/trees/range-extrema.md)（0 个 API）
 - [collections/trees/subtree-intervals.el](modules/collections/trees/subtree-intervals.md)（2 个 API）
 - [collections/trees/tree-traversal.el](modules/collections/trees/tree-traversal.md)（4 个 API）
 
@@ -81,7 +117,7 @@
 - [concurrency/async.el](modules/concurrency/async.md)（2 个 API）
 - [concurrency/events/tasks.el](modules/concurrency/events/tasks.md)（1 个 API）
 - [concurrency/promises.el](modules/concurrency/promises.md)（2 个 API）
-- [concurrency/scheduling/runtime.el](modules/concurrency/scheduling/runtime.md)（1 个 API）
+- [concurrency/scheduling/runtime.el](modules/concurrency/scheduling/runtime.md)（2 个 API）
 - [concurrency/scheduling/timers.el](modules/concurrency/scheduling/timers.md)（1 个 API）
 - [concurrency/tasks/parallel.el](modules/concurrency/tasks/parallel.md)（2 个 API）
 - [concurrency/wait.el](modules/concurrency/wait.md)（0 个 API）
@@ -103,7 +139,7 @@
 - [cryptography/aead.el](modules/cryptography/aead.md)（2 个 API）
 - [cryptography/argon2id.el](modules/cryptography/argon2id.md)（0 个 API）
 - [cryptography/blake2b.el](modules/cryptography/blake2b.md)（0 个 API）
-- [cryptography/bytes.el](modules/cryptography/bytes.md)（5 个 API）
+- [cryptography/bytes.el](modules/cryptography/bytes.md)（6 个 API）
 - [cryptography/chacha20.el](modules/cryptography/chacha20.md)（1 个 API）
 - [cryptography/ed25519-signing.el](modules/cryptography/ed25519-signing.md)（0 个 API）
 - [cryptography/ed25519.el](modules/cryptography/ed25519.md)（1 个 API）
@@ -118,9 +154,14 @@
 - [cryptography/internal/secp256k1-sha256.el](modules/cryptography/internal/secp256k1-sha256.md)（0 个 API）
 - [cryptography/internal/x25519-words.el](modules/cryptography/internal/x25519-words.md)（0 个 API）
 - [cryptography/md5.el](modules/cryptography/md5.md)（0 个 API）
+- [cryptography/ml-kem-platform.el](modules/cryptography/ml-kem-platform.md)（0 个 API）
+- [cryptography/ml-kem.el](modules/cryptography/ml-kem.md)（0 个 API）
+- [cryptography/mldsa65.el](modules/cryptography/mldsa65.md)（3 个 API）
 - [cryptography/one-time-passwords.el](modules/cryptography/one-time-passwords.md)（0 个 API）
 - [cryptography/passwords.el](modules/cryptography/passwords.md)（0 个 API）
 - [cryptography/pbkdf2.el](modules/cryptography/pbkdf2.md)（2 个 API）
+- [cryptography/platform/ml-kem-windows.el](modules/cryptography/platform/ml-kem-windows.md)（0 个 API）
+- [cryptography/platform/mldsa65-windows.el](modules/cryptography/platform/mldsa65-windows.md)（0 个 API）
 - [cryptography/rand.el](modules/cryptography/rand.md)（2 个 API）
 - [cryptography/schnorr-secp256k1-signing.el](modules/cryptography/schnorr-secp256k1-signing.md)（0 个 API）
 - [cryptography/schnorr-secp256k1.el](modules/cryptography/schnorr-secp256k1.md)（0 个 API）
@@ -139,10 +180,14 @@
 - [database/column-batch.el](modules/database/column-batch.md)（2 个 API）
 - [database/csv-import.el](modules/database/csv-import.md)（1 个 API）
 - [database/engine.el](modules/database/engine.md)（4 个 API）
+- [database/execution.el](modules/database/execution.md)（1 个 API）
+- [database/memory-provider.el](modules/database/memory-provider.md)（1 个 API）
 - [database/parquet-import.el](modules/database/parquet-import.md)（1 个 API）
-- [database/schema.el](modules/database/schema.md)（3 个 API）
+- [database/query.el](modules/database/query.md)（3 个 API）
+- [database/schema.el](modules/database/schema.md)（5 个 API）
 - [database/source-syntax.el](modules/database/source-syntax.md)（1 个 API）
 - [database/storage/digit-framing.el](modules/database/storage/digit-framing.md)（1 个 API）
+- [database/stream.el](modules/database/stream.md)（3 个 API）
 - [database/table.el](modules/database/table.md)（2 个 API）
 - [database/typed-aggregate.el](modules/database/typed-aggregate.md)（0 个 API）
 
@@ -150,8 +195,8 @@
 
 - [desktop-automation/dialog-model.el](modules/desktop-automation/dialog-model.md)（1 个 API）
 - [desktop-automation/file-dialog.el](modules/desktop-automation/file-dialog.md)（1 个 API）
-- [desktop-automation/input-backend.el](modules/desktop-automation/input-backend.md)（1 个 API）
-- [desktop-automation/input.el](modules/desktop-automation/input.md)（1 个 API）
+- [desktop-automation/input-backend.el](modules/desktop-automation/input-backend.md)（3 个 API）
+- [desktop-automation/input.el](modules/desktop-automation/input.md)（2 个 API）
 - [desktop-automation/launch.el](modules/desktop-automation/launch.md)（1 个 API）
 - [desktop-automation/platform/dbus-address.el](modules/desktop-automation/platform/dbus-address.md)（0 个 API）
 - [desktop-automation/platform/dbus-auth.el](modules/desktop-automation/platform/dbus-auth.md)（0 个 API）
@@ -160,6 +205,8 @@
 - [desktop-automation/platform/dbus-portal-body.el](modules/desktop-automation/platform/dbus-portal-body.md)（0 个 API）
 - [desktop-automation/platform/dbus-session-linux.el](modules/desktop-automation/platform/dbus-session-linux.md)（0 个 API）
 - [desktop-automation/platform/dbus-wire.el](modules/desktop-automation/platform/dbus-wire.md)（0 个 API）
+- [desktop-automation/pointer-motion.el](modules/desktop-automation/pointer-motion.md)（0 个 API）
+- [desktop-automation/pointer-policy.el](modules/desktop-automation/pointer-policy.md)（6 个 API）
 - [desktop-automation/screen.el](modules/desktop-automation/screen.md)（1 个 API）
 - [desktop-automation/text-match.el](modules/desktop-automation/text-match.md)（2 个 API）
 - [desktop-automation/trash.el](modules/desktop-automation/trash.md)（1 个 API）
@@ -177,7 +224,7 @@
 - [documents/package.el](modules/documents/package.md)（2 个 API）
 - [documents/workbook-model.el](modules/documents/workbook-model.md)（4 个 API）
 - [documents/xlsx-positioned.el](modules/documents/xlsx-positioned.md)（0 个 API）
-- [documents/xlsx-rows.el](modules/documents/xlsx-rows.md)（0 个 API）
+- [documents/xlsx-rows.el](modules/documents/xlsx-rows.md)（2 个 API）
 - [documents/xlsx-shared-strings.el](modules/documents/xlsx-shared-strings.md)（0 个 API）
 - [documents/xlsx-stream.el](modules/documents/xlsx-stream.md)（1 个 API）
 
@@ -190,14 +237,24 @@
 ## execution
 
 - [execution/plans/policy.el](modules/execution/plans/policy.md)（4 个 API）
+- [execution/remote/dispatch.el](modules/execution/remote/dispatch.md)（0 个 API）
+- [execution/remote/personal-protocol.el](modules/execution/remote/personal-protocol.md)（0 个 API）
+- [execution/remote/personal-service.el](modules/execution/remote/personal-service.md)（0 个 API）
+- [execution/remote/personal-transport.el](modules/execution/remote/personal-transport.md)（0 个 API）
+- [execution/remote/portable-worker.el](modules/execution/remote/portable-worker.md)（0 个 API）
 
 ## filesystem
 
-- [filesystem/index.el](modules/filesystem/index.md)（21 个 API）
+- [filesystem/files.el](modules/filesystem/files.md)（0 个 API）
+- [filesystem/index.el](modules/filesystem/index.md)（8 个 API）
+- [filesystem/location-bytes.el](modules/filesystem/location-bytes.md)（1 个 API）
+- [filesystem/low-level.el](modules/filesystem/low-level.md)（0 个 API）
 - [filesystem/model.el](modules/filesystem/model.md)（1 个 API）
+- [filesystem/paths.el](modules/filesystem/paths.md)（7 个 API）
 - [filesystem/random-file.el](modules/filesystem/random-file.md)（1 个 API）
-- [filesystem/reader.el](modules/filesystem/reader.md)（3 个 API）
+- [filesystem/reader.el](modules/filesystem/reader.md)（5 个 API）
 - [filesystem/registry-values.el](modules/filesystem/registry-values.md)（1 个 API）
+- [filesystem/resource-operations.el](modules/filesystem/resource-operations.md)（6 个 API）
 - [filesystem/writer.el](modules/filesystem/writer.md)（2 个 API）
 
 ## foreign-functions
@@ -209,9 +266,10 @@
 ## formats
 
 - [formats/delimited-text/index.el](modules/formats/delimited-text/index.md)（3 个 API）
-- [formats/delimited-text/stream.el](modules/formats/delimited-text/stream.md)（1 个 API）
+- [formats/delimited-text/stream.el](modules/formats/delimited-text/stream.md)（3 个 API）
 - [formats/index.el](modules/formats/index.md)（13 个 API）
 - [formats/ini/index.el](modules/formats/ini/index.md)（0 个 API）
+- [formats/internal/reader.el](modules/formats/internal/reader.md)（1 个 API）
 - [formats/internal/writer.el](modules/formats/internal/writer.md)（1 个 API）
 - [formats/json/index.el](modules/formats/json/index.md)（1 个 API）
 - [formats/json/limits.el](modules/formats/json/limits.md)（1 个 API）
@@ -225,6 +283,7 @@
 - [formats/text-format.el](modules/formats/text-format.md)（1 个 API）
 - [formats/toml/index.el](modules/formats/toml/index.md)（0 个 API）
 - [formats/value-io.el](modules/formats/value-io.md)（2 个 API）
+- [formats/xml/events.el](modules/formats/xml/events.md)（2 个 API）
 - [formats/xml/index.el](modules/formats/xml/index.md)（0 个 API）
 - [formats/yaml/index.el](modules/formats/yaml/index.md)（0 个 API）
 - [formats/yaml/writer.el](modules/formats/yaml/writer.md)（0 个 API）
@@ -248,6 +307,8 @@
 - [game/deformable-polynomials.el](modules/game/deformable-polynomials.md)（0 个 API）
 - [game/deformable-tetra-containment.el](modules/game/deformable-tetra-containment.md)（3 个 API）
 - [game/deformable.el](modules/game/deformable.md)（1 个 API）
+- [game/errors.el](modules/game/errors.md)（0 个 API）
+- [game/flocking.el](modules/game/flocking.md)（4 个 API）
 - [game/geometry-3d.el](modules/game/geometry-3d.md)（8 个 API）
 - [game/haptics.el](modules/game/haptics.md)（0 个 API）
 - [game/input-browser.el](modules/game/input-browser.md)（0 个 API）
@@ -362,6 +423,7 @@
 
 ## network
 
+- [network/address-unit-octets.el](modules/network/address-unit-octets.md)（0 个 API）
 - [network/bytes.el](modules/network/bytes.md)（1 个 API）
 - [network/errors.el](modules/network/errors.md)（4 个 API）
 - [network/evil/actions.el](modules/network/evil/actions.md)（0 个 API）
@@ -389,6 +451,7 @@
 - [network/evil/frame.el](modules/network/evil/frame.md)（0 个 API）
 - [network/evil/handshake.el](modules/network/evil/handshake.md)（0 个 API）
 - [network/evil/identity-store.el](modules/network/evil/identity-store.md)（0 个 API）
+- [network/evil/identity-suite.el](modules/network/evil/identity-suite.md)（0 个 API）
 - [network/evil/index.el](modules/network/evil/index.md)（0 个 API）
 - [network/evil/key-wrap.el](modules/network/evil/key-wrap.md)（0 个 API）
 - [network/evil/lan.el](modules/network/evil/lan.md)（0 个 API）
@@ -421,9 +484,10 @@
 - [network/evil/webrtc-native.el](modules/network/evil/webrtc-native.md)（0 个 API）
 - [network/evil/webrtc-rendezvous.el](modules/network/evil/webrtc-rendezvous.md)（0 个 API）
 - [network/evil/webrtc-signal.el](modules/network/evil/webrtc-signal.md)（0 个 API）
+- [network/http/body-source.el](modules/network/http/body-source.md)（2 个 API）
 - [network/http/body.el](modules/network/http/body.md)（2 个 API）
 - [network/http/cookies.el](modules/network/http/cookies.md)（0 个 API）
-- [network/http/index.el](modules/network/http/index.md)（4 个 API）
+- [network/http/index.el](modules/network/http/index.md)（5 个 API）
 - [network/http/model.el](modules/network/http/model.md)（27 个 API）
 - [network/http/multipart-range.el](modules/network/http/multipart-range.md)（2 个 API）
 - [network/http/portable-eod.el](modules/network/http/portable-eod.md)（0 个 API）
@@ -437,9 +501,13 @@
 - [network/platform/linux-static-file.el](modules/network/platform/linux-static-file.md)（0 个 API）
 - [network/platform/windows-static-file.el](modules/network/platform/windows-static-file.md)（0 个 API）
 - [network/sockets.el](modules/network/sockets.md)（3 个 API）
+- [network/tls/key-exchange.el](modules/network/tls/key-exchange.md)（0 个 API）
 - [network/tls/options.el](modules/network/tls/options.md)（1 个 API）
 - [network/tls/trust-windows.el](modules/network/tls/trust-windows.md)（0 个 API）
 - [network/url.el](modules/network/url.md)（2 个 API）
+- [network/value-channel.el](modules/network/value-channel.md)（0 个 API）
+- [network/value-pull.el](modules/network/value-pull.md)（0 个 API）
+- [network/value-wire.el](modules/network/value-wire.md)（0 个 API）
 - [network/webrtc/dcep.el](modules/network/webrtc/dcep.md)（0 个 API）
 - [network/webrtc/dtls-flight.el](modules/network/webrtc/dtls-flight.md)（0 个 API）
 - [network/webrtc/dtls-handshake-fragments.el](modules/network/webrtc/dtls-handshake-fragments.md)（0 个 API）
@@ -475,15 +543,25 @@
 
 - [neural-networks/adamw.el](modules/neural-networks/adamw.md)（2 个 API）
 - [neural-networks/autograd.el](modules/neural-networks/autograd.md)（6 个 API）
-- [neural-networks/data/index.el](modules/neural-networks/data/index.md)（8 个 API）
-- [neural-networks/functional.el](modules/neural-networks/functional.md)（4 个 API）
+- [neural-networks/data/index.el](modules/neural-networks/data/index.md)（10 个 API）
+- [neural-networks/data/iterable.el](modules/neural-networks/data/iterable.md)（1 个 API）
+- [neural-networks/data/pipeline.el](modules/neural-networks/data/pipeline.md)（3 个 API）
+- [neural-networks/functional.el](modules/neural-networks/functional.md)（2 个 API）
 - [neural-networks/index.el](modules/neural-networks/index.md)（0 个 API）
 - [neural-networks/losses/index.el](modules/neural-networks/losses/index.md)（3 个 API）
 - [neural-networks/model.el](modules/neural-networks/model.md)（5 个 API）
 - [neural-networks/optimizer.el](modules/neural-networks/optimizer.md)（2 个 API）
+- [neural-networks/text/adaptive-codec.el](modules/neural-networks/text/adaptive-codec.md)（0 个 API）
+- [neural-networks/text/adaptive-model.el](modules/neural-networks/text/adaptive-model.md)（0 个 API）
+- [neural-networks/text/adaptive-profile.el](modules/neural-networks/text/adaptive-profile.md)（1 个 API）
 - [neural-networks/text/config.el](modules/neural-networks/text/config.md)（1 个 API）
 - [neural-networks/text/data.el](modules/neural-networks/text/data.md)（1 个 API）
 - [neural-networks/text/decoder.el](modules/neural-networks/text/decoder.md)（1 个 API）
+- [neural-networks/text/elm-archive.el](modules/neural-networks/text/elm-archive.md)（0 个 API）
+- [neural-networks/text/elm-predictor.el](modules/neural-networks/text/elm-predictor.md)（1 个 API）
+- [neural-networks/text/elm-source.el](modules/neural-networks/text/elm-source.md)（0 个 API）
+- [neural-networks/text/elm-training.el](modules/neural-networks/text/elm-training.md)（6 个 API）
+- [neural-networks/text/elm-vocabulary.el](modules/neural-networks/text/elm-vocabulary.md)（1 个 API）
 - [neural-networks/text/generation.el](modules/neural-networks/text/generation.md)（1 个 API）
 - [neural-networks/text/index.el](modules/neural-networks/text/index.md)（1 个 API）
 - [neural-networks/text/package.el](modules/neural-networks/text/package.md)（1 个 API）
@@ -496,6 +574,7 @@
 - [number/dit-int.el](modules/number/dit-int.md)（1 个 API）
 - [number/dit-operations.el](modules/number/dit-operations.md)（4 个 API）
 - [number/integer-text.el](modules/number/integer-text.md)（2 个 API）
+- [number/integer-value-domain.el](modules/number/integer-value-domain.md)（1 个 API）
 - [number/integer.el](modules/number/integer.md)（2 个 API）
 - [number/native-float.el](modules/number/native-float.md)（1 个 API）
 - [number/number.el](modules/number/number.md)（3 个 API）
@@ -507,6 +586,7 @@
 - [numerical-computing/device-tensor.el](modules/numerical-computing/device-tensor.md)（1 个 API）
 - [numerical-computing/device-value.el](modules/numerical-computing/device-value.md)（1 个 API）
 - [numerical-computing/diagnostics.el](modules/numerical-computing/diagnostics.md)（2 个 API）
+- [numerical-computing/distributions/unit-sampling.el](modules/numerical-computing/distributions/unit-sampling.md)（0 个 API）
 - [numerical-computing/errors.el](modules/numerical-computing/errors.md)（2 个 API）
 - [numerical-computing/exact-solve.el](modules/numerical-computing/exact-solve.md)（1 个 API）
 - [numerical-computing/fixed-reduction.el](modules/numerical-computing/fixed-reduction.md)（1 个 API）
@@ -516,13 +596,18 @@
 - [numerical-computing/number-file.el](modules/numerical-computing/number-file.md)（4 个 API）
 - [numerical-computing/quadrature.el](modules/numerical-computing/quadrature.md)（1 个 API）
 - [numerical-computing/reductions.el](modules/numerical-computing/reductions.md)（4 个 API）
+- [numerical-computing/stochastic.el](modules/numerical-computing/stochastic.md)（0 个 API）
 - [numerical-computing/tensor-file.el](modules/numerical-computing/tensor-file.md)（1 个 API）
-- [numerical-computing/tensor.el](modules/numerical-computing/tensor.md)（21 个 API）
+- [numerical-computing/tensor.el](modules/numerical-computing/tensor.md)（23 个 API）
 
 ## operating-system
 
 - [operating-system/arguments/index.el](modules/operating-system/arguments/index.md)（1 个 API）
-- [operating-system/paths/index.el](modules/operating-system/paths/index.md)（1 个 API）
+- [operating-system/files/copy.el](modules/operating-system/files/copy.md)（1 个 API）
+- [operating-system/files/index.el](modules/operating-system/files/index.md)（0 个 API）
+- [operating-system/files/low-level.el](modules/operating-system/files/low-level.md)（1 个 API）
+- [operating-system/paths/index.el](modules/operating-system/paths/index.md)（3 个 API）
+- [operating-system/paths/path-info.el](modules/operating-system/paths/path-info.md)（1 个 API）
 - [operating-system/paths/path.el](modules/operating-system/paths/path.md)（1 个 API）
 - [operating-system/processes/exit.el](modules/operating-system/processes/exit.md)（1 个 API）
 
@@ -552,22 +637,29 @@
 
 ## quantities
 
+- [quantities/decimal-scale.el](modules/quantities/decimal-scale.md)（1 个 API）
 - [quantities/dit-units.el](modules/quantities/dit-units.md)（0 个 API）
 - [quantities/file-size.el](modules/quantities/file-size.md)（1 个 API）
 
 ## queries
 
 - [queries/count.el](modules/queries/count.md)（1 个 API）
+- [queries/index.el](modules/queries/index.md)（3 个 API）
 - [queries/source-syntax.el](modules/queries/source-syntax.md)（1 个 API）
 
 ## random
 
 - [random/bits.el](modules/random/bits.md)（2 个 API）
-- [random/index.el](modules/random/index.md)（14 个 API）
+- [random/distributions.el](modules/random/distributions.md)（7 个 API）
+- [random/index.el](modules/random/index.md)（16 个 API）
 - [random/seed.el](modules/random/seed.md)（2 个 API）
+- [random/shuffled-indices.el](modules/random/shuffled-indices.md)（5 个 API）
 
 ## runtime
 
+- [runtime/compute-offload/device.el](modules/runtime/compute-offload/device.md)（0 个 API）
+- [runtime/compute-offload/index.el](modules/runtime/compute-offload/index.md)（0 个 API）
+- [runtime/compute-offload/settings.el](modules/runtime/compute-offload/settings.md)（0 个 API）
 - [runtime/native-types.el](modules/runtime/native-types.md)（2 个 API）
 
 ## service-contracts
@@ -599,6 +691,7 @@
 ## text
 
 - [text/byte-array.el](modules/text/byte-array.md)（1 个 API）
+- [text/char-code-domain.el](modules/text/char-code-domain.md)（1 个 API）
 - [text/character.el](modules/text/character.md)（2 个 API）
 - [text/graphemes.el](modules/text/graphemes.md)（1 个 API）
 - [text/operations.el](modules/text/operations.md)（1 个 API）
@@ -606,15 +699,15 @@
 - [text/patterns/lexical.el](modules/text/patterns/lexical.md)（1 个 API）
 - [text/patterns/parser.el](modules/text/patterns/parser.md)（17 个 API）
 - [text/patterns/parsers.el](modules/text/patterns/parsers.md)（1 个 API）
-- [text/patterns/prefix-domain.el](modules/text/patterns/prefix-domain.md)（1 个 API）
+- [text/patterns/prefix-domain.el](modules/text/patterns/prefix-domain.md)（2 个 API）
 - [text/patterns/syntax.el](modules/text/patterns/syntax.md)（1 个 API）
 - [text/resources.el](modules/text/resources.md)（0 个 API）
-- [text/text.el](modules/text/text.md)（14 个 API）
+- [text/text.el](modules/text/text.md)（17 个 API）
 
 ## time
 
 - [time/calendar.el](modules/time/calendar.md)（6 个 API）
-- [time/diff.el](modules/time/diff.md)（2 个 API）
+- [time/diff.el](modules/time/diff.md)（3 个 API）
 - [time/instant.el](modules/time/instant.md)（2 个 API）
 - [time/parse.el](modules/time/parse.md)（1 个 API）
 - [time/units.el](modules/time/units.md)（6 个 API）

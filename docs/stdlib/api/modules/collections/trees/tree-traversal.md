@@ -24,7 +24,7 @@ export class SubtreeIntervalError extends Error
 ### 示例：构造一个树索引错误
 
 ```el
-let error = SubtreeIntervalError("node key out of range")
+let error = SubtreeIntervalError("dataDiagnostics.subtreeNodeKey")
 throw error
 ```
 

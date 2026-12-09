@@ -12,7 +12,7 @@
 
 ## DbCsvSource {#api-8b9e93d3deff24e77e71}
 
-源码：`src/stdlib/database/csv-import.el:196` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/csv-import.el#L196)
+源码：`src/stdlib/database/csv-import.el:205` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/csv-import.el#L205)
 
 提供只读单表扫描。每次扫描都打开新的读取器，并验证声明的完整表结构。
 

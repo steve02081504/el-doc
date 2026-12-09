@@ -12,7 +12,7 @@
 
 ## DbParquetSource {#api-725fa6ffdd78c3beb785}
 
-源码：`src/stdlib/database/parquet-import.el:171` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/parquet-import.el#L171)
+源码：`src/stdlib/database/parquet-import.el:178` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/parquet-import.el#L178)
 
 扫描本地文件时拥有随机读取器。每次重开文件都会校验列结构。
 

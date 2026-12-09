@@ -74,7 +74,7 @@ let encoded = hex_of(@[0, 255])
 
 ## hex_bytes {#api-aa9c1315980ca9917228}
 
-源码：`src/stdlib/cryptography/bytes.el:187` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/cryptography/bytes.el#L187)
+源码：`src/stdlib/cryptography/bytes.el:184` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/cryptography/bytes.el#L184)
 
 将偶数长度的十六进制文本解码为字节数组。
 
@@ -95,7 +95,7 @@ let bytes = hex_bytes("00ff")
 
 ## constant_time_equal {#api-8d93c2aef9939ebe4a96}
 
-源码：`src/stdlib/cryptography/bytes.el:218` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/cryptography/bytes.el#L218)
+源码：`src/stdlib/cryptography/bytes.el:215` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/cryptography/bytes.el#L215)
 
 比较字节数组；长度不同立即返回，等长内容累积差异。
 
@@ -112,4 +112,23 @@ export fn constant_time_equal(left: Number[], right: Number[]): Bool
 ```el
 import { constant_time_equal } from "el:cryptography/bytes.el"
 let equal = constant_time_equal(@[1, 2], @[1, 2])
+```
+
+## zeroize_bytes {#api-0affb2db7e102aabf8fa}
+
+源码：`src/stdlib/cryptography/bytes.el:236` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/cryptography/bytes.el#L236)
+
+将给定数组的元素覆写成零。仅尽力而为，不保证清理副本、寄存器或分配器保留的存储。
+
+```el-signature
+export fn zeroize_bytes(target: Number[])
+```
+
+### 示例：覆写两个已经用完的缓冲元素
+
+```el
+import { zeroize_bytes } from "el:cryptography/bytes.el"
+let buffer: Number[] = @[25, 46]
+zeroize_bytes(buffer)
+console.stdout.writeLine(buffer[0])
 ```

@@ -54,9 +54,7 @@ f t
 let ChildCharacters: Bool
 ```
 
-**类型**：`Bool`
-
-未解析：`Bool`
+**类型**：[`Bool`](../language/values.md#api-3f0af31783849ef30c6e)
 
 ### 示例：查看美国方案是否启用儿童角色
 
@@ -78,9 +76,7 @@ f
 let AttractiveWomen: Bool
 ```
 
-**类型**：`Bool`
-
-未解析：`Bool`
+**类型**：[`Bool`](../language/values.md#api-3f0af31783849ef30c6e)
 
 ### 示例：查看英国方案是否启用这类角色
 
@@ -102,9 +98,7 @@ f
 let PoliticalContent: Bool
 ```
 
-**类型**：`Bool`
-
-未解析：`Bool`
+**类型**：[`Bool`](../language/values.md#api-3f0af31783849ef30c6e)
 
 ### 示例：查看朝鲜方案是否启用政治题材
 
@@ -126,9 +120,7 @@ f
 let RealWorldMaps: Bool
 ```
 
-**类型**：`Bool`
-
-未解析：`Bool`
+**类型**：[`Bool`](../language/values.md#api-3f0af31783849ef30c6e)
 
 ### 示例：查看中国大陆方案是否显示现实地图
 
@@ -150,9 +142,7 @@ f
 let FictionalMaps: Bool
 ```
 
-**类型**：`Bool`
-
-未解析：`Bool`
+**类型**：[`Bool`](../language/values.md#api-3f0af31783849ef30c6e)
 
 ### 示例：查看中国大陆方案是否显示虚构地图
 
@@ -174,9 +164,7 @@ f
 let Pornography: Bool
 ```
 
-**类型**：`Bool`
-
-未解析：`Bool`
+**类型**：[`Bool`](../language/values.md#api-3f0af31783849ef30c6e)
 
 ### 示例：查看中国大陆方案是否启用色情内容
 
@@ -198,9 +186,7 @@ f
 let SexualInnuendo: Bool
 ```
 
-**类型**：`Bool`
-
-未解析：`Bool`
+**类型**：[`Bool`](../language/values.md#api-3f0af31783849ef30c6e)
 
 ### 示例：查看中国大陆方案是否启用性暗示
 
@@ -222,9 +208,7 @@ f
 let SexualActivity: Bool
 ```
 
-**类型**：`Bool`
-
-未解析：`Bool`
+**类型**：[`Bool`](../language/values.md#api-3f0af31783849ef30c6e)
 
 ### 示例：查看韩国方案是否启用性行为场景
 
@@ -246,9 +230,7 @@ f
 let OptionalTelemetryWithoutConsent: Bool
 ```
 
-**类型**：`Bool`
-
-未解析：`Bool`
+**类型**：[`Bool`](../language/values.md#api-3f0af31783849ef30c6e)
 
 ### 示例：查看德国方案是否允许未经同意的可选遥测
 

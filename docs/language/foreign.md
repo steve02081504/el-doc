@@ -89,14 +89,16 @@ export extern fn echo(value: ptr): ptr { return value }
 需要覆盖时，`@abi(descriptor)` 可以加在整条 `import extern` 上作为组默认，也可以加在单个函数签名前覆盖组默认；模块级默认写 `@module(abi: descriptor)`。优先级是单函数显式属性、组默认、模块默认、目标默认，重复声明同一位置会报错。
 
 ```el
-@abi(abi.system)
+import { abi as conventions } from "el:foreign-functions/abi.el"
+
+@abi(conventions.system)
 import extern { Ping(): void } from @{
 	windows-x64: @["https://cdn1.example.test/native/ping.dll", "https://cdn2.example.test/native/ping.dll"];
 	linux-x64: "./ping.so"
 }
 ```
 
-平台映射只决定取哪个来源；`@abi(abi.system)` 选择当前系统后端的 ABI 对象，未命中会在编译期报错、不静默回落。ABI 在编译期选定并随声明保存；运行期动态加载只决定符号地址，不会重选 ABI，也不能从符号名猜签名。
+平台映射只决定取哪个来源；`@abi(conventions.system)` 选择当前系统后端的 ABI 对象，未命中会在编译期报错、不静默回落。ABI 在编译期选定并随声明保存；运行期动态加载只决定符号地址，不会重选 ABI，也不能从符号名猜签名。
 
 Windows 分支列出同一个 DLL 的两个镜像，运行期获取成功后用该版本解析整组符号。缓存和重新加载规则见[远端原生库](../reference/language/foreign.md#remote-libraries)。
 

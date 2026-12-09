@@ -106,7 +106,7 @@ try {
 fn copy_into(resource: AllocationResource): DynamicArray<element: Number>
 ```
 
-**返回类型**：[`DynamicArray`](../../../types.md#api-1d30e7929db536315a31)<element: [`Number`](../../number/number.md#api-3cc24d3ef702e8652fb4)>
+**返回类型**：[`DynamicArray`](../../collections/arrays/dynamic.md#api-1d30e7929db536315a31)<element: [`Number`](../../number/number.md#api-3cc24d3ef702e8652fb4)>
 
 ### 示例：在借用期结束后继续使用独立副本
 
@@ -161,7 +161,7 @@ try {
 
 ## ArenaScope {#api-137949e7fe3aedb0745f}
 
-源码：`src/stdlib/memory/allocation/fixed-arena.el:278` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/fixed-arena.el#L278)
+源码：`src/stdlib/memory/allocation/fixed-arena.el:277` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/fixed-arena.el#L277)
 
 一个经过身份检查的 arena 使用期。保存此句柄不会延长该使用期。
 
@@ -187,7 +187,7 @@ try {
 
 ## ArenaScope.with_raw {#api-80c9a54a47571f5f6925}
 
-源码：`src/stdlib/memory/allocation/fixed-arena.el:307` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/fixed-arena.el#L307)
+源码：`src/stdlib/memory/allocation/fixed-arena.el:306` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/fixed-arena.el#L306)
 
 在回调期间持有一块固定后备中的原生存储，回调退出时自动归还。
 调用方须在回调退出前完成所有字节访问和异步退役，不能转交释放权或把地址带出回调。
@@ -218,7 +218,7 @@ try {
 
 ## ArenaScope.with_octets {#api-c12c39911804397cef84}
 
-源码：`src/stdlib/memory/allocation/fixed-arena.el:326` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/fixed-arena.el#L326)
+源码：`src/stdlib/memory/allocation/fixed-arena.el:325` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/fixed-arena.el#L325)
 
 在固定后备中借用一段零初始化的八位组。读写受边界和借用期检查。
 
@@ -244,7 +244,7 @@ try {
 
 ## FixedArena {#api-19fe24fa481d40356e56}
 
-源码：`src/stdlib/memory/allocation/fixed-arena.el:347` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/fixed-arena.el#L347)
+源码：`src/stdlib/memory/allocation/fixed-arena.el:346` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/fixed-arena.el#L346)
 
 持有固定后备的共享控制器。run 独占一个使用期，回调退出后重新使用游标。
 
@@ -270,7 +270,7 @@ try {
 
 ## FixedArena.run {#api-d70c5195a80e0abd15bf}
 
-源码：`src/stdlib/memory/allocation/fixed-arena.el:438` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/fixed-arena.el#L438)
+源码：`src/stdlib/memory/allocation/fixed-arena.el:437` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/fixed-arena.el#L437)
 
 独占一个使用期，调用 body 并返回其结果。在取消和异常路径同样关闭本期。
 
@@ -294,7 +294,7 @@ try {
 
 ## FixedArena.high_water {#api-4b6bae98a04627ed882a}
 
-源码：`src/stdlib/memory/allocation/fixed-arena.el:537` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/fixed-arena.el#L537)
+源码：`src/stdlib/memory/allocation/fixed-arena.el:536` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/fixed-arena.el#L536)
 
 读取创建以来的历史最高用量，包括分配头和对齐填充。关闭后仍可读取。
 
@@ -318,7 +318,7 @@ console.stdout.writeLine(arena.high_water().totalAddressUnits)
 
 ## FixedArena.close {#api-df45031dca99802832ca}
 
-源码：`src/stdlib/memory/allocation/fixed-arena.el:551` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/fixed-arena.el#L551)
+源码：`src/stdlib/memory/allocation/fixed-arena.el:550` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/fixed-arena.el#L550)
 
 归还后备。已关闭时可重复调用；使用期或退役工作仍活跃时抛出 ArenaBusyError。
 
@@ -339,7 +339,7 @@ arena.close()
 
 ## fixed_arena {#api-f280fee801f223e7f586}
 
-源码：`src/stdlib/memory/allocation/fixed-arena.el:581` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/fixed-arena.el#L581)
+源码：`src/stdlib/memory/allocation/fixed-arena.el:580` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/fixed-arena.el#L580)
 
 创建固定容量的 arena。默认使用当前分配资源作为后备来源。
 

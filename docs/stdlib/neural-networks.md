@@ -13,7 +13,7 @@
 ## 先看边界：接口齐全，不等于每块 GPU 都验收过
 
 !!! note "实现状态：能力范围与运行证据是两回事"
-    本页公开入口来自 `el:neural-networks/index.el`：`Sequential`、`Linear`、`ReLU`、`SGD`、`AdamW`、`valueAndGrad`、`Autograd`、损失与模型接口都能在源码中核对。能力清单把 CPU 精确 Number、四格式设备转换、卷积／attention、损失族、优化器族与 `DataLoader` 等列入已覆盖能力域，这是能力范围声明，不是逐平台运行验收证据。
+    本页公开入口来自 `el:neural-networks/index.el`：`Sequential`、`Linear`、`ReLU`、`SGD`、`AdamW`、`Autograd`、损失与模型接口都能在源码中核对；训练时用模型的 `valueAndGrad` 方法。能力清单把 CPU 精确 Number、四格式设备转换、卷积／attention、损失族、优化器族与 `DataLoader` 等列入已覆盖能力域，这是能力范围声明，不是逐平台运行验收证据。
     设备后端文档把 Windows D3D11、macOS Metal、Linux／FreeBSD／Android Vulkan 写成源码完成条件，跨平台构建、运行、性能与设备验收仍需分别报告；语言模型示例的源码也注明尚未构建或执行。下面的示例是对接口的写法说明，不要当作“已在当前版本跑通”或已在某块 GPU 上验收的保证。
 
 ## 张量形状怎么摆：列优先与广播
@@ -67,7 +67,7 @@ console.stdout.writeLine(prediction.extent(1))  // 1
 
 ## 自动微分有两层入口：模型级与 tape 级
 
-模型级入口是 `valueAndGrad(model, loss)`：闭包接收模型、返回一个 rank-zero 的损失张量，结果对象有 `value` 和 `grad` 两个字段；`value` 是损失张量，`grad` 是模型参数梯度，可直接交给优化器。
+模型级入口是 `model.valueAndGrad(loss)`：闭包接收模型、返回一个 rank-zero 的损失张量，结果对象有 `value` 和 `grad` 两个字段；`value` 是损失张量，`grad` 是模型参数梯度，可直接交给优化器。
 
 底层入口是 `Autograd<element: Number>()`：把普通张量注册成 `variable`，用普通张量运算组合损失，再调用 `tape.valueAndGrad(loss, variables)`。返回对象同样是 `value` 与 `grad`，其中 `grad` 是按传入变量顺序排列的梯度数组。
 
@@ -124,7 +124,7 @@ let optimizer = Optimizer(rate: .001, weightDecay: .01)
 
 ```el
 import { Tensor } from "el:numerical-computing/index.el"
-import { Linear, ReLU, Sequential, SGD, valueAndGrad } from "el:neural-networks/index.el"
+import { Linear, ReLU, Sequential, SGD } from "el:neural-networks/index.el"
 
 let Dense = Tensor<element: Number>
 let Network = Sequential<element: Number>
@@ -134,7 +134,7 @@ let x = Dense(@[2, 1], @[1, 2])
 let y = Dense(@[2, 1], @[0, 0])
 
 for ..10 {
-	let step = valueAndGrad(model, m => (m(x) - y).square().mean())
+	let step = model.valueAndGrad(m => (m(x) - y).square().mean())
 	optimizer.update(model, step.grad)
 	console.stdout.writeLine(step.value.scalar())
 }
@@ -156,7 +156,7 @@ for ..10 {
 ```el
 import { DitFloat } from "el:number/index.el"
 import { Tensor, DeviceTensor, TensorDevice } from "el:numerical-computing/index.el"
-import { Linear, ReLU, Sequential, SGD, valueAndGrad } from "el:neural-networks/index.el"
+import { Linear, ReLU, Sequential, SGD } from "el:neural-networks/index.el"
 
 let F32 = DitFloat<sign_dits: 1, fraction_dits: 23, exponent_dits: 8, exponent_bias: 127>
 let Host = Tensor<element: F32>
@@ -170,7 +170,7 @@ let y = device.fromHost(Host(@[2, 1], @[F32(0), F32(0)]))
 let optimizer = SGD(rate: .01)
 
 for ..10 {
-	let step = valueAndGrad(model, m => (m(x) - y).square().mean())
+	let step = model.valueAndGrad(m => (m(x) - y).square().mean())
 	optimizer.update(model, step.grad)
 	console.stdout.writeLine(step.value.scalar())
 }

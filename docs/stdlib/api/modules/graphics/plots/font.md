@@ -12,12 +12,12 @@
 
 ## digitPlotFont {#api-3d2d8ed27a8c642d35a7}
 
-源码：`src/stdlib/graphics/plots/font.el:126` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/plots/font.el#L126)
+源码：`src/stdlib/graphics/plots/font.el:127` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/plots/font.el#L127)
 
 从数位字体文件读取绘图用字形。按 paths 顺序查找字符，缺省使用目标基数。
 
 ```el-signature
-export fn digitPlotFont(paths: FilePath[], radix: Number | nil_t = nil): PlotFont
+export fn digitPlotFont(paths: FileReference[], radix: Number | nil_t = nil): PlotFont
 ```
 
 **返回类型**：[`PlotFont`](../../../types.md#api-74d8685d683489e27de6)
@@ -26,6 +26,6 @@ export fn digitPlotFont(paths: FilePath[], radix: Number | nil_t = nil): PlotFon
 
 ```el
 import { digitPlotFont } from "el:graphics/plots/"
-import { Path } from "el:filesystem/"
-let font = digitPlotFont(@[Path("plot.ttf")])
+import { FileReference } from "el:filesystem/"
+let font = digitPlotFont(@[FileReference("plot.ttf")])
 ```

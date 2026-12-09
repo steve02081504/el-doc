@@ -12,7 +12,7 @@
 
 ## RangeError {#api-390eebbefb11a3fdc270}
 
-源码：`src/stdlib/errors/index.el:25` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/errors/index.el#L25)
+源码：`src/stdlib/errors/index.el:21` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/errors/index.el#L21)
 
 表示值超出允许范围的错误。
 

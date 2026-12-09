@@ -12,7 +12,7 @@
 
 ## NumericInt {#api-185a41c160696f925b31}
 
-源码：`src/stdlib/number/arithmetic.el:74` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/number/arithmetic.el#L74)
+源码：`src/stdlib/number/arithmetic.el:75` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/number/arithmetic.el#L75)
 
 表示以目标基本数码为基数存储的任意精度有符号整数。
 
@@ -32,15 +32,18 @@ console.stdout.writeLine(sum)
 
 ## add~integer {#api-2722253a063082140483}
 
-源码：`src/stdlib/number/arithmetic.el:298` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/number/arithmetic.el#L298)
+源码：`src/stdlib/number/arithmetic.el:311` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/number/arithmetic.el#L311)
 
 计算两个精确整数的和。
 
 ```el-signature
+@bounded(time: O((left.limbs.count + right.limbs.count)^2), memory: O(left.limbs.count + right.limbs.count))
 export fn add(left: NumericInt, right: NumericInt): NumericInt
 ```
 
 **返回类型**：[`NumericInt`](arithmetic.md#api-185a41c160696f925b31)
+
+**复杂度预算（声明值，未验证）**：时间 `O((left.limbs.count + right.limbs.count)^2)`；空间 `O(left.limbs.count + right.limbs.count)`
 
 ### 示例：用法
 
@@ -50,7 +53,7 @@ let sum = add(NumericInt(2), NumericInt(3))
 
 ## pow {#api-0b03a198b48f8e46a3fc}
 
-源码：`src/stdlib/number/arithmetic.el:723` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/number/arithmetic.el#L723)
+源码：`src/stdlib/number/arithmetic.el:742` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/number/arithmetic.el#L742)
 
 对精确整数或有理数执行整数指数幂；负指数只适用于非零有理数。
 
@@ -74,7 +77,7 @@ let cube = pow(NumericInt(2), 3)
 
 ## compare_magnitude_to_power {#api-f075b3427bfa19d31840}
 
-源码：`src/stdlib/number/arithmetic.el:755` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/number/arithmetic.el#L755)
+源码：`src/stdlib/number/arithmetic.el:774` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/number/arithmetic.el#L774)
 
 比较 |value| 与 |base|^exponent；超过 |value| 后停止，不物化更大的幂。
 
@@ -96,7 +99,7 @@ console.stdout.writeLine(order)
 
 ## NumericRatio {#api-5d824c7b2238be4ee74d}
 
-源码：`src/stdlib/number/arithmetic.el:939` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/number/arithmetic.el#L939)
+源码：`src/stdlib/number/arithmetic.el:962` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/number/arithmetic.el#L962)
 
 表示规范化的任意精度有理数，分母不得为零。
 
@@ -116,7 +119,7 @@ console.stdout.writeLine(sum)
 
 ## add~ratio {#api-4e965155c389d4df4882}
 
-源码：`src/stdlib/number/arithmetic.el:1025` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/number/arithmetic.el#L1025)
+源码：`src/stdlib/number/arithmetic.el:1048` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/number/arithmetic.el#L1048)
 
 计算两个精确有理数的和。
 

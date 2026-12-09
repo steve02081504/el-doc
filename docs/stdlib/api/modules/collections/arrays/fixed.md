@@ -16,7 +16,7 @@
 
 ## FixedArray {#api-8e0808f859fa2f98651f}
 
-源码：`src/stdlib/collections/arrays/fixed.el:66` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/fixed.el#L66)
+源码：`src/stdlib/collections/arrays/fixed.el:70` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/fixed.el#L70)
 
 创建元素类型和长度固定的数组类型。
 
@@ -41,7 +41,7 @@ let values: FixedArray<element: Number, length: 3> = @[3, 1, 2]
 
 ## FixedArray.sorted {#api-c3723dd3ddc27529de0d}
 
-源码：`src/stdlib/collections/arrays/fixed.el:136` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/fixed.el#L136)
+源码：`src/stdlib/collections/arrays/fixed.el:147` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/fixed.el#L147)
 
 返回按比较函数排序的独立副本，保留原数组的顺序和元素槽。
 

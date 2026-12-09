@@ -6,13 +6,13 @@
 
 ## HTTP 线协议读取 {#api-b080b198ca5ff984c0d2}
 
-源码：`src/stdlib/network/http/wire.el:20` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/wire.el#L20)
+源码：`src/stdlib/network/http/wire.el:22` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/wire.el#L22)
 
 缓冲读取 HTTP 响应头与消息体所需的线协议字节。
 
 ## HttpWireReader {#api-5856ea17e3ac530bb530}
 
-源码：`src/stdlib/network/http/wire.el:35` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/wire.el#L35)
+源码：`src/stdlib/network/http/wire.el:37` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/wire.el#L37)
 
 管理 HTTP 连接的缓冲字节读取和单次操作超时期限。
 
@@ -22,7 +22,7 @@ export class HttpWireReader
 
 **参数**：connection 提供接收操作的字节连接。
 
-**参数**：timeout 读取期限，单位为毫秒。
+**参数**：timeout 读取操作的固定时长。
 
 **失败与异常**：读取超过期限或消息被截断时抛出 NetworkError。
 
@@ -30,5 +30,5 @@ export class HttpWireReader
 
 ```el
 // @external connection: ByteConnection
-let reader = HttpWireReader(connection, 30000)
+let reader = HttpWireReader(connection, 30s)
 ```

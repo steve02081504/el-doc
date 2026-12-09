@@ -7,6 +7,7 @@
 ## 成员总览
 
 - [TimeDiff.fromSeconds](#api-62b95603923cea16866e)
+- [TimeDiff.fromMilliseconds](#api-3a85823603d7183d752e)
 
 ## 时间差 {#api-47aaf27b8c898de3f07b}
 
@@ -54,4 +55,24 @@ fn fromSeconds(seconds: Number): TimeDiff
 import { TimeDiff } from "el:time/diff.el"
 let delay: TimeDiff = TimeDiff.fromSeconds(Number(3) / 2)
 console.stdout.writeLine(delay.fixedNanoseconds)
+```
+
+## TimeDiff.fromMilliseconds {#api-3a85823603d7183d752e}
+
+源码：`src/stdlib/time/diff.el:57` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/time/diff.el#L57)
+
+将运行期的毫秒数精确换算为固定时长，要求结果是整纳秒。
+
+```el-signature
+fn fromMilliseconds(milliseconds: Number): TimeDiff
+```
+
+**返回类型**：[`TimeDiff`](diff.md#api-b00bf50a6dead7622a2a)
+
+### 示例：把运行时测得的毫秒数换成固定时长
+
+```el
+import { TimeDiff } from "el:time/diff.el"
+let sample: TimeDiff = TimeDiff.fromMilliseconds(Number(250) + 1 / 2)
+console.stdout.writeLine(sample.fixedNanoseconds)
 ```

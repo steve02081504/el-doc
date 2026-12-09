@@ -26,13 +26,14 @@ export fn decodeOffice(data: Number[], radix: Number | nil_t = nil): OfficePacka
 
 ```el
 import { decodeOffice } from "el:documents/"
-import { resolvePath } from "el:filesystem/"
-let package = decodeOffice(resolvePath("notes.docx").readBytes())
+import { resolvePath } from "el:filesystem/paths.el"
+import { readBytes } from "el:filesystem/low-level.el"
+let package = decodeOffice(readBytes(resolvePath("notes.docx")))
 ```
 
 ## decodeStandardOffice {#api-ade927989703a058998d}
 
-源码：`src/stdlib/documents/package.el:153` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/documents/package.el#L153)
+源码：`src/stdlib/documents/package.el:154` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/documents/package.el#L154)
 
 显式读取按固定 PK ZIP 协议编码的 OOXML 或 OpenDocument 包。
 
@@ -46,6 +47,7 @@ export fn decodeStandardOffice(data: Number[]): OfficePackage
 
 ```el
 import { decodeStandardOffice } from "el:documents/"
-import { resolvePath } from "el:filesystem/"
-let package = decodeStandardOffice(resolvePath("notes.docx").readBytes())
+import { resolvePath } from "el:filesystem/paths.el"
+import { readBytes } from "el:filesystem/low-level.el"
+let package = decodeStandardOffice(readBytes(resolvePath("notes.docx")))
 ```

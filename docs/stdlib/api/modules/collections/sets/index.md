@@ -8,4 +8,4 @@
 
 源码：`src/stdlib/collections/sets/index.el:1` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/index.el#L1)
 
-提供哈希集合、保留插入顺序的集合、按键排序的集合和固定大小的数码集合。
+提供哈希集合、保留插入顺序的集合、按键排序的集合、固定大小的数码集合与布隆过滤器。

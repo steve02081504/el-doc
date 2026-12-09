@@ -12,7 +12,7 @@
 
 ## DeformableSpec {#api-138a9acb934b5d049228}
 
-源码：`src/stdlib/game/deformable.el:84` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/deformable.el#L84)
+源码：`src/stdlib/game/deformable.el:83` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/deformable.el#L83)
 
 校验同类的网格和材料并保留静止网格快照。质量和接触厚度须为有限正数，材料系数须有限且非负。读取网格会得到独立的数组。
 

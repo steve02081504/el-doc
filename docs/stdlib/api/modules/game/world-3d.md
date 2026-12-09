@@ -6,6 +6,9 @@
 
 ## 成员总览
 
+- [WorldSnapshot.raycast](#api-64304298c3f07f72a68f)
+- [WorldSnapshot.overlapSphere](#api-09c8f7b524c23ea242a8)
+- [WorldSnapshot.overlapBox](#api-23d3c6dbec6e33777c13)
 - [World.restore](#api-7e050334fbff28e97bf4)
 
 ## 三维场景与世界 {#api-2c77a250976d2cbb4964}
@@ -16,7 +19,7 @@
 
 ## SceneConnection {#api-8889b5751b67a093ff79}
 
-源码：`src/stdlib/game/world-3d.el:169` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/world-3d.el#L169)
+源码：`src/stdlib/game/world-3d.el:170` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/world-3d.el#L170)
 
 命名帧，其位姿相对于由 node 标识的场景节点。
 
@@ -34,7 +37,7 @@ let connection = SceneConnection("mount", "base", Pose(Vec3(0, 1, 0)))
 
 ## SceneTemplate {#api-4cacd23b71bdf5390e6e}
 
-源码：`src/stdlib/game/world-3d.el:194` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/world-3d.el#L194)
+源码：`src/stdlib/game/world-3d.el:195` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/world-3d.el#L195)
 
 从场景描述、资产目录及嵌套实例编译可复用的场景模板，解析节点层级、网格资产和连接点。
 
@@ -52,7 +55,7 @@ let levelTemplate = SceneTemplate(levelDescription, levelAssets)
 
 ## SceneInstance {#api-65e323cd4b86954427ab}
 
-源码：`src/stdlib/game/world-3d.el:309` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/world-3d.el#L309)
+源码：`src/stdlib/game/world-3d.el:310` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/world-3d.el#L310)
 
 把编译后的模板放到一个名为 key 的新节点下，该节点只承载变换。
 每个内部键都以 key 后接“/”为前缀。parent 引用结果场景中的一个键。
@@ -73,7 +76,7 @@ let placed = SceneInstance("vehicle", vehicleTemplate, Pose(Vec3(1, 0, 0)))
 
 ## QueryFilter {#api-aad94b3fa3f176d817ab}
 
-源码：`src/stdlib/game/world-3d.el:375` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/world-3d.el#L375)
+源码：`src/stdlib/game/world-3d.el:374` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/world-3d.el#L374)
 
 限定查询距离、碰撞层及对触发器、背面和初始重叠的处理。空层列表表示查询所有层。
 
@@ -90,7 +93,7 @@ let hitFilter = QueryFilter(5, layers: @[2, 4], includeTriggers: t)
 
 ## WorldSnapshot {#api-db90523e1d6796eafb2e}
 
-源码：`src/stdlib/game/world-3d.el:1474` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/world-3d.el#L1474)
+源码：`src/stdlib/game/world-3d.el:1468` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/world-3d.el#L1468)
 
 保留一次世界修订，可用于读取该修订中的实体与姿态或执行碰撞查询。关闭后不能再读取该快照。
 
@@ -106,14 +109,14 @@ let saved = runningWorld.snapshot()
 let savedTick = saved.tick
 ```
 
-## raycast {#api-02a91393f55dde37a9a2}
+## WorldSnapshot.raycast {#api-64304298c3f07f72a68f}
 
-源码：`src/stdlib/game/world-3d.el:1512` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/world-3d.el#L1512)
+源码：`src/stdlib/game/world-3d.el:1500` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/world-3d.el#L1500)
 
 查询快照固定的生成网格。返回的法线遵循网格绕序。
 
 ```el-signature
-export fn raycast(snapshot: WorldSnapshot, ray: Ray, filter: QueryFilter): Hit | nil_t
+fn raycast(ray: Ray, filter: QueryFilter): Hit | nil_t
 ```
 
 **返回类型**：[`Hit`](../../types.md#api-debd903c01f61803f7fc) | [`nil_t`](../language/values.md#api-86357ad50ef0535f6333)
@@ -123,13 +126,13 @@ export fn raycast(snapshot: WorldSnapshot, ray: Ray, filter: QueryFilter): Hit |
 ```el
 // @external sceneSnapshot: WorldSnapshot, pickRay: Ray, hitFilter: QueryFilter
 import { Ray } from "el:game/geometry-3d.el"
-import { WorldSnapshot, QueryFilter, raycast } from "el:game/world-3d.el"
-let hit = raycast(sceneSnapshot, pickRay, hitFilter)
+import { WorldSnapshot, QueryFilter } from "el:game/world-3d.el"
+let hit = sceneSnapshot.raycast(pickRay, hitFilter)
 ```
 
-## overlapSphere {#api-e27d328fcbddd8838a72}
+## WorldSnapshot.overlapSphere {#api-09c8f7b524c23ea242a8}
 
-源码：`src/stdlib/game/world-3d.el:1527` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/world-3d.el#L1527)
+源码：`src/stdlib/game/world-3d.el:1514` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/world-3d.el#L1514)
 
 返回闭合世界空间球内最近的生成三角形表面。
 默认情况下，实体网格碰撞体的两侧都参与。
@@ -138,7 +141,7 @@ let hit = raycast(sceneSnapshot, pickRay, hitFilter)
 正面包含位于面平面上的中心。
 
 ```el-signature
-export fn overlapSphere(snapshot: WorldSnapshot, center: Vec3, radius: Number, filter: QueryFilter | nil_t = nil): Hit | nil_t
+fn overlapSphere(center: Vec3, radius: Number, filter: QueryFilter | nil_t = nil): Hit | nil_t
 ```
 
 **返回类型**：[`Hit`](../../types.md#api-debd903c01f61803f7fc) | [`nil_t`](../language/values.md#api-86357ad50ef0535f6333)
@@ -148,19 +151,19 @@ export fn overlapSphere(snapshot: WorldSnapshot, center: Vec3, radius: Number, f
 ```el
 // @external sceneSnapshot: WorldSnapshot
 import { Vec3 } from "el:game/geometry-3d.el"
-import { WorldSnapshot, overlapSphere } from "el:game/world-3d.el"
-let hit = overlapSphere(sceneSnapshot, Vec3(0, 0, 0), 1)
+import { WorldSnapshot } from "el:game/world-3d.el"
+let hit = sceneSnapshot.overlapSphere(Vec3(0, 0, 0), 1)
 ```
 
-## overlapBox {#api-d035b1eed181f63ad1b4}
+## WorldSnapshot.overlapBox {#api-23d3c6dbec6e33777c13}
 
-源码：`src/stdlib/game/world-3d.el:1539` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/world-3d.el#L1539)
+源码：`src/stdlib/game/world-3d.el:1525` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/world-3d.el#L1525)
 
 返回生成三角形在闭合的世界轴对齐盒内的最近点。
 半轴长为 0 表示沿该轴退化为闭合的点、线或平面。
 
 ```el-signature
-export fn overlapBox(snapshot: WorldSnapshot, center: Vec3, halfExtents: Vec3, filter: QueryFilter | nil_t = nil): Hit | nil_t
+fn overlapBox(center: Vec3, halfExtents: Vec3, filter: QueryFilter | nil_t = nil): Hit | nil_t
 ```
 
 **返回类型**：[`Hit`](../../types.md#api-debd903c01f61803f7fc) | [`nil_t`](../language/values.md#api-86357ad50ef0535f6333)
@@ -170,13 +173,13 @@ export fn overlapBox(snapshot: WorldSnapshot, center: Vec3, halfExtents: Vec3, f
 ```el
 // @external sceneSnapshot: WorldSnapshot
 import { Vec3 } from "el:game/geometry-3d.el"
-import { WorldSnapshot, overlapBox } from "el:game/world-3d.el"
-let hit = overlapBox(sceneSnapshot, Vec3(0, 0, 0), Vec3(1, 1, 1))
+import { WorldSnapshot } from "el:game/world-3d.el"
+let hit = sceneSnapshot.overlapBox(Vec3(0, 0, 0), Vec3(1, 1, 1))
 ```
 
 ## World {#api-6a7e17b88f2d29115073}
 
-源码：`src/stdlib/game/world-3d.el:1591` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/world-3d.el#L1591)
+源码：`src/stdlib/game/world-3d.el:1577` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/world-3d.el#L1577)
 
 持有可推进的模拟状态，可保存当前快照或恢复同一世界的旧快照。
 
@@ -195,7 +198,7 @@ let initial = worldInstance.snapshot()
 
 ## World.restore {#api-7e050334fbff28e97bf4}
 
-源码：`src/stdlib/game/world-3d.el:1628` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/world-3d.el#L1628)
+源码：`src/stdlib/game/world-3d.el:1614` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/world-3d.el#L1614)
 
 从该世界发布一个保留快照，并为其活动实体签发新句柄。
 
@@ -220,7 +223,7 @@ try {
 
 ## instantiate {#api-5330ef3d847b99c90c40}
 
-源码：`src/stdlib/game/world-3d.el:1723` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/world-3d.el#L1723)
+源码：`src/stdlib/game/world-3d.el:1709` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/world-3d.el#L1709)
 
 从场景模板创建独立的世界实例。省略配置时使用默认模拟配置。
 

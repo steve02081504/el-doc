@@ -125,7 +125,7 @@ if (block != null_pointer()) {
 
 ## allocate_language_base_storage {#api-8c56a155720c90622dcd}
 
-源码：`src/stdlib/memory/allocation/index.el:175` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/index.el#L175)
+源码：`src/stdlib/memory/allocation/index.el:174` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/index.el#L174)
 
 绕过用户资源链从基础资源分配，保留来源释放和调试登记。
 

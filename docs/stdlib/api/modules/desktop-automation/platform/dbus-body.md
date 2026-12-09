@@ -4,7 +4,7 @@
 
 [库分类](../../../categories/desktop-automation.md) · [模块索引](../../../modules.md) · [符号索引](../../../symbols.md)
 
-## Typed D-Bus bodies for session and settings calls {#api-0e8cd1d7d6c6af0170e6}
+## 会话与设置调用的类型化 D-Bus 正文 {#api-0e8cd1d7d6c6af0170e6}
 
 源码：`src/stdlib/desktop-automation/platform/dbus-body.el:1` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/desktop-automation/platform/dbus-body.el#L1)
 

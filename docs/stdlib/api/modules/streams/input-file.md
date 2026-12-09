@@ -12,7 +12,7 @@
 
 ## openInputFile {#api-3457cba5be48dc94b859}
 
-源码：`src/stdlib/streams/input-file.el:143` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/streams/input-file.el#L143)
+源码：`src/stdlib/streams/input-file.el:151` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/streams/input-file.el#L151)
 
 打开原生文件作为顺序输入流。
 
@@ -43,7 +43,7 @@ input.close()
 
 ## openOptionalInputFile {#api-ee8a540efdae1657f07b}
 
-源码：`src/stdlib/streams/input-file.el:159` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/streams/input-file.el#L159)
+源码：`src/stdlib/streams/input-file.el:167` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/streams/input-file.el#L167)
 
 尝试打开原生输入文件；仅在平台报告文件缺失时返回 nil。
 

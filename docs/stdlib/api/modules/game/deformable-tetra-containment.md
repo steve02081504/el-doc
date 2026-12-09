@@ -17,7 +17,7 @@
 
 ## DeformableVolumeContainment {#api-32cb0e6962dd82ef6257}
 
-源码：`src/stdlib/game/deformable-tetra-containment.el:95` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/deformable-tetra-containment.el#L95)
+源码：`src/stdlib/game/deformable-tetra-containment.el:96` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/deformable-tetra-containment.el#L96)
 
 查询保持静止姿态定向的非退化四面体的闭集并集，包含重合的共享面。
 
@@ -37,7 +37,7 @@ let inside = containment.contains(Vec3(1 / 4, 1 / 4, 1 / 4))
 
 ## DeformableVolumeContainment.complete {#api-24a468c5e99ae6236da7}
 
-源码：`src/stdlib/game/deformable-tetra-containment.el:151` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/deformable-tetra-containment.el#L151)
+源码：`src/stdlib/game/deformable-tetra-containment.el:152` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/deformable-tetra-containment.el#L152)
 
 所有输入单元都保留了静止姿态的定向和非零体积时为真。
 
@@ -59,7 +59,7 @@ let retained = containment.complete
 
 ## DeformableVolumeContainment.adjacentConsistent {#api-46bf6e98e120abc4ca80}
 
-源码：`src/stdlib/game/deformable-tetra-containment.el:164` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/deformable-tetra-containment.el#L164)
+源码：`src/stdlib/game/deformable-tetra-containment.el:165` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/deformable-tetra-containment.el#L165)
 
 每个索引三角面最多关联两个输入单元。两个相邻单元的对顶点在静止和当前姿态下都必须严格分处面两侧。
 此检查只约束共享面的局部几何关系，任意单元之间的重叠和自交需要另行检查。

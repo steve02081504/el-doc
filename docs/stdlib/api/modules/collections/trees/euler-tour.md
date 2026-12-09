@@ -12,7 +12,7 @@
 
 ## euler_tour {#api-347b8c5b0509471819bd}
 
-源码：`src/stdlib/collections/trees/euler-tour.el:99` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/trees/euler-tour.el#L99)
+源码：`src/stdlib/collections/trees/euler-tour.el:108` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/trees/euler-tour.el#L108)
 
 从根键和直接子键遍历构建 Euler 游走。
 
@@ -28,7 +28,7 @@ export fn euler_tour(nodeCount: Number, root: Number, childrenOf: fn(key: Number
 
 **参数**：childrenOf 返回给定键的直接子节点键数组；不保留返回的数组。
 
-**返回值**：可按位置查询节点和深度、按节点查询首次位置的游走。
+**返回值**：可按位置查询节点和深度、按节点查询首次位置和深度的游走。按节点查询时，非法或未索引的键返回 nil。
 
 **失败与异常**：节点数、根键或子键非法，或同一键从根被到达多次时抛出 SubtreeIntervalError。
 
@@ -37,7 +37,8 @@ export fn euler_tour(nodeCount: Number, root: Number, childrenOf: fn(key: Number
 ```el
 let children: Number[][] = @[@[1, 2], @[], @[]]
 let tour = euler_tour(3, 0, (key: Number): Number[] => children[key])
-console.stdout.writeLine(tour.first(2))
+let position = tour.first(2)
+if (position is Number) console.stdout.writeLine(position)
 ```
 ```text
 3

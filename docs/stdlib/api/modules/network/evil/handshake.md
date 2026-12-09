@@ -8,4 +8,4 @@
 
 源码：`src/stdlib/network/evil/handshake.el:1` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/evil/handshake.el#L1)
 
-节点身份由 Ed25519 公钥的 SHA-256 摘要确定。
+节点身份由 ML-DSA-65 公钥的 SHA-256 摘要确定。

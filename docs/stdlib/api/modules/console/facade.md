@@ -129,7 +129,7 @@ let value = console.stdin.readAs(decimal(min: unbounded, max: unbounded, epsilon
 使用当前 ConsoleFacade 的 i18n 服务显示提示并读取。同一终端上的积压输入会在显示前清理。
 
 ```el-signature
-fn readAs(parser, key: Text, parameters = @{})
+fn readAs(parser, key: Text, parameters = nil)
 ```
 
 **参数**：parser 输入解析器。
@@ -192,7 +192,7 @@ let value = console.stdin.readLineAs(parsers.integer(min: 80, max: 560))
 用 i18n 键显示提示，再读取并解析整行。
 
 ```el-signature
-fn readLineAs(parser, key: Text, parameters = @{})
+fn readLineAs(parser, key: Text, parameters = nil)
 ```
 
 **参数**：parser 支持整段文本解析的解析器。

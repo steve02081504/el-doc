@@ -37,7 +37,7 @@ let db = openDatabase(Path("/var/lib/app"), options)
 
 ## DbCommitReceipt {#api-4c7416ad3becfa0dca22}
 
-源码：`src/stdlib/database/engine.el:101` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/engine.el#L101)
+源码：`src/stdlib/database/engine.el:99` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/engine.el#L99)
 
 保存提交结果、请求令牌与事务身份。未知结果的回执仍可用原请求令牌查询或恢复。
 `detail` 在读取时呈现保留的诊断，也可提供调用方给出的文本。
@@ -56,7 +56,7 @@ let committed = transactionReceipt.confirmed()
 
 ## DbCommitReceipt.requireCommitted {#api-7792c2d0d61ae0607f4c}
 
-源码：`src/stdlib/database/engine.el:135` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/engine.el#L135)
+源码：`src/stdlib/database/engine.el:133` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/engine.el#L133)
 
 取得已确认的提交回执，才能使用其中的提交编号。
 
@@ -80,7 +80,7 @@ let commit = transactionReceipt.requireCommitted().commit
 
 ## openDatabase {#api-e5ea93b339773da61f63}
 
-源码：`src/stdlib/database/engine.el:1241` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/engine.el#L1241)
+源码：`src/stdlib/database/engine.el:1225` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/engine.el#L1225)
 
 打开指定原生路径的数据库目录并构造引擎；目录及持久状态由引擎使用，已存在的不完整恢复目标会按选项拒绝。
 

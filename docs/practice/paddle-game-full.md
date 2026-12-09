@@ -35,8 +35,9 @@
 import { Grid } from "el:collections/grids.el"
 import { showWindow, runWindow, element, appendChild, dataView, on, GuiEvent } from "el:user-interface/"
 import { Theme } from "el:theme/"
-import { resolvePath, publishFileAs } from "el:filesystem/"
-import { formats, parseAs } from "el:formats/"
+import { publishFileAs, readOptionalFileAs } from "el:filesystem/"
+import { formats } from "el:formats/"
+import { FileSize } from "el:quantities/file-size.el"
 import { parse_integer } from "el:number/"
 
 let board = Grid<element: any>(16, 10, @{color: "black"})
@@ -75,9 +76,8 @@ fn saveProfile(nextCoins: Number, owned: Bool, selected: Bool) {
 	applyTheme()
 }
 
-let saved = resolvePath("profile.csv").readOptionalBytes(1024)
-if (saved isnot nil_t) {
-	let rows = parseAs(formats.CSV, saved)
+let rows = readOptionalFileAs(formats.CSV, "profile.csv", maximumSize: FileSize.fromAddressUnits(1024))
+if (rows isnot nil_t) {
 	if (rows.count != 1) throw "存档应只有一行"
 	let fields = rows[0]
 	if (fields.count != 4) throw "存档应有四列"

@@ -6,13 +6,13 @@
 
 ## 网络字节转换 {#api-5128f1370300914a14bf}
 
-源码：`src/stdlib/network/bytes.el:13` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/bytes.el#L13)
+源码：`src/stdlib/network/bytes.el:12` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/bytes.el#L12)
 
 在文本、字节数组和缓冲区之间转换网络数据。
 
 ## encodeUtf8 {#api-c49ddb5bb423584fbb6a}
 
-源码：`src/stdlib/network/bytes.el:44` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/bytes.el#L44)
+源码：`src/stdlib/network/bytes.el:43` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/bytes.el#L43)
 
 将文本编码为 UTF-8 字节数组。
 

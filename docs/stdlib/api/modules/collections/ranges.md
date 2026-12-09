@@ -12,7 +12,7 @@
 
 ## rangeFrom {#api-4bb17c34efec59b88f0c}
 
-源码：`src/stdlib/collections/ranges.el:95` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/ranges.el#L95)
+源码：`src/stdlib/collections/ranges.el:105` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/ranges.el#L105)
 
 用起点和元素数量构造左闭右开下标区间，保留静态已知的数量。
 

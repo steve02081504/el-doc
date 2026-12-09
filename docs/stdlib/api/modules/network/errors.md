@@ -59,10 +59,8 @@ console.stderr.writeLine(error.operation)
 描述失败原因的文本。
 
 ```el-signature
-let detail: Text
+let #detail: Text | nil_t
 ```
-
-**类型**：[`Text`](../text/text.md#api-6116e54b075df026a90a)
 
 ### 示例：输出错误原因
 
@@ -73,7 +71,7 @@ console.stderr.writeLine(error.detail)
 
 ## NetworkError.code {#api-0daf359682bcfc8d6e85}
 
-源码：`src/stdlib/network/errors.el:40` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/errors.el#L40)
+源码：`src/stdlib/network/errors.el:42` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/errors.el#L42)
 
 平台提供的可选错误代码；无特定代码时为 0。
 

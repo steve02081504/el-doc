@@ -60,6 +60,6 @@ fn update(model, gradient)
 
 ```el
 // @external model: Sequential<element: Number>, sampleBatch: Tensor<element: Number>
-let updateStep = valueAndGrad(model, current => current(sampleBatch).square().mean())
+let updateStep = model.valueAndGrad(current => current(sampleBatch).square().mean())
 optimizer.update(model, updateStep.grad)
 ```

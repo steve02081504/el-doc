@@ -12,7 +12,7 @@
 
 ## openXLSXRows {#api-15ed0ccc8270f22f2bff}
 
-源码：`src/stdlib/documents/xlsx-stream.el:108` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/documents/xlsx-stream.el#L108)
+源码：`src/stdlib/documents/xlsx-stream.el:105` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/documents/xlsx-stream.el#L105)
 
 打开标准 XLSX 工作簿。工作表按需解压；共享字符串索引按预算使用内存和私有临时文件。
 

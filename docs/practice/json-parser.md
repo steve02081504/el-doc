@@ -140,7 +140,7 @@ UTF-16 代理项必须成对出现：`\uD800` 到 `\uDBFF` 的高代理项只能
 规则写成 Pattern。普通字符用 `scalarSet` 的四段闭区间，短转义是一个固定集合。`\u` 分三类：普通标量、`D0xx` 到 `D7xx` 的标量，以及必须与低代理项成对的高代理项。
 
 ```el
-import { scalarSet, chars, exactly } from "el:text/patterns/index.el"
+import { scalarSet, chars, exactly, sequence, range, anyOf } from "el:text/patterns/index.el"
 
 let hex = chars("0123456789abcdefABCDEF")
 let plain = scalarSet(@[32, 33, 35, 91, 93, 55295, 57344, 1114111])
@@ -170,6 +170,8 @@ let escape = anyOf(short, scalar, sequence(high, low))
 
 ```el
 // @external plain: Pattern<output: Text>, escape: Pattern<output: Text>
+import { sequence, many, anyOf } from "el:text/patterns/index.el"
+
 fn decodeJsonText(raw: Text) {
 	let result = ""
 	let at = 1

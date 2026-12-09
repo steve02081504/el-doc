@@ -31,7 +31,7 @@ writeFileAs(formats.Text, "file:./copy.txt", text + "\n")
 - `writeFileAs(formats.Text, reference, value)` 把 `Text` 按 UTF-8 写入，返回写入的原生地址单元数；
 - `readFileAs(formats.Buffer, reference, maximumSize: limit)` 在可选的容量上限内读取整个文件，返回 `Buffer`；
 - `writeFileAs(formats.Buffer, reference, buffer)` 写入缓冲区并返回原生地址单元数。用 `bufferFromBytes(bytes)` 把数值字节数组转为缓冲区。
-- 字节层的 `Location.readOptionalBytes()` 在实际打开确认目标缺失时返回 `nil`。文件存在时交付原始字节，空文件返回空数组。
+- `readOptionalFileAs(formats.Buffer, reference)` 在实际打开确认目标缺失时返回 `nil`。空文件返回空缓冲区，仍与缺失不同。
 
 `maximumSize` 使用 `FileSize`，按目标原生数位保存非负整数容量。它的字面量使用 `dit`、`kd`、`md`、`gd`、`td`、`pd`、`ed`；目标基数为 `r` 时，`kd` 是 `r^10` 个 `dit`，之后每级再乘 `r^10`。当目标基数为 2 且每个地址单元有 8 个数位时，`32kd` 对应 4096 个地址单元。
 
@@ -52,19 +52,19 @@ let addressUnits = limit.totalAddressUnits
 单位模块中的 `byte`、`kibibyte`、`mebibyte` 等是独立的带量纲单位，用于一般单位换算；`FileSize` 字面量和文件 API 参数使用目标数位容量。详见[目标数位容量 API](api/modules/units/dits.md)和[基础单位 API](api/modules/units/builtins.md)。
 
 ```el
-import { readFileAs, resolvePath } from "el:filesystem/"
+import { readFileAs, readOptionalFileAs } from "el:filesystem/"
 import { formats } from "el:formats/"
 
 let buffer = readFileAs(formats.Buffer, "file:./logo.png")
 console.stdout.writeLine("size: ", buffer.count, " address units")
 
-let missing = resolvePath("file:./absent.txt").readOptionalBytes()
+let missing = readOptionalFileAs(formats.Buffer, "file:./absent.txt")
 if (missing is nil_t) {
 	console.stdout.writeLine("没有这个文件，按默认值处理")
 }
 ```
 
-写入失败、读取失败、编码失败都抛语言异常，不会用零值或空串冒充成功。`maximumBytes` 用于拒绝过大的输入；不传表示不额外限制，但仍受实际分配与传输限制。
+写入失败、读取失败、编码失败都抛语言异常，不会用零值或空串冒充成功。`maximumSize` 用于拒绝过大的输入；不传表示不额外限制，但仍受实际分配与传输限制。
 
 ## 用逻辑位置读本地文件和网络资源
 
@@ -73,13 +73,13 @@ if (missing is nil_t) {
 文件 API 接受三类引用：相对引用（`file:./config.json` 或直接 `./config.json`，以逻辑 cwd 为基准）、`file:` 绝对引用，以及其它 provider 的引用（如 `https://...`）。引用只在解析时才与当前上下文结合，`Location` 保存 provider 身份和规范位置。
 
 ```el
-import { currentDirectory, resolvePath, fileName, isDirectory } from "el:filesystem/"
+import { currentDirectory, resolvePath } from "el:filesystem/paths.el"
 
 console.stdout.writeLine("cwd: ", currentDirectory().identifier)
 
 let config = resolvePath("file:./config.json")
-console.stdout.writeLine("name: ", fileName(config))
-console.stdout.writeLine("dir: ", isDirectory(config.parent))
+console.stdout.writeLine("name: ", config.name)
+console.stdout.writeLine("dir: ", config.parent.isDirectory())
 ```
 
 常用的位置操作还有 `directoryNames(reference)` 列目录、`makeDirectories(reference)` 建目录、`removeFile(reference)` 删文件、`copyFile(source, target)` 复制、`replaceFile(source, target)` 在同一 provider 内原子移动并替换目标。Web 端的 `https:` 位置能读，但不代表能列目录或写入；缺少所请求能力时返回明确错误。
@@ -117,7 +117,7 @@ let json = readFileAs(formats.JSON, "file:./config.json")
 writeFileAs(formats.Text, "file:./copy.txt", "already text")
 ```
 
-`readOptionalFileAs(format, reference)` 适用于允许文件缺失的配置。实际打开时确认缺失会跳过解码并返回 `nil`。存在的空文件照常解码，定位、能力、访问、读取、格式、取消和关闭错误继续抛出。可选的 `maximumSize` 与格式自己的读取上限共同生效。若格式本身也会解出 `nil`，例如 JSON 的 `null`，可先用位置的 `readOptionalBytes` 区分是否缺失，再解码已读到的字节。
+`readOptionalFileAs(format, reference)` 适用于允许文件缺失的配置。实际打开时确认缺失会跳过解码并返回 `nil`。存在的空文件照常解码，定位、能力、访问、读取、格式、取消和关闭错误继续抛出。可选的 `maximumSize` 与格式自己的读取上限共同生效。若格式本身也会解出 `nil`，例如 JSON 的 `null`，可先用 `readOptionalFileAs(formats.Buffer, reference)` 区分是否缺失，再对缓冲区的字节解码。
 
 文件格式读写入口接受原生 `Path` 和逻辑引用。原生路径由本机文件系统打开，逻辑引用按当前文件系统上下文解析。需要防写保护时给 `readFileAs` 或 `readOptionalFileAs` 传 `lock: t`。请求的保护无法取得时，读取会报告错误。
 
@@ -214,7 +214,7 @@ writeFileAs(formats.INI, "file:./config.ini", @{ name: "demo", server: @{ port: 
 import { request, HttpOptions, HttpStatusError, HttpHeader } from "el:network/"
 import { formats } from "el:formats/"
 
-let response = request("https://example.com/status", HttpOptions(@{ timeout: 5000 }))
+let response = request("https://example.com/status", HttpOptions(@{ timeout: 5s }))
 if (!response.ok) throw HttpStatusError(response)
 console.stdout.writeLine("status: ", response.status)
 console.stdout.writeLine(response.text())
@@ -227,19 +227,19 @@ console.stdout.writeLine(response.text())
 `fetchAs(format, url, options)` 等于“请求 + 检查状态 + 解码”，状态不在 2xx 时直接抛 `HttpStatusError`：
 
 ```el
-let config = fetchAs(formats.JSON, "https://example.com/config.json", HttpOptions(@{ timeout: 5000 }))
+let config = fetchAs(formats.JSON, "https://example.com/config.json", HttpOptions(@{ timeout: 5s }))
 ```
 
 ### 选项都有默认值，超时不是重试
 
-`HttpOptions` 的字段都有默认值，用对象字面量覆盖需要的项：`method`、`headers`、`body`、`timeout`（毫秒，默认 30000）、`maximumBodyBytes`、`maximumHeaderBytes`、`maximumRedirects`、`forceRefresh`、`tls`。
+`HttpOptions` 的字段都有默认值，用对象字面量覆盖需要的项：`method`、`headers`、`body`、`timeout`（`TimeDiff`，默认 `30s`）、`maximumBodyBytes`、`maximumHeaderBytes`、`maximumRedirects`、`forceRefresh`、`tls`。
 
 ```el
 let options = HttpOptions(@{
 	method: "POST",
 	headers: @[HttpHeader("Content-Type", "text/plain")],
 	body: @[104, 105],
-	timeout: 10000
+	timeout: 10s
 })
 ```
 
@@ -257,22 +257,25 @@ if (name is Text) console.stdout.writeLine("name: ", name)
 else console.stdout.writeLine("name 不是字符串")
 ```
 
-JSON 的 `null` 解析为 `nil`，布尔值解析为 `t` 或 `f`，字符串和数值分别解析为 `Text` 和 `Number`，数组和对象解析为对应的 EL 容器。读取对象成员后，可以用 `is` 检查值的类型。可以用 `maximumBytes` 限制文件读取字节数。
+JSON 的 `null` 解析为 `nil`，布尔值解析为 `t` 或 `f`，字符串和数值分别解析为 `Text` 和 `Number`，数组和对象解析为对应的 EL 容器。读取对象成员后，可以用 `is` 检查值的类型。可以用 `maximumSize` 限制文件读取字节数。
 
 ## 完整例子：读写配置文件
 
 读配置时把“文件不存在”“JSON 损坏”“成员缺失”都当成可回退的情况：
 
 ```el
-import { resolvePath } from "el:filesystem/"
-import { formats, parseAs } from "el:formats/"
+import { readOptionalFileAs } from "el:filesystem/"
+import { formats } from "el:formats/"
 import { jsonField } from "el:formats/json/"
+import { ParseError } from "el:text/patterns/"
 
 fn loadName() {
-	let source = resolvePath("file:./config.json").readOptionalBytes()
-	if (source is nil_t) return "anonymous"
+	let config = try { readOptionalFileAs(formats.JSON, "file:./config.json") } catch (error) {
+		if (error is ParseError) return "anonymous"
+		throw error
+	}
+	if (config is nil_t) return "anonymous"
 
-	let config = try { parseAs(formats.JSON, source) } catch { return "anonymous" }
 	let value = try { jsonField(config, "name") } catch { return "anonymous" }
 
 	if (value is Text) return value
@@ -298,7 +301,7 @@ import { fetchAs, HttpOptions, HttpStatusError, NetworkError } from "el:network/
 import { formats } from "el:formats/"
 
 fn fetchName(url: Text) {
-	let config = fetchAs(formats.JSON, url, HttpOptions(@{ timeout: 5000 }))
+	let config = fetchAs(formats.JSON, url, HttpOptions(@{ timeout: 5s }))
 	let value = jsonField(config, "name")
 	if (value is Text) return value
 	throw StateError("响应里没有 name 字符串")
@@ -324,7 +327,7 @@ try {
 文件与网络共用同一套失败语义：失败要用异常或 `nil` 表达，上限要在解码之前生效，而不是靠猜一个默认值继续跑。
 
 ??? note "可选 · 深入：为什么要有逻辑文件系统"
-    逻辑位置的意义是让同一段代码换一个 provider 就换一种存储：本地文件、HTTP 资源、未来的其它后端都走同一套 `Location`、读、写与失败语义。代价是你不能把系统路径直接塞进去，也不能假设“文件系统”只有本地磁盘。`maximumBytes`、`HttpOptions.maximumBodyBytes` 这些上限是这套模型的一部分：它们在解析之前就把过大的输入挡掉。
+    逻辑位置的意义是让同一段代码换一个 provider 就换一种存储：本地文件、HTTP 资源、未来的其它后端都走同一套 `Location`、读、写与失败语义。代价是你不能把系统路径直接塞进去，也不能假设“文件系统”只有本地磁盘。`maximumSize`、`HttpOptions.maximumBodyBytes` 这些上限是这套模型的一部分：它们在解析之前就把过大的输入挡掉。
 
 ## 带走这三样
 

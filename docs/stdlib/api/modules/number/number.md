@@ -87,7 +87,7 @@ t
 
 ## Number~constraints {#api-ad6f905ba12a9a7c223e}
 
-源码：`src/stdlib/number/number.el:436` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/number/number.el#L436)
+源码：`src/stdlib/number/number.el:440` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/number/number.el#L440)
 
 创建带数值域约束的 Number 类型。min/max 可用 unbounded 表示无下界或无上界；epsilon 必须是有限非负值。
 integer 为真时结果必须为整数。overflow 支持 ub、error、nan、wrap；wrap 要求有限端点和有效周期。

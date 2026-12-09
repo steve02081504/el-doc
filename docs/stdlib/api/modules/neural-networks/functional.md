@@ -10,60 +10,9 @@
 
 提供 softmax、分类损失、归一化与注意力等张量层常用运算。
 
-## softmax {#api-b4b475e208e3fc45c7a0}
-
-源码：`src/stdlib/neural-networks/functional.el:22` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/functional.el#L22)
-
-沿指定轴将输入转换为和为 1 的指数归一化值。
-
-```el-signature
-export fn softmax(value, axis: Number = 1, policy: TensorMathPolicy = TensorMathPolicy())
-```
-
-**参数**：value 输入张量。
-
-**参数**：axis 归一化轴，默认是 1。
-
-**参数**：policy 控制数值计算的策略。
-
-**返回值**：与输入形状相同的概率张量。
-
-### 示例：沿类别轴计算概率
-
-```el
-// @external logits: Tensor<element: Number>
-let probabilities = softmax(logits, axis: 1)
-```
-示例展示接口用法；未运行验证。
-
-## logSoftmax {#api-1764884006cd0be44f7e}
-
-源码：`src/stdlib/neural-networks/functional.el:34` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/functional.el#L34)
-
-沿指定轴计算数值稳定的对数 softmax。
-
-```el-signature
-export fn logSoftmax(value, axis: Number = 1, policy: TensorMathPolicy = TensorMathPolicy())
-```
-
-**参数**：value 输入张量。
-
-**参数**：axis 归一化轴，默认是 1。
-
-**参数**：policy 控制数值计算的策略。
-
-**返回值**：与输入形状相同的对数概率张量。
-
-### 示例：计算对数概率
-
-```el
-// @external logits: Tensor<element: Number>
-let logProbabilities = logSoftmax(logits, axis: 1)
-```
-
 ## crossEntropy {#api-6cc740068d672b42626f}
 
-源码：`src/stdlib/neural-networks/functional.el:51` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/functional.el#L51)
+源码：`src/stdlib/neural-networks/functional.el:25` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/functional.el#L25)
 
 计算稠密目标权重与 logits 对应的交叉熵，并对非类别轴样本取均值。
 
@@ -93,7 +42,7 @@ let loss = crossEntropy(logits, targets)
 
 ## oneHot {#api-956d05922bbc9c543e7d}
 
-源码：`src/stdlib/neural-networks/functional.el:67` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/functional.el#L67)
+源码：`src/stdlib/neural-networks/functional.el:41` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/functional.el#L41)
 
 将类别编号数组转换为每行一个类别权重为 1 的稠密二维张量。
 

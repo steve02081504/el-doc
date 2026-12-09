@@ -17,7 +17,7 @@
 
 ## GameWindowTickInput {#api-a208846d364518a0b597}
 
-源码：`src/stdlib/game/tick-window.el:31` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/tick-window.el#L31)
+源码：`src/stdlib/game/tick-window.el:32` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/tick-window.el#L32)
 
 为窗口原生输入事件维持观察流身份和按键状态。
 
@@ -34,7 +34,7 @@ let input = GameWindowTickInput("main-window")
 
 ## GameWindowTickInput.sample {#api-a30231b5c68d1fa08152}
 
-源码：`src/stdlib/game/tick-window.el:67` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/tick-window.el#L67)
+源码：`src/stdlib/game/tick-window.el:68` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/tick-window.el#L68)
 
 将窗口输入排入步进队列。没有来源时间戳的同批事件共用宿主观察时间，并保持到达顺序。
 
@@ -54,7 +54,7 @@ input.sample(TimeDiff(0), exampleObserved, exampleQueue)
 
 ## GameWindowTickInput.rebase {#api-1333882ffc7056926b11}
 
-源码：`src/stdlib/game/tick-window.el:93` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/tick-window.el#L93)
+源码：`src/stdlib/game/tick-window.el:94` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/tick-window.el#L94)
 
 跳过步进后，将观察到的按键状态重新送入队列。已丢弃的移动事件不会重发。
 

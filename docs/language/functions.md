@@ -169,7 +169,7 @@ console.log.value(numbers.map(square))         // 具名可调用值同样可以
 
 `map` 收到的是 `square` 这个函数值本身，不是调用结果；集合算法如何迭代、返回什么类型，见[集合与文本](../stdlib/collections.md)。
 
-## 定向返回：从回调里结束外层函数
+## 定向返回：从回调里结束外层函数 {#directed-return}
 
 普通 `return` 只结束当前函数；`return 值 from 目标` 能越过当前 lambda、回调或局部函数，结束一个词法上在外围的具名函数。目标按词法作用域解析，不是运行时搜索最近的同名函数。
 

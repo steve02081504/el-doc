@@ -12,7 +12,7 @@
 
 ## proof_sort {#api-667d64d582cac9f0f2ce}
 
-源码：`src/stdlib/compiler/proof/term.el:129` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/proof/term.el#L129)
+源码：`src/stdlib/compiler/proof/term.el:185` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/proof/term.el#L185)
 
 构造指定数字层级的 Sort 项；层级 0 表示 Prop。
 
@@ -31,7 +31,7 @@ let propositionSort = proof_sort(0)
 
 ## proof_constant {#api-cd0dce69eb7ed98f96cd}
 
-源码：`src/stdlib/compiler/proof/term.el:142` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/proof/term.el#L142)
+源码：`src/stdlib/compiler/proof/term.el:198` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/proof/term.el#L198)
 
 构造按名称引用声明的常量项。
 
@@ -50,7 +50,7 @@ let proposition = proof_constant("P")
 
 ## proof_pi {#api-b37052d536b90ae3014d}
 
-源码：`src/stdlib/compiler/proof/term.el:219` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/proof/term.el#L219)
+源码：`src/stdlib/compiler/proof/term.el:275` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/proof/term.el#L275)
 
 从参数类型与项体构造依赖函数类型项。
 

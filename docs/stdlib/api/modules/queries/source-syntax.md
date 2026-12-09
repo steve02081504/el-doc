@@ -12,7 +12,7 @@
 
 ## query {#api-284dc65ab75a83659889}
 
-源码：`src/stdlib/queries/source-syntax.el:445` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/queries/source-syntax.el#L445)
+源码：`src/stdlib/queries/source-syntax.el:448` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/queries/source-syntax.el#L448)
 
 使用声明式子句定义有类型的有限查询。
 查询输入仅接受受支持的数组或强类型 Source；过滤和排序表达式须符合对应类型合同。

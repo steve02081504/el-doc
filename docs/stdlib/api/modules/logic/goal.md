@@ -6,13 +6,13 @@
 
 ## 逻辑目标 {#api-a6acd8066373a2005190}
 
-源码：`src/stdlib/logic/goal.el:5` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/goal.el#L5)
+源码：`src/stdlib/logic/goal.el:7` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/goal.el#L7)
 
 将统一、关系调用、合取、备选和否定等逻辑操作表示为可组合的 Goal 值。
 
 ## unify {#api-dcdf93cd11ed18b33734}
 
-源码：`src/stdlib/logic/goal.el:45` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/goal.el#L45)
+源码：`src/stdlib/logic/goal.el:142` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/goal.el#L142)
 
 要求两个逻辑项统一，并将所得绑定传递给后续目标。
 
@@ -36,7 +36,7 @@ let goal = unify(variable(0), atom("Ada"))
 
 ## dif {#api-c04632f30e82c884636e}
 
-源码：`src/stdlib/logic/goal.el:55` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/goal.el#L55)
+源码：`src/stdlib/logic/goal.el:152` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/goal.el#L152)
 
 延迟检查两个逻辑项不可相等的约束。
 
@@ -60,7 +60,7 @@ let goal = dif(variable(0), atom("Ada"))
 
 ## call {#api-ba744e200119324d52ac}
 
-源码：`src/stdlib/logic/goal.el:64` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/goal.el#L64)
+源码：`src/stdlib/logic/goal.el:161` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/goal.el#L161)
 
 调用由构造子项表示的关系。
 
@@ -82,7 +82,7 @@ let goal = call(compound("person", @[variable(0)]))
 
 ## all {#api-064c6979924b05a1874a}
 
-源码：`src/stdlib/logic/goal.el:74` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/goal.el#L74)
+源码：`src/stdlib/logic/goal.el:171` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/goal.el#L171)
 
 按顺序执行一组目标，并在目标间传递逻辑绑定。
 
@@ -105,7 +105,7 @@ let goal = all(@[call(compound("person", @[x])), dif(x, atom("Ada"))])
 
 ## choice {#api-6e9cf1260ffb06318a44}
 
-源码：`src/stdlib/logic/goal.el:83` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/goal.el#L83)
+源码：`src/stdlib/logic/goal.el:180` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/goal.el#L180)
 
 构造一组可选逻辑分支；各分支独立枚举答案。
 
@@ -127,7 +127,7 @@ let goal = choice(@[call(atom("ready")), call(atom("waiting"))])
 
 ## scope {#api-7172aaca103c45ba56a1}
 
-源码：`src/stdlib/logic/goal.el:95` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/goal.el#L95)
+源码：`src/stdlib/logic/goal.el:192` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/goal.el#L192)
 
 为单个子目标建立词法逻辑作用域。
 

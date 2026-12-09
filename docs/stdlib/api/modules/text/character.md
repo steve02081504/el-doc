@@ -32,7 +32,7 @@ let text = character.text()
 
 ## Char~width {#api-5b7e35c8d6bfa741ca9d}
 
-源码：`src/stdlib/text/character.el:113` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/character.el#L113)
+源码：`src/stdlib/text/character.el:119` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/character.el#L119)
 
 构造固定宽度字符类型；宽度须为正整数，字符值须适合该宽度。
 

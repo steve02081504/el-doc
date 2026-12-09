@@ -36,7 +36,7 @@ finally { pool.close() }
 
 ## request {#api-12cc1d63b1d2ff501929}
 
-源码：`src/stdlib/network/http/index.el:234` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/index.el#L234)
+源码：`src/stdlib/network/http/index.el:235` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/index.el#L235)
 
 发送 HTTP 请求并返回状态、响应头与响应体。
 
@@ -66,7 +66,7 @@ console.stdout.writeLine(response.status)
 
 ## requestRanges {#api-f651311221161ad9952e}
 
-源码：`src/stdlib/network/http/index.el:254` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/index.el#L254)
+源码：`src/stdlib/network/http/index.el:255` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/index.el#L255)
 
 用一次 GET 请求一个或多个字节区间，返回服务器实际返回的区间。
 
@@ -93,9 +93,37 @@ import { requestRanges } from "el:network/http/"
 let parts = requestRanges("https://example.com/data.bin", @["0-15"])
 ```
 
+## fetchResponse {#api-ca8da462853c61d0dde8}
+
+源码：`src/stdlib/network/http/index.el:279` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/index.el#L279)
+
+使用标准 HTTP 缓存获取响应；过期响应按服务器验证信息重新校验。
+
+```el-signature
+export fn fetchResponse(url: Text, options: HttpOptions = HttpOptions()): HttpResponse
+```
+
+**返回类型**：[`HttpResponse`](model.md#api-e49096dfd951764c068f)
+
+**参数**：url HTTP 或 HTTPS URL。
+
+**参数**：options 请求选项。
+
+**返回值**：HTTP 响应，包括非成功状态。
+
+**失败与异常**：网络、协议或重定向策略错误。
+
+### 示例：通过标准缓存获取页面并读取状态码
+
+```el
+import { fetchResponse } from "el:network/http/"
+let response = fetchResponse("https://example.com/")
+console.stdout.writeLine(response.status)
+```
+
 ## fetchAs {#api-fe57871ae4aba18485ea}
 
-源码：`src/stdlib/network/http/index.el:287` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/index.el#L287)
+源码：`src/stdlib/network/http/index.el:301` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/index.el#L301)
 
 请求 URL，并用指定格式解码成功响应体。
 
@@ -118,5 +146,5 @@ export fn fetchAs(format, url: Text, options: HttpOptions = HttpOptions())
 ```el
 import { fetchAs, HttpOptions } from "el:network/"
 import { formats } from "el:formats/"
-let config = fetchAs(formats.JSON, "https://example.com/config.json", HttpOptions(@{ timeout: 5000 }))
+let config = fetchAs(formats.JSON, "https://example.com/config.json", HttpOptions(@{ timeout: 5s }))
 ```

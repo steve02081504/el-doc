@@ -17,7 +17,7 @@
 配置编译夹具的入口、目标、构建模式与超时。
 
 ```el-signature
-export class FixtureOptions
+export @assign(mode: "shared") class FixtureOptions
 ```
 
 ### 示例：设置预期编译入口

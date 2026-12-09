@@ -129,7 +129,15 @@ class Catalog:
 			anchor(identity), name, value_type)
 
 	def member(self, receiver, name):
-		if receiver and (owner := _source_docs.nominal_type(receiver.value_type)):
+		if receiver is None:
+			return None
+		# A documented exported object can publish its members under its own
+		# name rather than the private implementation type (such as rand).
+		if receiver.label and receiver.path.startswith("stdlib/api/modules/"):
+			source = receiver.path.removeprefix("stdlib/api/modules/").removesuffix(".md") + ".el"
+			if target := self.named(receiver.label + "." + name, source):
+				return target
+		if owner := _source_docs.nominal_type(receiver.value_type):
 			return self.named(owner + "." + name)
 		return None
 

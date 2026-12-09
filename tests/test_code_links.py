@@ -38,6 +38,19 @@ class CodeLinkTests(unittest.TestCase):
 	def setUp(self):
 		self.catalog = catalog()
 
+	def test_exported_object_members_link_by_binding_name_before_private_class(self):
+		source = "random/index.el"
+		receiver = entry("rand", "SharedRandom", source=source)
+		method = entry("rand.shuffledIndices", return_type="ShuffledIndices", source=source)
+		self.catalog = Catalog({"entries": [receiver, method], "exports": {
+			"random/index": {"rand": {"id": receiver["id"]}}}})
+		targets = self.names('import { rand as rng } from "el:random/index.el"\n'
+			'rng.shuffledIndices(6)')
+		self.assertEqual(targets["shuffledIndices"].fragment, anchor(method["id"]))
+		targets = self.names('import { rand } from "el:random/index.el"\n'
+			'fn local(rand) { rand.shuffledIndices(6) }')
+		self.assertNotIn("shuffledIndices", targets)
+
 	def test_hook_loads_without_repository_on_python_path(self):
 		script = '''import importlib.util, sys
 spec = importlib.util.spec_from_file_location("standalone_code_links", sys.argv[1])

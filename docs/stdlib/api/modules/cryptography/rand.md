@@ -37,7 +37,7 @@ let nonce = secure_random_bytes(12)
 
 ## secure_random_hex {#api-c454f904317622bce76d}
 
-源码：`src/stdlib/cryptography/rand.el:55` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/cryptography/rand.el#L55)
+源码：`src/stdlib/cryptography/rand.el:52` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/cryptography/rand.el#L52)
 
 读取密码学随机字节并返回小写十六进制编码。
 

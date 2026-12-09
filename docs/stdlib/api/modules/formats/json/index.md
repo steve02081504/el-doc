@@ -6,13 +6,13 @@
 
 ## JSON 解码 {#api-7ea00058a6d26927fcd0}
 
-源码：`src/stdlib/formats/json/index.el:6` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/json/index.el#L6)
+源码：`src/stdlib/formats/json/index.el:5` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/json/index.el#L5)
 
 将严格 JSON 文本解析为 EL 的动态对象、数组、文本、数值与布尔/空值。
 
 ## jsonField {#api-aa387b2b22b62084db00}
 
-源码：`src/stdlib/formats/json/index.el:159` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/json/index.el#L159)
+源码：`src/stdlib/formats/json/index.el:49` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/json/index.el#L49)
 
 从 JSON 对象中按名称读取成员。
 

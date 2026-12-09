@@ -65,7 +65,7 @@ let value = sheet.get(1, 1)
 
 ## readWorkbook {#api-e8cb9c9807cc460e703f}
 
-源码：`src/stdlib/documents/workbook-model.el:504` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/documents/workbook-model.el#L504)
+源码：`src/stdlib/documents/workbook-model.el:503` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/documents/workbook-model.el#L503)
 
 读取 XLSX 或 ODS 文件并解析为工作簿。
 

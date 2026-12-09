@@ -12,7 +12,7 @@
 
 ## ThemeValues {#api-d713fa6bade9b9210ec4}
 
-源码：`src/stdlib/user-interface/theme/model.el:47` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/theme/model.el#L47)
+源码：`src/stdlib/user-interface/theme/model.el:52` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/theme/model.el#L52)
 
 从动态字段集合构造并校验显式主题角色值；只接受已知颜色或度量角色。
 
@@ -32,7 +32,7 @@ let values = ThemeValues(@{base100: 0x191B20; primary: 0x80A7F0})
 
 ## ThemeContext {#api-8520b71d1519a25639d1}
 
-源码：`src/stdlib/user-interface/theme/model.el:101` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/theme/model.el#L101)
+源码：`src/stdlib/user-interface/theme/model.el:106` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/theme/model.el#L106)
 
 向主题计算回调提供外部环境值以及可选的父级解析主题。
 
@@ -48,7 +48,7 @@ let context = ThemeContext()
 
 ## Theme {#api-4939dff60d04f5b1808b}
 
-源码：`src/stdlib/user-interface/theme/model.el:114` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/theme/model.el#L114)
+源码：`src/stdlib/user-interface/theme/model.el:119` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/theme/model.el#L119)
 
 表示显式角色值或按 ThemeContext 计算角色值的主题；计算结果在解析时校验。
 

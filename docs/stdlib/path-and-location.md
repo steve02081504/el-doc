@@ -18,6 +18,7 @@
 
 ```el
 import { Path } from "el:operating-system/paths/path.el"
+import { resolveFrom } from "el:filesystem/paths.el"
 
 let localNotes = Path("notes.txt")
 let otherNotes = resolveFrom("file:./other/", "notes.txt")
@@ -47,7 +48,7 @@ Location → 另一个目录
 | --- | --- | --- |
 | `Path("notes.txt")` | 宿主的原生文件层 | 进程工作目录 |
 | `"notes.txt"` 或 `FileReference("notes.txt")` | 逻辑文件系统 | 调用时的逻辑工作目录 |
-| `resolvePath("notes.txt")` 得到的 `Location` | 解析时选中的 provider | 已经绑定目标，之后使用它时无需再选基准目录 |
+| `el:filesystem/paths.el` 中的 `resolvePath("notes.txt")` 得到的 `Location` | 解析时选中的 provider | 已经绑定目标，之后使用它时无需再选基准目录 |
 
 provider 是处理一类位置的组件。比如 `file:` provider 访问本机文件，`https:` provider 读取网络资源。`Location` 保存解析后的标识和 provider 登记身份。因此 `changeDirectory("other")` 会改变当前逻辑工作目录，后续直接传入的 `"notes.txt"` 会按新目录解析。之前保存的 `Location` 仍指向原位置，`Path("notes.txt")` 仍以进程工作目录为基准。
 

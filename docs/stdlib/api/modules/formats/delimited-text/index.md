@@ -16,7 +16,7 @@
 
 ## CsvRowWriter {#api-ed8b9a1c196cad0dc6d6}
 
-源码：`src/stdlib/formats/delimited-text/index.el:113` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/delimited-text/index.el#L113)
+源码：`src/stdlib/formats/delimited-text/index.el:117` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/delimited-text/index.el#L117)
 
 持有一个 CSV 输出流。每次写入按 UTF-8 追加一批完整的 CRLF 记录。
 
@@ -35,7 +35,7 @@ writer.close()
 
 ## CsvRowWriter.writeBatch {#api-7e1dbba9af5c9b6c1b6b}
 
-源码：`src/stdlib/formats/delimited-text/index.el:128` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/delimited-text/index.el#L128)
+源码：`src/stdlib/formats/delimited-text/index.el:132` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/delimited-text/index.el#L132)
 
 编码并写出一批记录。编码限制按批应用，批内编码成功后才开始写入。
 
@@ -62,7 +62,7 @@ writer.close()
 
 ## openCSVWriter {#api-6bc989c7af5ed7660d74}
 
-源码：`src/stdlib/formats/delimited-text/index.el:144` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/delimited-text/index.el#L144)
+源码：`src/stdlib/formats/delimited-text/index.el:148` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/delimited-text/index.el#L148)
 
 创建或截断目标文件并打开 UTF-8 CSV 写入器。调用方应在完成后关闭。
 

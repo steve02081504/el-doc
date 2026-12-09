@@ -110,7 +110,7 @@ let device = ClockedPagedMemory(PagedMemory(16, 0), 2)
 
 ## ClockedCircuitMemory {#api-0de08e61f7a705256047}
 
-源码：`src/stdlib/game/chip-memory.el:367` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/chip-memory.el#L367)
+源码：`src/stdlib/game/chip-memory.el:365` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/chip-memory.el#L365)
 
 两个设备采样调用方提供的端口，并在单一串行所有者下共同发布。
 

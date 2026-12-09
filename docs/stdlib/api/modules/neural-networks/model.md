@@ -7,6 +7,7 @@
 ## 成员总览
 
 - [Sequential.forward](#api-daa36f8828e242c94dc1)
+- [Sequential.valueAndGrad](#api-b110e0a242d250ad6166)
 
 ## 神经网络模型 {#api-36f84d954a69a30a4783}
 
@@ -91,7 +92,7 @@ let model = Network(@[Linear(2, 4), ReLU(), Linear(4, 1)], seed: 1)
 
 ## Sequential.forward {#api-daa36f8828e242c94dc1}
 
-源码：`src/stdlib/neural-networks/model.el:420` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/model.el#L420)
+源码：`src/stdlib/neural-networks/model.el:416` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/model.el#L416)
 
 依次执行模型中的各层并返回前向结果；Linear 使用权重转置与偏置，ReLU 对负值置零。
 
@@ -114,19 +115,17 @@ fn forward(input: Values): Values
 let prediction = model.forward(sampleBatch)
 ```
 
-## valueAndGrad {#api-74a208b8786c54fae08b}
+## Sequential.valueAndGrad {#api-b110e0a242d250ad6166}
 
-源码：`src/stdlib/neural-networks/model.el:613` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/model.el#L613)
+源码：`src/stdlib/neural-networks/model.el:502` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/model.el#L502)
 
 对模型闭包返回的标量损失求值并计算模型参数梯度。
 
 ```el-signature
-export fn valueAndGrad(model, function)
+fn valueAndGrad(function)
 ```
 
-**参数**：model 要求导的模型实例。
-
-**参数**：function 接收模型并返回 rank-zero 损失张量的闭包。
+**参数**：function 接收模型并返回秩为零的损失张量的闭包。
 
 **返回值**：含损失 value 与参数梯度 grad 的结果。
 
@@ -136,7 +135,6 @@ export fn valueAndGrad(model, function)
 
 ```el
 // @external model: Sequential<element: Number>, sampleBatch: Tensor<element: Number>, optimizer: SGD
-let step = valueAndGrad(model, current => current(sampleBatch).square().mean())
+let step = model.valueAndGrad(current => current(sampleBatch).square().mean())
 optimizer.update(model, step.grad)
 ```
-示例展示接口用法；未运行验证。
