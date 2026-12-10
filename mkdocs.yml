@@ -154,6 +154,7 @@ nav:
       - 桌面脚本与宏:
           - 定时按键、识图补药与登录: practice/desktop-macros.md
           - 命令行工具: practice/cli-tool.md
+          - 读取 JSON 配置并发布报告: practice/configured-report.md
       - 单片机:
           - 让 ESP32‑C3 的外接 LED 闪起来: practice/microcontroller-blink.md
           - 从串口读一个字节: practice/serial-driver.md
@@ -209,7 +210,7 @@ nav:
               - 标准库总览: stdlib/index.md
               - Console 与日志: stdlib/console.md
               - 集合与文本: stdlib/collections.md
-              - 不存歌单，也能随机播放不重样: stdlib/random.md
+              - 按随机顺序遍历，不重复也不漏项: stdlib/random.md
               - 用推导式列出组合: stdlib/comprehensions.md
               - 从遍历到函数组合: stdlib/function-composition.md
               - 文件与网络: stdlib/files-network.md

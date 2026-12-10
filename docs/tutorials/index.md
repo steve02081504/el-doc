@@ -30,6 +30,8 @@
 
 [定时按键、识图补药与登录](../practice/desktop-macros.md) · [命令行工具](../practice/cli-tool.md)
 
+[读取 JSON 配置并发布报告](../practice/configured-report.md)，练习处理坏配置，再把完整结果一次替换到目标路径。
+
 </div>
 <div class="el-card" markdown>
 

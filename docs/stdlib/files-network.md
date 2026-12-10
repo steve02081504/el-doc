@@ -257,11 +257,11 @@ if (name is Text) console.stdout.writeLine("name: ", name)
 else console.stdout.writeLine("name 不是字符串")
 ```
 
-JSON 的 `null` 解析为 `nil`，布尔值解析为 `t` 或 `f`，字符串和数值分别解析为 `Text` 和 `Number`，数组和对象解析为对应的 EL 容器。读取对象成员后，可以用 `is` 检查值的类型。可以用 `maximumSize` 限制文件读取字节数。
+JSON 的 `null` 解析为 `nil`，布尔值解析为 `t` 或 `f`，字符串和数值分别解析为 `Text` 和 `Number`，数组和对象解析为对应的 EL 容器。读取对象成员后，可以用 `is` 检查值的类型。`maximumSize` 接受前文介绍的 `FileSize`，用来限制输入容量。
 
 ## 完整例子：读写配置文件
 
-读配置时把“文件不存在”“JSON 损坏”“成员缺失”都当成可回退的情况：
+文件不存在、JSON 无法解析，或者根值没有文本类型的 `name` 成员时，使用默认名称 `"anonymous"`。权限等读取错误继续抛出。
 
 ```el
 import { readOptionalFileAs } from "el:filesystem/"
@@ -270,16 +270,16 @@ import { jsonField } from "el:formats/json/"
 import { ParseError } from "el:text/patterns/"
 
 fn loadName() {
-	let config = try { readOptionalFileAs(formats.JSON, "file:./config.json") } catch (error) {
+	try {
+		let config = readOptionalFileAs(formats.JSON, "file:./config.json")
+		if (config is nil_t) return "anonymous"
+		let value = jsonField(config, "name")
+		if (value is Text) return value
+		return "anonymous"
+	} catch (error) {
 		if (error is ParseError) return "anonymous"
 		throw error
 	}
-	if (config is nil_t) return "anonymous"
-
-	let value = try { jsonField(config, "name") } catch { return "anonymous" }
-
-	if (value is Text) return value
-	return "anonymous"
 }
 ```
 

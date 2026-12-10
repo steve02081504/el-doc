@@ -18,6 +18,7 @@
 | 打印一行字、记一条结构化日志 | [Console 与日志](console.md) | `console.stdout.writeLine(...)` |
 | 处理数组、键值表、文本 | [集合与文本](collections.md) | `@[...]`、`.map(...)`、`.join(...)` |
 | 读文件、写文件、发 HTTP 请求 | [文件与网络](files-network.md) | 模块导入后调用文件／网络设施 |
+| 读可选配置并更新报告 | [读取 JSON 配置并发布报告](../practice/configured-report.md) | 区分缺失与坏数据，暂存后原子替换 |
 | 判断相对文件名按哪个目录解析 | [Path 与 Location](path-and-location.md) | `Path("notes.txt")`、`resolvePath("notes.txt")` |
 | 打开一个系统窗口，用 EL 画界面 | [图形界面](gui.md) | GUI 应用入口与 Canvas 绘制 |
 | 按发行地区开关内容或可选遥测 | [按发行地区控制内容与遥测](culture.md) | `contentGuidanceFor("CN")` |

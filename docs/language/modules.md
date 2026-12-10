@@ -106,9 +106,19 @@ import /.*/ as backend from @{ windows-x64: "file:./backend-win.el"; linux-x64: 
 
 同一个文件发布在多个镜像时，用 `from @["https://cdn-a.example.test/util.el", "https://cdn-b.example.test/util.el"]` 把来源列在同一条导入上。通常优先尝试数组前面的地址，也可以并行请求后选先成功的。镜像提供相同内容，程序才能在换镜像时得到同一模块。见[多个来源提供同一文件](../reference/language/modules.md#mirror-sources)。
 
-## `lazy import`：用到才装载
+## `lazy import` 由编译期的名称引用触发
 
-如果一个模块很大、或者只在少数路径上需要，可以用 `lazy import { renderReport } from "file:./report.el"` 推迟装载。`lazy import` 只能写非空的名字表，不支持正则形式；它按编译期真实的名字需求打开来源模块，只有真的用到选中名字时才装载。模块属性 `@module(gc: f)` 关闭当前模块的 GC，只影响本模块，生命周期改走非 GC 路径。
+用 `lazy import { renderReport } from "file:./report.el"` 声明一条按需的来源依赖。编译器解析到实际引用并选中这条导入绑定时，才打开来源并检查导出。运行期仍按下面的模块初始化顺序执行。
+
+| 写法 | 哪一步等待什么 |
+| --- | --- |
+| `lazy import { renderReport } from "file:./report.el"` | 编译时等到名称解析选中该绑定，再打开来源 |
+| `lazy const report = renderReport()` | 运行时等到第一次需要该值，再执行一次初始化器 |
+
+??? question "先猜 · 调用写在运行时条件里，编译器要等条件成立才打开来源吗？"
+    编译时就需要打开。只要保留在编译中的调用解析到了导入的 `renderReport`，即使本次运行没走进那个分支，依赖也已经建立。若同名函数参数遮蔽了导入，参数引用只解析到局部绑定。
+
+`lazy import` 与 `export lazy import` 都要求非空的具名列表，正则形式只用于普通导入和重导出。惰性重导出的名字在消费者实际引用它时才把需求传到原来源。详见[惰性具名导入](../reference/language/modules.md#lazy-imports)。
 
 ## 模块没有 `main`：顶层代码就是入口
 
@@ -124,7 +134,7 @@ console.stdout.writeLine(greeting())
 导入 `a.el` 时先执行它的顶层语句；`a.el` 里的 import 又先执行 `b.el`，如此深度优先，回到 `main.els` 后才轮到那行 `writeLine`。程序的入口由项目配置的 `entry` 或 `el run` 的参数指定；顶层结束后进程还会等待已经启动的异步活动自然结束。
 
 ??? question "先猜：`a.el` 和 `b.el` 互相导入时，还能读对方顶层声明的 `let` 吗？"
-    不能依赖它已经初始化。循环导入只允许在函数层面安全使用：互相导入的模块可以提前登记对方的函数，任何一方在初始化期间直接读取对方还没初始化的 `let` 都会抛模块初始化错误。让顶层只放声明，把读写推迟到函数里，顺序就不影响结果。
+    能否读取取决于目标绑定是否已初始化。函数可以提前登记，但如果在顶层调用函数，函数间接读取尚未初始化的 `let` 也会失败。可以把跨模块读写放入函数，并在双方初始化完毕之后再调用。
 
 ## `package.eol`：项目配置
 
@@ -143,7 +153,7 @@ console.stdout.writeLine(greeting())
 }
 ```
 
-配置分区是 `entry`、`imports`、`dependencies`、`targets`、`updates`、`cache`、`permissions`、`tests`，未知字段直接报错。配置里的路径以项目根为基准，不是进程工作目录。`el run`、`el build`、`el test`、`el docs` 会从当前目录向上找最近的 `package.eol`／`package.eod` 来确定项目根。
+这里用 `entry` 指定入口，用 `imports` 给项目内的模块分配前缀，用 `tests` 设置测试的发现范围。例中的相对路径以项目根为基准。`el run`、`el build`、`el test`、`el docs` 会从当前目录向上找最近的 `package.eol`／`package.eod` 来确定项目根。
 
 `.el` 是普通源码模块，后缀在 import 里必须显式写出来。`.els` 是执行入口使用的同一 EL 语言，执行命令同样接受它；import 的文件仍然只认 `.el`，目录仍然展开 `index.el`。把入口写成 `.els` 只是一种约定，方便宿主做双击执行的文件关联，它不改变语言语义。
 
@@ -163,40 +173,47 @@ my-app/
 
 ## 完整例子：两个模块相互导入
 
-`a.el` 导出 `name` 和 `greeting`，`b.el` 导出 `welcome`，两者互相导入，但顶层只放声明。
+`a.el` 和 `b.el` 各导出自己的名称与一句问候。两边的问候函数都会读取另一边的名称，入口等导入完成后再调用。把下面三段分别保存到同一目录。
 
 ```el
 // b.el
-import { name } from "file:./a.el"
+import { leftName } from "file:./a.el"
 
-export fn welcome() {
-	return "i am b"
+export let rightName = "乙"
+
+export fn rightGreeting() {
+	return rightName + " 看见 " + leftName
 }
+```
 
-export fn describe() {
-	return welcome() + ", " + name()
-}
-
+```el
 // a.el
-import { welcome } from "file:./b.el"
+import { rightName } from "file:./b.el"
 
-export fn name() {
-	return "a"
-}
+export let leftName = "甲"
 
-export fn greeting() {
-	return welcome() + " 看到 " + name()
+export fn leftGreeting() {
+	return leftName + " 看见 " + rightName
 }
 ```
 
 ```el
 // main.els
-import { greeting } from "file:./a.el"
+import { leftGreeting } from "file:./a.el"
+import { rightGreeting } from "file:./b.el"
 
-console.stdout.writeLine(greeting())
+console.stdout.writeLine(leftGreeting())
+console.stdout.writeLine(rightGreeting())
 ```
 
-输出是 `i am b 看到 a`。两个模块在顶层都没有读取对方的变量，只登记了函数，因此初始化顺序不影响结果；真正调用发生在 `main.els` 的顶层语句里，这时两边都已经初始化完成。
+在同一目录运行 `el run main.els`。按模块初始化规则，预期输出如下。
+
+```text
+甲 看见 乙
+乙 看见 甲
+```
+
+从 `main.els` 导入 `a.el` 时，先递归执行 `b.el`，建立 `rightName`，再回到 `a.el` 建立 `leftName`。入口对 `b.el` 的导入复用已经初始化的模块。两次调用都发生在双方初始化完毕之后。
 
 !!! warning "常见坑：四个导入期的错误"
     - **写 `import *`。** EL 没有这个写法，按正则全量导入要写 `import /.*/ from "..."`；只想执行不绑定名字的副作用导入也没有。

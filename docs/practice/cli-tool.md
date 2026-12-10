@@ -353,3 +353,4 @@ console.stdout.writeLine("lines: ", countLines(source), "  words: ", countWords(
 
 - 主推进：[图形程序](gui-app.md)：同一个项目骨架换成三个文件的原生窗口应用。
 - 想先补基础：[工具链](../toolchain.md)：`el` 子命令、项目文件与缓存的完整说明。
+- 想先读配置再写输出：[读取 JSON 配置并发布报告](configured-report.md)，加入坏配置检查和整文件发布。
