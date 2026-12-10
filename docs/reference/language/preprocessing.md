@@ -8,17 +8,17 @@
 
 | 写法 | 作用 |
 | --- | --- |
-| `#define NAME replacement` | 记录文本替换；替换体可为空，重复定义覆盖旧值 |
-| `#undefine NAME` | 删除定义；名字未定义时无操作 |
-| `#include "source"` | 在当前位置包含单个来源的文本 |
+| <span id="directive-define"></span>`#define NAME replacement` | 记录文本替换；替换体可为空，重复定义覆盖旧值 |
+| <span id="directive-undefine"></span>`#undefine NAME` | 删除定义；名字未定义时无操作 |
+| <span id="directive-include"></span>`#include "source"` | 在当前位置包含来源文本，与当前文件共用宏环境 |
 | `#include sources("first", "second")` | 按参数顺序包含零个或多个来源 |
 | `#include directory("./fragments")` | 按成员名字的确定顺序包含目录的直接文件成员 |
-| `#if condition` | 开始条件分支 |
-| `#else_if condition` | 在此前分支未命中时选择后续分支 |
-| `#else` | 当前面分支都未命中时选择最后一个分支 |
-| `#end_if` | 结束当前文件中的条件组 |
-| `#error "message"` | 发出错误并终止预处理 |
-| `#warning "message"` | 保存带位置的警告，继续处理 |
+| <span id="directive-if"></span>`#if condition` | 开始条件组，条件成立时选择首个分支 |
+| <span id="directive-else_if"></span>`#else_if condition` | 此前分支均未命中且本条件成立时，选择这个分支 |
+| <span id="directive-else"></span>`#else` | 当前面分支都未命中时选择最后一个分支 |
+| <span id="directive-end_if"></span>`#end_if` | 结束当前文件中的条件组 |
+| <span id="directive-error"></span>`#error "message"` | 发出错误并终止预处理 |
+| <span id="directive-warning"></span>`#warning "message"` | 保存带位置的警告，继续处理 |
 
 不提供函数式 define、`##`、C 字符串化或反斜杠跨行续接。未知 `#name` 留给原生或扩展词法；表达式中的私有成员访问不是预处理指令。替换结果不会再次识别为指令。
 

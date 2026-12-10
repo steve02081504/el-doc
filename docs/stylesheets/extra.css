@@ -737,6 +737,10 @@ pre {
   text-underline-offset: 0.2em;
 }
 
+.highlight code > span[id^="__codeline-"]:has([data-el-preprocessing]) {
+  background-color: var(--el-accent-soft);
+}
+
 .el-show-code-links .highlight .el-code-link,
 .highlight .el-code-link:hover,
 .highlight .el-code-link:focus-visible {

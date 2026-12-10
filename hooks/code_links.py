@@ -49,6 +49,8 @@ LANGUAGE = {
 
 
 COMPREHENSION_REFERENCE = "reference/language/comprehensions.md"
+PREPROCESSING_REFERENCE = "reference/language/preprocessing.md"
+PREPROCESSING_DIRECTIVES = {"#define", "#undefine", "#include", "#if", "#else_if", "#else", "#end_if", "#error", "#warning"}
 BUILTIN_TYPES = {"type": "types", "any": "types", "ptr": "foreign"}
 
 
@@ -765,11 +767,18 @@ def code_targets(code, catalog, source=None, *, report=None, setup="", check_mar
 		else:
 			external_patterns.append(selector)
 	ignored.update(offset for offset, _, _ in tokens if is_opaque(offset))
-	for directive in re.finditer(r"(?m)^[ \t]*#[^\n]*", code):
-		if is_opaque(directive.start()):
+	# Mask comments like the preprocessor, keeping physical lines and source offsets.
+	directive_source = "".join(re.sub(r"[^\r\n]", " ", value) if kind in ("comment", "doc") else value
+		for kind, value, _, _ in stream)
+	for directive in re.finditer(r"(?m)(?:^|(?<=\r))[ \t]*(#[^\r\n]*)", directive_source):
+		offset = directive.start(1)
+		if is_opaque(offset):
 			continue
-		ignored.update(offset for offset, _, _ in tokens if directive.start() <= offset < directive.end())
-		definition = re.match(r"[ \t]*#define\s+(\w+)", directive[0])
+		ignored.update(position for position, _, _ in tokens if offset <= position < directive.end())
+		command = re.match(r"#[a-z_]+(?=[ \t]|$)", directive[1])
+		if command and (name := command[0]) in PREPROCESSING_DIRECTIVES:
+			result[offset] = (len(name), Target(PREPROCESSING_REFERENCE, "directive-" + name[1:], name))
+		definition = re.match(r"#define[ \t]+(\w+)", directive[1])
 		if definition:
 			bindings[definition[1]] = None
 	pairs = paired_tokens(tokens, ignored)
@@ -988,7 +997,8 @@ class CodeLinker(HTMLParser):
 					pieces.append(escape(decoded[cursor:local], quote=False))
 					url = escape(self.url_for(target), quote=True)
 					label = escape("查看 " + target.label + " 的参考文档", quote=True)
-					pieces.append(f'<a class="el-code-link" href="{url}" aria-label="{label}">{escape(decoded[local:local + length])}</a>')
+					directive = ' data-el-preprocessing' if target.path == PREPROCESSING_REFERENCE else ''
+					pieces.append(f'<a class="el-code-link" href="{url}" aria-label="{label}"{directive}>{escape(decoded[local:local + length])}</a>')
 					cursor = local + length
 			if pieces:
 				pieces.append(escape(decoded[cursor:], quote=False))

@@ -365,6 +365,43 @@ spec.loader.exec_module(module)
 		self.assertEqual(self.names("if condition { return value }")["if"].path, "reference/language/control-flow.md")
 		self.assertEqual(self.names('@assign(mode: "copy")')["@assign"].path, "reference/language/assignment-semantics.md")
 
+	def test_preprocessing_directives_link_to_their_reference_rows(self):
+		code = '''#define MODE console
+#undefine MODE
+#if defined(MODE)
+\t#include "file:./example.el"
+#else_if false
+#error "missing mode"
+#else /* default */
+/* note */ #warning "default mode"
+#end_if
+let text = "#warning"'''
+		html = markdown.markdown(f"```el\n{code}\n```", extensions=["pymdownx.superfences", "pymdownx.highlight"],
+			extension_configs={"pymdownx.highlight": {"pygments_lang_class": True, "line_spans": "__codeline"}})
+		linked = CodeLinker(html, self.catalog, lambda target: target.path + ("#" + target.fragment if target.fragment else "")).render()
+		for line, name in enumerate(("define", "undefine", "if", "include", "else_if", "error", "else", "warning", "end_if"), 1):
+			self.assertRegex(linked, rf'id="__codeline-\d+-{line}"[^\n]*href="reference/language/preprocessing\.md#directive-{name}"[^>]* data-el-preprocessing>#{name}</a>')
+		self.assertEqual(linked.count(' data-el-preprocessing'), 9)
+		self.assertRegex(linked, r'id="__codeline-\d+-10"[^\n]*href="reference/language/declarations\.md"[^>]*>let</a>')
+		plain = lambda content: unescape(re.sub(r"<[^>]+>", "", content))
+		self.assertEqual(plain(html), plain(linked))
+
+	def test_directive_spellings_outside_directive_positions_stay_plain(self):
+		code = '''/*
+\t#define COMMENT 1
+*/
+let raw = ##"
+\t#define RAW 1
+"##
+let template = `
+\t#warning "template text"
+`
+object.#include
+#include: Text
+#include_more
+#warning2'''
+		self.assertFalse(any(target.path.endswith("/preprocessing.md") for target in self.names(code).values()))
+
 	def test_for_links_follow_the_syntax_at_each_occurrence(self):
 		code = """for let row in rows {
 	let array = @[@[row, column] for let column in row

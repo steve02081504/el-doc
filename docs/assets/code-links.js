@@ -33,11 +33,12 @@
   function extract(heading, symbol) {
     if (!heading) return null;
     const row = heading.closest("tr");
-    if (row && row.cells.length >= 3) {
+    if (row && row.cells.length >= 2) {
+      const hasSignature = row.cells.length >= 3;
       return {
         title: row.cells[0].textContent.trim(),
-        signature: excerpt(row.cells[1].querySelector("code:last-child")?.textContent.trim() || "", 240),
-        summary: excerpt(row.cells[2].textContent.trim(), 240),
+        signature: hasSignature ? excerpt(row.cells[1].querySelector("code:last-child")?.textContent.trim() || "", 240) : "",
+        summary: excerpt(row.cells[hasSignature ? 2 : 1].textContent.trim(), 240),
       };
     }
     if (heading.matches(familyAnchor)) {
