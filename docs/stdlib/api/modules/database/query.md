@@ -6,7 +6,7 @@
 
 ## 成员总览
 
-- [DbQueryCursor.remainingHint](#api-73cb31da9eb76907e077)
+- [QueryCursor.remainingHint](#api-f57feb44b87938338909)
 
 ## 数据库查询执行 {#api-c657c26d889110c744e0}
 
@@ -14,38 +14,38 @@
 
 构建查询计划并按批交付结果。
 
-## DbQueryCursor {#api-4765e10e5136f0bfaa20}
+## QueryCursor {#api-07f5b1c3a189f0534a2d}
 
-源码：`src/stdlib/database/query.el:202` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/query.el#L202)
+源码：`src/stdlib/database/query.el:200` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/query.el#L200)
 
 拉取查询结果批次的游标。open 只取得游标；显式消费或关闭时才推进或清理它。
 
 ```el-signature
 @assign(mode: "shared")
-export class DbQueryCursor
+export class QueryCursor
 ```
 
 ### 示例：打开并关闭内存表的查询游标
 
 ```el
-import { DbQueryCursor, dbScan } from "el:database/query.el"
-import { DbExecution } from "el:database/execution.el"
-import { DbRelationSchema, dbColumn } from "el:database/schema.el"
-import { dbMemoryProvider } from "el:database/memory-provider.el"
-let schema = DbRelationSchema("readings", @[dbColumn("value", Number)])
-let provider = dbMemoryProvider()
-let execution = DbExecution()
+import { QueryCursor, scanRelation } from "el:database/query.el"
+import { Execution } from "el:database/execution.el"
+import { RelationSchema, defineColumn } from "el:database/schema.el"
+import { memoryProvider } from "el:database/memory-provider.el"
+let schema = RelationSchema("readings", @[defineColumn("value", Number)])
+let provider = memoryProvider()
+let execution = Execution()
 try {
 	let table = provider.createTable("readings", schema)
-	let cursor: DbQueryCursor = dbScan(provider, table).open(execution)
+	let cursor: QueryCursor = scanRelation(provider, table).open(execution)
 	try { console.stdout.writeLine(cursor.schema.name) }
 	finally { cursor.close() }
 } finally { execution.close(); provider.close() }
 ```
 
-## DbQueryCursor.remainingHint {#api-73cb31da9eb76907e077}
+## QueryCursor.remainingHint {#api-f57feb44b87938338909}
 
-源码：`src/stdlib/database/query.el:233` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/query.el#L233)
+源码：`src/stdlib/database/query.el:231` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/query.el#L231)
 
 以尚未交付的查询结果行计；不执行读取、筛选、投影或远程请求。
 
@@ -58,45 +58,45 @@ fn remainingHint(): RemainingCountHint | nil_t
 ### 示例：在内存表上查看尚未交付的行数
 
 ```el
-import { DbQueryCursor, dbScan } from "el:database/query.el"
-import { DbExecution } from "el:database/execution.el"
-import { DbRelationSchema, DbRow, dbColumn, dbNumberType } from "el:database/schema.el"
-import { dbMemoryProvider } from "el:database/memory-provider.el"
-let schema = DbRelationSchema("readings", @[dbColumn("value", dbNumberType())])
-let provider = dbMemoryProvider()
+import { QueryCursor, scanRelation } from "el:database/query.el"
+import { Execution } from "el:database/execution.el"
+import { RelationSchema, Row, defineColumn, numberType } from "el:database/schema.el"
+import { memoryProvider } from "el:database/memory-provider.el"
+let schema = RelationSchema("readings", @[defineColumn("value", numberType())])
+let provider = memoryProvider()
 let table = provider.createTable("readings", schema)
-provider.append(table, @[DbRow(schema, @[10]), DbRow(schema, @[20])])
-let execution = DbExecution(0, 2)
-let cursor: DbQueryCursor = dbScan(provider, table).open(execution)
+provider.append(table, @[Row(schema, @[10]), Row(schema, @[20])])
+let execution = Execution(0, 2)
+let cursor: QueryCursor = scanRelation(provider, table).open(execution)
 try {
 	let hint = cursor.remainingHint()
 	if (hint isnot nil_t) console.stdout.writeLine(hint.exact)
 } finally { cursor.close(); execution.close(); provider.close() }
 ```
 
-## dbScan {#api-f118bd47bac4a63c59eb}
+## scanRelation {#api-1e38a3840bf2801bdeb5}
 
-源码：`src/stdlib/database/query.el:440` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/query.el#L440)
+源码：`src/stdlib/database/query.el:439` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/query.el#L439)
 
 从提供者和表编号构造关系扫描计划；此时不交付行批次。
 
 ```el-signature
-export fn dbScan(provider: DbRelationProvider, table: Number): DbRelationQuery
+export fn scanRelation(provider: RelationProvider, table: Number): RelationQuery
 ```
 
-**返回类型**：[`DbRelationQuery`](../../types.md#api-fa341f51baab38066cc6)
+**返回类型**：[`RelationQuery`](../../types.md#api-2b8a5115cbf6002812e3)
 
 ### 示例：为内存关系构造扫描计划
 
 ```el
-import { dbScan } from "el:database/query.el"
-import { DbRelationSchema, dbColumn } from "el:database/schema.el"
-import { dbMemoryProvider } from "el:database/memory-provider.el"
-let schema = DbRelationSchema("readings", @[dbColumn("value", Number)])
-let provider = dbMemoryProvider()
+import { scanRelation } from "el:database/query.el"
+import { RelationSchema, defineColumn } from "el:database/schema.el"
+import { memoryProvider } from "el:database/memory-provider.el"
+let schema = RelationSchema("readings", @[defineColumn("value", Number)])
+let provider = memoryProvider()
 try {
 	let table = provider.createTable("readings", schema)
-	let request = dbScan(provider, table)
+	let request = scanRelation(provider, table)
 	console.stdout.writeLine(request.schema().name)
 } finally { provider.close() }
 ```

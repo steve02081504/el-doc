@@ -6,7 +6,7 @@
 
 ## 成员总览
 
-- [DbRowStream.remainingHint](#api-dc6c9be4ea72fdb542f0)
+- [RowStream.remainingHint](#api-10b98941c95425baddf6)
 
 ## 数据库行流 {#api-048e250a619f71670cf3}
 
@@ -14,31 +14,31 @@
 
 按需交付行批次，并维护上游所有权。
 
-## DbRowStream {#api-8a0bd77500105acd6c2f}
+## RowStream {#api-6955d28aebf4e39bc7b1}
 
-源码：`src/stdlib/database/stream.el:25` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/stream.el#L25)
+源码：`src/stdlib/database/stream.el:93` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/stream.el#L93)
 
 数据库拉取式行流的公共基类。调用 nextBatch 时最多交付请求的行数，返回 nil 表示结束。
 
 ```el-signature
 @assign(mode: "shared")
-export class DbRowStream
+export class RowStream
 ```
 
 ### 示例：以行流接口访问内存行
 
 ```el
-import { DbRowStream, dbArrayStream } from "el:database/stream.el"
-import { DbRelationSchema, DbRow, dbColumn } from "el:database/schema.el"
-let schema = DbRelationSchema("readings", @[dbColumn("value", Number)])
-let stream: DbRowStream = dbArrayStream(schema, @[DbRow(schema, @[10])], 2)
+import { RowStream, arrayStream } from "el:database/stream.el"
+import { RelationSchema, Row, defineColumn } from "el:database/schema.el"
+let schema = RelationSchema("readings", @[defineColumn("value", Number)])
+let stream: RowStream = arrayStream(schema, @[Row(schema, @[10])], 2)
 try { console.stdout.writeLine(stream.nextBatch(1) isnot nil_t) }
 finally { stream.close() }
 ```
 
-## DbRowStream.remainingHint {#api-dc6c9be4ea72fdb542f0}
+## RowStream.remainingHint {#api-10b98941c95425baddf6}
 
-源码：`src/stdlib/database/stream.el:45` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/stream.el#L45)
+源码：`src/stdlib/database/stream.el:120` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/stream.el#L120)
 
 返回剩余输出行数的可选提示，不推进流、不读取上游。未知返回 nil。
 
@@ -51,36 +51,36 @@ virtual fn remainingHint(): RemainingCountHint | nil_t
 ### 示例：查询内存流精确的剩余行数
 
 ```el
-import { DbRowStream, dbArrayStream } from "el:database/stream.el"
-import { DbRelationSchema, DbRow, dbColumn, dbNumberType } from "el:database/schema.el"
-let schema = DbRelationSchema("readings", @[dbColumn("value", dbNumberType())])
-let rows: DbRow[] = @[DbRow(schema, @[10]), DbRow(schema, @[20])]
-let stream: DbRowStream = dbArrayStream(schema, rows, 2)
+import { RowStream, arrayStream } from "el:database/stream.el"
+import { RelationSchema, Row, defineColumn, numberType } from "el:database/schema.el"
+let schema = RelationSchema("readings", @[defineColumn("value", numberType())])
+let rows: Row[] = @[Row(schema, @[10]), Row(schema, @[20])]
+let stream: RowStream = arrayStream(schema, rows, 2)
 try {
 	let hint = stream.remainingHint()
 	if (hint isnot nil_t) console.stdout.writeLine(hint.exact)
 } finally { stream.close() }
 ```
 
-## dbArrayStream {#api-e9ca73bf314ad4469269}
+## arrayStream {#api-ce00591719b25ff32c7a}
 
-源码：`src/stdlib/database/stream.el:391` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/stream.el#L391)
+源码：`src/stdlib/database/stream.el:499` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/stream.el#L499)
 
 将已物化的行按给定批大小交给拉取式行流。
 
 ```el-signature
-export fn dbArrayStream(schema: DbRelationSchema, rows: DbRow[], batchSize: Number, label: Text = "materialized"): DbArrayStream
+export fn arrayStream(schema: RelationSchema, rows: Row[], batchSize: Number, label: Text = "materialized"): ArrayStream
 ```
 
-**返回类型**：[`DbArrayStream`](../../types.md#api-d3cd28d8caf6565366be)
+**返回类型**：[`ArrayStream`](../../types.md#api-8138e428dd0a16841965)
 
 ### 示例：将两条内存记录按单行批次交付
 
 ```el
-import { dbArrayStream } from "el:database/stream.el"
-import { DbRelationSchema, DbRow, dbColumn } from "el:database/schema.el"
-let schema = DbRelationSchema("readings", @[dbColumn("value", Number)])
-let stream = dbArrayStream(schema, @[DbRow(schema, @[10]), DbRow(schema, @[20])], 1)
+import { arrayStream } from "el:database/stream.el"
+import { RelationSchema, Row, defineColumn } from "el:database/schema.el"
+let schema = RelationSchema("readings", @[defineColumn("value", Number)])
+let stream = arrayStream(schema, @[Row(schema, @[10]), Row(schema, @[20])], 1)
 try { console.stdout.writeLine(stream.nextBatch(1) isnot nil_t) }
 finally { stream.close() }
 ```

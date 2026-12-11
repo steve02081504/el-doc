@@ -88,6 +88,7 @@
 | [Array.sliceClamped](modules/collections/arrays/dynamic.md#api-e0a3a8d0e4a021feebae) | `collections/arrays/dynamic.el` |
 | [Array.sorted](modules/collections/arrays/dynamic.md#api-a74159e47fec961f7db3) | `collections/arrays/dynamic.el` |
 | [Array.take](modules/collections/arrays/dynamic.md#api-c5fa66ab34cdd427c5c8) | `collections/arrays/dynamic.el` |
+| [arrayStream](modules/database/stream.md#api-ce00591719b25ff32c7a) | `database/stream.el` |
 | [arrayTableSource](modules/user-interface/virtual-table.md#api-7aa60d8725f38196d2c1) | `user-interface/virtual-table.el` |
 | [ArrayView](modules/collections/arrays/view.md#api-f042f31fd4dfb657ab46) | `collections/arrays/view.el` |
 | [assert](modules/errors/assertions.md#api-e12e696f440288d77038) | `errors/assertions.el` |
@@ -195,11 +196,16 @@
 | [ClockedMemoryWrite](modules/game/chip-memory.md#api-d0f7e8001fe8577ef21a) | `game/chip-memory.el` |
 | [ClockedPagedMemory](modules/game/chip-memory.md#api-560698af58b41d1c8860) | `game/chip-memory.el` |
 | [column](modules/user-interface/model.md#api-ad08bcc7e036e4e05885) | `user-interface/model.el` |
+| [ColumnBatch](modules/database/column-batch.md#api-1bd2ba0b9ff66d8822db) | `database/column-batch.el` |
+| [ColumnDefinition](modules/database/table.md#api-cb75895abca603a8aef6) | `database/table.el` |
 | [columnMajor](modules/numerical-computing/arrays.md#api-56f1a6c6f3a062e45618) | `numerical-computing/arrays.el` |
+| [ColumnView](modules/database/column-batch.md#api-1736e7fb6d2bc73dc0fc) | `database/column-batch.el` |
 | [col~reshape](modules/numerical-computing/arrays.md#api-cc7a5482094f12f275cb) | `numerical-computing/arrays.el` |
 | [CombinationalCircuit](modules/game/circuits.md#api-29e0452944cef243dc55) | `game/circuits.el` |
 | [CombinationalCircuitInstance](modules/game/circuits.md#api-155e927f67b2a53e1a0f) | `game/circuits.el` |
 | [command_arguments](modules/operating-system/arguments/index.md#api-63581d2f8e010264bb14) | `operating-system/arguments/index.el` |
+| [CommitReceipt](modules/database/engine.md#api-44932a21a817f90a9655) | `database/engine.el` |
+| [CommitReceipt.requireCommitted](modules/database/engine.md#api-6cc2b741a10b8eebbbf0) | `database/engine.el` |
 | [compact](modules/language/layout/index.md#api-e36b00d5690e57627642) | `language/layout/index.el` |
 | [compare_magnitude_to_power](modules/number/arithmetic.md#api-f075b3427bfa19d31840) | `number/arithmetic.el` |
 | [compileFixture](modules/tools/testing/compiler.md#api-e87d6eec10bbd8634566) | `tools/testing/compiler.el` |
@@ -276,6 +282,7 @@
 | [CsvRowReader.remainingHint](modules/formats/delimited-text/stream.md#api-6f03d2fb84370efa99ad) | `formats/delimited-text/stream.el` |
 | [CsvRowWriter](modules/formats/delimited-text/index.md#api-ed8b9a1c196cad0dc6d6) | `formats/delimited-text/index.el` |
 | [CsvRowWriter.writeBatch](modules/formats/delimited-text/index.md#api-7e1dbba9af5c9b6c1b6b) | `formats/delimited-text/index.el` |
+| [CsvSource](modules/database/csv-import.md#api-92d7e6e6edac6abbcc46) | `database/csv-import.el` |
 | [current_directory](modules/operating-system/paths/index.md#api-91aafe868dc802e27c69) | `operating-system/paths/index.el` |
 | [currentContentGuidance](modules/culture/index.md#api-ca363d0876734e2aef0e) | `culture/index.el` |
 | [currentDirectory](modules/filesystem/paths.md#api-797dae5478733488cda5) | `filesystem/paths.el` |
@@ -292,28 +299,6 @@
 | [Dataset](modules/neural-networks/data/index.md#api-3357d451b8096d9150b6) | `neural-networks/data/index.el` |
 | [dataView](modules/user-interface/grid-view.md#api-f2ebc0934aca73231ec0) | `user-interface/grid-view.el` |
 | [day](modules/units/builtins.md#api-b75d19dff7243069061d) | `units/builtins.el` |
-| [dbArrayStream](modules/database/stream.md#api-e9ca73bf314ad4469269) | `database/stream.el` |
-| [dbColumn](modules/database/schema.md#api-e41c210f46ae42a482b0) | `database/schema.el` |
-| [DbColumnBatch](modules/database/column-batch.md#api-c58c7a452ae28056bd07) | `database/column-batch.el` |
-| [DbColumnDefinition](modules/database/table.md#api-4c3e6ac827cdd538a56e) | `database/table.el` |
-| [DbColumnView](modules/database/column-batch.md#api-79979447f9f1041222e9) | `database/column-batch.el` |
-| [DbCommitReceipt](modules/database/engine.md#api-4c7416ad3becfa0dca22) | `database/engine.el` |
-| [DbCommitReceipt.requireCommitted](modules/database/engine.md#api-7792c2d0d61ae0607f4c) | `database/engine.el` |
-| [DbCsvSource](modules/database/csv-import.md#api-8b9e93d3deff24e77e71) | `database/csv-import.el` |
-| [DbEngineOptions](modules/database/engine.md#api-a519c385d5e1dcf7f447) | `database/engine.el` |
-| [DbExecution](modules/database/execution.md#api-eaecb7ad725daafcc211) | `database/execution.el` |
-| [dbMemoryProvider](modules/database/memory-provider.md#api-c44505050f03ee1517a4) | `database/memory-provider.el` |
-| [dbNumberType](modules/database/schema.md#api-2ddbd4fee6a5c3f8f91c) | `database/schema.el` |
-| [DbParquetSource](modules/database/parquet-import.md#api-725fa6ffdd78c3beb785) | `database/parquet-import.el` |
-| [DbQueryCursor](modules/database/query.md#api-4765e10e5136f0bfaa20) | `database/query.el` |
-| [DbQueryCursor.remainingHint](modules/database/query.md#api-73cb31da9eb76907e077) | `database/query.el` |
-| [DbRelationSchema](modules/database/schema.md#api-0874c5cbb902c96098b7) | `database/schema.el` |
-| [DbRow](modules/database/schema.md#api-d4334f2561d4d10dfa71) | `database/schema.el` |
-| [DbRowStream](modules/database/stream.md#api-8a0bd77500105acd6c2f) | `database/stream.el` |
-| [DbRowStream.remainingHint](modules/database/stream.md#api-dc6c9be4ea72fdb542f0) | `database/stream.el` |
-| [dbScan](modules/database/query.md#api-f118bd47bac4a63c59eb) | `database/query.el` |
-| [DbTableDefinition](modules/database/table.md#api-0629134ecfbe648b9f02) | `database/table.el` |
-| [dbTextType](modules/database/schema.md#api-b61dd21199ca754c2383) | `database/schema.el` |
 | [debug_mode](modules/platform/build.md#api-6627dfa1f08b2c8d69e4) | `platform/build.el` |
 | [debuggerAttached](modules/tools/debugger/attachment.md#api-bc0ad4d86df37ca429c9) | `tools/debugger/attachment.el` |
 | [debuggerPause](modules/tools/debugger/attachment.md#api-7398874336422e919732) | `tools/debugger/attachment.el` |
@@ -338,6 +323,7 @@
 | [decodeZip](modules/archives/zip.md#api-e77ddc4b383a87b3f210) | `archives/zip.el` |
 | [decodeZlib](modules/archives/zlib.md#api-8a24e66a24cb381ba0a2) | `archives/zlib.el` |
 | [decompressDigits](modules/archives/radix-archive.md#api-4afa577110bd475339d9) | `archives/radix-archive.el` |
+| [defineColumn](modules/database/schema.md#api-2830a663698fd3996750) | `database/schema.el` |
 | [Definition](modules/user-interface/model.md#api-92b8f0fb1d93b4e22dc2) | `user-interface/model.el` |
 | [Definition.accessibilityName](modules/user-interface/model.md#api-1a52e6beceb9104ba8b1) | `user-interface/model.el` |
 | [Definition.textMask](modules/user-interface/model.md#api-b3f8e6d993e4cc443109) | `user-interface/model.el` |
@@ -424,6 +410,7 @@
 | [encodeWav](modules/multimedia/audio/digit-wav.md#api-e2ba5e3e339d142eb72a) | `multimedia/audio/digit-wav.el` |
 | [encodeZip](modules/archives/zip.md#api-dacc7c8723f0a8d84745) | `archives/zip.el` |
 | [encodeZlib](modules/archives/zlib.md#api-b545c6d6d73a9840f9a6) | `archives/zlib.el` |
+| [EngineOptions](modules/database/engine.md#api-6a6621c3f7cdee0ffcec) | `database/engine.el` |
 | [enumerate](modules/collections/sequences/enumerate.md#api-b0470098b0916d891bc1) | `collections/sequences/enumerate.el` |
 | [EodDigitProfile](modules/formats/serialization/digit-profile.md#api-99be3934839f1ead7921) | `formats/serialization/digit-profile.el` |
 | [EodFormat](modules/formats/index.md#api-ca9eddf9d85bd918e571) | `formats/index.el` |
@@ -438,6 +425,7 @@
 | [EventTasks](modules/concurrency/events/tasks.md#api-9436b9b08b10a02b7fce) | `concurrency/events/tasks.el` |
 | [exactly](modules/text/patterns/combinators.md#api-7007858c46655109f135) | `text/patterns/combinators.el` |
 | [exbibyte](modules/units/builtins.md#api-a3aced9bf128a31504bb) | `units/builtins.el` |
+| [Execution](modules/database/execution.md#api-e2ad4bd72f4ec7c53a3a) | `database/execution.el` |
 | [exists](modules/filesystem/index.md#api-d5557a390b8cdcda4bc0) | `filesystem/index.el` |
 | [exit](modules/operating-system/processes/exit.md#api-1b420f1036b55b10cf6b) | `operating-system/processes/exit.el` |
 | [exp](modules/mathematics/functions/elementary.md#api-0eb3fa03c258f8a9125a) | `mathematics/functions/elementary.el` |
@@ -731,6 +719,7 @@
 | [MemoryPressure.refill](modules/memory/allocation/pressure.md#api-afd4944353952e9a493a) | `memory/allocation/pressure.el` |
 | [MemoryPressure.register_reclaimer](modules/memory/allocation/pressure.md#api-d793fcf9bb26d2c0a1b1) | `memory/allocation/pressure.el` |
 | [MemoryPressureStateError](modules/memory/allocation/pressure.md#api-37be22995aa184e8d4db) | `memory/allocation/pressure.el` |
+| [memoryProvider](modules/database/memory-provider.md#api-7246c6e9c30331ae57ef) | `database/memory-provider.el` |
 | [merge_sort](modules/collections/sorting/comparison.md#api-e461cf7a9724a50ce3a7) | `collections/sorting/comparison.el` |
 | [metre](modules/units/builtins.md#api-b32408cdaf0a7e358c90) | `units/builtins.el` |
 | [microgram](modules/units/everyday.md#api-19a25337080602a7bd46) | `units/everyday.el` |
@@ -808,6 +797,7 @@
 | [notEqual](modules/functions/comparison.md#api-38d267c230a373d3b311) | `functions/comparison.el` |
 | [null_pointer](modules/memory/storage/raw.md#api-4ba01f78fbc0e7f9d54c) | `memory/storage/raw.el` |
 | [NumberFileParseError](modules/numerical-computing/number-file.md#api-49aa8a5bc14ead4d1a59) | `numerical-computing/number-file.el` |
+| [numberType](modules/database/schema.md#api-168a9f3fe6cac00dba75) | `database/schema.el` |
 | [Number~constraints](modules/number/number.md#api-ad6f905ba12a9a7c223e) | `number/number.el` |
 | [Number~type](modules/number/number.md#api-3cc24d3ef702e8652fb4) | `number/number.el` |
 | [NumericallySingular](modules/numerical-computing/errors.md#api-99d3f54ceeeb870fa5cb) | `numerical-computing/errors.el` |
@@ -846,6 +836,7 @@
 | [parallel_divide](modules/concurrency/tasks/parallel.md#api-dac72591c8ac45297242) | `concurrency/tasks/parallel.el` |
 | [parallel_map](modules/concurrency/tasks/parallel.md#api-ff4dc52370410fcff59a) | `concurrency/tasks/parallel.el` |
 | [ParallelDataLoader](modules/neural-networks/data/pipeline.md#api-1b577d4c92db601e8bbc) | `neural-networks/data/pipeline.el` |
+| [ParquetSource](modules/database/parquet-import.md#api-00f1f6b40fa7efcac45c) | `database/parquet-import.el` |
 | [parse_integer~decimal](modules/number/integer-text.md#api-c06d67ac4215f21403f4) | `number/integer-text.el` |
 | [parse_integer~radix](modules/number/integer-text.md#api-375b627d008e11d6cb38) | `number/integer-text.el` |
 | [parseAs](modules/formats/value-io.md#api-ea08b9e7893fb3fb521d) | `formats/value-io.el` |
@@ -945,6 +936,8 @@
 | [QuantityVector.dot](modules/units/vector.md#api-f12d85b10b7543e8697c) | `units/vector.el` |
 | [query](modules/database/source-syntax.md#api-703451589618b8e34ad1) | `database/source-syntax.el` |
 | [query](modules/queries/source-syntax.md#api-284dc65ab75a83659889) | `queries/source-syntax.el` |
+| [QueryCursor](modules/database/query.md#api-07f5b1c3a189f0534a2d) | `database/query.el` |
+| [QueryCursor.remainingHint](modules/database/query.md#api-f57feb44b87938338909) | `database/query.el` |
 | [QueryFilter](modules/game/world-3d.md#api-aad94b3fa3f176d817ab) | `game/world-3d.el` |
 | [quick_sort](modules/collections/sorting/comparison.md#api-d585d22a1fa3c4fed027) | `collections/sorting/comparison.el` |
 | [radiansPerArcminute](modules/mathematics/functions/constants.md#api-c9455ae5f1450d4258c9) | `mathematics/functions/constants.el` |
@@ -994,6 +987,7 @@
 | [reducedPlanckConstant](modules/units/constants.md#api-81bcf4845d0d99b9f976) | `units/constants.el` |
 | [reduceLoss](modules/neural-networks/losses/index.md#api-a63260eef4f189bf2f49) | `neural-networks/losses/index.el` |
 | [refl](modules/language/proofs.md#api-216f2c238f4488e3dbb6) | `language/proofs.el` |
+| [RelationSchema](modules/database/schema.md#api-57d01fae14e24a88809b) | `database/schema.el` |
 | [release_callback](modules/foreign-functions/callbacks.md#api-39ecd01aada00cdb72ee) | `foreign-functions/callbacks.el` |
 | [release_language_storage](modules/memory/allocation/index.md#api-6d666a4c8607cbf1aed6) | `memory/allocation/index.el` |
 | [ReLU](modules/neural-networks/model.md#api-f46f2b7a970cd6420534) | `neural-networks/model.el` |
@@ -1027,6 +1021,9 @@
 | [RotationPath.angularVelocity](modules/game/geometry-3d.md#api-2004bf43dc97c05006e7) | `game/geometry-3d.el` |
 | [RotationPath.chordDeviation](modules/game/geometry-3d.md#api-8e5c7d4ad8721a43c5a6) | `game/geometry-3d.el` |
 | [RotationPath.sample](modules/game/geometry-3d.md#api-5620dbc0333c14593393) | `game/geometry-3d.el` |
+| [Row](modules/database/schema.md#api-d2ec9e367b039d960c62) | `database/schema.el` |
+| [RowStream](modules/database/stream.md#api-6955d28aebf4e39bc7b1) | `database/stream.el` |
+| [RowStream.remainingHint](modules/database/stream.md#api-10b98941c95425baddf6) | `database/stream.el` |
 | [row~construct](modules/numerical-computing/arrays.md#api-5c1c5315cba24f3b9d0c) | `numerical-computing/arrays.el` |
 | [row~reshape](modules/numerical-computing/arrays.md#api-9eb863b8b4a108974ea1) | `numerical-computing/arrays.el` |
 | [rules](modules/logic/surface.md#api-bc0f4317802278bb03e0) | `logic/surface.el` |
@@ -1044,6 +1041,7 @@
 | [scalarSet](modules/text/patterns/combinators.md#api-6e8d4cb55ce806bebd5d) | `text/patterns/combinators.el` |
 | [scan](modules/tools/formatter/scan.md#api-e0817f615a6c850f7872) | `tools/formatter/scan.el` |
 | [scanFile](modules/formats/serialization/io.md#api-26698a25bfd82e6f43b6) | `formats/serialization/io.el` |
+| [scanRelation](modules/database/query.md#api-1e38a3840bf2801bdeb5) | `database/query.el` |
 | [scatter](modules/graphics/plots/index.md#api-3155648e2c71502e56cf) | `graphics/plots/index.el` |
 | [SceneConnection](modules/game/world-3d.md#api-8889b5751b67a093ff79) | `game/world-3d.el` |
 | [SceneInstance](modules/game/world-3d.md#api-65e323cd4b86954427ab) | `game/world-3d.el` |
@@ -1172,6 +1170,7 @@
 | [t_t](modules/language/values.md#api-9d7782192c7a4073755a) | `language/values.el` |
 | [TableAxisItem](modules/user-interface/virtual-table.md#api-1256b517d090958727b7) | `user-interface/virtual-table.el` |
 | [TableCancellation](modules/user-interface/virtual-table.md#api-620f563e77cc6322ebbe) | `user-interface/virtual-table.el` |
+| [TableDefinition](modules/database/table.md#api-0323b51e7a63835f6e30) | `database/table.el` |
 | [TablePage](modules/user-interface/virtual-table.md#api-2aaa7135b98d7a56eafb) | `user-interface/virtual-table.el` |
 | [TablePageRequest](modules/user-interface/virtual-table.md#api-287ca203f1b237d9e06a) | `user-interface/virtual-table.el` |
 | [TableQuery](modules/user-interface/virtual-table.md#api-0540b28707a497708af8) | `user-interface/virtual-table.el` |
@@ -1233,6 +1232,7 @@
 | [textPrefix](modules/text/patterns/prefix-domain.md#api-c7d3735f6503085affdf) | `text/patterns/prefix-domain.el` |
 | [TextRangeView](modules/text/text.md#api-ea0b39b574895c30c0b7) | `text/text.el` |
 | [TextStyleSpan](modules/user-interface/text-style-span.md#api-dccbb4a2ddbad7e58592) | `user-interface/text-style-span.el` |
+| [textType](modules/database/schema.md#api-01c8b394aea64a8226e6) | `database/schema.el` |
 | [TextView](modules/text/text.md#api-5684c75000d17c66817d) | `text/text.el` |
 | [TextView~constraints](modules/text/text.md#api-0c1cf6c54bcc86167e47) | `text/text.el` |
 | [Text~constraints](modules/text/text.md#api-82ffe95d03da0efc6fde) | `text/text.el` |

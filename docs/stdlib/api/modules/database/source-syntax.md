@@ -12,9 +12,9 @@
 
 ## query {#api-703451589618b8e34ad1}
 
-源码：`src/stdlib/database/source-syntax.el:1393` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/source-syntax.el#L1393)
+源码：`src/stdlib/database/source-syntax.el:1451` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/source-syntax.el#L1451)
 
-用原生数据库源构造可执行的查询模板。查询至少有一个来源，可在投影前筛选、联接或分组。
+用原生数据库源、有限表源或类型化数组构造可执行的查询模板。
 
 ```el-signature
 export syntax query

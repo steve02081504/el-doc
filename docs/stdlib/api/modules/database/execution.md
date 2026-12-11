@@ -10,22 +10,22 @@
 
 管理查询执行的工作池、分批大小、内存预算及溢写资源。
 
-## DbExecution {#api-eaecb7ad725daafcc211}
+## Execution {#api-e2ad4bd72f4ec7c53a3a}
 
-源码：`src/stdlib/database/execution.el:160` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/execution.el#L160)
+源码：`src/stdlib/database/execution.el:167` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/execution.el#L167)
 
 一次执行的资源上下文。配置工作线程数量、默认批大小及内存预算，用完后调用 close。
 
 ```el-signature
 export @assign(mode: "shared")
-class DbExecution
+class Execution
 ```
 
 ### 示例：关闭一个不创建工作池的执行上下文
 
 ```el
-import { DbExecution } from "el:database/execution.el"
-let execution = DbExecution(0, 32)
+import { Execution } from "el:database/execution.el"
+let execution = Execution(0, 32)
 try { console.stdout.writeLine(execution.batchSize) }
 finally { execution.close() }
 ```

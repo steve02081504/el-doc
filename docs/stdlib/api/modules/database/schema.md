@@ -10,70 +10,70 @@
 
 定义原生类型、列、关系模式和带缺失状态的行。
 
-## dbNumberType {#api-2ddbd4fee6a5c3f8f91c}
+## numberType {#api-168a9f3fe6cac00dba75}
 
-源码：`src/stdlib/database/schema.el:173` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/schema.el#L173)
+源码：`src/stdlib/database/schema.el:181` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/schema.el#L181)
 
 返回表示 EL Number 的数据库类型描述。
 
 ```el-signature
-export fn dbNumberType(): DbType
+export fn numberType(): ColumnType
 ```
 
-**返回类型**：[`DbType`](../../types.md#api-b97251923dea90ac3394)
+**返回类型**：[`ColumnType`](../../types.md#api-d199337484221be4bbbc)
 
 ### 示例：获取数值类型描述
 
 ```el
-let type = dbNumberType()
+let type = numberType()
 ```
 
-## dbTextType {#api-b61dd21199ca754c2383}
+## textType {#api-01c8b394aea64a8226e6}
 
-源码：`src/stdlib/database/schema.el:181` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/schema.el#L181)
+源码：`src/stdlib/database/schema.el:189` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/schema.el#L189)
 
 返回表示 EL Text 的数据库类型描述。
 
 ```el-signature
-export fn dbTextType(): DbType
+export fn textType(): ColumnType
 ```
 
-**返回类型**：[`DbType`](../../types.md#api-b97251923dea90ac3394)
+**返回类型**：[`ColumnType`](../../types.md#api-d199337484221be4bbbc)
 
 ### 示例：获取文本类型描述
 
 ```el
-let type = dbTextType()
+let type = textType()
 ```
 
-## DbRelationSchema {#api-0874c5cbb902c96098b7}
+## RelationSchema {#api-57d01fae14e24a88809b}
 
-源码：`src/stdlib/database/schema.el:288` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/schema.el#L288)
+源码：`src/stdlib/database/schema.el:296` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/schema.el#L296)
 
 给关系命名并按顺序保存列声明；同一个关系内不允许重名列。
 
 ```el-signature
 export @assign(mode: "copy")
-class DbRelationSchema
+class RelationSchema
 ```
 
 ### 示例：为一张读数表声明一列
 
 ```el
-import { DbRelationSchema, dbColumn } from "el:database/schema.el"
-let schema = DbRelationSchema("readings", @[dbColumn("value", Number)])
+import { RelationSchema, defineColumn } from "el:database/schema.el"
+let schema = RelationSchema("readings", @[defineColumn("value", Number)])
 console.stdout.writeLine(schema.count)
 ```
 
-## DbRow {#api-d4334f2561d4d10dfa71}
+## Row {#api-d2ec9e367b039d960c62}
 
-源码：`src/stdlib/database/schema.el:431` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/schema.el#L431)
+源码：`src/stdlib/database/schema.el:439` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/schema.el#L439)
 
 保存符合关系模式的行值及每个字段是否存在的信息。
 
 ```el-signature
 export @assign(mode: "copy")
-class DbRow
+class Row
 ```
 
 **参数**：schema 行对应的关系模式。
@@ -87,26 +87,26 @@ class DbRow
 ### 示例：由模式和两个值创建行
 
 ```el
-// @external schema: DbRelationSchema
-let row = DbRow(schema, @[1, "Ada"])
+// @external schema: RelationSchema
+let row = Row(schema, @[1, "Ada"])
 ```
 
-## dbColumn {#api-e41c210f46ae42a482b0}
+## defineColumn {#api-2830a663698fd3996750}
 
-源码：`src/stdlib/database/schema.el:526` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/schema.el#L526)
+源码：`src/stdlib/database/schema.el:534` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/schema.el#L534)
 
 以原生 EL 类型或数据库类型描述构造列声明；需要时可声明该列作为键。
 
 ```el-signature
-export fn dbColumn(name: Text, nativeType: type, key: Bool = f, typeName: Text = "", keyCapability: DbKey | nil_t = nil, numeric: Bool = f, isBool: Bool = f): DbColumn
+export fn defineColumn(name: Text, nativeType: type, key: Bool = f, typeName: Text = "", keyCapability: KeyCapability | nil_t = nil, numeric: Bool = f, isBool: Bool = f): RelationColumn
 ```
 
-**返回类型**：[`DbColumn`](../../types.md#api-95b504e74094e73ae307)
+**返回类型**：[`RelationColumn`](../../types.md#api-ffee513fd18987b03718)
 
 ### 示例：声明数值类型的读数列
 
 ```el
-import { dbColumn } from "el:database/schema.el"
-let column = dbColumn("value", Number)
+import { defineColumn } from "el:database/schema.el"
+let column = defineColumn("value", Number)
 console.stdout.writeLine(column.name)
 ```

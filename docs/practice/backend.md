@@ -91,13 +91,13 @@ curl -i http://127.0.0.1:8765/health
 ??? question "回想：`GET /me` 在会话过期时返回什么？它要依次核对哪几项？"
     答案：返回 `401`。它先读 Cookie、匹配会话摘要，再检查用户、过期时间和撤销状态，最后才读账户资料；任何一步不通过，都不该返回资料。提示：把表里 `GET /me` 那一行从右往左读。
 
-按“用户名 → 盐、算法参数和密码派生结果”“会话摘要 → 用户名、过期时间和撤销状态”建两张表。仓库里的 [数据库重开夹具](https://github.com/steve02081504/el/blob/master/tests/database/integration/open-insert-query.el) 示范 `openDatabase`、`DbTableDefinition`、`table.get` 以及关闭后重开检查。用户名可以直接作为主键。`put` 走插入路径。事务在主键上加排他锁并拒绝重复行。处理冲突时区分已确认提交、重复主键和提交结果未知，避免把未确认的请求当注册成功。
+按“用户名 → 盐、算法参数和密码派生结果”“会话摘要 → 用户名、过期时间和撤销状态”建两张表。仓库里的 [数据库重开夹具](https://github.com/steve02081504/el/blob/master/tests/database/integration/open-insert-query.el) 示范 `openDatabase`、`TableDefinition`、`table.get` 以及关闭后重开检查。用户名可以直接作为主键。`put` 走插入路径。事务在主键上加排他锁并拒绝重复行。处理冲突时区分已确认提交、重复主键和提交结果未知，避免把未确认的请求当注册成功。
 
 标准库导出 `pbkdf2_sha256`、`secure_random_bytes` 和 `constant_time_equal`。为密码派生保存每人的随机盐、算法版本、迭代数和摘要长度，按部署环境校准代价。拒绝登录日志中的密码、Cookie 和原始会话令牌。浏览器接真实账户前要使用 HTTPS、`Secure` 与 `HttpOnly` Cookie，按站点交互设计 `SameSite` 和跨站请求防护，并限制登录尝试。正文接入受限的 HTTP 服务端，统一处理消息定界、内容类型和连接超时。
 
 盐在这里的作用很具体：两个人用同一个口令，表里的派生结果也不同；拿到一份表，不能顺带算出另一份。
 
-数据库的有序键、行记录、事务日志和备份默认使用目标机的数位基数。通过 `DbEngineOptions` 的 `storage` 传入 `StorageOptions(radix: …)` 可选更低的目标支持基数。重新打开、校验备份或恢复时使用当初写入的配置。
+数据库的有序键、行记录、事务日志和备份默认使用目标机的数位基数。通过 `EngineOptions` 的 `storage` 传入 `StorageOptions(radix: …)` 可选更低的目标支持基数。重新打开、校验备份或恢复时使用当初写入的配置。
 
 ## 先在本地验证密码派生和数据库重开
 
@@ -105,18 +105,18 @@ curl -i http://127.0.0.1:8765/health
 
 ```el
 import { Path, make_directories } from "el:operating-system/paths/"
-import { DbEngineOptions, openDatabase, DbColumnDefinition, DbTableDefinition, dbTextType, dbNumberType, DbRow } from "el:database/"
+import { EngineOptions, openDatabase, ColumnDefinition, TableDefinition, Row } from "el:database/"
 import { secure_random_bytes, text_bytes, pbkdf2_sha256, hex_of, hex_bytes, constant_time_equal } from "el:cryptography/"
 
 let path = make_directories(Path("accounts-demo"))
-let options = DbEngineOptions(@{node: "account-demo"})
+let options = EngineOptions(@{node: "account-demo"})
 let first = openDatabase(path, options)
 try {
-	let users = first.createTable(DbTableDefinition("users", @[
-		DbColumnDefinition("name", dbTextType()),
-		DbColumnDefinition("salt", dbTextType()),
-		DbColumnDefinition("iterations", dbNumberType()),
-		DbColumnDefinition("derived", dbTextType())
+	let users = first.createTable(TableDefinition("users", @[
+		ColumnDefinition("name", Text),
+		ColumnDefinition("salt", Text),
+		ColumnDefinition("iterations", Number),
+		ColumnDefinition("derived", Text)
 	], @["name"]))
 	let salt = secure_random_bytes(16)
 	let iterations = 1000
@@ -131,7 +131,7 @@ let reopened = openDatabase(path, options)
 try {
 	let users = reopened.table("users")
 	let account = users.get(@["demo"])
-	if (account isnot DbRow) throw "重开后没有找到账户"
+	if (account isnot Row) throw "重开后没有找到账户"
 
 	let salt = hex_bytes(Text(account.value(users.schema.findColumn("salt"))))
 	let iterations = Number(account.value(users.schema.findColumn("iterations")))

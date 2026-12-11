@@ -16332,7 +16332,7 @@ class BackupManifest
 
 ## BackupReservation · database/admin/backup-job.el {#api-545b8e6397742cdeb2d3}
 
-[源码 database/admin/backup-job.el:531](https://github.com/steve02081504/el/blob/master/src/stdlib/database/admin/backup-job.el#L531)
+[源码 database/admin/backup-job.el:511](https://github.com/steve02081504/el/blob/master/src/stdlib/database/admin/backup-job.el#L511)
 
 ```el-signature
 class BackupReservation
@@ -16682,116 +16682,188 @@ class RoleEntry
 class TokenEntry
 ```
 
-## DbAggregateOutput · database/aggregate.el {#api-bad5ca39c2f8250aeb4f}
+## AggregateOutput · database/aggregate.el {#api-c707b6018509e910eeec}
 
-[源码 database/aggregate.el:294](https://github.com/steve02081504/el/blob/master/src/stdlib/database/aggregate.el#L294)
+[源码 database/aggregate.el:302](https://github.com/steve02081504/el/blob/master/src/stdlib/database/aggregate.el#L302)
 
 ```el-signature
-class DbAggregateOutput
+class AggregateOutput
 ```
 
-## DbAggregatePartial · database/aggregate.el {#api-7148f6afce61d26833c7}
+## AggregatePartial · database/aggregate.el {#api-4eaaf33ecd682d1ae9f4}
 
 [源码 database/aggregate.el:66](https://github.com/steve02081504/el/blob/master/src/stdlib/database/aggregate.el#L66)
 
 ```el-signature
-class DbAggregatePartial
+class AggregatePartial
 ```
 
-## DbAggregateSpec · database/aggregate.el {#api-e98965318b6c5ac5f677}
+## AggregateSpec · database/aggregate.el {#api-3925957da959c7a8622c}
 
-[源码 database/aggregate.el:205](https://github.com/steve02081504/el/blob/master/src/stdlib/database/aggregate.el#L205)
+[源码 database/aggregate.el:213](https://github.com/steve02081504/el/blob/master/src/stdlib/database/aggregate.el#L213)
 
 ```el-signature
-class DbAggregateSpec
+class AggregateSpec
 ```
 
-## DbAggregateState · database/aggregate.el {#api-9133f143e5df9c1f674a}
+## AggregateState · database/aggregate.el {#api-341918dfb4431e9251a7}
 
 [源码 database/aggregate.el:85](https://github.com/steve02081504/el/blob/master/src/stdlib/database/aggregate.el#L85)
 
 ```el-signature
-class DbAggregateState
+class AggregateState
 ```
 
-## DbAutoBinding · database/auto/binding.el {#api-4e363dd5afdaeff3b8f9}
+## ArrayColumnStorage · database/array-provider.el {#api-ad79ef5c41b33b769e6b}
+
+[源码 database/array-provider.el:76](https://github.com/steve02081504/el/blob/master/src/stdlib/database/array-provider.el#L76)
+
+```el-signature
+class ArrayColumnStorage extends @shared ColumnBatchStorage
+```
+
+## ArrayScalarKind · database/array-provider.el {#api-05baa05409b29cf9ee2a}
+
+[源码 database/array-provider.el:190](https://github.com/steve02081504/el/blob/master/src/stdlib/database/array-provider.el#L190)
+
+```el-signature
+enum ArrayScalarKind
+```
+
+## ArrayScanCursor · database/array-provider.el {#api-52b19d463ebe5922e982}
+
+[源码 database/array-provider.el:15](https://github.com/steve02081504/el/blob/master/src/stdlib/database/array-provider.el#L15)
+
+```el-signature
+class ArrayScanCursor extends @shared RowCursor
+```
+
+## ArrayScanProvider · database/array-provider.el {#api-0a5b597db0cf6c470219}
+
+[源码 database/array-provider.el:101](https://github.com/steve02081504/el/blob/master/src/stdlib/database/array-provider.el#L101)
+
+```el-signature
+class ArrayScanProvider extends @shared RelationProvider
+```
+
+## CapturedArray · database/array-provider.el {#api-ae7ae6bca7c2cf9ea414}
+
+[源码 database/array-provider.el:86](https://github.com/steve02081504/el/blob/master/src/stdlib/database/array-provider.el#L86)
+
+```el-signature
+class CapturedArray
+```
+
+## NullableBool · database/array-provider.el {#api-4463fbda9d76eed21f40}
+
+[源码 database/array-provider.el:180](https://github.com/steve02081504/el/blob/master/src/stdlib/database/array-provider.el#L180)
+
+```el-signature
+let NullableBool: type = Bool | nil_t
+```
+
+## NullableNumber · database/array-provider.el {#api-2d5bfacc87f3952fe01d}
+
+[源码 database/array-provider.el:179](https://github.com/steve02081504/el/blob/master/src/stdlib/database/array-provider.el#L179)
+
+```el-signature
+let NullableNumber: type = Number | nil_t
+```
+
+## NullableText · database/array-provider.el {#api-a6ec953997928505c63b}
+
+[源码 database/array-provider.el:181](https://github.com/steve02081504/el/blob/master/src/stdlib/database/array-provider.el#L181)
+
+```el-signature
+let NullableText: type = Text | nil_t
+```
+
+## AutoBinding · database/auto/binding.el {#api-0e1c8f1f82e1c293f24f}
 
 [源码 database/auto/binding.el:23](https://github.com/steve02081504/el/blob/master/src/stdlib/database/auto/binding.el#L23)
 
 ```el-signature
-fn DbAutoBinding(row: type): type
+fn AutoBinding(row: type): type
 ```
 
-## DbAutoChangeBatch · database/auto/changes.el {#api-5f90ee21b4599492f173}
+## AutoChangeBatch · database/auto/changes.el {#api-dac207a6aff1587b27a3}
 
 [源码 database/auto/changes.el:59](https://github.com/steve02081504/el/blob/master/src/stdlib/database/auto/changes.el#L59)
 
 ```el-signature
-class DbAutoChangeBatch
+class AutoChangeBatch
 ```
 
-## DbAutoChangeCapture · database/auto/changes.el {#api-98165abbdc0c60d1bdaa}
+## AutoChangeCapture · database/auto/changes.el {#api-8516d3fd96945eb1a0f4}
 
 [源码 database/auto/changes.el:157](https://github.com/steve02081504/el/blob/master/src/stdlib/database/auto/changes.el#L157)
 
 ```el-signature
-class DbAutoChangeCapture
+class AutoChangeCapture
 ```
 
-## DbAutoChangeLog · database/auto/changes.el {#api-fa3a74c95f1a9a3147b7}
+## AutoChangeLog · database/auto/changes.el {#api-7331e453a583169d5c28}
 
 [源码 database/auto/changes.el:172](https://github.com/steve02081504/el/blob/master/src/stdlib/database/auto/changes.el#L172)
 
 ```el-signature
-class DbAutoChangeLog
+class AutoChangeLog
 ```
 
-## DbAutoChangePosition · database/auto/changes.el {#api-cc858dae804572385d79}
+## AutoChangePosition · database/auto/changes.el {#api-35487f661f1bb5450651}
 
 [源码 database/auto/changes.el:21](https://github.com/steve02081504/el/blob/master/src/stdlib/database/auto/changes.el#L21)
 
 ```el-signature
-class DbAutoChangePosition
+class AutoChangePosition
 ```
 
-## DbAutoChangeRead · database/auto/changes.el {#api-e82b32832bff78687491}
+## AutoChangeRead · database/auto/changes.el {#api-44f53edce1224a61c465}
 
 [源码 database/auto/changes.el:150](https://github.com/steve02081504/el/blob/master/src/stdlib/database/auto/changes.el#L150)
 
 ```el-signature
-class DbAutoChangeRead
+class AutoChangeRead
 ```
 
-## DbAutoChangeStart · database/auto/changes.el {#api-ed4a735d7c946d5c9230}
+## AutoChangeStart · database/auto/changes.el {#api-15541215046f7a131f34}
 
 [源码 database/auto/changes.el:164](https://github.com/steve02081504/el/blob/master/src/stdlib/database/auto/changes.el#L164)
 
 ```el-signature
-class DbAutoChangeStart
+class AutoChangeStart
 ```
 
-## DbAutoChangeSubscription · database/auto/changes.el {#api-221dc1e1c31247c62826}
+## AutoChangeSubscription · database/auto/changes.el {#api-e5b458fc09cb6f681e9e}
 
 [源码 database/auto/changes.el:458](https://github.com/steve02081504/el/blob/master/src/stdlib/database/auto/changes.el#L458)
 
 ```el-signature
-class DbAutoChangeSubscription
+class AutoChangeSubscription
 ```
 
-## DbAutoChangeTransaction · database/auto/changes.el {#api-8e8781945f687702bac1}
+## AutoChangeTransaction · database/auto/changes.el {#api-ec4128a91d238398f812}
 
 [源码 database/auto/changes.el:31](https://github.com/steve02081504/el/blob/master/src/stdlib/database/auto/changes.el#L31)
 
 ```el-signature
-class DbAutoChangeTransaction
+class AutoChangeTransaction
 ```
 
-## DbAutoPendingChange · database/auto/changes.el {#api-7338f13fa86c13536154}
+## AutoPendingChange · database/auto/changes.el {#api-49f22076f63cee659852}
 
 [源码 database/auto/changes.el:107](https://github.com/steve02081504/el/blob/master/src/stdlib/database/auto/changes.el#L107)
 
 ```el-signature
-class DbAutoPendingChange
+class AutoPendingChange
+```
+
+## AutoChangeWatch · database/auto/database.el {#api-719006b4848080775d92}
+
+[源码 database/auto/database.el:355](https://github.com/steve02081504/el/blob/master/src/stdlib/database/auto/database.el#L355)
+
+```el-signature
+fn AutoChangeWatch(row: type): type
 ```
 
 ## AutoDatabase · database/auto/database.el {#api-cfe3aecb005bfbb3aabf}
@@ -16802,172 +16874,164 @@ class DbAutoPendingChange
 fn AutoDatabase(row: type): type
 ```
 
-## DbAutoChangeWatch · database/auto/database.el {#api-52647b013d1ab71907c5}
-
-[源码 database/auto/database.el:355](https://github.com/steve02081504/el/blob/master/src/stdlib/database/auto/database.el#L355)
-
-```el-signature
-fn DbAutoChangeWatch(row: type): type
-```
-
-## DbAutoSnapshot · database/auto/database.el {#api-e534c5f456a6f8d556ee}
+## AutoSnapshot · database/auto/database.el {#api-5b4bbc0f53328952bbb9}
 
 [源码 database/auto/database.el:267](https://github.com/steve02081504/el/blob/master/src/stdlib/database/auto/database.el#L267)
 
 ```el-signature
-fn DbAutoSnapshot(row: type): type
+fn AutoSnapshot(row: type): type
 ```
 
-## DbAutoTransaction · database/auto/database.el {#api-e3d16f001d2e968fc321}
+## AutoTransaction · database/auto/database.el {#api-f8783db3995a143de73c}
 
 [源码 database/auto/database.el:74](https://github.com/steve02081504/el/blob/master/src/stdlib/database/auto/database.el#L74)
 
 ```el-signature
-fn DbAutoTransaction(row: type): type
+fn AutoTransaction(row: type): type
 ```
 
-## DbAutoCloseAccumulator · database/auto/generation.el {#api-cc5ee064e228f6bffed2}
+## AutoCloseAccumulator · database/auto/generation.el {#api-81b97c96dbf8167d6d47}
 
 [源码 database/auto/generation.el:35](https://github.com/steve02081504/el/blob/master/src/stdlib/database/auto/generation.el#L35)
 
 ```el-signature
-class DbAutoCloseAccumulator
+class AutoCloseAccumulator
 ```
 
-## DbAutoGeneration · database/auto/generation.el {#api-9b941ab36251e4d5b732}
+## AutoGeneration · database/auto/generation.el {#api-0c2e853b010dd1fa9fe0}
 
 [源码 database/auto/generation.el:56](https://github.com/steve02081504/el/blob/master/src/stdlib/database/auto/generation.el#L56)
 
 ```el-signature
-class DbAutoGeneration
+class AutoGeneration
 ```
 
-## DbAutoStageBatch · database/auto/generation.el {#api-db9a6f95cb0779ee616d}
+## AutoStageBatch · database/auto/generation.el {#api-e6f2bcae8a19113732d1}
 
 [源码 database/auto/generation.el:310](https://github.com/steve02081504/el/blob/master/src/stdlib/database/auto/generation.el#L310)
 
 ```el-signature
-class DbAutoStageBatch
+class AutoStageBatch
 ```
 
-## DbAutoMvccProvider · database/auto/mvcc-provider.el {#api-453d65d8aef47acb095f}
+## AutoMvccProvider · database/auto/mvcc-provider.el {#api-a2685e8b02b603db390c}
 
-[源码 database/auto/mvcc-provider.el:138](https://github.com/steve02081504/el/blob/master/src/stdlib/database/auto/mvcc-provider.el#L138)
+[源码 database/auto/mvcc-provider.el:162](https://github.com/steve02081504/el/blob/master/src/stdlib/database/auto/mvcc-provider.el#L162)
 
 ```el-signature
-class DbAutoMvccProvider extends @shared DbRelationProvider
+class AutoMvccProvider extends @shared RelationProvider
 ```
 
-## DbAutoPageCursor · database/auto/mvcc-provider.el {#api-07c634ef781ee20f287e}
+## AutoPageCursor · database/auto/mvcc-provider.el {#api-0bfc31266ba84a4109b7}
 
-[源码 database/auto/mvcc-provider.el:46](https://github.com/steve02081504/el/blob/master/src/stdlib/database/auto/mvcc-provider.el#L46)
+[源码 database/auto/mvcc-provider.el:70](https://github.com/steve02081504/el/blob/master/src/stdlib/database/auto/mvcc-provider.el#L70)
 
 ```el-signature
-class DbAutoPageCursor extends @shared DbRowCursor
+class AutoPageCursor extends @shared RowCursor
 ```
 
-## DbAutoPartitionCache · database/auto/mvcc-provider.el {#api-ede2437b08a156bb018e}
+## AutoPartitionCache · database/auto/mvcc-provider.el {#api-f73f0ce198348d0829c8}
 
-[源码 database/auto/mvcc-provider.el:99](https://github.com/steve02081504/el/blob/master/src/stdlib/database/auto/mvcc-provider.el#L99)
+[源码 database/auto/mvcc-provider.el:123](https://github.com/steve02081504/el/blob/master/src/stdlib/database/auto/mvcc-provider.el#L123)
 
 ```el-signature
-class DbAutoPartitionCache
+class AutoPartitionCache
 ```
 
-## DbAutoTransactionPageCursor · database/auto/mvcc-provider.el {#api-550482565ff13b9eeeb5}
+## AutoTransactionPageCursor · database/auto/mvcc-provider.el {#api-df1ca263ceeff5d41675}
 
-[源码 database/auto/mvcc-provider.el:533](https://github.com/steve02081504/el/blob/master/src/stdlib/database/auto/mvcc-provider.el#L533)
+[源码 database/auto/mvcc-provider.el:527](https://github.com/steve02081504/el/blob/master/src/stdlib/database/auto/mvcc-provider.el#L527)
 
 ```el-signature
-class DbAutoTransactionPageCursor extends @shared DbRowCursor
+class AutoTransactionPageCursor extends @shared RowCursor
 ```
 
-## DbAutoTransactionProvider · database/auto/mvcc-provider.el {#api-76713c477e6dddeb78ba}
+## AutoTransactionProvider · database/auto/mvcc-provider.el {#api-6e5ef20892c93d4e31ab}
 
-[源码 database/auto/mvcc-provider.el:341](https://github.com/steve02081504/el/blob/master/src/stdlib/database/auto/mvcc-provider.el#L341)
+[源码 database/auto/mvcc-provider.el:350](https://github.com/steve02081504/el/blob/master/src/stdlib/database/auto/mvcc-provider.el#L350)
 
 ```el-signature
-class DbAutoTransactionProvider extends @shared DbRelationProvider
+class AutoTransactionProvider extends @shared RelationProvider
 ```
 
-## DbAutoVolatileJournal · database/auto/native-journal.el {#api-9fa9b035193c211a4865}
+## AutoVolatileJournal · database/auto/native-journal.el {#api-cfd4f30ff4f9282ee486}
 
 [源码 database/auto/native-journal.el:17](https://github.com/steve02081504/el/blob/master/src/stdlib/database/auto/native-journal.el#L17)
 
 ```el-signature
-class DbAutoVolatileJournal
+class AutoVolatileJournal
 ```
 
-## DbNativeJournalBatch · database/auto/native-journal.el {#api-63003d3f419d74238903}
+## NativeJournalBatch · database/auto/native-journal.el {#api-15ede7fbd6de96251afc}
 
 [源码 database/auto/native-journal.el:8](https://github.com/steve02081504/el/blob/master/src/stdlib/database/auto/native-journal.el#L8)
 
 ```el-signature
-class DbNativeJournalBatch
+class NativeJournalBatch
 ```
 
-## DbAutoNativeEntry · database/auto/native-store.el {#api-cb54e446fa9209b568e3}
+## AutoNativeEntry · database/auto/native-store.el {#api-e496e8a2b975b9dd2bc1}
 
 [源码 database/auto/native-store.el:16](https://github.com/steve02081504/el/blob/master/src/stdlib/database/auto/native-store.el#L16)
 
 ```el-signature
-class DbAutoNativeEntry
+class AutoNativeEntry
 ```
 
-## DbAutoNativePool · database/auto/native-store.el {#api-e9090d365dd605fc7b1f}
+## AutoNativePool · database/auto/native-store.el {#api-3c6a318201dd8096db6d}
 
 [源码 database/auto/native-store.el:36](https://github.com/steve02081504/el/blob/master/src/stdlib/database/auto/native-store.el#L36)
 
 ```el-signature
-class DbAutoNativePool
+class AutoNativePool
 ```
 
-## DbAutoAdmission · database/auto/options.el {#api-2124842b48b81800dc44}
+## AutoAdmission · database/auto/options.el {#api-8fdff761cd56029db19d}
 
 [源码 database/auto/options.el:151](https://github.com/steve02081504/el/blob/master/src/stdlib/database/auto/options.el#L151)
 
 ```el-signature
-class DbAutoAdmission
+class AutoAdmission
 ```
 
-## DbAutoCommit · database/auto/options.el {#api-a8a0f0bc32abb009b743}
+## AutoCommit · database/auto/options.el {#api-fd1845c43b25869185b3}
 
 [源码 database/auto/options.el:134](https://github.com/steve02081504/el/blob/master/src/stdlib/database/auto/options.el#L134)
 
 ```el-signature
-class DbAutoCommit
+class AutoCommit
 ```
 
-## DbAutoIndex · database/auto/options.el {#api-e4f5301de263deee2374}
+## AutoIndex · database/auto/options.el {#api-1a6be83aed108f187eed}
 
 [源码 database/auto/options.el:11](https://github.com/steve02081504/el/blob/master/src/stdlib/database/auto/options.el#L11)
 
 ```el-signature
-class DbAutoIndex
+class AutoIndex
 ```
 
-## DbAutoOptions · database/auto/options.el {#api-a560b7016f60786b8434}
+## AutoOptions · database/auto/options.el {#api-b99c248b061ce9be19fb}
 
 [源码 database/auto/options.el:42](https://github.com/steve02081504/el/blob/master/src/stdlib/database/auto/options.el#L42)
 
 ```el-signature
-class DbAutoOptions
+class AutoOptions
 ```
 
-## DbAutoRowCodec · database/auto/row-codec.el {#api-e7a14427f59e03a3fbce}
+## AutoRowCodec · database/auto/row-codec.el {#api-56799cb21f23fc828d4c}
 
 [源码 database/auto/row-codec.el:22](https://github.com/steve02081504/el/blob/master/src/stdlib/database/auto/row-codec.el#L22)
 
 ```el-signature
-class DbAutoRowCodec extends RowCodecBase
+class AutoRowCodec extends RowCodecBase
 ```
 
-## DbBatch · database/batch.el {#api-588a29f390fc54db5b6b}
+## RowBatch · database/batch.el {#api-47490d53bc977c7274f0}
 
 [源码 database/batch.el:9](https://github.com/steve02081504/el/blob/master/src/stdlib/database/batch.el#L9)
 
 ```el-signature
-class DbBatch
+class RowBatch
 ```
 
 ## ClusterNode · database/cluster/cluster-node.el {#api-ae48e4e454308bacc8a5}
@@ -17042,9 +17106,17 @@ class PeerFrameRouter
 class RaftClientHandler
 ```
 
+## ReplicationNodeClock · database/cluster/node-service.el {#api-47f72b8765f6292d210c}
+
+[源码 database/cluster/node-service.el:152](https://github.com/steve02081504/el/blob/master/src/stdlib/database/cluster/node-service.el#L152)
+
+```el-signature
+class ReplicationNodeClock
+```
+
 ## ReplicationNodeService · database/cluster/node-service.el {#api-134fd4cdeed41c63c69b}
 
-[源码 database/cluster/node-service.el:157](https://github.com/steve02081504/el/blob/master/src/stdlib/database/cluster/node-service.el#L157)
+[源码 database/cluster/node-service.el:167](https://github.com/steve02081504/el/blob/master/src/stdlib/database/cluster/node-service.el#L167)
 
 ```el-signature
 class ReplicationNodeService
@@ -17058,76 +17130,76 @@ class ReplicationNodeService
 class ReplicationNodeServiceOptions
 ```
 
-## DbDistributedReadpoint · database/cluster/readpoint.el {#api-d1cd115bf911c3153cc4}
+## DistributedReadpoint · database/cluster/readpoint.el {#api-926df340491e073962d5}
 
 [源码 database/cluster/readpoint.el:514](https://github.com/steve02081504/el/blob/master/src/stdlib/database/cluster/readpoint.el#L514)
 
 ```el-signature
-class DbDistributedReadpoint
+class DistributedReadpoint
 ```
 
-## DbLocalReadpointShard · database/cluster/readpoint.el {#api-a54882233112d077f1a6}
+## LocalReadpointShard · database/cluster/readpoint.el {#api-ea6b113cb0eab21746af}
 
 [源码 database/cluster/readpoint.el:107](https://github.com/steve02081504/el/blob/master/src/stdlib/database/cluster/readpoint.el#L107)
 
 ```el-signature
-class DbLocalReadpointShard
+class LocalReadpointShard
 ```
 
-## DbReadpointCleanupError · database/cluster/readpoint.el {#api-e9f68da1967edd70e037}
+## ReadpointCleanupError · database/cluster/readpoint.el {#api-84bc0ef544180c5d60fd}
 
 [源码 database/cluster/readpoint.el:35](https://github.com/steve02081504/el/blob/master/src/stdlib/database/cluster/readpoint.el#L35)
 
 ```el-signature
-class DbReadpointCleanupError extends Error
+class ReadpointCleanupError extends Error
 ```
 
-## DbReadpointProvider · database/cluster/readpoint.el {#api-359ba79c6c21544f1a65}
+## ReadpointProvider · database/cluster/readpoint.el {#api-d7d2f28ca6ddfa6778e7}
 
 [源码 database/cluster/readpoint.el:410](https://github.com/steve02081504/el/blob/master/src/stdlib/database/cluster/readpoint.el#L410)
 
 ```el-signature
-class DbReadpointProvider extends @shared DbRelationProvider
+class ReadpointProvider extends @shared RelationProvider
 ```
 
-## DbReadpointRequirement · database/cluster/readpoint.el {#api-e8bdd26e7145be7bc1a0}
+## ReadpointRequirement · database/cluster/readpoint.el {#api-473dfba22e85d74281ae}
 
 [源码 database/cluster/readpoint.el:53](https://github.com/steve02081504/el/blob/master/src/stdlib/database/cluster/readpoint.el#L53)
 
 ```el-signature
-class DbReadpointRequirement
+class ReadpointRequirement
 ```
 
-## DbReadpointShardPoint · database/cluster/readpoint.el {#api-78b6f68d3925f0ac0082}
+## ReadpointShardPoint · database/cluster/readpoint.el {#api-dfbdc70d415abce306f6}
 
 [源码 database/cluster/readpoint.el:83](https://github.com/steve02081504/el/blob/master/src/stdlib/database/cluster/readpoint.el#L83)
 
 ```el-signature
-class DbReadpointShardPoint
+class ReadpointShardPoint
 ```
 
-## DbRemoteReadpointCursor · database/cluster/readpoint.el {#api-3f2704bdb2eb514e9dac}
+## RemoteReadpointCursor · database/cluster/readpoint.el {#api-7ad1706652f65df2d3ac}
 
 [源码 database/cluster/readpoint.el:311](https://github.com/steve02081504/el/blob/master/src/stdlib/database/cluster/readpoint.el#L311)
 
 ```el-signature
-class DbRemoteReadpointCursor extends @shared DbRowCursor
+class RemoteReadpointCursor extends @shared RowCursor
 ```
 
-## DbRemoteReadpointShard · database/cluster/readpoint.el {#api-8f22d83023c9740a5d3a}
+## RemoteReadpointShard · database/cluster/readpoint.el {#api-e18386023aed65e11af3}
 
 [源码 database/cluster/readpoint.el:234](https://github.com/steve02081504/el/blob/master/src/stdlib/database/cluster/readpoint.el#L234)
 
 ```el-signature
-class DbRemoteReadpointShard
+class RemoteReadpointShard
 ```
 
-## DbScopedReadpointCursor · database/cluster/readpoint.el {#api-ce75d4b9caadf4744b50}
+## ScopedReadpointCursor · database/cluster/readpoint.el {#api-649c5678772720997be3}
 
 [源码 database/cluster/readpoint.el:384](https://github.com/steve02081504/el/blob/master/src/stdlib/database/cluster/readpoint.el#L384)
 
 ```el-signature
-class DbScopedReadpointCursor extends @shared DbRowCursor
+class ScopedReadpointCursor extends @shared RowCursor
 ```
 
 ## ReplicatedDatabase · database/cluster/replicated-database.el {#api-d9385596109dcc5a9fed}
@@ -17202,14 +17274,6 @@ class ShardRange
 class TransferCertificate
 ```
 
-## DbDistributedProvider · database/cluster/shard-rpc.el {#api-e7b075379e94c185d60f}
-
-[源码 database/cluster/shard-rpc.el:695](https://github.com/steve02081504/el/blob/master/src/stdlib/database/cluster/shard-rpc.el#L695)
-
-```el-signature
-class DbDistributedProvider extends @shared DbRelationProvider
-```
-
 ## DecodedStatistics · database/cluster/shard-rpc.el {#api-72b5077975c04cc2e0f3}
 
 [源码 database/cluster/shard-rpc.el:195](https://github.com/steve02081504/el/blob/master/src/stdlib/database/cluster/shard-rpc.el#L195)
@@ -17223,7 +17287,15 @@ class DecodedStatistics
 [源码 database/cluster/shard-rpc.el:871](https://github.com/steve02081504/el/blob/master/src/stdlib/database/cluster/shard-rpc.el#L871)
 
 ```el-signature
-class DistributedIndexCursor extends @shared DbRowCursor
+class DistributedIndexCursor extends @shared RowCursor
+```
+
+## DistributedProvider · database/cluster/shard-rpc.el {#api-f095061b1d5157779ae5}
+
+[源码 database/cluster/shard-rpc.el:695](https://github.com/steve02081504/el/blob/master/src/stdlib/database/cluster/shard-rpc.el#L695)
+
+```el-signature
+class DistributedProvider extends @shared RelationProvider
 ```
 
 ## DistributedShard · database/cluster/shard-rpc.el {#api-0662cfc8b8cfc30adec6}
@@ -17239,7 +17311,7 @@ class DistributedShard
 [源码 database/cluster/shard-rpc.el:571](https://github.com/steve02081504/el/blob/master/src/stdlib/database/cluster/shard-rpc.el#L571)
 
 ```el-signature
-class RemoteShardCursor extends @shared DbRowCursor
+class RemoteShardCursor extends @shared RowCursor
 ```
 
 ## ServerCursor · database/cluster/shard-rpc.el {#api-4689d684c734a2312602}
@@ -17314,28 +17386,28 @@ class TransferBatch
 enum TransferState
 ```
 
-## DbCollectionOptions · database/collection/model.el {#api-8ac7edc62259387d3fb3}
+## CollectionOptions · database/collection/model.el {#api-c1a23b57fe2aa03d8636}
 
 [源码 database/collection/model.el:15](https://github.com/steve02081504/el/blob/master/src/stdlib/database/collection/model.el#L15)
 
 ```el-signature
-class DbCollectionOptions
+class CollectionOptions
 ```
 
-## DbNamedCollectionPlan · database/collection/model.el {#api-01ea3c1957c0d2eb2923}
+## NamedCollectionPlan · database/collection/model.el {#api-e9511cab5ec9a95cb775}
 
 [源码 database/collection/model.el:170](https://github.com/steve02081504/el/blob/master/src/stdlib/database/collection/model.el#L170)
 
 ```el-signature
-class DbNamedCollectionPlan
+class NamedCollectionPlan
 ```
 
-## DbNamedIndexPlan · database/collection/model.el {#api-c4ac0cc1d820ecb50500}
+## NamedIndexPlan · database/collection/model.el {#api-d711bfe6e9869a323c2b}
 
 [源码 database/collection/model.el:133](https://github.com/steve02081504/el/blob/master/src/stdlib/database/collection/model.el#L133)
 
 ```el-signature
-class DbNamedIndexPlan
+class NamedIndexPlan
 ```
 
 ## NativeDatabaseOptions · database/collection/model.el {#api-ec667d1a45a8216d1e6c}
@@ -17346,76 +17418,94 @@ class DbNamedIndexPlan
 class NativeDatabaseOptions
 ```
 
-## DbCollectionProvider · database/collection/provider.el {#api-d255b68f91611e948db8}
+## CollectionProvider · database/collection/provider.el {#api-1f25319681f152b5b1df}
 
 [源码 database/collection/provider.el:14](https://github.com/steve02081504/el/blob/master/src/stdlib/database/collection/provider.el#L14)
 
 ```el-signature
-class DbCollectionProvider extends DbRelationProvider
+class CollectionProvider extends RelationProvider
 ```
 
-## DbCollectionRowCursor · database/collection/provider.el {#api-985f7ae92f99a01c5ded}
+## CollectionRowCursor · database/collection/provider.el {#api-cbfa72391c014ee06e82}
 
 [源码 database/collection/provider.el:247](https://github.com/steve02081504/el/blob/master/src/stdlib/database/collection/provider.el#L247)
 
 ```el-signature
-class DbCollectionRowCursor extends DbRowCursor
+class CollectionRowCursor extends RowCursor
 ```
 
-## DbNamedDeclaration · database/collections.el {#api-f60f9320e97ef9cbfadf}
+## NamedDeclaration · database/collections.el {#api-9ea4aa41229efaa35e1c}
 
 [源码 database/collections.el:52](https://github.com/steve02081504/el/blob/master/src/stdlib/database/collections.el#L52)
 
 ```el-signature
-class DbNamedDeclaration
+class NamedDeclaration
 ```
 
-## DbNativeCollection · database/collections.el {#api-ca709af4b2839642712e}
+## NativeCollection · database/collections.el {#api-fb18269a604d6ac36e08}
 
 [源码 database/collections.el:504](https://github.com/steve02081504/el/blob/master/src/stdlib/database/collections.el#L504)
 
 ```el-signature
-fn DbNativeCollection(row: type): type
+fn NativeCollection(row: type): type
 ```
 
-## DbNativeCollectionChanges · database/collections.el {#api-63f0c1fbe38ef9095f4f}
+## NativeCollectionChanges · database/collections.el {#api-8657a38f90a97b757511}
 
 [源码 database/collections.el:752](https://github.com/steve02081504/el/blob/master/src/stdlib/database/collections.el#L752)
 
 ```el-signature
-fn DbNativeCollectionChanges(row: type): type
+fn NativeCollectionChanges(row: type): type
 ```
 
-## DbNativeCollectionSnapshot · database/collections.el {#api-98197f9b8ff751037815}
+## NativeCollectionSnapshot · database/collections.el {#api-029ab45dadced3614652}
 
 [源码 database/collections.el:671](https://github.com/steve02081504/el/blob/master/src/stdlib/database/collections.el#L671)
 
 ```el-signature
-fn DbNativeCollectionSnapshot(row: type): type
+fn NativeCollectionSnapshot(row: type): type
 ```
 
-## DbNativeDatabase · database/collections.el {#api-c83f9dbfb3a16cff3fde}
-
-[源码 database/collections.el:188](https://github.com/steve02081504/el/blob/master/src/stdlib/database/collections.el#L188)
-
-```el-signature
-class DbNativeDatabase
-```
-
-## DbNativeSource · database/collections.el {#api-390f655f413eb624c474}
+## NativeCollectionSource · database/collections.el {#api-56be716da2059bdd254c}
 
 [源码 database/collections.el:131](https://github.com/steve02081504/el/blob/master/src/stdlib/database/collections.el#L131)
 
 ```el-signature
-fn DbNativeSource(row: type): type
+fn NativeCollectionSource(row: type): type
 ```
 
-## DbNativeTransaction · database/collections.el {#api-bf621f9d0e7462ab7568}
+## NativeDatabase · database/collections.el {#api-8ccb2398b541da3637db}
+
+[源码 database/collections.el:188](https://github.com/steve02081504/el/blob/master/src/stdlib/database/collections.el#L188)
+
+```el-signature
+class NativeDatabase
+```
+
+## NativeTransaction · database/collections.el {#api-6e5442866551946ba8e4}
 
 [源码 database/collections.el:821](https://github.com/steve02081504/el/blob/master/src/stdlib/database/collections.el#L821)
 
 ```el-signature
-class DbNativeTransaction
+class NativeTransaction
+```
+
+## ColumnBatch · database/column-batch.el {#api-1bd2ba0b9ff66d8822db}
+
+[源码 database/column-batch.el:47](https://github.com/steve02081504/el/blob/master/src/stdlib/database/column-batch.el#L47)
+
+```el-signature
+class ColumnBatch
+```
+
+[API 文档](modules/database/column-batch.md#api-1bd2ba0b9ff66d8822db)
+
+## ColumnBatchStorage · database/column-batch.el {#api-ad65b02745627086b74f}
+
+[源码 database/column-batch.el:14](https://github.com/steve02081504/el/blob/master/src/stdlib/database/column-batch.el#L14)
+
+```el-signature
+class ColumnBatchStorage
 ```
 
 ## ColumnLane · database/column-batch.el {#api-9a696cc1dcdf5d28ac6a}
@@ -17426,107 +17516,155 @@ class DbNativeTransaction
 class ColumnLane
 ```
 
-## DbColumnBatch · database/column-batch.el {#api-c58c7a452ae28056bd07}
+## ColumnProjectionStorage · database/column-batch.el {#api-c2652470f154f6de9098}
 
-[源码 database/column-batch.el:42](https://github.com/steve02081504/el/blob/master/src/stdlib/database/column-batch.el#L42)
-
-```el-signature
-class DbColumnBatch
-```
-
-[API 文档](modules/database/column-batch.md#api-c58c7a452ae28056bd07)
-
-## DbColumnView · database/column-batch.el {#api-79979447f9f1041222e9}
-
-[源码 database/column-batch.el:22](https://github.com/steve02081504/el/blob/master/src/stdlib/database/column-batch.el#L22)
+[源码 database/column-batch.el:182](https://github.com/steve02081504/el/blob/master/src/stdlib/database/column-batch.el#L182)
 
 ```el-signature
-class DbColumnView
+class ColumnProjectionStorage extends @shared ColumnBatchStorage
 ```
 
-[API 文档](modules/database/column-batch.md#api-79979447f9f1041222e9)
+## ColumnView · database/column-batch.el {#api-1736e7fb6d2bc73dc0fc}
 
-## DbCostModel · database/cost.el {#api-a16417d834e65f19dda9}
-
-[源码 database/cost.el:137](https://github.com/steve02081504/el/blob/master/src/stdlib/database/cost.el#L137)
+[源码 database/column-batch.el:27](https://github.com/steve02081504/el/blob/master/src/stdlib/database/column-batch.el#L27)
 
 ```el-signature
-class DbCostModel
+class ColumnView
 ```
 
-## DbPredicatePoint · database/cost.el {#api-35492accdae4c8cac173}
+[API 文档](modules/database/column-batch.md#api-1736e7fb6d2bc73dc0fc)
 
-[源码 database/cost.el:90](https://github.com/steve02081504/el/blob/master/src/stdlib/database/cost.el#L90)
+## CostModel · database/cost.el {#api-f13aec04798a6bd053a8}
+
+[源码 database/cost.el:148](https://github.com/steve02081504/el/blob/master/src/stdlib/database/cost.el#L148)
 
 ```el-signature
-class DbPredicatePoint
+class CostModel
 ```
 
-## DbCsvBlank · database/csv-import.el {#api-a7b6d293291fe33aa387}
+## PredicatePoint · database/cost.el {#api-092966ec78d10f918ddb}
 
-[源码 database/csv-import.el:16](https://github.com/steve02081504/el/blob/master/src/stdlib/database/csv-import.el#L16)
+[源码 database/cost.el:101](https://github.com/steve02081504/el/blob/master/src/stdlib/database/cost.el#L101)
 
 ```el-signature
-enum DbCsvBlank
+class PredicatePoint
 ```
 
-## DbCsvField · database/csv-import.el {#api-346bc807f163d589ba6c}
+## CsvBlank · database/csv-import.el {#api-7e25aef5e38947071df7}
+
+[源码 database/csv-import.el:19](https://github.com/steve02081504/el/blob/master/src/stdlib/database/csv-import.el#L19)
+
+```el-signature
+enum CsvBlank
+```
+
+## CsvColumnLane · database/csv-import.el {#api-7a8268993deb8b0dd36f}
+
+[源码 database/csv-import.el:131](https://github.com/steve02081504/el/blob/master/src/stdlib/database/csv-import.el#L131)
+
+```el-signature
+class CsvColumnLane
+```
+
+## CsvColumnStorage · database/csv-import.el {#api-6895b754aac8aa5c2769}
+
+[源码 database/csv-import.el:136](https://github.com/steve02081504/el/blob/master/src/stdlib/database/csv-import.el#L136)
+
+```el-signature
+class CsvColumnStorage extends @shared ColumnBatchStorage
+```
+
+## CsvField · database/csv-import.el {#api-de98ba0f42198683dab6}
+
+[源码 database/csv-import.el:42](https://github.com/steve02081504/el/blob/master/src/stdlib/database/csv-import.el#L42)
+
+```el-signature
+class CsvField
+```
+
+## CsvNullableBool · database/csv-import.el {#api-8b2a337e313fbb15cda7}
+
+[源码 database/csv-import.el:36](https://github.com/steve02081504/el/blob/master/src/stdlib/database/csv-import.el#L36)
+
+```el-signature
+let CsvNullableBool: type = Bool | nil_t
+```
+
+## CsvNullableNumber · database/csv-import.el {#api-f5d46a535e249ad938ee}
 
 [源码 database/csv-import.el:35](https://github.com/steve02081504/el/blob/master/src/stdlib/database/csv-import.el#L35)
 
 ```el-signature
-class DbCsvField
+let CsvNullableNumber: type = Number | nil_t
 ```
 
-## DbCsvSchema · database/csv-import.el {#api-c487f1bac641f77d310a}
+## CsvNullableText · database/csv-import.el {#api-6a8ab5be9aae79756f4d}
 
-[源码 database/csv-import.el:73](https://github.com/steve02081504/el/blob/master/src/stdlib/database/csv-import.el#L73)
+[源码 database/csv-import.el:34](https://github.com/steve02081504/el/blob/master/src/stdlib/database/csv-import.el#L34)
 
 ```el-signature
-class DbCsvSchema
+let CsvNullableText: type = Text | nil_t
 ```
 
-## DbCsvSource · database/csv-import.el {#api-8b9e93d3deff24e77e71}
+## CsvSchema · database/csv-import.el {#api-1b961be85803b501e4cc}
 
-[源码 database/csv-import.el:205](https://github.com/steve02081504/el/blob/master/src/stdlib/database/csv-import.el#L205)
+[源码 database/csv-import.el:90](https://github.com/steve02081504/el/blob/master/src/stdlib/database/csv-import.el#L90)
 
 ```el-signature
-class DbCsvSource extends @shared DbRelationProvider
+class CsvSchema
 ```
 
-[API 文档](modules/database/csv-import.md#api-8b9e93d3deff24e77e71)
+## CsvSource · database/csv-import.el {#api-92d7e6e6edac6abbcc46}
 
-## DbTypedCsvCursor · database/csv-import.el {#api-fd4f6da7fbcb16fe82cb}
-
-[源码 database/csv-import.el:114](https://github.com/steve02081504/el/blob/master/src/stdlib/database/csv-import.el#L114)
+[源码 database/csv-import.el:372](https://github.com/steve02081504/el/blob/master/src/stdlib/database/csv-import.el#L372)
 
 ```el-signature
-class DbTypedCsvCursor extends @shared DbRowCursor
+class CsvSource extends @shared RelationProvider
 ```
 
-## DbArrayRowCursor · database/cursor.el {#api-443223de36250682b2df}
+[API 文档](modules/database/csv-import.md#api-92d7e6e6edac6abbcc46)
 
-[源码 database/cursor.el:29](https://github.com/steve02081504/el/blob/master/src/stdlib/database/cursor.el#L29)
+## TypedCsvCursor · database/csv-import.el {#api-f2bff691de68e643360d}
+
+[源码 database/csv-import.el:186](https://github.com/steve02081504/el/blob/master/src/stdlib/database/csv-import.el#L186)
 
 ```el-signature
-class DbArrayRowCursor extends @shared DbRowCursor
+class TypedCsvCursor extends @shared RowCursor
 ```
 
-## DbEmptyRowCursor · database/cursor.el {#api-148d835a174474c807bc}
+## ArrayRowCursor · database/cursor.el {#api-0ac48d9ae7ca8396eecd}
 
-[源码 database/cursor.el:72](https://github.com/steve02081504/el/blob/master/src/stdlib/database/cursor.el#L72)
+[源码 database/cursor.el:41](https://github.com/steve02081504/el/blob/master/src/stdlib/database/cursor.el#L41)
 
 ```el-signature
-class DbEmptyRowCursor extends @shared DbRowCursor
+class ArrayRowCursor extends @shared RowCursor
 ```
 
-## DbRowCursor · database/cursor.el {#api-78b73e07e40d793b3722}
+## EmptyRowCursor · database/cursor.el {#api-9f92713a3d8167dbb6ed}
 
-[源码 database/cursor.el:18](https://github.com/steve02081504/el/blob/master/src/stdlib/database/cursor.el#L18)
+[源码 database/cursor.el:84](https://github.com/steve02081504/el/blob/master/src/stdlib/database/cursor.el#L84)
 
 ```el-signature
-class DbRowCursor
+class EmptyRowCursor extends @shared RowCursor
 ```
+
+## RowCursor · database/cursor.el {#api-1381d7dce15bbb879597}
+
+[源码 database/cursor.el:20](https://github.com/steve02081504/el/blob/master/src/stdlib/database/cursor.el#L20)
+
+```el-signature
+class RowCursor
+```
+
+## CommitReceipt · database/engine.el {#api-44932a21a817f90a9655}
+
+[源码 database/engine.el:99](https://github.com/steve02081504/el/blob/master/src/stdlib/database/engine.el#L99)
+
+```el-signature
+class CommitReceipt
+```
+
+[API 文档](modules/database/engine.md#api-44932a21a817f90a9655)
 
 ## DatabaseEngine · database/engine.el {#api-108a100299f4ad577de0}
 
@@ -17536,522 +17674,536 @@ class DbRowCursor
 class DatabaseEngine
 ```
 
-## DbCommitReceipt · database/engine.el {#api-4c7416ad3becfa0dca22}
-
-[源码 database/engine.el:99](https://github.com/steve02081504/el/blob/master/src/stdlib/database/engine.el#L99)
-
-```el-signature
-class DbCommitReceipt
-```
-
-[API 文档](modules/database/engine.md#api-4c7416ad3becfa0dca22)
-
-## DbEngineOptions · database/engine.el {#api-a519c385d5e1dcf7f447}
+## EngineOptions · database/engine.el {#api-6a6621c3f7cdee0ffcec}
 
 [源码 database/engine.el:47](https://github.com/steve02081504/el/blob/master/src/stdlib/database/engine.el#L47)
 
 ```el-signature
-class DbEngineOptions
+class EngineOptions
 ```
 
-[API 文档](modules/database/engine.md#api-a519c385d5e1dcf7f447)
+[API 文档](modules/database/engine.md#api-6a6621c3f7cdee0ffcec)
 
-## DbReadSession · database/engine.el {#api-a8f548f5797b8644cf95}
+## ReadSession · database/engine.el {#api-8af13d6643b28bf103ac}
 
 [源码 database/engine.el:361](https://github.com/steve02081504/el/blob/master/src/stdlib/database/engine.el#L361)
 
 ```el-signature
-class DbReadSession
+class ReadSession
 ```
 
-## DbRestoreWriter · database/engine.el {#api-f5efa423c4902d05198e}
+## RestoreWriter · database/engine.el {#api-b367c707178f88150647}
 
 [源码 database/engine.el:299](https://github.com/steve02081504/el/blob/master/src/stdlib/database/engine.el#L299)
 
 ```el-signature
-class DbRestoreWriter
+class RestoreWriter
 ```
 
-## DbWriteSession · database/engine.el {#api-620967b02d7349eb7641}
+## WriteSession · database/engine.el {#api-ba9e48b70eb303b41947}
 
 [源码 database/engine.el:142](https://github.com/steve02081504/el/blob/master/src/stdlib/database/engine.el#L142)
 
 ```el-signature
-class DbWriteSession
+class WriteSession
 ```
 
-## DbExecutionMemory · database/execution-budget.el {#api-c34afaf72d5848b7f3b2}
+## ExecutionMemory · database/execution-budget.el {#api-51a8a86d919ba249760b}
 
 [源码 database/execution-budget.el:8](https://github.com/steve02081504/el/blob/master/src/stdlib/database/execution-budget.el#L8)
 
 ```el-signature
-class DbExecutionMemory
+class ExecutionMemory
 ```
 
-## DbCancelEntry · database/execution.el {#api-a7555189fa09fde1bdcd}
+## CancelEntry · database/execution.el {#api-793410e8e6d292a7fd60}
 
-[源码 database/execution.el:99](https://github.com/steve02081504/el/blob/master/src/stdlib/database/execution.el#L99)
+[源码 database/execution.el:106](https://github.com/steve02081504/el/blob/master/src/stdlib/database/execution.el#L106)
 
 ```el-signature
-class DbCancelEntry
+class CancelEntry
 ```
 
-## DbCancelRecord · database/execution.el {#api-9d850937117f4f5a4f45}
+## CancelRecord · database/execution.el {#api-f9fb225764c55742601d}
 
-[源码 database/execution.el:105](https://github.com/steve02081504/el/blob/master/src/stdlib/database/execution.el#L105)
+[源码 database/execution.el:112](https://github.com/steve02081504/el/blob/master/src/stdlib/database/execution.el#L112)
 
 ```el-signature
-let DbCancelRecord: type
+let CancelRecord: type
 ```
 
-## DbCancelRegistry · database/execution.el {#api-06c66494ecdeaf0d98fe}
+## CancelRegistry · database/execution.el {#api-ec84b83e24e5bc9fc748}
 
-[源码 database/execution.el:104](https://github.com/steve02081504/el/blob/master/src/stdlib/database/execution.el#L104)
+[源码 database/execution.el:111](https://github.com/steve02081504/el/blob/master/src/stdlib/database/execution.el#L111)
 
 ```el-signature
-let DbCancelRegistry: type
+let CancelRegistry: type
 ```
 
-## DbExecution · database/execution.el {#api-eaecb7ad725daafcc211}
+## Execution · database/execution.el {#api-e2ad4bd72f4ec7c53a3a}
 
-[源码 database/execution.el:161](https://github.com/steve02081504/el/blob/master/src/stdlib/database/execution.el#L161)
+[源码 database/execution.el:168](https://github.com/steve02081504/el/blob/master/src/stdlib/database/execution.el#L168)
 
 ```el-signature
-class DbExecution
+class Execution
 ```
 
-[API 文档](modules/database/execution.md#api-eaecb7ad725daafcc211)
+[API 文档](modules/database/execution.md#api-e2ad4bd72f4ec7c53a3a)
 
-## DbExecutionCaller · database/execution.el {#api-e6b580cc8234a7ab9f44}
+## ExecutionCaller · database/execution.el {#api-eaef8c0a9c27df7d1891}
 
-[源码 database/execution.el:119](https://github.com/steve02081504/el/blob/master/src/stdlib/database/execution.el#L119)
+[源码 database/execution.el:126](https://github.com/steve02081504/el/blob/master/src/stdlib/database/execution.el#L126)
 
 ```el-signature
-class DbExecutionCaller
+class ExecutionCaller
 ```
 
-## DbExecutionCursor · database/execution.el {#api-85c426259fece3a9e5de}
+## ExecutionCursor · database/execution.el {#api-e5c4cc2e7bf548a14869}
 
-[源码 database/execution.el:609](https://github.com/steve02081504/el/blob/master/src/stdlib/database/execution.el#L609)
+[源码 database/execution.el:616](https://github.com/steve02081504/el/blob/master/src/stdlib/database/execution.el#L616)
 
 ```el-signature
-class DbExecutionCursor extends @shared DbRowCursor
+class ExecutionCursor extends @shared RowCursor
 ```
 
-## DbExecutionCursorState · database/execution.el {#api-c30b101b4a9013b8a92c}
+## ExecutionCursorState · database/execution.el {#api-c083d3169f6933aac4ca}
 
-[源码 database/execution.el:535](https://github.com/steve02081504/el/blob/master/src/stdlib/database/execution.el#L535)
+[源码 database/execution.el:542](https://github.com/steve02081504/el/blob/master/src/stdlib/database/execution.el#L542)
 
 ```el-signature
-class DbExecutionCursorState
+class ExecutionCursorState
 ```
 
-## DbExecutionMetrics · database/execution.el {#api-b962f97b0a95ecb2af2b}
+## ExecutionMetrics · database/execution.el {#api-bf600535588019919bc6}
 
 [源码 database/execution.el:29](https://github.com/steve02081504/el/blob/master/src/stdlib/database/execution.el#L29)
 
 ```el-signature
-class DbExecutionMetrics
+class ExecutionMetrics
 ```
 
-## DbExecutionOperation · database/execution.el {#api-af4b1a7103a786a4b06a}
+## ExecutionOperation · database/execution.el {#api-2b28369b550594444202}
 
-[源码 database/execution.el:124](https://github.com/steve02081504/el/blob/master/src/stdlib/database/execution.el#L124)
+[源码 database/execution.el:131](https://github.com/steve02081504/el/blob/master/src/stdlib/database/execution.el#L131)
 
 ```el-signature
-class DbExecutionOperation
+class ExecutionOperation
 ```
 
-## DbOperationRegistry · database/execution.el {#api-616b4e03b70a4278f0aa}
+## OperationRegistry · database/execution.el {#api-560bd069992300ff1c58}
 
-[源码 database/execution.el:140](https://github.com/steve02081504/el/blob/master/src/stdlib/database/execution.el#L140)
+[源码 database/execution.el:147](https://github.com/steve02081504/el/blob/master/src/stdlib/database/execution.el#L147)
 
 ```el-signature
-let DbOperationRegistry: type
+let OperationRegistry: type
 ```
 
-## DbRelationBinding · database/execution.el {#api-14ec55c03171cd9eb3e4}
+## RelationBinding · database/execution.el {#api-50b1885ca4868f4129ed}
 
-[源码 database/execution.el:143](https://github.com/steve02081504/el/blob/master/src/stdlib/database/execution.el#L143)
+[源码 database/execution.el:150](https://github.com/steve02081504/el/blob/master/src/stdlib/database/execution.el#L150)
 
 ```el-signature
-class DbRelationBinding
+class RelationBinding
 ```
 
-## DbExternalSorter · database/external-sort.el {#api-d47482fcc515959e3a08}
+## ExternalSorter · database/external-sort.el {#api-a5b56dc917ebc58dc316}
 
-[源码 database/external-sort.el:260](https://github.com/steve02081504/el/blob/master/src/stdlib/database/external-sort.el#L260)
+[源码 database/external-sort.el:279](https://github.com/steve02081504/el/blob/master/src/stdlib/database/external-sort.el#L279)
 
 ```el-signature
-class DbExternalSorter
+class ExternalSorter
 ```
 
-## DbSortArrayStream · database/external-sort.el {#api-c62899248f0a0dbcab50}
+## SortArrayStream · database/external-sort.el {#api-5855dfc4b105dd91e982}
 
-[源码 database/external-sort.el:111](https://github.com/steve02081504/el/blob/master/src/stdlib/database/external-sort.el#L111)
+[源码 database/external-sort.el:130](https://github.com/steve02081504/el/blob/master/src/stdlib/database/external-sort.el#L130)
 
 ```el-signature
-class DbSortArrayStream extends @shared DbRowStream
+class SortArrayStream extends @shared RowStream
 ```
 
-## DbSortEntry · database/external-sort.el {#api-cfb255f1c3b51b4376a9}
+## SortEntry · database/external-sort.el {#api-4db3e00b3489ca4e80e8}
 
-[源码 database/external-sort.el:20](https://github.com/steve02081504/el/blob/master/src/stdlib/database/external-sort.el#L20)
+[源码 database/external-sort.el:33](https://github.com/steve02081504/el/blob/master/src/stdlib/database/external-sort.el#L33)
 
 ```el-signature
-class DbSortEntry
+class SortEntry
 ```
 
-## DbSortHeadHeap · database/external-sort.el {#api-baf78b5f51d480eb1abf}
+## SortHeadHeap · database/external-sort.el {#api-e2072ea48c65f7bf2f40}
 
-[源码 database/external-sort.el:75](https://github.com/steve02081504/el/blob/master/src/stdlib/database/external-sort.el#L75)
+[源码 database/external-sort.el:94](https://github.com/steve02081504/el/blob/master/src/stdlib/database/external-sort.el#L94)
 
 ```el-signature
-class DbSortHeadHeap
+class SortHeadHeap
 ```
 
-## DbSortMergeStream · database/external-sort.el {#api-a088bfe1b632db1fe15d}
+## SortMergeStream · database/external-sort.el {#api-2544190e22106d10dcd0}
 
-[源码 database/external-sort.el:170](https://github.com/steve02081504/el/blob/master/src/stdlib/database/external-sort.el#L170)
+[源码 database/external-sort.el:189](https://github.com/steve02081504/el/blob/master/src/stdlib/database/external-sort.el#L189)
 
 ```el-signature
-class DbSortMergeStream extends @shared DbRowStream
+class SortMergeStream extends @shared RowStream
 ```
 
-## DbJoinCandidate · database/join-order.el {#api-1ff8f0ab4b2110bfb048}
+## FiniteScanCursor · database/finite-provider.el {#api-98071b31eb1fffaf1087}
+
+[源码 database/finite-provider.el:10](https://github.com/steve02081504/el/blob/master/src/stdlib/database/finite-provider.el#L10)
+
+```el-signature
+class FiniteScanCursor extends @shared RowCursor
+```
+
+## FiniteScanProvider · database/finite-provider.el {#api-a5c4a1ad1bda414691a4}
+
+[源码 database/finite-provider.el:55](https://github.com/steve02081504/el/blob/master/src/stdlib/database/finite-provider.el#L55)
+
+```el-signature
+class FiniteScanProvider extends @shared RelationProvider
+```
+
+## JoinCandidate · database/join-order.el {#api-9bd61aa747f36b28492d}
 
 [源码 database/join-order.el:17](https://github.com/steve02081504/el/blob/master/src/stdlib/database/join-order.el#L17)
 
 ```el-signature
-class DbJoinCandidate
+class JoinCandidate
 ```
 
-## DbJoinEdge · database/join-order.el {#api-f2fde25ede59677b2f8d}
+## JoinEdge · database/join-order.el {#api-8b27c2cb517344aa7430}
 
 [源码 database/join-order.el:9](https://github.com/steve02081504/el/blob/master/src/stdlib/database/join-order.el#L9)
 
 ```el-signature
-class DbJoinEdge
+class JoinEdge
 ```
 
-## DbJoinEnumerator · database/join-order.el {#api-dc4b912b3a996352d407}
+## JoinEnumerator · database/join-order.el {#api-a772172e8008d4d7cb22}
 
 [源码 database/join-order.el:61](https://github.com/steve02081504/el/blob/master/src/stdlib/database/join-order.el#L61)
 
 ```el-signature
-class DbJoinEnumerator
+class JoinEnumerator
 ```
 
-## DbJoinOrderResult · database/join-order.el {#api-6a16d6759a9ef97eb77a}
+## JoinOrderResult · database/join-order.el {#api-d49b0ce4d6500a815d81}
 
 [源码 database/join-order.el:24](https://github.com/steve02081504/el/blob/master/src/stdlib/database/join-order.el#L24)
 
 ```el-signature
-class DbJoinOrderResult
+class JoinOrderResult
 ```
 
-## DbAggregatePlan · database/logical.el {#api-1ce02f88bb0b0065a72b}
+## AggregatePlan · database/logical.el {#api-9ce6e6515d236d367ed5}
 
-[源码 database/logical.el:380](https://github.com/steve02081504/el/blob/master/src/stdlib/database/logical.el#L380)
+[源码 database/logical.el:396](https://github.com/steve02081504/el/blob/master/src/stdlib/database/logical.el#L396)
 
 ```el-signature
-class DbAggregatePlan extends @shared DbLogicalPlan
+class AggregatePlan extends @shared LogicalPlan
 ```
 
-## DbApplyPlan · database/logical.el {#api-44e276c083959955e793}
+## ApplyPlan · database/logical.el {#api-6a07b1e4db722c05681e}
 
-[源码 database/logical.el:464](https://github.com/steve02081504/el/blob/master/src/stdlib/database/logical.el#L464)
+[源码 database/logical.el:480](https://github.com/steve02081504/el/blob/master/src/stdlib/database/logical.el#L480)
 
 ```el-signature
-class DbApplyPlan extends @shared DbLogicalPlan
+class ApplyPlan extends @shared LogicalPlan
 ```
 
-## DbAsOfPlan · database/logical.el {#api-d90555f9e3f3f254f44b}
+## AsOfPlan · database/logical.el {#api-79e59350836f646152bb}
 
-[源码 database/logical.el:677](https://github.com/steve02081504/el/blob/master/src/stdlib/database/logical.el#L677)
+[源码 database/logical.el:693](https://github.com/steve02081504/el/blob/master/src/stdlib/database/logical.el#L693)
 
 ```el-signature
-class DbAsOfPlan extends @shared DbLogicalPlan
+class AsOfPlan extends @shared LogicalPlan
 ```
 
-## DbDistinctPlan · database/logical.el {#api-7adecd0d4cdfe7c6b148}
+## DistinctPlan · database/logical.el {#api-06186c299360961dfb00}
 
-[源码 database/logical.el:283](https://github.com/steve02081504/el/blob/master/src/stdlib/database/logical.el#L283)
+[源码 database/logical.el:299](https://github.com/steve02081504/el/blob/master/src/stdlib/database/logical.el#L299)
 
 ```el-signature
-class DbDistinctPlan extends @shared DbLogicalPlan
+class DistinctPlan extends @shared LogicalPlan
 ```
 
-## DbFilterPlan · database/logical.el {#api-947b935c90eaf3c72927}
+## FilterPlan · database/logical.el {#api-a5be3d491abf5c20729e}
 
-[源码 database/logical.el:123](https://github.com/steve02081504/el/blob/master/src/stdlib/database/logical.el#L123)
+[源码 database/logical.el:124](https://github.com/steve02081504/el/blob/master/src/stdlib/database/logical.el#L124)
 
 ```el-signature
-class DbFilterPlan extends @shared DbLogicalPlan
+class FilterPlan extends @shared LogicalPlan
 ```
 
-## DbGroupPlan · database/logical.el {#api-4bf1702984416214148a}
+## GroupPlan · database/logical.el {#api-5338d03a8faaed2fcda3}
 
-[源码 database/logical.el:317](https://github.com/steve02081504/el/blob/master/src/stdlib/database/logical.el#L317)
+[源码 database/logical.el:333](https://github.com/steve02081504/el/blob/master/src/stdlib/database/logical.el#L333)
 
 ```el-signature
-class DbGroupPlan extends @shared DbLogicalPlan
+class GroupPlan extends @shared LogicalPlan
 ```
 
-## DbJoinKind · database/logical.el {#api-37b7a76a0df42521729f}
+## JoinKind · database/logical.el {#api-df7f1d2f05d9acfe9cb0}
 
-[源码 database/logical.el:180](https://github.com/steve02081504/el/blob/master/src/stdlib/database/logical.el#L180)
+[源码 database/logical.el:181](https://github.com/steve02081504/el/blob/master/src/stdlib/database/logical.el#L181)
 
 ```el-signature
-enum DbJoinKind
+enum JoinKind
 ```
 
-## DbJoinPlan · database/logical.el {#api-6a66d23a200e0041f862}
+## JoinPlan · database/logical.el {#api-99fd3a85cdf48f266f4a}
 
-[源码 database/logical.el:192](https://github.com/steve02081504/el/blob/master/src/stdlib/database/logical.el#L192)
+[源码 database/logical.el:193](https://github.com/steve02081504/el/blob/master/src/stdlib/database/logical.el#L193)
 
 ```el-signature
-class DbJoinPlan extends @shared DbLogicalPlan
+class JoinPlan extends @shared LogicalPlan
 ```
 
-## DbLogicalPlan · database/logical.el {#api-1b46c619e4b56e44945b}
+## LogicalPlan · database/logical.el {#api-6921cb82ee8f90dcd7ed}
 
-[源码 database/logical.el:30](https://github.com/steve02081504/el/blob/master/src/stdlib/database/logical.el#L30)
+[源码 database/logical.el:31](https://github.com/steve02081504/el/blob/master/src/stdlib/database/logical.el#L31)
 
 ```el-signature
-class DbLogicalPlan
+class LogicalPlan
 ```
 
-## DbProjectPlan · database/logical.el {#api-b7e336ce20344a36b821}
+## ProjectPlan · database/logical.el {#api-d44075e69782c4793fce}
 
-[源码 database/logical.el:147](https://github.com/steve02081504/el/blob/master/src/stdlib/database/logical.el#L147)
+[源码 database/logical.el:148](https://github.com/steve02081504/el/blob/master/src/stdlib/database/logical.el#L148)
 
 ```el-signature
-class DbProjectPlan extends @shared DbLogicalPlan
+class ProjectPlan extends @shared LogicalPlan
 ```
 
-## DbProviderMapping · database/logical.el {#api-97b3eb3e482c20febbf9}
+## ProviderMapping · database/logical.el {#api-2d46bac268f03d2b03a7}
 
-[源码 database/logical.el:770](https://github.com/steve02081504/el/blob/master/src/stdlib/database/logical.el#L770)
+[源码 database/logical.el:787](https://github.com/steve02081504/el/blob/master/src/stdlib/database/logical.el#L787)
 
 ```el-signature
-class DbProviderMapping
+class ProviderMapping
 ```
 
-## DbRecursivePlan · database/logical.el {#api-334f3127972b7b3a9d1c}
+## RecursivePlan · database/logical.el {#api-809510efc58fe47ecc7e}
 
-[源码 database/logical.el:528](https://github.com/steve02081504/el/blob/master/src/stdlib/database/logical.el#L528)
+[源码 database/logical.el:544](https://github.com/steve02081504/el/blob/master/src/stdlib/database/logical.el#L544)
 
 ```el-signature
-class DbRecursivePlan extends @shared DbLogicalPlan
+class RecursivePlan extends @shared LogicalPlan
 ```
 
-## DbRecursiveRefPlan · database/logical.el {#api-29d79a2c1c21270bbda1}
+## RecursiveRefPlan · database/logical.el {#api-f2d50210f82678df58af}
 
-[源码 database/logical.el:511](https://github.com/steve02081504/el/blob/master/src/stdlib/database/logical.el#L511)
+[源码 database/logical.el:527](https://github.com/steve02081504/el/blob/master/src/stdlib/database/logical.el#L527)
 
 ```el-signature
-class DbRecursiveRefPlan extends @shared DbLogicalPlan
+class RecursiveRefPlan extends @shared LogicalPlan
 ```
 
-## DbScanPlan · database/logical.el {#api-c48b7e8d66c137a59dae}
+## ScanPlan · database/logical.el {#api-accc1db6f43e5389788b}
 
-[源码 database/logical.el:39](https://github.com/steve02081504/el/blob/master/src/stdlib/database/logical.el#L39)
+[源码 database/logical.el:40](https://github.com/steve02081504/el/blob/master/src/stdlib/database/logical.el#L40)
 
 ```el-signature
-class DbScanPlan extends @shared DbLogicalPlan
+class ScanPlan extends @shared LogicalPlan
 ```
 
-## DbSetOpPlan · database/logical.el {#api-326a268fd560f47ed2e0}
+## SetOpPlan · database/logical.el {#api-5b40fafc5f9296efafa3}
 
-[源码 database/logical.el:436](https://github.com/steve02081504/el/blob/master/src/stdlib/database/logical.el#L436)
+[源码 database/logical.el:452](https://github.com/steve02081504/el/blob/master/src/stdlib/database/logical.el#L452)
 
 ```el-signature
-class DbSetOpPlan extends @shared DbLogicalPlan
+class SetOpPlan extends @shared LogicalPlan
 ```
 
-## DbSortPlan · database/logical.el {#api-927186ec3257bb978d9e}
+## SortPlan · database/logical.el {#api-29fb87b6fd8387374ba0}
 
-[源码 database/logical.el:229](https://github.com/steve02081504/el/blob/master/src/stdlib/database/logical.el#L229)
+[源码 database/logical.el:230](https://github.com/steve02081504/el/blob/master/src/stdlib/database/logical.el#L230)
 
 ```el-signature
-class DbSortPlan extends @shared DbLogicalPlan
+class SortPlan extends @shared LogicalPlan
 ```
 
-## DbTakePlan · database/logical.el {#api-45a85d513e9fa737e353}
+## StagePlan · database/logical.el {#api-6ed541156a11363e3c14}
 
 [源码 database/logical.el:262](https://github.com/steve02081504/el/blob/master/src/stdlib/database/logical.el#L262)
 
 ```el-signature
-class DbTakePlan extends @shared DbLogicalPlan
+class StagePlan extends @shared LogicalPlan
 ```
 
-## DbTrailingPlan · database/logical.el {#api-6071efb62a5087174064}
+## TakePlan · database/logical.el {#api-433c41b7e8365841ece1}
 
-[源码 database/logical.el:709](https://github.com/steve02081504/el/blob/master/src/stdlib/database/logical.el#L709)
+[源码 database/logical.el:274](https://github.com/steve02081504/el/blob/master/src/stdlib/database/logical.el#L274)
 
 ```el-signature
-class DbTrailingPlan extends @shared DbLogicalPlan
+class TakePlan extends @shared LogicalPlan
 ```
 
-## DbWindowFrame · database/logical.el {#api-30b84ab44b0dcb9074d8}
+## TrailingPlan · database/logical.el {#api-69fa5ec1e5dc2c88ce32}
 
-[源码 database/logical.el:569](https://github.com/steve02081504/el/blob/master/src/stdlib/database/logical.el#L569)
+[源码 database/logical.el:725](https://github.com/steve02081504/el/blob/master/src/stdlib/database/logical.el#L725)
 
 ```el-signature
-class DbWindowFrame
+class TrailingPlan extends @shared LogicalPlan
 ```
 
-## DbWindowFunction · database/logical.el {#api-6206d312336635859dd6}
+## WindowFrame · database/logical.el {#api-de7d76b2893205f9e0f3}
 
-[源码 database/logical.el:590](https://github.com/steve02081504/el/blob/master/src/stdlib/database/logical.el#L590)
+[源码 database/logical.el:585](https://github.com/steve02081504/el/blob/master/src/stdlib/database/logical.el#L585)
 
 ```el-signature
-class DbWindowFunction
+class WindowFrame
 ```
 
-## DbWindowPlan · database/logical.el {#api-612dfb08712c3f618057}
+## WindowFunction · database/logical.el {#api-e3a1afaee3c7bee70e44}
 
-[源码 database/logical.el:613](https://github.com/steve02081504/el/blob/master/src/stdlib/database/logical.el#L613)
+[源码 database/logical.el:606](https://github.com/steve02081504/el/blob/master/src/stdlib/database/logical.el#L606)
 
 ```el-signature
-class DbWindowPlan extends @shared DbLogicalPlan
+class WindowFunction
 ```
 
-## DbMemoryGate · database/memory-provider.el {#api-84aae58411823224eec5}
+## WindowPlan · database/logical.el {#api-23d27660b3e102cad59e}
 
-[源码 database/memory-provider.el:30](https://github.com/steve02081504/el/blob/master/src/stdlib/database/memory-provider.el#L30)
+[源码 database/logical.el:629](https://github.com/steve02081504/el/blob/master/src/stdlib/database/logical.el#L629)
 
 ```el-signature
-class DbMemoryGate
+class WindowPlan extends @shared LogicalPlan
 ```
 
-## DbMemoryIndex · database/memory-provider.el {#api-28492b49065b35f473f3}
+## MemoryGate · database/memory-provider.el {#api-6b8bd303503609d90a25}
 
-[源码 database/memory-provider.el:50](https://github.com/steve02081504/el/blob/master/src/stdlib/database/memory-provider.el#L50)
+[源码 database/memory-provider.el:31](https://github.com/steve02081504/el/blob/master/src/stdlib/database/memory-provider.el#L31)
 
 ```el-signature
-class DbMemoryIndex
+class MemoryGate
 ```
 
-## DbMemoryIndexCursor · database/memory-provider.el {#api-f26c148369809eec5785}
+## MemoryIndex · database/memory-provider.el {#api-0f7778cf41a097f70579}
 
-[源码 database/memory-provider.el:436](https://github.com/steve02081504/el/blob/master/src/stdlib/database/memory-provider.el#L436)
+[源码 database/memory-provider.el:58](https://github.com/steve02081504/el/blob/master/src/stdlib/database/memory-provider.el#L58)
 
 ```el-signature
-class DbMemoryIndexCursor extends @shared DbRowCursor
+class MemoryIndex
 ```
 
-## DbMemoryIndexPosition · database/memory-provider.el {#api-9ba0c5b7f61337ab3b16}
+## MemoryIndexCursor · database/memory-provider.el {#api-7adcab2727493ccb7eab}
 
-[源码 database/memory-provider.el:39](https://github.com/steve02081504/el/blob/master/src/stdlib/database/memory-provider.el#L39)
+[源码 database/memory-provider.el:494](https://github.com/steve02081504/el/blob/master/src/stdlib/database/memory-provider.el#L494)
 
 ```el-signature
-class DbMemoryIndexPosition
+class MemoryIndexCursor extends @shared RowCursor
 ```
 
-## DbMemoryProvider · database/memory-provider.el {#api-b9439815415eec966cec}
+## MemoryIndexPosition · database/memory-provider.el {#api-f61ed9cd998aa0beca10}
 
-[源码 database/memory-provider.el:507](https://github.com/steve02081504/el/blob/master/src/stdlib/database/memory-provider.el#L507)
+[源码 database/memory-provider.el:40](https://github.com/steve02081504/el/blob/master/src/stdlib/database/memory-provider.el#L40)
 
 ```el-signature
-class DbMemoryProvider extends @shared DbRelationProvider
+class MemoryIndexPosition
 ```
 
-## DbMemoryScanCursor · database/memory-provider.el {#api-d3ba5f4e262d080b9055}
+## MemoryProvider · database/memory-provider.el {#api-e2e06961170e9ca5030f}
 
-[源码 database/memory-provider.el:396](https://github.com/steve02081504/el/blob/master/src/stdlib/database/memory-provider.el#L396)
+[源码 database/memory-provider.el:565](https://github.com/steve02081504/el/blob/master/src/stdlib/database/memory-provider.el#L565)
 
 ```el-signature
-class DbMemoryScanCursor extends @shared DbRowCursor
+class MemoryProvider extends @shared RelationProvider
 ```
 
-## DbMemoryTable · database/memory-provider.el {#api-908ba0ac0291046bb440}
+## MemoryScanCursor · database/memory-provider.el {#api-7cca5710e712821afccd}
 
-[源码 database/memory-provider.el:177](https://github.com/steve02081504/el/blob/master/src/stdlib/database/memory-provider.el#L177)
+[源码 database/memory-provider.el:454](https://github.com/steve02081504/el/blob/master/src/stdlib/database/memory-provider.el#L454)
 
 ```el-signature
-class DbMemoryTable
+class MemoryScanCursor extends @shared RowCursor
 ```
 
-## DbChangeErrors · database/native-changes.el {#api-70ae076197771f81cf5a}
+## MemoryTable · database/memory-provider.el {#api-6e54629e9d3a7e5f3af7}
+
+[源码 database/memory-provider.el:205](https://github.com/steve02081504/el/blob/master/src/stdlib/database/memory-provider.el#L205)
+
+```el-signature
+class MemoryTable
+```
+
+## ChangeErrors · database/native-changes.el {#api-475a43e96be6befcf318}
 
 [源码 database/native-changes.el:125](https://github.com/steve02081504/el/blob/master/src/stdlib/database/native-changes.el#L125)
 
 ```el-signature
-class DbChangeErrors
+class ChangeErrors
 ```
 
-## DbNativeChange · database/native-changes.el {#api-58536a387765f166b6d7}
+## NativeChange · database/native-changes.el {#api-a40a69cfec418a933ac7}
 
 [源码 database/native-changes.el:17](https://github.com/steve02081504/el/blob/master/src/stdlib/database/native-changes.el#L17)
 
 ```el-signature
-class DbNativeChange
+class NativeChange
 ```
 
-## DbNativeChangeTransaction · database/native-changes.el {#api-85d27a70a3f843736a94}
+## NativeChangeTransaction · database/native-changes.el {#api-c331f82561fdeb71c46a}
 
 [源码 database/native-changes.el:62](https://github.com/steve02081504/el/blob/master/src/stdlib/database/native-changes.el#L62)
 
 ```el-signature
-class DbNativeChangeTransaction
+class NativeChangeTransaction
 ```
 
-## DbTableChangeBatch · database/native-changes.el {#api-10e053d2f3d349d695f7}
+## TableChangeBatch · database/native-changes.el {#api-b8b0cf770feb58e354f1}
 
 [源码 database/native-changes.el:85](https://github.com/steve02081504/el/blob/master/src/stdlib/database/native-changes.el#L85)
 
 ```el-signature
-class DbTableChangeBatch
+class TableChangeBatch
 ```
 
-## DbTableChanges · database/native-changes.el {#api-1f2260e03030ef0d1ead}
+## TableChanges · database/native-changes.el {#api-b8dbca8472e270331c00}
 
 [源码 database/native-changes.el:178](https://github.com/steve02081504/el/blob/master/src/stdlib/database/native-changes.el#L178)
 
 ```el-signature
-class DbTableChanges
+class TableChanges
 ```
 
-## DbOperationGate · database/operation-gate.el {#api-74e27822bc3439d2572e}
+## OperationGate · database/operation-gate.el {#api-c35fa856e1a0f817615e}
 
 [源码 database/operation-gate.el:8](https://github.com/steve02081504/el/blob/master/src/stdlib/database/operation-gate.el#L8)
 
 ```el-signature
-class DbOperationGate
+class OperationGate
 ```
 
-## DbIndexMatch · database/optimizer.el {#api-1b00c0a6ab57d32262f1}
+## IndexMatch · database/optimizer.el {#api-cb53ddec0626f1900d63}
+
+[源码 database/optimizer.el:58](https://github.com/steve02081504/el/blob/master/src/stdlib/database/optimizer.el#L58)
+
+```el-signature
+class IndexMatch
+```
+
+## MatchPoint · database/optimizer.el {#api-9106b24f82b903f51725}
 
 [源码 database/optimizer.el:39](https://github.com/steve02081504/el/blob/master/src/stdlib/database/optimizer.el#L39)
 
 ```el-signature
-class DbIndexMatch
+class MatchPoint
 ```
 
-## DbMatchPoint · database/optimizer.el {#api-bf7dd72d3801082317c2}
+## Optimizer · database/optimizer.el {#api-c70f097478adf29cfa09}
 
-[源码 database/optimizer.el:12](https://github.com/steve02081504/el/blob/master/src/stdlib/database/optimizer.el#L12)
+[源码 database/optimizer.el:389](https://github.com/steve02081504/el/blob/master/src/stdlib/database/optimizer.el#L389)
 
 ```el-signature
-class DbMatchPoint
+class Optimizer
 ```
 
-## DbOptimizer · database/optimizer.el {#api-c93b4ce9a6bd248c6487}
+## OptimizerReport · database/optimizer.el {#api-a35b4deae059d77176de}
 
-[源码 database/optimizer.el:383](https://github.com/steve02081504/el/blob/master/src/stdlib/database/optimizer.el#L383)
-
-```el-signature
-class DbOptimizer
-```
-
-## DbOptimizerReport · database/optimizer.el {#api-4c19f505de73dfcf59a1}
-
-[源码 database/optimizer.el:370](https://github.com/steve02081504/el/blob/master/src/stdlib/database/optimizer.el#L370)
+[源码 database/optimizer.el:376](https://github.com/steve02081504/el/blob/master/src/stdlib/database/optimizer.el#L376)
 
 ```el-signature
-class DbOptimizerReport
+class OptimizerReport
 ```
 
 ## OrderedKeyError · database/ordered-key.el {#api-4f5e21894e18867f1811}
@@ -18102,214 +18254,270 @@ class OrderedKeyTupleRead
 class OrderedKeyWriter
 ```
 
-## DbParquetSource · database/parquet-import.el {#api-725fa6ffdd78c3beb785}
-
-[源码 database/parquet-import.el:178](https://github.com/steve02081504/el/blob/master/src/stdlib/database/parquet-import.el#L178)
-
-```el-signature
-class DbParquetSource extends @shared DbRelationProvider
-```
-
-[API 文档](modules/database/parquet-import.md#api-725fa6ffdd78c3beb785)
-
 ## ParquetCursor · database/parquet-import.el {#api-01202f79734a7915b3a0}
 
-[源码 database/parquet-import.el:59](https://github.com/steve02081504/el/blob/master/src/stdlib/database/parquet-import.el#L59)
+[源码 database/parquet-import.el:88](https://github.com/steve02081504/el/blob/master/src/stdlib/database/parquet-import.el#L88)
 
 ```el-signature
-class ParquetCursor extends @shared DbRowCursor
+class ParquetCursor extends @shared RowCursor
 ```
 
-## DbPersistentIndexCursor · database/persistent-provider.el {#api-0b4cfaaceaab3cf21ab0}
+## ParquetRowGroup · database/parquet-import.el {#api-44c6b926bee378ca1b70}
+
+[源码 database/parquet-import.el:60](https://github.com/steve02081504/el/blob/master/src/stdlib/database/parquet-import.el#L60)
+
+```el-signature
+class ParquetRowGroup extends @shared ColumnBatchStorage
+```
+
+## ParquetSource · database/parquet-import.el {#api-00f1f6b40fa7efcac45c}
+
+[源码 database/parquet-import.el:228](https://github.com/steve02081504/el/blob/master/src/stdlib/database/parquet-import.el#L228)
+
+```el-signature
+class ParquetSource extends @shared RelationProvider
+```
+
+[API 文档](modules/database/parquet-import.md#api-00f1f6b40fa7efcac45c)
+
+## PersistentIndexCursor · database/persistent-provider.el {#api-79ea2c30b09a7e2f4f37}
 
 [源码 database/persistent-provider.el:487](https://github.com/steve02081504/el/blob/master/src/stdlib/database/persistent-provider.el#L487)
 
 ```el-signature
-class DbPersistentIndexCursor extends DbRowCursor
+class PersistentIndexCursor extends RowCursor
 ```
 
-## DbPersistentProvider · database/persistent-provider.el {#api-7099575a2b4f86ec0bb0}
+## PersistentProvider · database/persistent-provider.el {#api-1523d57f6b4a8ca9d508}
 
 [源码 database/persistent-provider.el:33](https://github.com/steve02081504/el/blob/master/src/stdlib/database/persistent-provider.el#L33)
 
 ```el-signature
-class DbPersistentProvider extends DbRelationProvider
+class PersistentProvider extends RelationProvider
 ```
 
-## DbPersistentScanCursor · database/persistent-provider.el {#api-15bdc383947c2004cbbc}
+## PersistentScanCursor · database/persistent-provider.el {#api-08cebb34e1c50e39a388}
 
 [源码 database/persistent-provider.el:444](https://github.com/steve02081504/el/blob/master/src/stdlib/database/persistent-provider.el#L444)
 
 ```el-signature
-class DbPersistentScanCursor extends DbRowCursor
+class PersistentScanCursor extends RowCursor
 ```
 
-## DbScanBounds · database/persistent-provider.el {#api-ebd64ded46f3366b9475}
+## ScanBounds · database/persistent-provider.el {#api-6f8cddd77f0a416d345a}
 
 [源码 database/persistent-provider.el:22](https://github.com/steve02081504/el/blob/master/src/stdlib/database/persistent-provider.el#L22)
 
 ```el-signature
-class DbScanBounds
+class ScanBounds
 ```
 
-## DbTransactionProvider · database/persistent-provider.el {#api-0c0a1895981f44c2d7d4}
+## TransactionProvider · database/persistent-provider.el {#api-e4c2b9514187d0281321}
 
 [源码 database/persistent-provider.el:311](https://github.com/steve02081504/el/blob/master/src/stdlib/database/persistent-provider.el#L311)
 
 ```el-signature
-class DbTransactionProvider extends DbRelationProvider
+class TransactionProvider extends RelationProvider
 ```
 
-## DbTransactionRowCursor · database/persistent-provider.el {#api-3197a776ca7e213bdc71}
+## TransactionRowCursor · database/persistent-provider.el {#api-dfc576acc76111edeaec}
 
 [源码 database/persistent-provider.el:398](https://github.com/steve02081504/el/blob/master/src/stdlib/database/persistent-provider.el#L398)
 
 ```el-signature
-class DbTransactionRowCursor extends DbRowCursor
+class TransactionRowCursor extends RowCursor
 ```
 
-## DbGroupAccumulator · database/physical-group.el {#api-de34f68b9a4637d58bbb}
+## GroupAccumulator · database/physical-group.el {#api-d4ade29bb2eb3bb3b6a8}
 
-[源码 database/physical-group.el:33](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical-group.el#L33)
+[源码 database/physical-group.el:34](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical-group.el#L34)
 
 ```el-signature
-class DbGroupAccumulator
+class GroupAccumulator
 ```
 
-## DbGroupAggregateStream · database/physical-group.el {#api-e76f61ea4b1c105ec825}
+## GroupAggregateStream · database/physical-group.el {#api-3c5ead031cec840f9723}
 
-[源码 database/physical-group.el:72](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical-group.el#L72)
+[源码 database/physical-group.el:186](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical-group.el#L186)
 
 ```el-signature
-class DbGroupAggregateStream extends @shared DbRowStream
+class GroupAggregateStream extends @shared RowStream
 ```
 
-## DbGroupLookupKey · database/physical-group.el {#api-17cda092b8d5e435796f}
+## GroupBuildState · database/physical-group.el {#api-796fb1cab9cf55fae819}
 
-[源码 database/physical-group.el:19](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical-group.el#L19)
+[源码 database/physical-group.el:101](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical-group.el#L101)
 
 ```el-signature
-class DbGroupLookupKey
+data GroupBuildState
 ```
 
-## DbHashJoinPhase · database/physical-join.el {#api-fd0fb2153758367a82e9}
+## GroupLookupKey · database/physical-group.el {#api-f722cd7c925443e99533}
 
-[源码 database/physical-join.el:127](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical-join.el#L127)
+[源码 database/physical-group.el:20](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical-group.el#L20)
 
 ```el-signature
-enum DbHashJoinPhase
+class GroupLookupKey
 ```
 
-## DbHashJoinStream · database/physical-join.el {#api-96ccdd2486bdf467425b}
+## GroupSpillOutput · database/physical-group.el {#api-973996d6f39089ad22d1}
 
-[源码 database/physical-join.el:130](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical-join.el#L130)
+[源码 database/physical-group.el:110](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical-group.el#L110)
 
 ```el-signature
-class DbHashJoinStream extends @shared DbRowStream
+class GroupSpillOutput
 ```
 
-## DbJoinEquality · database/physical-join.el {#api-1da429305f671e011708}
+## OrderedGroupStream · database/physical-group.el {#api-b45e9a95d4c6e560e299}
+
+[源码 database/physical-group.el:733](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical-group.el#L733)
+
+```el-signature
+class OrderedGroupStream extends @shared RowStream
+```
+
+## HashJoinCount · database/physical-join.el {#api-a8f7c030a393582de1ce}
+
+[源码 database/physical-join.el:29](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical-join.el#L29)
+
+```el-signature
+class HashJoinCount
+```
+
+## HashJoinPhase · database/physical-join.el {#api-97f352ea8d864d038333}
+
+[源码 database/physical-join.el:142](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical-join.el#L142)
+
+```el-signature
+enum HashJoinPhase
+```
+
+## HashJoinStream · database/physical-join.el {#api-1f72eb64ba62677bb896}
+
+[源码 database/physical-join.el:145](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical-join.el#L145)
+
+```el-signature
+class HashJoinStream extends @shared RowStream
+```
+
+## JoinEquality · database/physical-join.el {#api-25e5b0b9710f524407e0}
 
 [源码 database/physical-join.el:22](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical-join.el#L22)
 
 ```el-signature
-class DbJoinEquality
+class JoinEquality
 ```
 
-## DbJoinLookupKey · database/physical-join.el {#api-4be38b58d8f9bf9589e2}
+## JoinLookupKey · database/physical-join.el {#api-7de581342ab0155f5a57}
 
-[源码 database/physical-join.el:55](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical-join.el#L55)
+[源码 database/physical-join.el:70](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical-join.el#L70)
 
 ```el-signature
-class DbJoinLookupKey
+class JoinLookupKey
 ```
 
-## DbJoinSpillPair · database/physical-join.el {#api-3d8b3c3b81191e051677}
+## JoinSpillPair · database/physical-join.el {#api-4c8583dd943a557f088b}
 
-[源码 database/physical-join.el:761](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical-join.el#L761)
+[源码 database/physical-join.el:788](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical-join.el#L788)
 
 ```el-signature
-class DbJoinSpillPair
+class JoinSpillPair
 ```
 
-## DbJoinSpillRecord · database/physical-join.el {#api-87ddb624061cc0bfbbd0}
+## JoinSpillRecord · database/physical-join.el {#api-63fe7ac28bee6ad8f42e}
 
-[源码 database/physical-join.el:68](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical-join.el#L68)
+[源码 database/physical-join.el:83](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical-join.el#L83)
 
 ```el-signature
-class DbJoinSpillRecord
+class JoinSpillRecord
 ```
 
-## DbJoinSpillRun · database/physical-join.el {#api-7294e2b40c1a719a8ddc}
+## JoinSpillRun · database/physical-join.el {#api-95eda57e2f556d653145}
 
-[源码 database/physical-join.el:747](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical-join.el#L747)
+[源码 database/physical-join.el:774](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical-join.el#L774)
 
 ```el-signature
-class DbJoinSpillRun
+class JoinSpillRun
 ```
 
-## DbJoinSpillWriter · database/physical-join.el {#api-d5f14cdae82a37d15fdd}
+## JoinSpillWriter · database/physical-join.el {#api-2edfd13934f8268ff568}
 
-[源码 database/physical-join.el:671](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical-join.el#L671)
+[源码 database/physical-join.el:698](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical-join.el#L698)
 
 ```el-signature
-class DbJoinSpillWriter
+class JoinSpillWriter
 ```
 
-## DbNestedLoopJoinPhase · database/physical-join.el {#api-bea6cdecb6add14bf7a2}
+## NestedLoopJoinPhase · database/physical-join.el {#api-c7dfce4eca7544b01da7}
 
-[源码 database/physical-join.el:504](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical-join.el#L504)
+[源码 database/physical-join.el:531](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical-join.el#L531)
 
 ```el-signature
-enum DbNestedLoopJoinPhase
+enum NestedLoopJoinPhase
 ```
 
-## DbNestedLoopJoinStream · database/physical-join.el {#api-7a946bf17cc7403f052a}
+## NestedLoopJoinStream · database/physical-join.el {#api-176e7cdab0defe61453e}
 
-[源码 database/physical-join.el:507](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical-join.el#L507)
+[源码 database/physical-join.el:534](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical-join.el#L534)
 
 ```el-signature
-class DbNestedLoopJoinStream extends @shared DbRowStream
+class NestedLoopJoinStream extends @shared RowStream
 ```
 
-## DbPartitionedHashJoinPhase · database/physical-join.el {#api-b62d95f77e542751a8d2}
+## PartitionedHashJoinPhase · database/physical-join.el {#api-fb4cf4b0e05c1777bd5c}
 
-[源码 database/physical-join.el:777](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical-join.el#L777)
+[源码 database/physical-join.el:804](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical-join.el#L804)
 
 ```el-signature
-enum DbPartitionedHashJoinPhase
+enum PartitionedHashJoinPhase
 ```
 
-## DbPartitionedHashJoinStream · database/physical-join.el {#api-a81154e31b276c80212e}
+## PartitionedHashJoinStream · database/physical-join.el {#api-e214f1f04c6ad5952370}
 
-[源码 database/physical-join.el:780](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical-join.el#L780)
+[源码 database/physical-join.el:807](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical-join.el#L807)
 
 ```el-signature
-class DbPartitionedHashJoinStream extends @shared DbRowStream
+class PartitionedHashJoinStream extends @shared RowStream
 ```
 
-## DbSetOpStream · database/physical-set.el {#api-f4730685ea0b88cbce11}
+## MergeJoinCount · database/physical-merge-join.el {#api-7e7e4a4cca39cbfbfb5b}
+
+[源码 database/physical-merge-join.el:31](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical-merge-join.el#L31)
+
+```el-signature
+class MergeJoinCount
+```
+
+## MergeJoinHead · database/physical-merge-join.el {#api-d102b98746e9a7de4d74}
+
+[源码 database/physical-merge-join.el:16](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical-merge-join.el#L16)
+
+```el-signature
+class MergeJoinHead
+```
+
+## MergeJoinStream · database/physical-merge-join.el {#api-f810b0d29e9c214b71b4}
+
+[源码 database/physical-merge-join.el:43](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical-merge-join.el#L43)
+
+```el-signature
+class MergeJoinStream extends @shared RowStream
+```
+
+## SetOpStream · database/physical-set.el {#api-b4dd35df23d0f3fa5c19}
 
 [源码 database/physical-set.el:29](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical-set.el#L29)
 
 ```el-signature
-class DbSetOpStream extends @shared DbRowStream
+class SetOpStream extends @shared RowStream
 ```
 
-## DbAsOfStream · database/physical-temporal.el {#api-0ad2253c192ce6d72c63}
+## AsOfStream · database/physical-temporal.el {#api-52258ba56115d9bcae0a}
 
 [源码 database/physical-temporal.el:139](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical-temporal.el#L139)
 
 ```el-signature
-class DbAsOfStream extends @shared DbRowStream
-```
-
-## DbTrailingStream · database/physical-temporal.el {#api-fef7431127961c5c9eef}
-
-[源码 database/physical-temporal.el:265](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical-temporal.el#L265)
-
-```el-signature
-class DbTrailingStream extends @shared DbRowStream
+class AsOfStream extends @shared RowStream
 ```
 
 ## OrderedInput · database/physical-temporal.el {#api-ebf6f246e1ce09fac63a}
@@ -18328,6 +18536,14 @@ class OrderedInput
 class TemporalRow
 ```
 
+## TrailingStream · database/physical-temporal.el {#api-78e04ac052d4bf70d340}
+
+[源码 database/physical-temporal.el:265](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical-temporal.el#L265)
+
+```el-signature
+class TrailingStream extends @shared RowStream
+```
+
 ## WindowNode · database/physical-temporal.el {#api-2c8c1d98615382f8503a}
 
 [源码 database/physical-temporal.el:249](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical-temporal.el#L249)
@@ -18336,310 +18552,334 @@ class TemporalRow
 class WindowNode
 ```
 
-## DbWindowStream · database/physical-window.el {#api-5c27293a2446e14afdff}
+## WindowStream · database/physical-window.el {#api-c157fbc9e1b9e023571a}
 
 [源码 database/physical-window.el:50](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical-window.el#L50)
 
 ```el-signature
-class DbWindowStream extends @shared DbRowStream
+class WindowStream extends @shared RowStream
 ```
 
-## DbApplyStream · database/physical.el {#api-d457b23c1446afb07b7e}
+## ApplyStream · database/physical.el {#api-fdbf55461e4eda745466}
 
-[源码 database/physical.el:1000](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical.el#L1000)
+[源码 database/physical.el:1389](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical.el#L1389)
 
 ```el-signature
-class DbApplyStream extends @shared DbRowStream
+class ApplyStream extends @shared RowStream
 ```
 
-## DbBatchQueue · database/physical.el {#api-75dbe7b5c894ff1794e8}
+## BatchQueue · database/physical.el {#api-c19ff979d7b2d3167faa}
 
-[源码 database/physical.el:176](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical.el#L176)
+[源码 database/physical.el:315](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical.el#L315)
 
 ```el-signature
-class DbBatchQueue
+class BatchQueue
 ```
 
-## DbDistinctStream · database/physical.el {#api-d2d67c7a85c3797b6150}
+## DistinctStream · database/physical.el {#api-9efc10e80f5e83658356}
 
-[源码 database/physical.el:700](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical.el#L700)
+[源码 database/physical.el:965](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical.el#L965)
 
 ```el-signature
-class DbDistinctStream extends @shared DbRowStream
+class DistinctStream extends @shared RowStream
 ```
 
-## DbParallelScanStream · database/physical.el {#api-62f6362225802d01dd50}
+## ParallelScanStream · database/physical.el {#api-1c7d1b1ad056330342ef}
 
-[源码 database/physical.el:302](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical.el#L302)
+[源码 database/physical.el:441](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical.el#L441)
 
 ```el-signature
-class DbParallelScanStream extends @shared DbRowStream
+class ParallelScanStream extends @shared RowStream
 ```
 
-## DbPhysicalAggregate · database/physical.el {#api-9ba473d071d692586927}
+## PhysicalAggregate · database/physical.el {#api-5e48682d50364602706e}
 
-[源码 database/physical.el:871](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical.el#L871)
+[源码 database/physical.el:1225](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical.el#L1225)
 
 ```el-signature
-class DbPhysicalAggregate extends @shared DbPhysicalPlan
+class PhysicalAggregate extends @shared PhysicalPlan
 ```
 
-## DbPhysicalApply · database/physical.el {#api-e138d9b9fc8087adc4cc}
+## PhysicalApply · database/physical.el {#api-16da5089452eecfc32d6}
 
-[源码 database/physical.el:1112](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical.el#L1112)
+[源码 database/physical.el:1501](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical.el#L1501)
 
 ```el-signature
-class DbPhysicalApply extends @shared DbPhysicalPlan
+class PhysicalApply extends @shared PhysicalPlan
 ```
 
-## DbPhysicalBuilder · database/physical.el {#api-f746c0569616015a9b30}
+## PhysicalBuilder · database/physical.el {#api-f7d36e76f23e6cad5011}
 
-[源码 database/physical.el:1343](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical.el#L1343)
+[源码 database/physical.el:1855](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical.el#L1855)
 
 ```el-signature
-class DbPhysicalBuilder
+class PhysicalBuilder
 ```
 
-## DbPhysicalDistinct · database/physical.el {#api-f7666598004ec4f1a63e}
+## PhysicalDistinct · database/physical.el {#api-39a319bdfb66e5808d3c}
 
-[源码 database/physical.el:762](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical.el#L762)
+[源码 database/physical.el:1027](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical.el#L1027)
 
 ```el-signature
-class DbPhysicalDistinct extends @shared DbPhysicalPlan
+class PhysicalDistinct extends @shared PhysicalPlan
 ```
 
-## DbPhysicalFilter · database/physical.el {#api-ef2e0a407bdce0a95342}
+## PhysicalFilter · database/physical.el {#api-e194b19f24d5f293294c}
 
-[源码 database/physical.el:573](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical.el#L573)
+[源码 database/physical.el:778](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical.el#L778)
 
 ```el-signature
-class DbPhysicalFilter extends @shared DbPhysicalPlan
+class PhysicalFilter extends @shared PhysicalPlan
 ```
 
-## DbPhysicalGroup · database/physical.el {#api-348946625a88ea8ab154}
+## PhysicalGroup · database/physical.el {#api-36c5aae5717a7c25c64a}
 
-[源码 database/physical.el:837](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical.el#L837)
+[源码 database/physical.el:1191](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical.el#L1191)
 
 ```el-signature
-class DbPhysicalGroup extends @shared DbPhysicalPlan
+class PhysicalGroup extends @shared PhysicalPlan
 ```
 
-## DbPhysicalHashJoin · database/physical.el {#api-1033c9f7c9ac6c06d678}
+## PhysicalHashJoin · database/physical.el {#api-14fd8a72c8cd968782e2}
 
-[源码 database/physical.el:784](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical.el#L784)
+[源码 database/physical.el:1110](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical.el#L1110)
 
 ```el-signature
-class DbPhysicalHashJoin extends @shared DbPhysicalPlan
+class PhysicalHashJoin extends @shared PhysicalPlan
 ```
 
-## DbPhysicalNestedLoopJoin · database/physical.el {#api-e7b840024347614a2bdb}
+## PhysicalMergeJoin · database/physical.el {#api-cd5bfb7d60fe176c8ec2}
 
-[源码 database/physical.el:815](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical.el#L815)
+[源码 database/physical.el:1049](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical.el#L1049)
 
 ```el-signature
-class DbPhysicalNestedLoopJoin extends @shared DbPhysicalPlan
+class PhysicalMergeJoin extends @shared PhysicalPlan
 ```
 
-## DbPhysicalPlan · database/physical.el {#api-53af2619868d3951a563}
+## PhysicalNestedLoopJoin · database/physical.el {#api-2e956424009c0a5434ff}
 
-[源码 database/physical.el:35](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical.el#L35)
+[源码 database/physical.el:1169](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical.el#L1169)
 
 ```el-signature
-class DbPhysicalPlan
+class PhysicalNestedLoopJoin extends @shared PhysicalPlan
 ```
 
-## DbPhysicalProject · database/physical.el {#api-e751def2e41682989904}
+## PhysicalOrderedGroup · database/physical.el {#api-850713a13f0be7e96760}
 
-[源码 database/physical.el:603](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical.el#L603)
+[源码 database/physical.el:1264](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical.el#L1264)
 
 ```el-signature
-class DbPhysicalProject extends @shared DbPhysicalPlan
+class PhysicalOrderedGroup extends @shared PhysicalPlan
 ```
 
-## DbPhysicalRecursive · database/physical.el {#api-bf02c9743271b02477e4}
+## PhysicalPlan · database/physical.el {#api-94e03aa3e6aafea92588}
 
-[源码 database/physical.el:1245](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical.el#L1245)
+[源码 database/physical.el:40](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical.el#L40)
 
 ```el-signature
-class DbPhysicalRecursive extends @shared DbPhysicalPlan
+class PhysicalPlan
 ```
 
-## DbPhysicalScan · database/physical.el {#api-48e274643dc811dd3d4b}
+## PhysicalProject · database/physical.el {#api-835489880beb685da804}
 
-[源码 database/physical.el:445](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical.el#L445)
+[源码 database/physical.el:808](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical.el#L808)
 
 ```el-signature
-class DbPhysicalScan extends @shared DbPhysicalPlan
+class PhysicalProject extends @shared PhysicalPlan
 ```
 
-## DbPhysicalSetOp · database/physical.el {#api-160a7af01c24fa17587c}
+## PhysicalRecursive · database/physical.el {#api-6ed6a6a49267dced7801}
 
-[源码 database/physical.el:907](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical.el#L907)
+[源码 database/physical.el:1634](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical.el#L1634)
 
 ```el-signature
-class DbPhysicalSetOp extends @shared DbPhysicalPlan
+class PhysicalRecursive extends @shared PhysicalPlan
 ```
 
-## DbPhysicalSort · database/physical.el {#api-ac4293287135f0e6ff75}
+## PhysicalScan · database/physical.el {#api-a37b19f10167203e8db1}
 
-[源码 database/physical.el:631](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical.el#L631)
+[源码 database/physical.el:584](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical.el#L584)
 
 ```el-signature
-class DbPhysicalSort extends @shared DbPhysicalPlan
+class PhysicalScan extends @shared PhysicalPlan
 ```
 
-## DbPhysicalTake · database/physical.el {#api-c50c069625c9ed6ada78}
+## PhysicalSetOp · database/physical.el {#api-7c567cf00926a150abfa}
 
-[源码 database/physical.el:675](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical.el#L675)
+[源码 database/physical.el:1296](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical.el#L1296)
 
 ```el-signature
-class DbPhysicalTake extends @shared DbPhysicalPlan
+class PhysicalSetOp extends @shared PhysicalPlan
 ```
 
-## DbPhysicalTemporal · database/physical.el {#api-0733842183084a13635c}
+## PhysicalSort · database/physical.el {#api-0ba22c5dbf6f200037a6}
 
-[源码 database/physical.el:959](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical.el#L959)
+[源码 database/physical.el:836](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical.el#L836)
 
 ```el-signature
-class DbPhysicalTemporal extends @shared DbPhysicalPlan
+class PhysicalSort extends @shared PhysicalPlan
 ```
 
-## DbPhysicalTransform · database/physical.el {#api-20d3d157b11c5ed1fc38}
+## PhysicalStage · database/physical.el {#api-853b3127e9dd8bb45c3f}
 
-[源码 database/physical.el:534](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical.el#L534)
+[源码 database/physical.el:941](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical.el#L941)
 
 ```el-signature
-class DbPhysicalTransform extends @shared DbPhysicalPlan
+class PhysicalStage extends @shared PhysicalPlan
 ```
 
-## DbPhysicalWindow · database/physical.el {#api-88e525b4acbe40abb4e5}
+## PhysicalTake · database/physical.el {#api-07021dc95dca56397f51}
 
-[源码 database/physical.el:928](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical.el#L928)
+[源码 database/physical.el:896](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical.el#L896)
 
 ```el-signature
-class DbPhysicalWindow extends @shared DbPhysicalPlan
+class PhysicalTake extends @shared PhysicalPlan
 ```
 
-## DbQueueCancelToken · database/physical.el {#api-9e849996b9610c0ed91c}
+## PhysicalTemporal · database/physical.el {#api-68afbe55b7e3b4190579}
 
-[源码 database/physical.el:283](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical.el#L283)
+[源码 database/physical.el:1348](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical.el#L1348)
 
 ```el-signature
-class DbQueueCancelToken
+class PhysicalTemporal extends @shared PhysicalPlan
 ```
 
-## DbQueueFailure · database/physical.el {#api-b616cd961ec35c817658}
+## PhysicalTransform · database/physical.el {#api-fd391ec6826e84fee17f}
 
-[源码 database/physical.el:161](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical.el#L161)
+[源码 database/physical.el:704](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical.el#L704)
 
 ```el-signature
-class DbQueueFailure
+class PhysicalTransform extends @shared PhysicalPlan
 ```
 
-## DbQueueItem · database/physical.el {#api-db1bc1596bdd0eb159c1}
+## PhysicalWindow · database/physical.el {#api-a45ece4149f2dfbed235}
 
-[源码 database/physical.el:167](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical.el#L167)
+[源码 database/physical.el:1317](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical.el#L1317)
 
 ```el-signature
-data DbQueueItem
+class PhysicalWindow extends @shared PhysicalPlan
 ```
 
-## DbRecursiveRefPhysical · database/physical.el {#api-053a91211eff8d5eee16}
+## QueueCancelToken · database/physical.el {#api-0ab4fdadce6adc5baf29}
 
-[源码 database/physical.el:1143](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical.el#L1143)
+[源码 database/physical.el:422](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical.el#L422)
 
 ```el-signature
-class DbRecursiveRefPhysical extends @shared DbPhysicalPlan
+class QueueCancelToken
 ```
 
-## DbRecursiveStream · database/physical.el {#api-0e83b7e89da6db2d0f92}
+## QueueFailure · database/physical.el {#api-5374790de582886c758f}
 
-[源码 database/physical.el:1159](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical.el#L1159)
+[源码 database/physical.el:300](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical.el#L300)
 
 ```el-signature
-class DbRecursiveStream extends @shared DbRowStream
+class QueueFailure
 ```
 
-## DbScanStream · database/physical.el {#api-7ce62fc60ae578e08a7c}
+## QueueItem · database/physical.el {#api-b6041da18f41d1c02f2e}
 
-[源码 database/physical.el:80](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical.el#L80)
+[源码 database/physical.el:306](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical.el#L306)
 
 ```el-signature
-class DbScanStream extends @shared DbRowStream
+data QueueItem
 ```
 
-## DbIndexDescriptor · database/provider.el {#api-aa64fdbb01908974f2ed}
+## RecursiveRefPhysical · database/physical.el {#api-2c4e92258144971c3c1e}
 
-[源码 database/provider.el:8](https://github.com/steve02081504/el/blob/master/src/stdlib/database/provider.el#L8)
+[源码 database/physical.el:1532](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical.el#L1532)
 
 ```el-signature
-class DbIndexDescriptor
+class RecursiveRefPhysical extends @shared PhysicalPlan
 ```
 
-## DbOccurrenceCursor · database/provider.el {#api-59b5a7120e56d16e9a70}
+## RecursiveStream · database/physical.el {#api-ad34ab7a471c4488e73c}
 
-[源码 database/provider.el:237](https://github.com/steve02081504/el/blob/master/src/stdlib/database/provider.el#L237)
+[源码 database/physical.el:1548](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical.el#L1548)
 
 ```el-signature
-class DbOccurrenceCursor extends @shared DbRowCursor
+class RecursiveStream extends @shared RowStream
 ```
 
-## DbOccurrenceProvider · database/provider.el {#api-179e4bc430f0f8ad5148}
+## ScanStream · database/physical.el {#api-b33e582b21a196d43158}
 
-[源码 database/provider.el:107](https://github.com/steve02081504/el/blob/master/src/stdlib/database/provider.el#L107)
+[源码 database/physical.el:113](https://github.com/steve02081504/el/blob/master/src/stdlib/database/physical.el#L113)
 
 ```el-signature
-class DbOccurrenceProvider extends @shared DbRelationProvider
+class ScanStream extends @shared RowStream
 ```
 
-## DbRelationProvider · database/provider.el {#api-09183ed27174b474c4b2}
+## OccurrenceCursor · database/provider.el {#api-3cdc53d1e98b97d26ad9}
 
-[源码 database/provider.el:57](https://github.com/steve02081504/el/blob/master/src/stdlib/database/provider.el#L57)
+[源码 database/provider.el:299](https://github.com/steve02081504/el/blob/master/src/stdlib/database/provider.el#L299)
 
 ```el-signature
-class DbRelationProvider
+class OccurrenceCursor extends @shared RowCursor
 ```
 
-## DbPreparedQuery · database/query.el {#api-cdd84a8efeed3373f8ec}
+## OccurrenceProvider · database/provider.el {#api-ec8414e5d62c2ddf8d3b}
 
-[源码 database/query.el:242](https://github.com/steve02081504/el/blob/master/src/stdlib/database/query.el#L242)
+[源码 database/provider.el:136](https://github.com/steve02081504/el/blob/master/src/stdlib/database/provider.el#L136)
 
 ```el-signature
-class DbPreparedQuery
+class OccurrenceProvider extends @shared RelationProvider
 ```
 
-## DbQueryCursor · database/query.el {#api-4765e10e5136f0bfaa20}
+## QueryIndexDescriptor · database/provider.el {#api-b2ce4ffd016a613c5c19}
 
-[源码 database/query.el:203](https://github.com/steve02081504/el/blob/master/src/stdlib/database/query.el#L203)
+[源码 database/provider.el:15](https://github.com/steve02081504/el/blob/master/src/stdlib/database/provider.el#L15)
 
 ```el-signature
-class DbQueryCursor
+class QueryIndexDescriptor
 ```
 
-[API 文档](modules/database/query.md#api-4765e10e5136f0bfaa20)
+## RelationProvider · database/provider.el {#api-992f0c20540ee6e00140}
 
-## DbQueryCursorState · database/query.el {#api-10195dc81b785fb24cc2}
-
-[源码 database/query.el:72](https://github.com/steve02081504/el/blob/master/src/stdlib/database/query.el#L72)
+[源码 database/provider.el:64](https://github.com/steve02081504/el/blob/master/src/stdlib/database/provider.el#L64)
 
 ```el-signature
-class DbQueryCursorState
+class RelationProvider
 ```
 
-## DbRelationQuery · database/query.el {#api-fa341f51baab38066cc6}
+## PreparedQuery · database/query.el {#api-f387bcc3eff28dd40a9f}
 
-[源码 database/query.el:294](https://github.com/steve02081504/el/blob/master/src/stdlib/database/query.el#L294)
+[源码 database/query.el:240](https://github.com/steve02081504/el/blob/master/src/stdlib/database/query.el#L240)
 
 ```el-signature
-class DbRelationQuery
+class PreparedQuery
 ```
 
-## DbResult · database/query.el {#api-c8364c28fb90bcad2c0e}
+## QueryCursor · database/query.el {#api-07f5b1c3a189f0534a2d}
 
-[源码 database/query.el:29](https://github.com/steve02081504/el/blob/master/src/stdlib/database/query.el#L29)
+[源码 database/query.el:201](https://github.com/steve02081504/el/blob/master/src/stdlib/database/query.el#L201)
 
 ```el-signature
-class DbResult
+class QueryCursor
+```
+
+[API 文档](modules/database/query.md#api-07f5b1c3a189f0534a2d)
+
+## QueryCursorState · database/query.el {#api-2f8115897d9034644a58}
+
+[源码 database/query.el:73](https://github.com/steve02081504/el/blob/master/src/stdlib/database/query.el#L73)
+
+```el-signature
+class QueryCursorState
+```
+
+## QueryResult · database/query.el {#api-b7d7671146922262d887}
+
+[源码 database/query.el:30](https://github.com/steve02081504/el/blob/master/src/stdlib/database/query.el#L30)
+
+```el-signature
+class QueryResult
+```
+
+## RelationQuery · database/query.el {#api-2b8a5115cbf6002812e3}
+
+[源码 database/query.el:292](https://github.com/steve02081504/el/blob/master/src/stdlib/database/query.el#L292)
+
+```el-signature
+class RelationQuery
 ```
 
 ## AuthenticatedFrame · database/replication/auth.el {#api-1113700fb0b929c8aa16}
@@ -18684,7 +18924,7 @@ class RaftClientResponse
 
 ## DeferredRecord · database/replication/durable-id.el {#api-f1ab7af6800b3fe48093}
 
-[源码 database/replication/durable-id.el:18](https://github.com/steve02081504/el/blob/master/src/stdlib/database/replication/durable-id.el#L18)
+[源码 database/replication/durable-id.el:16](https://github.com/steve02081504/el/blob/master/src/stdlib/database/replication/durable-id.el#L16)
 
 ```el-signature
 class DeferredRecord
@@ -18692,7 +18932,7 @@ class DeferredRecord
 
 ## DurableIdAllocator · database/replication/durable-id.el {#api-78758cce253b8985f516}
 
-[源码 database/replication/durable-id.el:25](https://github.com/steve02081504/el/blob/master/src/stdlib/database/replication/durable-id.el#L25)
+[源码 database/replication/durable-id.el:23](https://github.com/steve02081504/el/blob/master/src/stdlib/database/replication/durable-id.el#L23)
 
 ```el-signature
 class DurableIdAllocator
@@ -19020,7 +19260,7 @@ class PlatformListener
 
 ## DecodedJournalBatch · database/replication/replicated-journal.el {#api-476592a220262e4996cf}
 
-[源码 database/replication/replicated-journal.el:39](https://github.com/steve02081504/el/blob/master/src/stdlib/database/replication/replicated-journal.el#L39)
+[源码 database/replication/replicated-journal.el:41](https://github.com/steve02081504/el/blob/master/src/stdlib/database/replication/replicated-journal.el#L41)
 
 ```el-signature
 class DecodedJournalBatch
@@ -19028,7 +19268,7 @@ class DecodedJournalBatch
 
 ## ReplicatedJournal · database/replication/replicated-journal.el {#api-83e68ef4c9afb82f5e3a}
 
-[源码 database/replication/replicated-journal.el:60](https://github.com/steve02081504/el/blob/master/src/stdlib/database/replication/replicated-journal.el#L60)
+[源码 database/replication/replicated-journal.el:62](https://github.com/steve02081504/el/blob/master/src/stdlib/database/replication/replicated-journal.el#L62)
 
 ```el-signature
 class ReplicatedJournal
@@ -19108,7 +19348,7 @@ class TcpListener
 
 ## FileRaftStore · database/replication/store-file.el {#api-b3839f5b7be300836e9f}
 
-[源码 database/replication/store-file.el:56](https://github.com/steve02081504/el/blob/master/src/stdlib/database/replication/store-file.el#L56)
+[源码 database/replication/store-file.el:54](https://github.com/steve02081504/el/blob/master/src/stdlib/database/replication/store-file.el#L54)
 
 ```el-signature
 class FileRaftStore extends RaftStore
@@ -19188,7 +19428,7 @@ class TransactionReplication
 
 ## PeerAddress · database/replication/transport.el {#api-b6366ec0c8f6f6e382c5}
 
-[源码 database/replication/transport.el:8](https://github.com/steve02081504/el/blob/master/src/stdlib/database/replication/transport.el#L8)
+[源码 database/replication/transport.el:6](https://github.com/steve02081504/el/blob/master/src/stdlib/database/replication/transport.el#L6)
 
 ```el-signature
 class PeerAddress
@@ -19196,42 +19436,10 @@ class PeerAddress
 
 ## PeerTransport · database/replication/transport.el {#api-2845e3ba17f04766701b}
 
-[源码 database/replication/transport.el:22](https://github.com/steve02081504/el/blob/master/src/stdlib/database/replication/transport.el#L22)
+[源码 database/replication/transport.el:20](https://github.com/steve02081504/el/blob/master/src/stdlib/database/replication/transport.el#L20)
 
 ```el-signature
 class PeerTransport
-```
-
-## SimulatedNetwork · database/replication/transport.el {#api-1678d5e3ab32672bb920}
-
-[源码 database/replication/transport.el:59](https://github.com/steve02081504/el/blob/master/src/stdlib/database/replication/transport.el#L59)
-
-```el-signature
-class SimulatedNetwork
-```
-
-## SimulatedPacket · database/replication/transport.el {#api-7e0ac3378fe433de813d}
-
-[源码 database/replication/transport.el:35](https://github.com/steve02081504/el/blob/master/src/stdlib/database/replication/transport.el#L35)
-
-```el-signature
-class SimulatedPacket
-```
-
-## SimulationFaults · database/replication/transport.el {#api-09484190e9657a5bfc4e}
-
-[源码 database/replication/transport.el:50](https://github.com/steve02081504/el/blob/master/src/stdlib/database/replication/transport.el#L50)
-
-```el-signature
-class SimulationFaults
-```
-
-## SimulationTransport · database/replication/transport.el {#api-8d4403c0bb7c21468bf4}
-
-[源码 database/replication/transport.el:102](https://github.com/steve02081504/el/blob/master/src/stdlib/database/replication/transport.el#L102)
-
-```el-signature
-class SimulationTransport extends PeerTransport
 ```
 
 ## DecodedFrame · database/replication/wire.el {#api-5e54e6212eeaf44e5f27}
@@ -19242,128 +19450,144 @@ class SimulationTransport extends PeerTransport
 class DecodedFrame
 ```
 
-## DbCanonicalRowCodec · database/row-codec.el {#api-8ecb7d8622f6c8ce3ef2}
+## CanonicalRowCodec · database/row-codec.el {#api-b6c8f170de8884f1cf94}
 
 [源码 database/row-codec.el:25](https://github.com/steve02081504/el/blob/master/src/stdlib/database/row-codec.el#L25)
 
 ```el-signature
-class DbCanonicalRowCodec extends RowCodecBase
+class CanonicalRowCodec extends RowCodecBase
 ```
 
-## DbExpr · database/scalar.el {#api-9e37dbb38c8344d7a95b}
+## ExternalExprBinding · database/scalar.el {#api-72cdbc113ca50012c92c}
 
-[源码 database/scalar.el:71](https://github.com/steve02081504/el/blob/master/src/stdlib/database/scalar.el#L71)
+[源码 database/scalar.el:63](https://github.com/steve02081504/el/blob/master/src/stdlib/database/scalar.el#L63)
 
 ```el-signature
-class DbExpr
+class ExternalExprBinding
 ```
 
-## DbExprKind · database/scalar.el {#api-0cf2c0c245f050d6bf84}
+## NumericColumnComparison · database/scalar.el {#api-cb9f7d2fdb68332faece}
 
-[源码 database/scalar.el:45](https://github.com/steve02081504/el/blob/master/src/stdlib/database/scalar.el#L45)
+[源码 database/scalar.el:407](https://github.com/steve02081504/el/blob/master/src/stdlib/database/scalar.el#L407)
 
 ```el-signature
-enum DbExprKind
+class NumericColumnComparison
 ```
 
-## DbExprPayload · database/scalar.el {#api-643bae8f6e8b487cfa4f}
+## Projection · database/scalar.el {#api-1e75fb5c6568a040cec8}
 
-[源码 database/scalar.el:59](https://github.com/steve02081504/el/blob/master/src/stdlib/database/scalar.el#L59)
+[源码 database/scalar.el:544](https://github.com/steve02081504/el/blob/master/src/stdlib/database/scalar.el#L544)
 
 ```el-signature
-data DbExprPayload
+class Projection
 ```
 
-## DbExternalExprBinding · database/scalar.el {#api-e1faf81a9ea1352d9251}
+## ScalarExpr · database/scalar.el {#api-52bbf16fcdcb7b26074e}
 
-[源码 database/scalar.el:25](https://github.com/steve02081504/el/blob/master/src/stdlib/database/scalar.el#L25)
+[源码 database/scalar.el:94](https://github.com/steve02081504/el/blob/master/src/stdlib/database/scalar.el#L94)
 
 ```el-signature
-class DbExternalExprBinding
+class ScalarExpr
 ```
 
-## DbProjection · database/scalar.el {#api-6926e89e3d55f3d96029}
+## ScalarExprKind · database/scalar.el {#api-3d7a80a56bd182256e61}
 
-[源码 database/scalar.el:513](https://github.com/steve02081504/el/blob/master/src/stdlib/database/scalar.el#L513)
+[源码 database/scalar.el:82](https://github.com/steve02081504/el/blob/master/src/stdlib/database/scalar.el#L82)
 
 ```el-signature
-class DbProjection
+enum ScalarExprKind
 ```
 
-## DbSortKey · database/scalar.el {#api-81d41d1cb56e11eaf5ae}
+## ScalarExprPayload · database/scalar.el {#api-3346b8af02a3a0ad69e0}
 
-[源码 database/scalar.el:540](https://github.com/steve02081504/el/blob/master/src/stdlib/database/scalar.el#L540)
+[源码 database/scalar.el:84](https://github.com/steve02081504/el/blob/master/src/stdlib/database/scalar.el#L84)
 
 ```el-signature
-class DbSortKey
+data ScalarExprPayload
 ```
 
-## DbColumn · database/schema.el {#api-95b504e74094e73ae307}
+## ScalarOperator · database/scalar.el {#api-66c85e02ad52602364bc}
 
-[源码 database/schema.el:199](https://github.com/steve02081504/el/blob/master/src/stdlib/database/schema.el#L199)
+[源码 database/scalar.el:8](https://github.com/steve02081504/el/blob/master/src/stdlib/database/scalar.el#L8)
 
 ```el-signature
-class DbColumn
+enum ScalarOperator
 ```
 
-## DbFieldId · database/schema.el {#api-5e930260d2b32015bb20}
+## SortKey · database/scalar.el {#api-1dbbe5535ef623a1e298}
+
+[源码 database/scalar.el:571](https://github.com/steve02081504/el/blob/master/src/stdlib/database/scalar.el#L571)
+
+```el-signature
+class SortKey
+```
+
+## ColumnType · database/schema.el {#api-d199337484221be4bbbc}
+
+[源码 database/schema.el:82](https://github.com/steve02081504/el/blob/master/src/stdlib/database/schema.el#L82)
+
+```el-signature
+class ColumnType
+```
+
+## FieldId · database/schema.el {#api-e7494dd5c567399ff249}
 
 [源码 database/schema.el:46](https://github.com/steve02081504/el/blob/master/src/stdlib/database/schema.el#L46)
 
 ```el-signature
-class DbFieldId
+class FieldId
 ```
 
-## DbIdentity · database/schema.el {#api-2bc3d8fca472ac5195ba}
+## NativeLookup · database/schema.el {#api-50313d51edf961a4b55d}
+
+[源码 database/schema.el:419](https://github.com/steve02081504/el/blob/master/src/stdlib/database/schema.el#L419)
+
+```el-signature
+class NativeLookup
+```
+
+## RelationColumn · database/schema.el {#api-ffee513fd18987b03718}
+
+[源码 database/schema.el:207](https://github.com/steve02081504/el/blob/master/src/stdlib/database/schema.el#L207)
+
+```el-signature
+class RelationColumn
+```
+
+## RelationIdentity · database/schema.el {#api-7188b972b1bd4cb26bcb}
 
 [源码 database/schema.el:21](https://github.com/steve02081504/el/blob/master/src/stdlib/database/schema.el#L21)
 
 ```el-signature
-class DbIdentity
+class RelationIdentity
 ```
 
-## DbNativeLookup · database/schema.el {#api-9c29aace330d019843da}
+## RelationSchema · database/schema.el {#api-57d01fae14e24a88809b}
 
-[源码 database/schema.el:411](https://github.com/steve02081504/el/blob/master/src/stdlib/database/schema.el#L411)
+[源码 database/schema.el:297](https://github.com/steve02081504/el/blob/master/src/stdlib/database/schema.el#L297)
 
 ```el-signature
-class DbNativeLookup
+class RelationSchema
 ```
 
-## DbRelationSchema · database/schema.el {#api-0874c5cbb902c96098b7}
+[API 文档](modules/database/schema.md#api-57d01fae14e24a88809b)
 
-[源码 database/schema.el:289](https://github.com/steve02081504/el/blob/master/src/stdlib/database/schema.el#L289)
+## Row · database/schema.el {#api-d2ec9e367b039d960c62}
+
+[源码 database/schema.el:440](https://github.com/steve02081504/el/blob/master/src/stdlib/database/schema.el#L440)
 
 ```el-signature
-class DbRelationSchema
+class Row
 ```
 
-[API 文档](modules/database/schema.md#api-0874c5cbb902c96098b7)
+[API 文档](modules/database/schema.md#api-d2ec9e367b039d960c62)
 
-## DbRow · database/schema.el {#api-d4334f2561d4d10dfa71}
-
-[源码 database/schema.el:432](https://github.com/steve02081504/el/blob/master/src/stdlib/database/schema.el#L432)
-
-```el-signature
-class DbRow
-```
-
-[API 文档](modules/database/schema.md#api-d4334f2561d4d10dfa71)
-
-## DbTableId · database/schema.el {#api-52b8a37152ca3c645c20}
+## TableId · database/schema.el {#api-054f4f14527664542c1f}
 
 [源码 database/schema.el:28](https://github.com/steve02081504/el/blob/master/src/stdlib/database/schema.el#L28)
 
 ```el-signature
-class DbTableId
-```
-
-## DbType · database/schema.el {#api-b97251923dea90ac3394}
-
-[源码 database/schema.el:84](https://github.com/steve02081504/el/blob/master/src/stdlib/database/schema.el#L84)
-
-```el-signature
-class DbType
+class TableId
 ```
 
 ## StorageEnvelope · database/security/envelope.el {#api-68af80b5e06f4b09da58}
@@ -19406,284 +19630,252 @@ class SecureRecordSession
 class CoordinatorRuntimeFence
 ```
 
-## DbRequestStatus · database/service.el {#api-5249454920ea4e0638fd}
+## RequestStatus · database/service.el {#api-b9227a1a46ec79669637}
 
 [源码 database/service.el:39](https://github.com/steve02081504/el/blob/master/src/stdlib/database/service.el#L39)
 
 ```el-signature
-class DbRequestStatus
+class RequestStatus
 ```
 
-## DbService · database/service.el {#api-ffc3d82023104db86837}
+## Service · database/service.el {#api-6969dc6e4676f231e9b9}
 
 [源码 database/service.el:73](https://github.com/steve02081504/el/blob/master/src/stdlib/database/service.el#L73)
 
 ```el-signature
-class DbService
+class Service
 ```
 
-## DbServiceOptions · database/service.el {#api-69e3d38c82efe2c35bb4}
+## ServiceOptions · database/service.el {#api-6fc8fdc3adb059ba7788}
 
 [源码 database/service.el:27](https://github.com/steve02081504/el/blob/master/src/stdlib/database/service.el#L27)
 
 ```el-signature
-class DbServiceOptions
+class ServiceOptions
 ```
 
-## DbShard · database/service.el {#api-b9c73e79eae271362d70}
+## Shard · database/service.el {#api-20bacd7b5287bd7bb7ea}
 
 [源码 database/service.el:51](https://github.com/steve02081504/el/blob/master/src/stdlib/database/service.el#L51)
 
 ```el-signature
-class DbShard
+class Shard
 ```
 
-## DbReadpoint · database/source-identity.el {#api-364119063f18ce29e22f}
+## Readpoint · database/source-identity.el {#api-b5d1eabfcf265914a7ee}
 
 [源码 database/source-identity.el:36](https://github.com/steve02081504/el/blob/master/src/stdlib/database/source-identity.el#L36)
 
 ```el-signature
-class DbReadpoint
+class Readpoint
 ```
 
-## DbSourceIdentity · database/source-identity.el {#api-c187ad60ed45cbc47fe3}
+## SourceIdentity · database/source-identity.el {#api-d064a7d984f951dbd4ee}
 
 [源码 database/source-identity.el:8](https://github.com/steve02081504/el/blob/master/src/stdlib/database/source-identity.el#L8)
 
 ```el-signature
-class DbSourceIdentity
+class SourceIdentity
 ```
 
-## DbNativeKind · database/source-native-types.el {#api-7b14fe098ffd5167b6ea}
+## NativeKind · database/source-native-types.el {#api-fdf1bcfa1c639e4b28bc}
 
-[源码 database/source-native-types.el:50](https://github.com/steve02081504/el/blob/master/src/stdlib/database/source-native-types.el#L50)
+[源码 database/source-native-types.el:51](https://github.com/steve02081504/el/blob/master/src/stdlib/database/source-native-types.el#L51)
 
 ```el-signature
-enum DbNativeKind
+enum NativeKind
 ```
 
-## DbQueryParameter · database/source-parser.el {#api-7e15f81dda98d016dc10}
+## AggregateField · database/source-probes.el {#api-1a0c485ac4788bf10034}
 
-[源码 database/source-parser.el:10](https://github.com/steve02081504/el/blob/master/src/stdlib/database/source-parser.el#L10)
+[源码 database/source-probes.el:205](https://github.com/steve02081504/el/blob/master/src/stdlib/database/source-probes.el#L205)
 
 ```el-signature
-class DbQueryParameter
+class AggregateField
 ```
 
-## DbQueryParser · database/source-parser.el {#api-9dd5b2ecbea726da3f76}
+## CallArguments · database/source-probes.el {#api-b29254098b25e7300716}
 
-[源码 database/source-parser.el:22](https://github.com/steve02081504/el/blob/master/src/stdlib/database/source-parser.el#L22)
+[源码 database/source-probes.el:200](https://github.com/steve02081504/el/blob/master/src/stdlib/database/source-probes.el#L200)
 
 ```el-signature
-class DbQueryParser extends QuerySyntaxCursor
+class CallArguments
 ```
 
-## DbQueryPlan · database/source-parser.el {#api-bff63f34ebafd767561a}
+## NativeProbe · database/source-probes.el {#api-fb0d2f688eddff09f0a1}
 
-[源码 database/source-parser.el:17](https://github.com/steve02081504/el/blob/master/src/stdlib/database/source-parser.el#L17)
+[源码 database/source-probes.el:36](https://github.com/steve02081504/el/blob/master/src/stdlib/database/source-probes.el#L36)
 
 ```el-signature
-class DbQueryPlan
+class NativeProbe
 ```
 
-## DbAggregateField · database/source-probes.el {#api-9b9826b690313e56d8a8}
+## ProbeCursor · database/source-probes.el {#api-34e839eac81fcc915264}
 
-[源码 database/source-probes.el:217](https://github.com/steve02081504/el/blob/master/src/stdlib/database/source-probes.el#L217)
+[源码 database/source-probes.el:224](https://github.com/steve02081504/el/blob/master/src/stdlib/database/source-probes.el#L224)
 
 ```el-signature
-class DbAggregateField
+class ProbeCursor
 ```
 
-## DbCallArguments · database/source-probes.el {#api-1be3a949013f653dfb80}
+## ProbeEntry · database/source-probes.el {#api-cd5049a28cbb0fc7aa9f}
 
-[源码 database/source-probes.el:212](https://github.com/steve02081504/el/blob/master/src/stdlib/database/source-probes.el#L212)
+[源码 database/source-probes.el:194](https://github.com/steve02081504/el/blob/master/src/stdlib/database/source-probes.el#L194)
 
 ```el-signature
-class DbCallArguments
+class ProbeEntry
 ```
 
-## DbNativeProbe · database/source-probes.el {#api-1d7aa93460487f800d2e}
+## QueryProbe · database/source-probes.el {#api-e36fc4f0bdf7ab4da2bc}
 
-[源码 database/source-probes.el:48](https://github.com/steve02081504/el/blob/master/src/stdlib/database/source-probes.el#L48)
+[源码 database/source-probes.el:12](https://github.com/steve02081504/el/blob/master/src/stdlib/database/source-probes.el#L12)
 
 ```el-signature
-class DbNativeProbe
+class QueryProbe
 ```
 
-## DbProbeCursor · database/source-probes.el {#api-f250febb94285251b7c4}
+## QuerySourceKind · database/source-probes.el {#api-05db83ac767d43d2855e}
 
-[源码 database/source-probes.el:236](https://github.com/steve02081504/el/blob/master/src/stdlib/database/source-probes.el#L236)
+[源码 database/source-probes.el:10](https://github.com/steve02081504/el/blob/master/src/stdlib/database/source-probes.el#L10)
 
 ```el-signature
-class DbProbeCursor
+enum QuerySourceKind
 ```
 
-## DbProbeEntry · database/source-probes.el {#api-5e65ba60447cb3ba0759}
+## EmitScope · database/source-syntax.el {#api-6d4db2eb51e22530922d}
 
-[源码 database/source-probes.el:206](https://github.com/steve02081504/el/blob/master/src/stdlib/database/source-probes.el#L206)
+[源码 database/source-syntax.el:129](https://github.com/steve02081504/el/blob/master/src/stdlib/database/source-syntax.el#L129)
 
 ```el-signature
-class DbProbeEntry
+class EmitScope
 ```
 
-## DbQueryProbe · database/source-probes.el {#api-d3ada87d3113338fe3f1}
+## FrontendUnsupported · database/source-syntax.el {#api-f2ec1a19698675554365}
 
-[源码 database/source-probes.el:15](https://github.com/steve02081504/el/blob/master/src/stdlib/database/source-probes.el#L15)
+[源码 database/source-syntax.el:29](https://github.com/steve02081504/el/blob/master/src/stdlib/database/source-syntax.el#L29)
 
 ```el-signature
-class DbQueryProbe
+class FrontendUnsupported
 ```
 
-## DbEmitScope · database/source-syntax.el {#api-4ebc9b1016349953bfaf}
+## LoweredExpr · database/source-syntax.el {#api-0fd70ba0f831ad7f4554}
 
-[源码 database/source-syntax.el:116](https://github.com/steve02081504/el/blob/master/src/stdlib/database/source-syntax.el#L116)
+[源码 database/source-syntax.el:55](https://github.com/steve02081504/el/blob/master/src/stdlib/database/source-syntax.el#L55)
 
 ```el-signature
-class DbEmitScope
+class LoweredExpr
 ```
 
-## DbExprParser · database/source-syntax.el {#api-aabbde9007a92b3928d7}
+## OpenedSource · database/source-syntax.el {#api-a6e01b7bbcc15d0b0f24}
 
-[源码 database/source-syntax.el:148](https://github.com/steve02081504/el/blob/master/src/stdlib/database/source-syntax.el#L148)
+[源码 database/source-syntax.el:336](https://github.com/steve02081504/el/blob/master/src/stdlib/database/source-syntax.el#L336)
 
 ```el-signature
-class DbExprParser
+class OpenedSource
 ```
 
-## DbFrontendUnsupported · database/source-syntax.el {#api-740ebb695617b8b394f4}
+## ProjectionKind · database/source-syntax.el {#api-a5288f497674c0ea282d}
 
-[源码 database/source-syntax.el:25](https://github.com/steve02081504/el/blob/master/src/stdlib/database/source-syntax.el#L25)
+[源码 database/source-syntax.el:71](https://github.com/steve02081504/el/blob/master/src/stdlib/database/source-syntax.el#L71)
 
 ```el-signature
-class DbFrontendUnsupported
+enum ProjectionKind
 ```
 
-## DbLoweredExpr · database/source-syntax.el {#api-cc5ae7813e3f5e38acdd}
+## QueryEmitter · database/source-syntax.el {#api-508e77071170a17f83c3}
 
-[源码 database/source-syntax.el:43](https://github.com/steve02081504/el/blob/master/src/stdlib/database/source-syntax.el#L43)
+[源码 database/source-syntax.el:342](https://github.com/steve02081504/el/blob/master/src/stdlib/database/source-syntax.el#L342)
 
 ```el-signature
-class DbLoweredExpr
+class QueryEmitter
 ```
 
-## DbOpenedSource · database/source-syntax.el {#api-5dc3ed301f03252eb0e4}
+## ScalarExprParser · database/source-syntax.el {#api-46c16f1529aa724f8fa5}
 
-[源码 database/source-syntax.el:310](https://github.com/steve02081504/el/blob/master/src/stdlib/database/source-syntax.el#L310)
+[源码 database/source-syntax.el:161](https://github.com/steve02081504/el/blob/master/src/stdlib/database/source-syntax.el#L161)
 
 ```el-signature
-class DbOpenedSource
+class ScalarExprParser
 ```
 
-## DbProjectionKind · database/source-syntax.el {#api-63a8fbc8119176bdfc1a}
+## ScopeBinding · database/source-syntax.el {#api-13ffed069b11da30cc94}
 
-[源码 database/source-syntax.el:59](https://github.com/steve02081504/el/blob/master/src/stdlib/database/source-syntax.el#L59)
+[源码 database/source-syntax.el:96](https://github.com/steve02081504/el/blob/master/src/stdlib/database/source-syntax.el#L96)
 
 ```el-signature
-enum DbProjectionKind
+class ScopeBinding
 ```
 
-## DbQueryEmitter · database/source-syntax.el {#api-b31e0753a84064addadd}
+## ScopeBindingKind · database/source-syntax.el {#api-1a63153a80551b997ce6}
 
-[源码 database/source-syntax.el:316](https://github.com/steve02081504/el/blob/master/src/stdlib/database/source-syntax.el#L316)
+[源码 database/source-syntax.el:70](https://github.com/steve02081504/el/blob/master/src/stdlib/database/source-syntax.el#L70)
 
 ```el-signature
-class DbQueryEmitter
+enum ScopeBindingKind
 ```
 
-## DbScopeBinding · database/source-syntax.el {#api-f062f8a9e526435b86ab}
+## ScopeField · database/source-syntax.el {#api-05380434e167a8872b7c}
 
-[源码 database/source-syntax.el:84](https://github.com/steve02081504/el/blob/master/src/stdlib/database/source-syntax.el#L84)
+[源码 database/source-syntax.el:73](https://github.com/steve02081504/el/blob/master/src/stdlib/database/source-syntax.el#L73)
 
 ```el-signature
-class DbScopeBinding
+class ScopeField
 ```
 
-## DbScopeBindingKind · database/source-syntax.el {#api-72287dc961e9620b70fa}
+## ScopeFieldKind · database/source-syntax.el {#api-a4ceeda9be8e0c11c453}
 
-[源码 database/source-syntax.el:58](https://github.com/steve02081504/el/blob/master/src/stdlib/database/source-syntax.el#L58)
+[源码 database/source-syntax.el:69](https://github.com/steve02081504/el/blob/master/src/stdlib/database/source-syntax.el#L69)
 
 ```el-signature
-enum DbScopeBindingKind
+enum ScopeFieldKind
 ```
 
-## DbScopeField · database/source-syntax.el {#api-b98bc66ebf205b673233}
+## CaptureArena · database/spill-capture.el {#api-f167778ca50afe58598e}
 
-[源码 database/source-syntax.el:61](https://github.com/steve02081504/el/blob/master/src/stdlib/database/source-syntax.el#L61)
+[源码 database/spill-capture.el:63](https://github.com/steve02081504/el/blob/master/src/stdlib/database/spill-capture.el#L63)
 
 ```el-signature
-class DbScopeField
+class CaptureArena
 ```
 
-## DbScopeFieldKind · database/source-syntax.el {#api-0426f753c5e00f1ff4fb}
+## CaptureReader · database/spill-capture.el {#api-6040916e5cfc9b7b139e}
 
-[源码 database/source-syntax.el:57](https://github.com/steve02081504/el/blob/master/src/stdlib/database/source-syntax.el#L57)
+[源码 database/spill-capture.el:153](https://github.com/steve02081504/el/blob/master/src/stdlib/database/spill-capture.el#L153)
 
 ```el-signature
-enum DbScopeFieldKind
+class CaptureReader
 ```
 
-## DbCaptureArena · database/spill-capture.el {#api-a8ae0743f55d9f041580}
+## CapturedValue · database/spill-capture.el {#api-3c65e824992a66053006}
 
-[源码 database/spill-capture.el:60](https://github.com/steve02081504/el/blob/master/src/stdlib/database/spill-capture.el#L60)
+[源码 database/spill-capture.el:46](https://github.com/steve02081504/el/blob/master/src/stdlib/database/spill-capture.el#L46)
 
 ```el-signature
-class DbCaptureArena
+class CapturedValue
 ```
 
-## DbCaptureReader · database/spill-capture.el {#api-dfe91ea782916abaf656}
-
-[源码 database/spill-capture.el:150](https://github.com/steve02081504/el/blob/master/src/stdlib/database/spill-capture.el#L150)
-
-```el-signature
-class DbCaptureReader
-```
-
-## DbCapturedValue · database/spill-capture.el {#api-bacecb015fba1d3e72c5}
-
-[源码 database/spill-capture.el:43](https://github.com/steve02081504/el/blob/master/src/stdlib/database/spill-capture.el#L43)
-
-```el-signature
-class DbCapturedValue
-```
-
-## DbColumnStatistic · database/statistics.el {#api-010a47b9256026fcbdad}
+## ColumnStatistic · database/statistics.el {#api-72155c6e6963ba676d68}
 
 [源码 database/statistics.el:6](https://github.com/steve02081504/el/blob/master/src/stdlib/database/statistics.el#L6)
 
 ```el-signature
-class DbColumnStatistic
+class ColumnStatistic
 ```
 
-## DbPlanMetrics · database/statistics.el {#api-b11d247c9b8599b3fa55}
+## PlanMetrics · database/statistics.el {#api-06cd48f415d0b9c8529b}
 
 [源码 database/statistics.el:111](https://github.com/steve02081504/el/blob/master/src/stdlib/database/statistics.el#L111)
 
 ```el-signature
-class DbPlanMetrics
+class PlanMetrics
 ```
 
-## DbTableStatistics · database/statistics.el {#api-97a97be9a8c543a1ff57}
+## TableStatistics · database/statistics.el {#api-31a534888ddd1d6467c7}
 
 [源码 database/statistics.el:43](https://github.com/steve02081504/el/blob/master/src/stdlib/database/statistics.el#L43)
 
 ```el-signature
-class DbTableStatistics
-```
-
-## DbReadWriteGate · database/storage-version.el {#api-fd722ebe5b88ab5fcab3}
-
-[源码 database/storage-version.el:21](https://github.com/steve02081504/el/blob/master/src/stdlib/database/storage-version.el#L21)
-
-```el-signature
-class DbReadWriteGate
-```
-
-## DbStorageVersionBackend · database/storage-version.el {#api-c4c6a4b5ef1e62ee8bc9}
-
-[源码 database/storage-version.el:217](https://github.com/steve02081504/el/blob/master/src/stdlib/database/storage-version.el#L217)
-
-```el-signature
-class DbStorageVersionBackend
+class TableStatistics
 ```
 
 ## MarkerBody · database/storage-version.el {#api-fe5d0b7d766f14d4140c}
@@ -19694,12 +19886,28 @@ class DbStorageVersionBackend
 class MarkerBody
 ```
 
+## ReadWriteGate · database/storage-version.el {#api-46e16e18d772721d81e2}
+
+[源码 database/storage-version.el:21](https://github.com/steve02081504/el/blob/master/src/stdlib/database/storage-version.el#L21)
+
+```el-signature
+class ReadWriteGate
+```
+
 ## RestoreMutationDigest · database/storage-version.el {#api-3fa52c5786c9d0abfe49}
 
 [源码 database/storage-version.el:155](https://github.com/steve02081504/el/blob/master/src/stdlib/database/storage-version.el#L155)
 
 ```el-signature
 class RestoreMutationDigest
+```
+
+## StorageVersionBackend · database/storage-version.el {#api-1e52ba852a3f2266eedc}
+
+[源码 database/storage-version.el:217](https://github.com/steve02081504/el/blob/master/src/stdlib/database/storage-version.el#L217)
+
+```el-signature
+class StorageVersionBackend
 ```
 
 ## StorageBatchMeta · database/storage/batch.el {#api-3a1f7e41bc464c212def}
@@ -20342,154 +20550,162 @@ class WalRecord
 class WalScan
 ```
 
-## DbArrayStream · database/stream.el {#api-d3cd28d8caf6565366be}
+## ArrayStream · database/stream.el {#api-8138e428dd0a16841965}
 
-[源码 database/stream.el:150](https://github.com/steve02081504/el/blob/master/src/stdlib/database/stream.el#L150)
-
-```el-signature
-class DbArrayStream extends @shared DbRowStream
-```
-
-## DbEmptyStream · database/stream.el {#api-e26fba4bb041e3074db4}
-
-[源码 database/stream.el:136](https://github.com/steve02081504/el/blob/master/src/stdlib/database/stream.el#L136)
+[源码 database/stream.el:238](https://github.com/steve02081504/el/blob/master/src/stdlib/database/stream.el#L238)
 
 ```el-signature
-class DbEmptyStream extends @shared DbRowStream
+class ArrayStream extends @shared RowStream
 ```
 
-## DbExecutionStream · database/stream.el {#api-200912793712ea1c304a}
+## EmptyStream · database/stream.el {#api-7bf0f265629d8a925770}
 
-[源码 database/stream.el:52](https://github.com/steve02081504/el/blob/master/src/stdlib/database/stream.el#L52)
+[源码 database/stream.el:224](https://github.com/steve02081504/el/blob/master/src/stdlib/database/stream.el#L224)
 
 ```el-signature
-class DbExecutionStream extends @shared DbRowStream
+class EmptyStream extends @shared RowStream
 ```
 
-## DbFilterOp · database/stream.el {#api-528e2b6c3f53a5073602}
+## ExecutionStream · database/stream.el {#api-31d2617e5845c7aa921c}
 
-[源码 database/stream.el:196](https://github.com/steve02081504/el/blob/master/src/stdlib/database/stream.el#L196)
+[源码 database/stream.el:133](https://github.com/steve02081504/el/blob/master/src/stdlib/database/stream.el#L133)
 
 ```el-signature
-class DbFilterOp extends @shared DbTransformOp
+class ExecutionStream extends @shared RowStream
 ```
 
-## DbProjectOp · database/stream.el {#api-15264977d1e5c0b2d1ac}
+## FilterOp · database/stream.el {#api-59cde38d8d9ecef24d0b}
 
-[源码 database/stream.el:219](https://github.com/steve02081504/el/blob/master/src/stdlib/database/stream.el#L219)
+[源码 database/stream.el:284](https://github.com/steve02081504/el/blob/master/src/stdlib/database/stream.el#L284)
 
 ```el-signature
-class DbProjectOp extends @shared DbTransformOp
+class FilterOp extends @shared TransformOp
 ```
 
-## DbRowStream · database/stream.el {#api-8a0bd77500105acd6c2f}
+## ProjectOp · database/stream.el {#api-fdaf382bda3fe9b0dc1b}
 
-[源码 database/stream.el:26](https://github.com/steve02081504/el/blob/master/src/stdlib/database/stream.el#L26)
+[源码 database/stream.el:307](https://github.com/steve02081504/el/blob/master/src/stdlib/database/stream.el#L307)
 
 ```el-signature
-class DbRowStream
+class ProjectOp extends @shared TransformOp
 ```
 
-[API 文档](modules/database/stream.md#api-8a0bd77500105acd6c2f)
+## RowStream · database/stream.el {#api-6955d28aebf4e39bc7b1}
 
-## DbTakeStream · database/stream.el {#api-72691fb49cc6ccfccca9}
-
-[源码 database/stream.el:326](https://github.com/steve02081504/el/blob/master/src/stdlib/database/stream.el#L326)
+[源码 database/stream.el:94](https://github.com/steve02081504/el/blob/master/src/stdlib/database/stream.el#L94)
 
 ```el-signature
-class DbTakeStream extends @shared DbRowStream
+class RowStream
 ```
 
-## DbTransformOp · database/stream.el {#api-14d406c04c86e43f462e}
+[API 文档](modules/database/stream.md#api-6955d28aebf4e39bc7b1)
 
-[源码 database/stream.el:189](https://github.com/steve02081504/el/blob/master/src/stdlib/database/stream.el#L189)
+## ScalarBatchReducer · database/stream.el {#api-2e1daf4ae7cfb842fc4d}
+
+[源码 database/stream.el:19](https://github.com/steve02081504/el/blob/master/src/stdlib/database/stream.el#L19)
 
 ```el-signature
-class DbTransformOp
+class ScalarBatchReducer
 ```
 
-## DbTransformStream · database/stream.el {#api-4e067ec32d467cb09520}
+## TakeStream · database/stream.el {#api-3c3d9c0b89d474bdbad7}
 
-[源码 database/stream.el:261](https://github.com/steve02081504/el/blob/master/src/stdlib/database/stream.el#L261)
+[源码 database/stream.el:414](https://github.com/steve02081504/el/blob/master/src/stdlib/database/stream.el#L414)
 
 ```el-signature
-class DbTransformStream extends @shared DbRowStream
+class TakeStream extends @shared RowStream
 ```
 
-## DbColumnDefinition · database/table.el {#api-4c3e6ac827cdd538a56e}
+## TransformOp · database/stream.el {#api-3be76d7d26be3d118d84}
+
+[源码 database/stream.el:277](https://github.com/steve02081504/el/blob/master/src/stdlib/database/stream.el#L277)
+
+```el-signature
+class TransformOp
+```
+
+## TransformStream · database/stream.el {#api-65ae5150bd593c7cea4e}
+
+[源码 database/stream.el:349](https://github.com/steve02081504/el/blob/master/src/stdlib/database/stream.el#L349)
+
+```el-signature
+class TransformStream extends @shared RowStream
+```
+
+## ColumnDefinition · database/table.el {#api-cb75895abca603a8aef6}
 
 [源码 database/table.el:30](https://github.com/steve02081504/el/blob/master/src/stdlib/database/table.el#L30)
 
 ```el-signature
-class DbColumnDefinition
+class ColumnDefinition
 ```
 
-[API 文档](modules/database/table.md#api-4c3e6ac827cdd538a56e)
+[API 文档](modules/database/table.md#api-cb75895abca603a8aef6)
 
-## DbNativeTable · database/table.el {#api-d1ec43d10a7f1f25525e}
+## NativeTable · database/table.el {#api-ce448b5b43f6eb7dda60}
 
-[源码 database/table.el:311](https://github.com/steve02081504/el/blob/master/src/stdlib/database/table.el#L311)
+[源码 database/table.el:317](https://github.com/steve02081504/el/blob/master/src/stdlib/database/table.el#L317)
 
 ```el-signature
-fn DbNativeTable(row: type): type
+fn NativeTable(row: type): type
 ```
 
-## DbNativeTableChanges · database/table.el {#api-50568566637dc095c4fa}
+## NativeTableChanges · database/table.el {#api-b53184f4e666cb2c2eff}
 
-[源码 database/table.el:267](https://github.com/steve02081504/el/blob/master/src/stdlib/database/table.el#L267)
+[源码 database/table.el:273](https://github.com/steve02081504/el/blob/master/src/stdlib/database/table.el#L273)
 
 ```el-signature
-fn DbNativeTableChanges(row: type): type
+fn NativeTableChanges(row: type): type
 ```
 
-## DbTable · database/table.el {#api-8d4550515a2c3c063211}
+## Table · database/table.el {#api-ba2173c1c916de90231c}
 
-[源码 database/table.el:223](https://github.com/steve02081504/el/blob/master/src/stdlib/database/table.el#L223)
+[源码 database/table.el:227](https://github.com/steve02081504/el/blob/master/src/stdlib/database/table.el#L227)
 
 ```el-signature
-class DbTable
+class Table
 ```
 
-## DbTableDefinition · database/table.el {#api-0629134ecfbe648b9f02}
+## TableDefinition · database/table.el {#api-0323b51e7a63835f6e30}
 
-[源码 database/table.el:56](https://github.com/steve02081504/el/blob/master/src/stdlib/database/table.el#L56)
+[源码 database/table.el:60](https://github.com/steve02081504/el/blob/master/src/stdlib/database/table.el#L60)
 
 ```el-signature
-class DbTableDefinition
+class TableDefinition
 ```
 
-[API 文档](modules/database/table.md#api-0629134ecfbe648b9f02)
+[API 文档](modules/database/table.md#api-0323b51e7a63835f6e30)
 
-## DbTableLayout · database/table.el {#api-44d84dc60881e1b5e39c}
+## TableLayout · database/table.el {#api-5f0b24178d6e2b3273f6}
 
-[源码 database/table.el:85](https://github.com/steve02081504/el/blob/master/src/stdlib/database/table.el#L85)
+[源码 database/table.el:89](https://github.com/steve02081504/el/blob/master/src/stdlib/database/table.el#L89)
 
 ```el-signature
-class DbTableLayout
+class TableLayout
 ```
 
-## DbAsOfSpec · database/temporal.el {#api-114db7cad60024a9003b}
+## AsOfSpec · database/temporal.el {#api-8c127692bc5a5539bf33}
 
 [源码 database/temporal.el:33](https://github.com/steve02081504/el/blob/master/src/stdlib/database/temporal.el#L33)
 
 ```el-signature
-class DbAsOfSpec
+class AsOfSpec
 ```
 
-## DbTemporalOrder · database/temporal.el {#api-41528be04b914ea51462}
+## TemporalOrder · database/temporal.el {#api-fede0b9990e5cf311510}
 
 [源码 database/temporal.el:14](https://github.com/steve02081504/el/blob/master/src/stdlib/database/temporal.el#L14)
 
 ```el-signature
-class DbTemporalOrder
+class TemporalOrder
 ```
 
-## DbTrailingFrame · database/temporal.el {#api-266d7e17b3a3b14b6811}
+## TrailingFrame · database/temporal.el {#api-598dda4acc78c50f2b31}
 
 [源码 database/temporal.el:58](https://github.com/steve02081504/el/blob/master/src/stdlib/database/temporal.el#L58)
 
 ```el-signature
-class DbTrailingFrame
+class TrailingFrame
 ```
 
 ## BackupImage · database/transaction/backup.el {#api-03c7411a08e4f51276ac}
@@ -20510,7 +20726,7 @@ class PitrReport
 
 ## Catalog · database/transaction/catalog.el {#api-da383225e35f36c75772}
 
-[源码 database/transaction/catalog.el:97](https://github.com/steve02081504/el/blob/master/src/stdlib/database/transaction/catalog.el#L97)
+[源码 database/transaction/catalog.el:107](https://github.com/steve02081504/el/blob/master/src/stdlib/database/transaction/catalog.el#L107)
 
 ```el-signature
 class Catalog
@@ -20550,10 +20766,18 @@ class IndexDescriptor
 
 ## TableDescriptor · database/transaction/catalog.el {#api-e5766a38bf3d5d7c06d1}
 
-[源码 database/transaction/catalog.el:74](https://github.com/steve02081504/el/blob/master/src/stdlib/database/transaction/catalog.el#L74)
+[源码 database/transaction/catalog.el:84](https://github.com/steve02081504/el/blob/master/src/stdlib/database/transaction/catalog.el#L84)
 
 ```el-signature
 class TableDescriptor
+```
+
+## TableState · database/transaction/catalog.el {#api-ecd5d06e3d8d496962b0}
+
+[源码 database/transaction/catalog.el:74](https://github.com/steve02081504/el/blob/master/src/stdlib/database/transaction/catalog.el#L74)
+
+```el-signature
+enum TableState
 ```
 
 ## ChangeBatch · database/transaction/cdc.el {#api-df18aa133fa26044d1d3}
@@ -20628,9 +20852,17 @@ class CoordinatorSnapshot
 class LocalFence
 ```
 
+## TransactionBasePages · database/transaction/cursors.el {#api-83bef8d23bee1efac3ae}
+
+[源码 database/transaction/cursors.el:61](https://github.com/steve02081504/el/blob/master/src/stdlib/database/transaction/cursors.el#L61)
+
+```el-signature
+class TransactionBasePages
+```
+
 ## TransactionIndexIntent · database/transaction/cursors.el {#api-1d62d6d5480d460e453c}
 
-[源码 database/transaction/cursors.el:248](https://github.com/steve02081504/el/blob/master/src/stdlib/database/transaction/cursors.el#L248)
+[源码 database/transaction/cursors.el:259](https://github.com/steve02081504/el/blob/master/src/stdlib/database/transaction/cursors.el#L259)
 
 ```el-signature
 class TransactionIndexIntent
@@ -20638,7 +20870,7 @@ class TransactionIndexIntent
 
 ## TransactionIndexScanCursor · database/transaction/cursors.el {#api-bc5ad6d5a79452908e9e}
 
-[源码 database/transaction/cursors.el:263](https://github.com/steve02081504/el/blob/master/src/stdlib/database/transaction/cursors.el#L263)
+[源码 database/transaction/cursors.el:274](https://github.com/steve02081504/el/blob/master/src/stdlib/database/transaction/cursors.el#L274)
 
 ```el-signature
 class TransactionIndexScanCursor
@@ -20646,7 +20878,7 @@ class TransactionIndexScanCursor
 
 ## TransactionScanCursor · database/transaction/cursors.el {#api-d1bab9305c5494db8ac1}
 
-[源码 database/transaction/cursors.el:66](https://github.com/steve02081504/el/blob/master/src/stdlib/database/transaction/cursors.el#L66)
+[源码 database/transaction/cursors.el:149](https://github.com/steve02081504/el/blob/master/src/stdlib/database/transaction/cursors.el#L149)
 
 ```el-signature
 class TransactionScanCursor
@@ -20662,7 +20894,7 @@ class CorruptTransactionPayload extends Error
 
 ## DigitReader · database/transaction/encoding.el {#api-3a3775292c7414b384cd}
 
-[源码 database/transaction/encoding.el:73](https://github.com/steve02081504/el/blob/master/src/stdlib/database/transaction/encoding.el#L73)
+[源码 database/transaction/encoding.el:77](https://github.com/steve02081504/el/blob/master/src/stdlib/database/transaction/encoding.el#L77)
 
 ```el-signature
 class DigitReader
@@ -21198,71 +21430,55 @@ class TwoPhaseCoordinator
 
 ## BoundQuery · database/typed-query.el {#api-4376d9f8b46c2fd2c642}
 
-[源码 database/typed-query.el:296](https://github.com/steve02081504/el/blob/master/src/stdlib/database/typed-query.el#L296)
+[源码 database/typed-query.el:292](https://github.com/steve02081504/el/blob/master/src/stdlib/database/typed-query.el#L292)
 
 ```el-signature
 fn BoundQuery(result: type): type
 ```
 
-## DbNativeCursorResources · database/typed-query.el {#api-38fa07146116e9147aa1}
-
-[源码 database/typed-query.el:60](https://github.com/steve02081504/el/blob/master/src/stdlib/database/typed-query.el#L60)
-
-```el-signature
-class DbNativeCursorResources
-```
-
-## DbPreparedState · database/typed-query.el {#api-925bebc21be226bc621d}
-
-[源码 database/typed-query.el:105](https://github.com/steve02081504/el/blob/master/src/stdlib/database/typed-query.el#L105)
-
-```el-signature
-class DbPreparedState
-```
-
 ## NativeCursor · database/typed-query.el {#api-103487574ffbcf6fb31f}
 
-[源码 database/typed-query.el:141](https://github.com/steve02081504/el/blob/master/src/stdlib/database/typed-query.el#L141)
+[源码 database/typed-query.el:137](https://github.com/steve02081504/el/blob/master/src/stdlib/database/typed-query.el#L137)
 
 ```el-signature
 fn NativeCursor(result: type): type
 ```
 
+## NativeCursorResources · database/typed-query.el {#api-4d77a500102652fa71ff}
+
+[源码 database/typed-query.el:56](https://github.com/steve02081504/el/blob/master/src/stdlib/database/typed-query.el#L56)
+
+```el-signature
+class NativeCursorResources
+```
+
 ## PreparedRun · database/typed-query.el {#api-5a6a0c8028fee5e95a95}
 
-[源码 database/typed-query.el:238](https://github.com/steve02081504/el/blob/master/src/stdlib/database/typed-query.el#L238)
+[源码 database/typed-query.el:234](https://github.com/steve02081504/el/blob/master/src/stdlib/database/typed-query.el#L234)
 
 ```el-signature
 fn PreparedRun(result: type): type
 ```
 
+## PreparedState · database/typed-query.el {#api-456ff9cb2d2be24d8361}
+
+[源码 database/typed-query.el:101](https://github.com/steve02081504/el/blob/master/src/stdlib/database/typed-query.el#L101)
+
+```el-signature
+class PreparedState
+```
+
 ## TypedQueryTemplate · database/typed-query.el {#api-ecff87b4cf8dfdbbd54b}
 
-[源码 database/typed-query.el:345](https://github.com/steve02081504/el/blob/master/src/stdlib/database/typed-query.el#L345)
+[源码 database/typed-query.el:343](https://github.com/steve02081504/el/blob/master/src/stdlib/database/typed-query.el#L343)
 
 ```el-signature
 fn TypedQueryTemplate(result: type): type
 ```
 
-## DbPreparedReadPoint · database/typed-source.el {#api-dcd7aefad1b4996a3ace}
-
-[源码 database/typed-source.el:252](https://github.com/steve02081504/el/blob/master/src/stdlib/database/typed-source.el#L252)
-
-```el-signature
-class DbPreparedReadPoint
-```
-
-## DbPreparedSources · database/typed-source.el {#api-13d3f3ce340e0db4b698}
-
-[源码 database/typed-source.el:280](https://github.com/steve02081504/el/blob/master/src/stdlib/database/typed-source.el#L280)
-
-```el-signature
-class DbPreparedSources
-```
-
 ## NativeOccurrence · database/typed-source.el {#api-ee8b3b932fbfd75e029e}
 
-[源码 database/typed-source.el:109](https://github.com/steve02081504/el/blob/master/src/stdlib/database/typed-source.el#L109)
+[源码 database/typed-source.el:114](https://github.com/steve02081504/el/blob/master/src/stdlib/database/typed-source.el#L114)
 
 ```el-signature
 fn NativeOccurrence(row: type): type
@@ -21270,7 +21486,7 @@ fn NativeOccurrence(row: type): type
 
 ## NativeRowCodec · database/typed-source.el {#api-a26cb32058fb2fa71bd6}
 
-[源码 database/typed-source.el:72](https://github.com/steve02081504/el/blob/master/src/stdlib/database/typed-source.el#L72)
+[源码 database/typed-source.el:77](https://github.com/steve02081504/el/blob/master/src/stdlib/database/typed-source.el#L77)
 
 ```el-signature
 fn NativeRowCodec(row: type): type
@@ -21278,7 +21494,7 @@ fn NativeRowCodec(row: type): type
 
 ## NativeSource · database/typed-source.el {#api-8adc3eab580316445e0b}
 
-[源码 database/typed-source.el:182](https://github.com/steve02081504/el/blob/master/src/stdlib/database/typed-source.el#L182)
+[源码 database/typed-source.el:187](https://github.com/steve02081504/el/blob/master/src/stdlib/database/typed-source.el#L187)
 
 ```el-signature
 fn NativeSource(row: type): type
@@ -21286,7 +21502,7 @@ fn NativeSource(row: type): type
 
 ## NativeSourcePlan · database/typed-source.el {#api-5f7a4abd5a2867b07e04}
 
-[源码 database/typed-source.el:145](https://github.com/steve02081504/el/blob/master/src/stdlib/database/typed-source.el#L145)
+[源码 database/typed-source.el:150](https://github.com/steve02081504/el/blob/master/src/stdlib/database/typed-source.el#L150)
 
 ```el-signature
 fn NativeSourcePlan(row: type): type
@@ -21294,26 +21510,42 @@ fn NativeSourcePlan(row: type): type
 
 ## NativeSourcePreparation · database/typed-source.el {#api-57d360ef364f813d0cf5}
 
-[源码 database/typed-source.el:159](https://github.com/steve02081504/el/blob/master/src/stdlib/database/typed-source.el#L159)
+[源码 database/typed-source.el:164](https://github.com/steve02081504/el/blob/master/src/stdlib/database/typed-source.el#L164)
 
 ```el-signature
 class NativeSourcePreparation
 ```
 
-## DbKey · database/value.el {#api-5efdf0bb363d3a10b5de}
+## PreparedReadPoint · database/typed-source.el {#api-caae36e372239557af72}
 
-[源码 database/value.el:29](https://github.com/steve02081504/el/blob/master/src/stdlib/database/value.el#L29)
+[源码 database/typed-source.el:291](https://github.com/steve02081504/el/blob/master/src/stdlib/database/typed-source.el#L291)
 
 ```el-signature
-class DbKey
+class PreparedReadPoint
 ```
 
-## DbKeyTuple · database/value.el {#api-728348c4b521bfac04fe}
+## PreparedSources · database/typed-source.el {#api-a46ba048ca9f3366d3f4}
 
-[源码 database/value.el:265](https://github.com/steve02081504/el/blob/master/src/stdlib/database/value.el#L265)
+[源码 database/typed-source.el:325](https://github.com/steve02081504/el/blob/master/src/stdlib/database/typed-source.el#L325)
 
 ```el-signature
-class DbKeyTuple
+class PreparedSources
+```
+
+## KeyCapability · database/value.el {#api-6f65c4523ac8c16e5bf6}
+
+[源码 database/value.el:30](https://github.com/steve02081504/el/blob/master/src/stdlib/database/value.el#L30)
+
+```el-signature
+class KeyCapability
+```
+
+## KeyTuple · database/value.el {#api-7be9962cb3d394b6414d}
+
+[源码 database/value.el:266](https://github.com/steve02081504/el/blob/master/src/stdlib/database/value.el#L266)
+
+```el-signature
+class KeyTuple
 ```
 
 ## HotkeyBinding · desktop-automation/bindings.el {#api-9fa2e6dfeeda56534f46}
