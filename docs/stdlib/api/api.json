@@ -360129,8 +360129,8 @@
 				{
 					"tag": "example",
 					"value": "对模型损失计算梯度",
-					"markdown": "```el\n// @external model: Sequential<element: Number>, sampleBatch: Tensor<element: Number>, optimizer: SGD\nlet step = model.valueAndGrad(current => current(sampleBatch).square().mean())\noptimizer.update(model, step.grad)\n```",
-					"code": "// @external model: Sequential<element: Number>, sampleBatch: Tensor<element: Number>, optimizer: SGD\nlet step = model.valueAndGrad(current => current(sampleBatch).square().mean())\noptimizer.update(model, step.grad)\n",
+					"markdown": "```el\n// @external model: Sequential<element: Number>, sampleBatch: Tensor<element: Number>, sgd: SGD\nlet step = model.valueAndGrad(current => current(sampleBatch).square().mean())\nsgd.update(model, step.grad)\n```",
+					"code": "// @external model: Sequential<element: Number>, sampleBatch: Tensor<element: Number>, sgd: SGD\nlet step = model.valueAndGrad(current => current(sampleBatch).square().mean())\nsgd.update(model, step.grad)\n",
 					"expected_stdout": null,
 					"source_line": 498,
 					"external": [

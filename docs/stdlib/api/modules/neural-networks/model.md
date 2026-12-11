@@ -134,7 +134,7 @@ fn valueAndGrad(function)
 ### 示例：对模型损失计算梯度
 
 ```el
-// @external model: Sequential<element: Number>, sampleBatch: Tensor<element: Number>, optimizer: SGD
+// @external model: Sequential<element: Number>, sampleBatch: Tensor<element: Number>, sgd: SGD
 let step = model.valueAndGrad(current => current(sampleBatch).square().mean())
-optimizer.update(model, step.grad)
+sgd.update(model, step.grad)
 ```
