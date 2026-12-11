@@ -585,12 +585,6 @@ def external_names(stream, catalog, source, report):
 				report(start, str(error))
 			continue
 		for name, value_type, offset in declared:
-			binding = catalog.library_exports.get(name) or catalog.environment.get(name)
-			if binding is not None:
-				if report:
-					location = f" ({binding['source']}:{binding['line']})" if binding.get("source") and binding.get("line") else ""
-					report(start, f"external name {name!r} conflicts with a standard library export{location}")
-				continue
 			names[name] = Target("", value_type=value_type)
 			annotations.append((start + marker.start(1) + offset, value_type))
 	targets = {}

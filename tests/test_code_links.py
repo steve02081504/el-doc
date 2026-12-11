@@ -228,15 +228,15 @@ spec.loader.exec_module(module)
 			{code.index("reason", code.index("catch")): first_reason["name"],
 				code.index("reason", code.index("catch (error: SecondError)")): second_reason["name"]})
 
-	def test_externals_cannot_mask_exports_even_outside_the_prelude(self):
-		code = '// @external silent: Text, capture: Text, Number: type\nlet value = 1'
+	def test_external_bindings_shadow_exports_and_keep_their_own_type(self):
+		code = ('// @external console: ConsolePort, silent: Text, capture: Text, Number: type\n'
+			'console.writeLine("hello")\nsilent\ncapture\nNumber')
 		problems = []
-		code_targets(code, self.catalog, report=lambda _, message: problems.append(message))
-		self.assertEqual(problems, [
-			"external name 'silent' conflicts with a standard library export (console/facade.el:10)",
-			"external name 'capture' conflicts with a standard library export",
-			"external name 'Number' conflicts with a standard library export",
-		])
+		targets = code_targets(code, self.catalog, report=lambda _, message: problems.append(message))
+		self.assertEqual(problems, [])
+		self.assertEqual({code[offset:offset + length]: target.label for offset, (length, target) in targets.items()},
+			{"type": "type", "writeLine": "ConsolePort.writeLine"})
+		self.assertIn("stdout", self.names("console.stdout"))
 
 	def test_external_name_does_not_hide_unsupported_stdlib_import(self):
 		code = '// @external missing: Number\nimport { missing } from "el:console/"\nmissing()'

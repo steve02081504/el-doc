@@ -509,7 +509,7 @@
 	"modules/neural-networks/functional.md": "7e032fc94293cd33b0e09879ddbe6e96f30886084f51829acfcf44db0ea2e469",
 	"modules/neural-networks/index.md": "426c19233f38dbc352fe29219753828b9921141be897b29cb021ce4d6a1ae4bd",
 	"modules/neural-networks/losses/index.md": "720a28c4792c8e0a90fd65b455178937c829dbec4e5924328799a7ab2dc6af50",
-	"modules/neural-networks/model.md": "458197110d3cc7ada00d433f02b739963624371f37c1753c3e9573657434f663",
+	"modules/neural-networks/model.md": "da28803bce34c944dd5a9af7a8c4283220828cfa1b0f7bc93b815b8f79e16099",
 	"modules/neural-networks/optimizer.md": "7f1e0245cd2e6c2cd9cedf4bb98bfe491facd8ee61c9b38c1a5fd73d6ab4563f",
 	"modules/neural-networks/text/adaptive-codec.md": "393a474f587fa79294dcb2e2bb6ae4a252f7fc1f274ecb846cd285a8dff4757e",
 	"modules/neural-networks/text/adaptive-model.md": "1132fd70d79c13c6aed7a9573a51a3f4e08520fa71c150bd0a0cc64e7093a69d",
@@ -663,5 +663,5 @@
 	"modules/user-interface/virtual-table.md": "feb66982ec1388d3464a09a667b4bb4e64b15fbdec4d9225da50b011d6e627ec",
 	"modules/user-interface/window.md": "15e00e78a3f1672a541a354cfe4ee7c0183c533de758ee578758230f63946240",
 	"index.md": "b2a8195ce74b4162fe42f546b61559f7894067560775f7fad761d5c6ed3ee6f9",
-	"api.json": "c6405c4983ee2f4eee3223e98dfc3710e1718e8097e3084fcfcbaef0f186cb05"
+	"api.json": "3995917f46a22a83e217b0b3579036f1926d901ab50e6a4a68a2fa1a7140472b"
 }
