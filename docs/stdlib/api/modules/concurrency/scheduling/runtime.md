@@ -12,7 +12,7 @@
 
 ## ActivityOwner {#api-0aeed0c5e2867bb52c6f}
 
-源码：`src/stdlib/concurrency/scheduling/runtime.el:1164` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/scheduling/runtime.el#L1164)
+源码：`src/stdlib/concurrency/scheduling/runtime.el:1166` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/scheduling/runtime.el#L1166)
 
 为调度任务及其后代提供显式所有权。通过 `run` 中启动的任务加入所有者，即使启动它们的任务已退出，也能统一等待或取消。
 
@@ -35,7 +35,7 @@ console.stdout.writeLine(result.get())
 
 ## yieldTask {#api-c54e4bf29860a90577e7}
 
-源码：`src/stdlib/concurrency/scheduling/runtime.el:1371` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/scheduling/runtime.el#L1371)
+源码：`src/stdlib/concurrency/scheduling/runtime.el:1373` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/scheduling/runtime.el#L1373)
 
 让当前活动排到所属执行线程的就绪队列末尾，并在交接前后检查取消。
 

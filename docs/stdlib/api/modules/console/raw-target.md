@@ -12,7 +12,7 @@
 
 ## rawStdout {#api-ca81568025084c9c0796}
 
-源码：`src/stdlib/console/raw-target.el:73` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/raw-target.el#L73)
+源码：`src/stdlib/console/raw-target.el:67` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/raw-target.el#L67)
 
 直接写入标准输出的原始目标，不经过任务路由。
 

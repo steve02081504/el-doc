@@ -46,7 +46,7 @@ console.stdout.writeLine(scores.getOr("ada", 0))
 
 ## Map.reserve {#api-f7d59581f3f1cbc587a2}
 
-源码：`src/stdlib/collections/maps/hash-map.el:166` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/hash-map.el#L166)
+源码：`src/stdlib/collections/maps/hash-map.el:188` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/hash-map.el#L188)
 
 为至少指定数量的条目预留容量，不改变已有键值。
 
@@ -72,7 +72,7 @@ console.stdout.writeLine(scores.count)
 
 ## Map.set {#api-2237aab881f7dd69a3e3}
 
-源码：`src/stdlib/collections/maps/hash-map.el:227` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/hash-map.el#L227)
+源码：`src/stdlib/collections/maps/hash-map.el:249` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/hash-map.el#L249)
 
 写入键值；若键已存在则保留原键并替换原值。
 
@@ -97,7 +97,7 @@ scores.set("ada", 98)
 
 ## Map.tryAdd {#api-e277e1770ee904b688d8}
 
-源码：`src/stdlib/collections/maps/hash-map.el:254` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/hash-map.el#L254)
+源码：`src/stdlib/collections/maps/hash-map.el:276` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/hash-map.el#L276)
 
 仅当键不存在时插入键值，已有值保持不变。
 
@@ -130,7 +130,7 @@ console.stdout.writeLine(scores.getOr("ada", 0))
 
 ## Map.getOrInsert {#api-dbfec9db9a187199f071}
 
-源码：`src/stdlib/collections/maps/hash-map.el:280` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/hash-map.el#L280)
+源码：`src/stdlib/collections/maps/hash-map.el:302` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/hash-map.el#L302)
 
 返回已有值；键缺失时调用 make 一次并返回结果。
 
@@ -163,7 +163,7 @@ console.stdout.writeLine(counts.getOrInsert("red", () => 9))
 
 ## Map.update {#api-ecbb1ca6393ae8693785}
 
-源码：`src/stdlib/collections/maps/hash-map.el:308` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/hash-map.el#L308)
+源码：`src/stdlib/collections/maps/hash-map.el:330` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/hash-map.el#L330)
 
 用回调计算并保存新值；键缺失时以 initial 为输入。
 

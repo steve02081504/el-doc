@@ -199,7 +199,7 @@ console.stdout.writeLine(users.has("ada"))
 
 ## Map.get {#api-52852aadc467c16e4d8a}
 
-源码：`src/stdlib/collections/maps/base.el:170` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/base.el#L170)
+源码：`src/stdlib/collections/maps/base.el:171` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/base.el#L171)
 
 查询键对应的值；键不存在时返回 nil。
 
@@ -222,7 +222,7 @@ let score = scores.get("ada")
 
 ## Map.getOr {#api-9b5fac9ee67f5fe57436}
 
-源码：`src/stdlib/collections/maps/base.el:184` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/base.el#L184)
+源码：`src/stdlib/collections/maps/base.el:185` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/base.el#L185)
 
 查询映射中的键；键不存在时返回调用方提供的默认值。
 
@@ -248,7 +248,7 @@ console.stdout.writeLine(counts.getOr("red", 0))
 
 ## Map.keys {#api-bc2703a8337e9d87c267}
 
-源码：`src/stdlib/collections/maps/base.el:219` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/base.el#L219)
+源码：`src/stdlib/collections/maps/base.el:220` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/base.el#L220)
 
 返回当前键组成的数组快照。
 
@@ -270,7 +270,7 @@ console.stdout.writeLine(scores.keys().join(", "))
 
 ## Map.values {#api-10056afaf272a33d1f68}
 
-源码：`src/stdlib/collections/maps/base.el:233` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/base.el#L233)
+源码：`src/stdlib/collections/maps/base.el:234` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/base.el#L234)
 
 返回当前值组成的数组快照。
 

@@ -37,7 +37,7 @@ export class ShuffledIndices
 
 ```el
 import { ShuffledIndices } from "el:random/index.el"
-let indices = ShuffledIndices(100, 42)
+let indices = ShuffledIndices(100, 72)
 let first = indices.next()
 ```
 预期结果：`first` 是 0 到 99 的编号。
@@ -58,7 +58,7 @@ fn remainingHint(): RemainingCountHint
 
 ```el
 import { ShuffledIndices } from "el:random/index.el"
-let indices = ShuffledIndices(3, 42)
+let indices = ShuffledIndices(3, 72)
 indices.next()
 let remaining = indices.remainingHint().exact
 ```
@@ -82,7 +82,7 @@ fn next(): Integer | nil_t
 
 ```el
 import { ShuffledIndices } from "el:random/index.el"
-let indices = ShuffledIndices(1, 42)
+let indices = ShuffledIndices(1, 72)
 let first = indices.next()
 let end = indices.next()
 ```
@@ -104,7 +104,7 @@ fn append(size: Integer)
 
 ```el
 import { ShuffledIndices } from "el:random/index.el"
-let indices = ShuffledIndices(3, 42)
+let indices = ShuffledIndices(3, 72)
 indices.next()
 indices.append(2)
 let remaining = indices.remainingHint().exact
@@ -126,6 +126,6 @@ fn iterator()
 ```el
 import { ShuffledIndices } from "el:random/index.el"
 let sum = 0
-for (let slot in ShuffledIndices(4, 42)) sum += slot
+for (let slot in ShuffledIndices(4, 72)) sum += slot
 ```
 预期结果：`sum` 为 6。

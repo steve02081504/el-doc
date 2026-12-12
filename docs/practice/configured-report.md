@@ -21,16 +21,16 @@
 ```el
 import { publishFileAs, readFileAs, readOptionalFileAs } from "el:filesystem/"
 import { formats, parseAs } from "el:formats/"
-import { jsonField } from "el:formats/json/"
+import { DynamicObject, readField } from "el:language/objects.el"
 
 fn loadTitle(): Text {
 	let source = readOptionalFileAs(formats.Text, "file:./settings.json")
 	if (source is nil_t) return "读书记录"
 
 	let settings = parseAs(formats.JSON, source)
-	if (settings is nil_t) throw StateError("settings.json 的根值应是对象")
+	if (settings isnot DynamicObject) throw StateError("settings.json 的根值应是对象")
 
-	let title = jsonField(settings, "title")
+	let title = readField(settings, "title")
 	if (title isnot Text) throw StateError("title 应是字符串")
 	if (title == "") throw StateError("title 不能为空")
 	return title
@@ -69,7 +69,7 @@ console.stdout.writeLine("已发布 report.txt")
 | 文件缺失 | 用“读书记录”发布 |
 | 存在，内容是 `null` | 拒绝空根值，保留此前的报告 |
 | 存在，但为空文件，或内容是 `{"title":` | JSON 解码失败，保留此前的报告 |
-| 存在，内容是 `{}` | `jsonField` 报缺少 `title`，保留此前的报告 |
+| 存在，内容是 `{}` | 缺少 `title`，标题类型检查失败，保留此前的报告 |
 | 存在，内容是 `{"title": 12}` 或 `{"title": ""}` | 报告标题无效，保留此前的报告 |
 
 !!! example "检查读取失败"
@@ -80,7 +80,7 @@ console.stdout.writeLine("已发布 report.txt")
 ??? question "先猜 · 直接用 `readOptionalFileAs(formats.JSON, ...)` 能通过返回值区分缺失和 `null` 吗？"
     两者都会得到 `nil`。这个程序先按文本读取，所以只有 provider 确认文件缺失时才返回 `nil`。存在的文件会返回文本，包括空串和 `"null"`，随后交给 JSON 解析器各自处理。权限和 I/O 错误会继续传播。
 
-`parseAs` 检查输入的 JSON 语法。程序的配置合同还要求根值是对象，且 `title` 是非空字符串。`jsonField` 检查对象和成员是否存在，`isnot Text` 检查成员类型。默认 JSON 对象会省略值为 `null` 的成员，因此 `{"title": null}` 会和 `{}` 一样报缺少成员。
+`parseAs` 检查输入的 JSON 语法。程序的配置合同还要求根值是对象，且 `title` 是非空字符串。`isnot DynamicObject` 检查根值，`readField` 读取成员，`isnot Text` 检查成员类型。默认 JSON 对象会省略值为 `null` 的成员，因此 `{"title": null}` 会和 `{}` 一样无法通过标题类型检查。
 
 ## 完整报告何时替换旧文件？
 

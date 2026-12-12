@@ -12,7 +12,7 @@
 
 ## TlsOptions {#api-d66684475437485e3301}
 
-源码：`src/stdlib/network/tls/options.el:25` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/tls/options.el#L25)
+源码：`src/stdlib/network/tls/options.el:26` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/tls/options.el#L26)
 
 配置 TLS 信任来源和证书、链及握手数据的可选资源上限。
 mlKem768 可注入实现；未指定时，看看当前平台是否提供 ML-KEM-768。

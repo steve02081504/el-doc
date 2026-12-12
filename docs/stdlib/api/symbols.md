@@ -18,6 +18,7 @@
 | [add](modules/mathematics/arithmetic/natural.md#api-214ecee2ae229fe3d934) | `mathematics/arithmetic/natural.el` |
 | [add~integer](modules/number/arithmetic.md#api-2722253a063082140483) | `number/arithmetic.el` |
 | [add~ratio](modules/number/arithmetic.md#api-4e965155c389d4df4882) | `number/arithmetic.el` |
+| [after](modules/concurrency/scheduling/plans.md#api-7f2ab86b606567987bbf) | `concurrency/scheduling/plans.el` |
 | [airSoundPressureReference](modules/units/references.md#api-142aa44ec682e05b422a) | `units/references.el` |
 | [all](modules/collections/arrays/operations.md#api-aac2646339bc62f9f5a9) | `collections/arrays/operations.el` |
 | [all](modules/concurrency/promises.md#api-e49ec99da7f01ad520e4) | `concurrency/promises.el` |
@@ -286,6 +287,7 @@
 | [current_directory](modules/operating-system/paths/index.md#api-91aafe868dc802e27c69) | `operating-system/paths/index.el` |
 | [currentContentGuidance](modules/culture/index.md#api-ca363d0876734e2aef0e) | `culture/index.el` |
 | [currentDirectory](modules/filesystem/paths.md#api-797dae5478733488cda5) | `filesystem/paths.el` |
+| [currentForeignHost](modules/intermediate-representation/hosts/index.md#api-97c4ac3404a77f661584) | `intermediate-representation/hosts/index.el` |
 | [currentInputPolicy](modules/desktop-automation/pointer-policy.md#api-149df0acfd73c1c35b8c) | `desktop-automation/pointer-policy.el` |
 | [cursorRemainingHint](modules/collections/sequences/cursor-hint.md#api-b6ea34edfe944e4c9981) | `collections/sequences/cursor-hint.el` |
 | [darkPaintTheme](modules/user-interface/drawing.md#api-507fa392da014efe2281) | `user-interface/drawing.el` |
@@ -373,6 +375,7 @@
 | [DitSet.rotateLeft](modules/collections/sets/dit-set.md#api-4cc991b5ddecd4c72186) | `collections/sets/dit-set.el` |
 | [DitSet.rotateRight](modules/collections/sets/dit-set.md#api-5e7bb9d8fb8dbd3d8cfa) | `collections/sets/dit-set.el` |
 | [DitSet.toNumber](modules/collections/sets/dit-set.md#api-282ea6306ccd98aa7377) | `collections/sets/dit-set.el` |
+| [DocumentValue](modules/formats/document-value.md#api-74045a5bdca44d96bfa0) | `formats/document-value.el` |
 | [DynamicArray](modules/collections/arrays/dynamic.md#api-1d30e7929db536315a31) | `collections/arrays/dynamic.el` |
 | [DynamicObject](modules/language/objects.md#api-e3d29af11f62e4970b53) | `language/objects.el` |
 | [ed](modules/units/dits.md#api-7c7a8894505905efc006) | `units/dits.el` |
@@ -423,9 +426,11 @@
 | [euler_tour](modules/collections/trees/euler-tour.md#api-347b8c5b0509471819bd) | `collections/trees/euler-tour.el` |
 | [eulerNumber](modules/mathematics/functions/constants.md#api-393326230920c68244b1) | `mathematics/functions/constants.el` |
 | [EventTasks](modules/concurrency/events/tasks.md#api-9436b9b08b10a02b7fce) | `concurrency/events/tasks.el` |
+| [every](modules/concurrency/scheduling/plans.md#api-ac666f916b8a89c6533b) | `concurrency/scheduling/plans.el` |
 | [exactly](modules/text/patterns/combinators.md#api-7007858c46655109f135) | `text/patterns/combinators.el` |
 | [exbibyte](modules/units/builtins.md#api-a3aced9bf128a31504bb) | `units/builtins.el` |
 | [Execution](modules/database/execution.md#api-e2ad4bd72f4ec7c53a3a) | `database/execution.el` |
+| [ExecutionFailureLocation](modules/intermediate-representation/abi/execution/session-driver.md#api-9ced9c81c874536dbb50) | `intermediate-representation/abi/execution/session-driver.el` |
 | [exists](modules/filesystem/index.md#api-d5557a390b8cdcda4bc0) | `filesystem/index.el` |
 | [exit](modules/operating-system/processes/exit.md#api-1b420f1036b55b10cf6b) | `operating-system/processes/exit.el` |
 | [exp](modules/mathematics/functions/elementary.md#api-0eb3fa03c258f8a9125a) | `mathematics/functions/elementary.el` |
@@ -479,6 +484,7 @@
 | [foot](modules/units/builtins.md#api-00386fa0826510dcb30d) | `units/builtins.el` |
 | [for](modules/collections/sequences/comprehension.md#api-cc9ca1586767db3090d8) | `collections/sequences/comprehension.el` |
 | [ford_fulkerson](modules/collections/graphs/maximum-flow.md#api-eb760617722fdc7bcf82) | `collections/graphs/maximum-flow.el` |
+| [ForeignHost](modules/intermediate-representation/hosts/index.md#api-d8c4028ec6d3bbf6880e) | `intermediate-representation/hosts/index.el` |
 | [FormatReader](modules/formats/internal/reader.md#api-6294acf3e2019c5687f5) | `formats/internal/reader.el` |
 | [formats](modules/formats/index.md#api-a357aae7f29cecb69598) | `formats/index.el` |
 | [Formats.CSV](modules/formats/index.md#api-1489e37be5f3818f494f) | `formats/index.el` |
@@ -552,6 +558,7 @@
 | [hmac_sha256](modules/cryptography/hmac.md#api-da94cb9868cf324a8d93) | `cryptography/hmac.el` |
 | [hmac_verify](modules/cryptography/hmac.md#api-f40a87cdd333f18b2bac) | `cryptography/hmac.el` |
 | [hopcroft_karp](modules/collections/graphs/bipartite-matching.md#api-fe924954eb09207a4bd0) | `collections/graphs/bipartite-matching.el` |
+| [HostKind](modules/intermediate-representation/hosts/index.md#api-1554be784c15476c66e9) | `intermediate-representation/hosts/index.el` |
 | [hour](modules/units/builtins.md#api-cfb3480341fa6cdcab1c) | `units/builtins.el` |
 | [HttpBodySource](modules/network/http/body-source.md#api-109e53e24f045ef65a0b) | `network/http/body-source.el` |
 | [HttpBodySource.remainingBytesHint](modules/network/http/body-source.md#api-2f00435080e9cded2b3e) | `network/http/body-source.el` |
@@ -599,6 +606,7 @@
 | [I18n.locale](modules/i18n/components.md#api-e955a6b3337c03bf7666) | `i18n/components.el` |
 | [I18n.updateComponent](modules/i18n/components.md#api-4f4f1282ce01926d79f4) | `i18n/components.el` |
 | [idealGasMolarVolumeAtSTP](modules/units/constants.md#api-cce28fb5b88ae1ff3757) | `units/constants.el` |
+| [Illuminance](modules/units/photometry.md#api-5cb1e8d1bb54c14bbd75) | `units/photometry.el` |
 | [imageCodecSupport](modules/multimedia/image/codec.md#api-eb24081bf335eaa45247) | `multimedia/image/codec.el` |
 | [ImageFormat](modules/multimedia/image/model.md#api-03af9bd9ab3a0721c70a) | `multimedia/image/model.el` |
 | [imagePixel](modules/desktop-automation/vision.md#api-4cfd93a25ea49815c4a5) | `desktop-automation/vision.el` |
@@ -612,6 +620,7 @@
 | [insertion_sort](modules/collections/sorting/insertion.md#api-8c708d47f0f161a2d6f5) | `collections/sorting/insertion.el` |
 | [inspectImage](modules/multimedia/image/codec.md#api-f19d2a5d0c1f5c98e0d9) | `multimedia/image/codec.el` |
 | [inspectImageFile](modules/multimedia/image/files.md#api-2654a5ecb339f5011269) | `multimedia/image/files.el` |
+| [installForeignHost](modules/intermediate-representation/hosts/index.md#api-da555f76f529f1195f07) | `intermediate-representation/hosts/index.el` |
 | [installWindowThemes](modules/user-interface/window.md#api-9b300e6c002e44fe8077) | `user-interface/window.el` |
 | [instantiate](modules/game/world-3d.md#api-5330ef3d847b99c90c40) | `game/world-3d.el` |
 | [Integer](modules/number/integer.md#api-5576cb3365ff716689cd) | `number/integer.el` |
@@ -619,14 +628,12 @@
 | [IntegerValueDomain](modules/number/integer-value-domain.md#api-e8af87d0d7085b033514) | `number/integer-value-domain.el` |
 | [integrateAdaptive](modules/numerical-computing/quadrature.md#api-7035d8c6f89cc522098b) | `numerical-computing/quadrature.el` |
 | [intro_sort](modules/collections/sorting/comparison.md#api-25406c1973ccd1e25d1e) | `collections/sorting/comparison.el` |
-| [IrExecutionFailureLocation](modules/intermediate-representation/abi/execution/session-driver.md#api-7088dd4b0b125909e047) | `intermediate-representation/abi/execution/session-driver.el` |
 | [isDirectory](modules/filesystem/paths.md#api-6a013b01284325ed3fda) | `filesystem/paths.el` |
 | [IterableDataLoader](modules/neural-networks/data/iterable.md#api-213ab192b8e4f1bad5f1) | `neural-networks/data/iterable.el` |
 | [IterationStep](modules/collections/sequences/iteration-step.md#api-e4b3e3cc13c7cec14564) | `collections/sequences/iteration-step.el` |
 | [johnson](modules/collections/graphs/signed-paths.md#api-ccb571ff3ce2ef00fb15) | `collections/graphs/signed-paths.el` |
 | [josephsonConstant](modules/units/laboratory.md#api-710d931251ade76fabe6) | `units/laboratory.el` |
 | [joule](modules/units/si.md#api-d837f33716e3c6b9b4a7) | `units/si.el` |
-| [jsonField](modules/formats/json/index.md#api-aa387b2b22b62084db00) | `formats/json/index.el` |
 | [JsonLimits](modules/formats/json/limits.md#api-0b8ce6a01434f6c89e99) | `formats/json/limits.el` |
 | [julianCentury](modules/units/astronomy.md#api-31b2c7797d04945cfc8d) | `units/astronomy.el` |
 | [julianYear](modules/units/astronomy.md#api-c7391f3d722372356bd8) | `units/astronomy.el` |
@@ -679,6 +686,7 @@
 | [longest_increasing_subsequence_length](modules/collections/sequences/recurrences.md#api-07fe344fed201d99482e) | `collections/sequences/recurrences.el` |
 | [lumen](modules/units/si.md#api-726d043a36b020bff67b) | `units/si.el` |
 | [luminousEfficacyConstant](modules/units/constants.md#api-c0549c6afafeb0f304f2) | `units/constants.el` |
+| [LuminousFlux](modules/units/photometry.md#api-468c9e7b41f06632c0b5) | `units/photometry.el` |
 | [lux](modules/units/si.md#api-ff78834e68949177ea57) | `units/si.el` |
 | [maeLoss](modules/neural-networks/losses/index.md#api-cc55a668339edc941395) | `neural-networks/losses/index.el` |
 | [magneticFluxQuantum](modules/units/laboratory.md#api-eff093474e8a8e4445c8) | `units/laboratory.el` |
@@ -828,6 +836,7 @@
 | [ounce](modules/units/everyday.md#api-d790c31af11e19888cc0) | `units/everyday.el` |
 | [over](modules/functions/composition.md#api-e0ba7eca2990075a35ab) | `functions/composition.el` |
 | [ownKeyCount](modules/language/objects.md#api-7f663edadbdc0b343c1b) | `language/objects.el` |
+| [ownKeys](modules/language/objects.md#api-12024a4a58f585d748ad) | `language/objects.el` |
 | [PagedMemory](modules/game/chip-memory.md#api-88c193a077805bfc0809) | `game/chip-memory.el` |
 | [PagedMemory.snapshot](modules/game/chip-memory.md#api-0a703c59219b03b60f58) | `game/chip-memory.el` |
 | [PagedMemory.writeBytes](modules/game/chip-memory.md#api-27a70f8227013f0d6019) | `game/chip-memory.el` |
@@ -951,6 +960,7 @@
 | [Random.boolean](modules/random/index.md#api-6e4a27bee2d63ff38225) | `random/index.el` |
 | [Random.bytes](modules/random/index.md#api-ced6c72398fdb237f1e5) | `random/index.el` |
 | [Random.nextBits](modules/random/index.md#api-dc108d59626669d79b43) | `random/index.el` |
+| [Random.nextDits](modules/random/index.md#api-ed87a427d26253de62d3) | `random/index.el` |
 | [Random.nextWord](modules/random/index.md#api-792c160b0802c5d93977) | `random/index.el` |
 | [Random.pick](modules/random/index.md#api-3277706d087c8d369660) | `random/index.el` |
 | [Random.realBetween](modules/random/index.md#api-d06ddbd268a99ed5151c) | `random/index.el` |
@@ -966,9 +976,11 @@
 | [rawStdout](modules/console/raw-target.md#api-ca81568025084c9c0796) | `console/raw-target.el` |
 | [Ray](modules/game/geometry-3d.md#api-e4b1fff82bc09b6b9e5d) | `game/geometry-3d.el` |
 | [read_u32le](modules/cryptography/bytes.md#api-af807339462b26e6a4b9) | `cryptography/bytes.el` |
+| [readAmbientIlluminance](modules/devices/ambient-light.md#api-508f7aff24570f140502) | `devices/ambient-light.el` |
 | [readAvi](modules/multimedia/video/digit-avi.md#api-bd26b19ff3a04ef9a35d) | `multimedia/video/digit-avi.el` |
 | [readBytes](modules/filesystem/location-bytes.md#api-2e411e00afa30f4739c1) | `filesystem/location-bytes.el` |
 | [readBytes](modules/operating-system/files/low-level.md#api-6edb667411b181c55dec) | `operating-system/files/low-level.el` |
+| [readField](modules/language/objects.md#api-66d9ccc870e53273b8e2) | `language/objects.el` |
 | [readFile](modules/formats/serialization/io.md#api-3c4981f21f454858a12a) | `formats/serialization/io.el` |
 | [readFileAs](modules/filesystem/index.md#api-cff0ea6ed476cb036085) | `filesystem/index.el` |
 | [readFileBuffer](modules/filesystem/resource-operations.md#api-ea1475720fadec325eb4) | `filesystem/resource-operations.el` |
@@ -997,7 +1009,6 @@
 | [replaceFile](modules/filesystem/index.md#api-801d5c08c7f9a46b97dd) | `filesystem/index.el` |
 | [request](modules/network/http/index.md#api-12cc1d63b1d2ff501929) | `network/http/index.el` |
 | [requestRanges](modules/network/http/index.md#api-f651311221161ad9952e) | `network/http/index.el` |
-| [require_integer](modules/random/bits.md#api-21225a9e4f0be10c5008) | `random/bits.el` |
 | [ResizableArray](modules/collections/arrays/dynamic.md#api-14bf2452083fbf2cbefc) | `collections/arrays/dynamic.el` |
 | [ResizableArray.clear](modules/collections/arrays/dynamic.md#api-a614e36ac0d263686cf2) | `collections/arrays/dynamic.el` |
 | [ResizableArray.findOrAdd](modules/collections/arrays/dynamic.md#api-a54b44c3eea34dab6d75) | `collections/arrays/dynamic.el` |
@@ -1046,7 +1057,12 @@
 | [SceneConnection](modules/game/world-3d.md#api-8889b5751b67a093ff79) | `game/world-3d.el` |
 | [SceneInstance](modules/game/world-3d.md#api-65e323cd4b86954427ab) | `game/world-3d.el` |
 | [SceneTemplate](modules/game/world-3d.md#api-4cacd23b71bdf5390e6e) | `game/world-3d.el` |
+| [SchedulePlan](modules/concurrency/scheduling/plans.md#api-f462302d675edaae8bc3) | `concurrency/scheduling/plans.el` |
 | [scope](modules/logic/goal.md#api-7172aaca103c45ba56a1) | `logic/goal.el` |
+| [screen](modules/devices/screen.md#api-cc5dbf7d6953effb8fbc) | `devices/screen.el` |
+| [ScreenEvent](modules/devices/screen-port.md#api-1353c770b9d418041f13) | `devices/screen-port.el` |
+| [ScreenPort](modules/devices/screen-port.md#api-02887708b39d188c7b8c) | `devices/screen-port.el` |
+| [ScreenSession](modules/devices/screen.md#api-04f2bbbf025e4606f6c2) | `devices/screen.el` |
 | [search](modules/logic/surface.md#api-ee82dd39cb36e9d1e6cc) | `logic/surface.el` |
 | [SearchCursor](modules/logic/search.md#api-09b5771e54c5c1923052) | `logic/search.el` |
 | [SearchCursor.next](modules/logic/search.md#api-d6a4b9be8fcbef392bec) | `logic/search.el` |
@@ -1057,7 +1073,6 @@
 | [secondsText](modules/time/units.md#api-53debbf5972f3bb0cee0) | `time/units.el` |
 | [secure_random_bytes](modules/cryptography/rand.md#api-419282ad372a03627bc4) | `cryptography/rand.el` |
 | [secure_random_hex](modules/cryptography/rand.md#api-c454f904317622bce76d) | `cryptography/rand.el` |
-| [seed_bits](modules/random/bits.md#api-26c100bd4eb558e472c0) | `random/bits.el` |
 | [selectDesktopWindows](modules/desktop-automation/window-selector.md#api-6e7d2ef1321480dba3a1) | `desktop-automation/window-selector.el` |
 | [Sequence](modules/collections/sequences/demand.md#api-f1b57111a81f88477e0f) | `collections/sequences/demand.el` |
 | [sequence](modules/text/patterns/combinators.md#api-dd83ce8439cbe4fa0868) | `text/patterns/combinators.el` |
@@ -1189,6 +1204,7 @@
 | [Tensor.extent](modules/numerical-computing/tensor.md#api-38b5b9e81e2498a3e6bb) | `numerical-computing/tensor.el` |
 | [Tensor.flat](modules/numerical-computing/tensor.md#api-825767ce76fe7eef8efd) | `numerical-computing/tensor.el` |
 | [Tensor.logSoftmax](modules/numerical-computing/tensor.md#api-ec3bc66be4d4c444a81d) | `numerical-computing/tensor.el` |
+| [Tensor.map](modules/numerical-computing/tensor.md#api-4c846c62ea411cb388c1) | `numerical-computing/tensor.el` |
 | [Tensor.matmul](modules/numerical-computing/tensor.md#api-0cc7fa30cddda72138c2) | `numerical-computing/tensor.el` |
 | [Tensor.operator*~matmul](modules/numerical-computing/tensor.md#api-86ecd494e284cf6ea6d2) | `numerical-computing/tensor.el` |
 | [Tensor.operator*~scalar](modules/numerical-computing/tensor.md#api-f516ec5297f69640fe7b) | `numerical-computing/tensor.el` |
@@ -1207,6 +1223,7 @@
 | [Tensor.square](modules/numerical-computing/tensor.md#api-3199e5962816d7efaa4d) | `numerical-computing/tensor.el` |
 | [Tensor.T](modules/numerical-computing/tensor.md#api-fbb3a0168dd46111c500) | `numerical-computing/tensor.el` |
 | [Tensor.transpose](modules/numerical-computing/tensor.md#api-7e4fb4ba61b8777c2bf6) | `numerical-computing/tensor.el` |
+| [Tensor.zip](modules/numerical-computing/tensor.md#api-0d0cd7323a4559e508d0) | `numerical-computing/tensor.el` |
 | [TensorDevice](modules/numerical-computing/device-tensor.md#api-6352f607871fe7944c1e) | `numerical-computing/device-tensor.el` |
 | [TensorFileFormat](modules/numerical-computing/tensor-file.md#api-4cd178cbcee51ab32c4a) | `numerical-computing/tensor-file.el` |
 | [Term](modules/logic/term.md#api-7560e808aaee9c6517d2) | `logic/term.el` |

@@ -5,7 +5,7 @@
 !!! abstract "🎯 读完这页，你能"
     - 用 `copy`／`shared`／`unique` 判断一次赋值是复制、共享还是转移
     - 预测局部对象在块结束、提前 `return` 与抛错时的析构顺序
-    - 用 `scope` 类型、`scope let`、`take`、`borrow`、`ref` 控制对象活到哪一行
+    - 用 `scope` 类型、`take`、`borrow`、`ref` 理解对象的存活边界
 
     <span class="el-chip">⏱ 约 15 分钟</span> <span class="el-chip">前置：[函数与闭包](functions.md)</span>
 
@@ -59,9 +59,9 @@ console.stdout.writeLine(consume(rvalue(buffer)))   // 3
 
 ## 析构发生在哪一行
 
-`@destruct(mode: ...)` 写在类声明上，析构函数本身不带属性。默认 aggressive 在最后一次合法使用之后析构；`scope` 至少等到所属名称作用域结束。两档都以所有使用者不再需要对象为前提，策略取实际具体类自己的声明，不沿继承链继承。
+`@destruct(mode: ...)` 写在类声明上，析构函数本身不带属性。默认 `aggressive` 允许在最后一次合法使用之后析构；`statement` 至少等到最后一次使用所在的语句结束；`scope` 至少等到所属名称作用域结束。三种策略都以所有使用者不再需要对象为前提。策略由实际具体类的声明决定。
 
-aggressive 的“最后使用”按实际控制流保守分析：分支读取、闭包捕获、借用或残留清理都可能延长它。别把它理解成“声明之后马上析构”；需要确定的词法边界时用 `scope` 或 `scope let`。
+aggressive 的“最后使用”按实际控制流保守分析：分支读取、闭包捕获、借用或残留清理都可能延长它。别把它理解成“声明之后马上析构”；需要确定的词法边界时，选择析构策略为 `scope` 的类型。
 
 ### 同一个析构点：逆声明顺序
 
@@ -126,9 +126,9 @@ console.stdout.writeLine("")   // Xcaught
 
 异常离开作用域时，局部对象按正常规则析构，之后才进入外层 `catch`。析构可以抛错或等待异步清理；一个失败不取消其余清理，多个错误带原错误与有序子错误聚合（DEST-1、DEST-3、DEST-8、DEST-10）。
 
-### 临时值：aggressive 用完就死，scope 活到语句末
+### 临时值什么时候等到语句结束
 
-默认 aggressive 的无绑定临时值按最后使用析构；只有显式 scope 策略的类型，其无绑定临时才保留到完整语句结束，或在异常离开该语句时清理。EL 不默认“所有临时值活到语句末”。
+默认 `aggressive` 的无绑定临时值可在最后一次使用后析构。`scope` 和 `statement` 的无绑定临时值会保留到完整语句正常结束或异常退出。
 
 ```el
 @assign(mode: "shared") @destruct(mode: "scope")
@@ -175,24 +175,12 @@ console.stdout.writeLine("")   // BI|
 
 ## 手动指定存活边界
 
-### `scope let`：至少活到作用域出口
+### 使用 `scope` 析构策略的类型
 
-普通 `let` 按最后使用析构。锁、事务、文件句柄这类需要“至少活到名称作用域结束”的绑定，用 `scope let`：
-
-```el
-import { openFileReader } from "el:filesystem/"
-
-fn readPrefix(path: Text): Number {
-	scope let reader = openFileReader(path)
-	let bytes = reader.read(32kd)
-	bytes.size
-}
-```
-
-`reader` 在函数出口才析构并关闭文件，即使已经不再被读取。`scope let` 是拥有绑定加词法退出义务，不是另一套析构机制；它不允许再移走拥有权（不能写 `rvalue(...)`、用 `take` 捕获、存进拥有容器或作为拥有值返回），`forward` 也洗不掉 scope 来源，但合法的只读和可写借用仍可使用。
+需要在词法作用域出口清理资源时，选择声明了 `@destruct(mode: "scope")` 的类型。普通局部绑定可以写 `@destruct(mode: "scope") let resource = ...` 来让 `el format` 检查声明类型的析构策略；这个属性是断言，不会改变对象的析构时机、保活、借用或所有权转移。没有 `scope let` 语法。
 
 !!! note "实现状态"
-    `@assign`、`@destruct` 的模式检查、析构清理与清理错误聚合在 `src/stdlib/compiler/attributes.el`、`tests/cleanup-provider/` 等源码与用例中有对应实现。`scope let`、`borrow`／`ref`／`forward` 等标注按语言规范第 6 章与第 20 章说明；当前仓库 `src/stdlib/compiler/parser.el` 中未定位到 `scope` 语句前缀的解析实现，使用 `scope let` 时以实际 `elc` 的诊断为准。
+    析构策略和绑定断言的合同见语言规范；具体程序仍需用可用的工具链验证。资源类型提供显式关闭方法时，也可以按其合同主动关闭。
 
 ### `take`、`rvalue` 与借用参数
 
@@ -231,7 +219,7 @@ console.stdout.writeLine(box.item.value)     // 7
 !!! warning "常见坑：四个最常看错的生命周期陷阱"
     - **返回局部借用。** 函数返回 `ref`／`borrow` 时，来源必须能活到调用者使用结果的时候；返回局部槽位的引用，确定违规会被 ELF 拒绝，把局部引用捕获进长寿闭包也一样。
     - **容器扩容。** 变长数组插入元素可能搬迁已有元素；从物理槽位借出的引用不能跨过扩容继续使用，按容器和索引重新访问才会定位新槽位，按值读出的内容不受影响（COLL-11、REF-11）。
-    - **提前析构。** 默认 aggressive 的对象在上一次读取之后就可能析构，分支或循环体里的局部对象也一样；需要它活到后续语句时，显式使用 scope 类型或 `scope let`。
+    - **提前析构。** 默认 aggressive 的对象在上一次读取之后就可能析构，分支或循环体里的局部对象也一样；需要它活到后续语句时，选择具有 scope 析构策略的类型。
     - **借用不延寿。** 借用结果存进字段、容器或闭包前先确认来源活得够久；来源离开作用域后，保存的引用没有可依赖的定义。
 
 ### 闭包捕获绑定，不是快照
@@ -253,8 +241,8 @@ console.stdout.writeLine(read())   // 2
 ## 带走这三样
 
 - 赋值策略决定对象有几个：`copy` 复制、`shared` 共享、`unique` 只能转移。
-- 默认 aggressive 在上次使用后析构，`scope` 才活到作用域结束；逆声明顺序只在同一个析构点生效。
-- 借用不延寿；需要确定边界时用 `scope` 类型或 `scope let`，签名用 `borrow … from …` 写出来源。
+- `aggressive` 允许用完就析构，`statement` 至少等到最后使用的语句结束，`scope` 绑定至少等到名称作用域结束。
+- 借用不延寿；需要确定边界时用具有 `scope` 析构策略的类型，签名用 `borrow … from …` 写出来源。
 
 ## 下一站：类与对象
 

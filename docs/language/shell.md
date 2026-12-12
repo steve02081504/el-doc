@@ -205,7 +205,7 @@ let flags: Text[] = @["--oneline", "-n", "3"]
 !!! note "实现状态"
     本页按 shell 模块的源码合同写；`.esh`、`shell`／`start` 宏、`ShellResult`、失败 hook、Job 与文本投影都有对应实现，示例未在教程环境实际运行验证。
 
-    `.esh` 当前走批处理路径：入口把脚本包成 `shell { ... }` 交给 `finishShellScript` 展示一次输出、以汇总退出码退出。交互提示符、长期增量 `EvalSession`、TTY/PTY 与 `fg` 作业选择、跨进程 cwd 与会话传递、输出历史预算、结构化 EOD 通道协商仍未接齐；默认 TTY 启动前会明确拒绝。
+    `el shell` 无入口时会在支持 ANSI 且由当前进程控制的 TTY 上启动交互提示符，提交跨行输入时可显示续行提示。提供 `.esh` 文件时走脚本路径，返回脚本的退出状态。平台 TTY、作业控制与会话传递的实际表现需分别验收。
 
     规范把结果字段写作 `completeness`，列举完整、部分写入、截断等细分状态；当前 `ShellResult` 只暴露 `Bool` 的 `complete`，以源码为准。
 

@@ -161,7 +161,7 @@ console.stdout.writeLine(text.count, " ", text.byte_count)
 
 ## Text.startsWith {#api-92f3f2d6c9caa632ff40}
 
-源码：`src/stdlib/text/text.el:599` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L599)
+源码：`src/stdlib/text/text.el:589` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L589)
 
 判断文本是否以给定前缀开头。
 
@@ -183,7 +183,7 @@ console.stdout.writeLine("reports/2026".startsWith("reports"))
 
 ## Text.endsWith {#api-a0002f7421f94384e4e1}
 
-源码：`src/stdlib/text/text.el:611` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L611)
+源码：`src/stdlib/text/text.el:601` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L601)
 
 判断文本是否以给定后缀结尾。
 
@@ -205,7 +205,7 @@ console.stdout.writeLine("summary.txt".endsWith(".txt"))
 
 ## Text.indexOf {#api-c4985f768195ddc70afb}
 
-源码：`src/stdlib/text/text.el:625` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L625)
+源码：`src/stdlib/text/text.el:615` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L615)
 
 查找子串，返回首个匹配的标量下标，未找到为 nil。
 
@@ -228,7 +228,7 @@ console.stdout.writeLine(text.indexOf("one", 1))
 
 ## Text.contains {#api-60a702a27df0fb3b6913}
 
-源码：`src/stdlib/text/text.el:668` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L668)
+源码：`src/stdlib/text/text.el:658` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L658)
 
 判断文本是否包含给定子串。
 
@@ -250,7 +250,7 @@ console.stdout.writeLine("reports/2026".contains("2026"))
 
 ## Text.trimEndChars {#api-3f97c8338da803f449ff}
 
-源码：`src/stdlib/text/text.el:692` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L692)
+源码：`src/stdlib/text/text.el:682` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L682)
 
 从末尾移除属于给定字符集合的连续标量，返回文本值，不修改接收者。
 
@@ -278,7 +278,7 @@ abc
 
 ## Text.slice {#api-79542d4a724d1d48d0f4}
 
-源码：`src/stdlib/text/text.el:755` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L755)
+源码：`src/stdlib/text/text.el:745` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L745)
 
 复制指定标量下标区间。
 
@@ -302,7 +302,7 @@ console.stdout.writeLine("reports/2026".slice(0..7))
 
 ## text_scalar {#api-0d11d4c56187bc5fad70}
 
-源码：`src/stdlib/text/text.el:920` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L920)
+源码：`src/stdlib/text/text.el:910` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L910)
 
 将 Unicode 标量值转换为只含该标量的文本；拒绝代理项和超出 Unicode 范围的值。
 
@@ -330,7 +330,7 @@ console.stdout.writeLine(text_scalar(20013))
 
 ## TextView {#api-5684c75000d17c66817d}
 
-源码：`src/stdlib/text/text.el:1018` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L1018)
+源码：`src/stdlib/text/text.el:1010` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L1010)
 
 只读 Unicode 标量视图。可用 for 按标量遍历，enumerate、findEntry 和 findLastEntry 的下标从视图起点算起。
 固定宽度的视图产出相同宽度的 Char。
@@ -351,7 +351,7 @@ console.stdout.writeLine(view.toText())
 
 ## TextRangeView {#api-ea0b39b574895c30c0b7}
 
-源码：`src/stdlib/text/text.el:1071` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L1071)
+源码：`src/stdlib/text/text.el:1063` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L1063)
 
 Text 的只读标量范围视图。下标从视图起点算起；按 Text 的赋值合同保留来源，而非非拥有借用。
 
@@ -371,7 +371,7 @@ console.stdout.writeLine(view.toText())
 
 ## TextView~constraints {#api-0c1cf6c54bcc86167e47}
 
-源码：`src/stdlib/text/text.el:1155` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L1155)
+源码：`src/stdlib/text/text.el:1147` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L1147)
 
 创建只读 TextView 类型；可固定元素统一宽度 ditWidth 和非负的标量数量 size。
 固定宽度要求来源宽度相同，固定长度要求请求的视图长度相同。
@@ -405,7 +405,7 @@ console.stdout.writeLine(view.count)
 
 ## Text~constraints {#api-82ffe95d03da0efc6fde}
 
-源码：`src/stdlib/text/text.el:1212` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L1212)
+源码：`src/stdlib/text/text.el:1204` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L1204)
 
 创建受约束的 Text 类型。ditWidth 固定统一元素宽度，size 固定非负的 Unicode 标量数量。
 固定宽度构造和写入会检查字符声明宽度及标量值，固定长度文本不能改变长度。

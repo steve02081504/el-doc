@@ -29,7 +29,7 @@ let target = AbiTarget.SysVAmd64
 
 ## TargetFacts {#api-eeac3c8c2e6e330ab31f}
 
-源码：`src/stdlib/foreign-functions/target-facts.el:28` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/foreign-functions/target-facts.el#L28)
+源码：`src/stdlib/foreign-functions/target-facts.el:44` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/foreign-functions/target-facts.el#L44)
 
 描述 ABI 目标、寻址单元和指针宽度及字节序。构造时检查已支持的目标布局，目前要求小端和 8 位寻址单元。
 

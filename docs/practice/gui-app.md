@@ -229,7 +229,7 @@ import { showWindow, runWindow } from "el:user-interface/index.el"
 let window = showWindow(root, title: "EL 计数器", width: 380, height: 320)
 let clock = window.getById("clock")
 let seconds = 0
-discard(window.every(1000, (tick) => {
+discard(window.every(1s, (tick) => {
 	seconds++
 	clock.text = "运行 " + Text(seconds) + " 秒"
 }))
@@ -238,7 +238,7 @@ runWindow(window)
 
 `window.getById("clock")` 按 id 取出这次呈现的句柄，句柄只属于这个窗口，窗口关闭后失效。
 
-`window.every(1000, action)` 的间隔必须是 10 到 2147483647 之间的整数毫秒，返回值可以 `cancel()`；这里不需要保存定时器，窗口关闭时会自动取消，`discard(...)` 表示明确丢弃返回值。它和第四步的 `display.text` 走同一条发布路径：定时器只负责按节奏改字段，下一帧合并重绘。
+`window.every(1s, action)` 的间隔是固定时长 `TimeDiff`，范围为 `10ms` 到 `2147483647ms`，返回值可以 `cancel()`；这里不需要保存定时器，窗口关闭时会自动取消，`discard(...)` 表示明确丢弃返回值。它和第四步的 `display.text` 走同一条发布路径：定时器只负责按节奏改字段，下一帧合并重绘。
 
 !!! success "检查点"
     - [ ] 窗口打开后秒数每秒加一
@@ -253,7 +253,7 @@ runWindow(window)
 el build src/main.el
 ```
 
-`el build` 只编译不运行，默认输出到入口文件旁边，把入口文件名的扩展名换成本平台可执行后缀，并把绝对路径写到标准输出。Windows 上得到 `src\main.exe`，Linux 与 macOS 上得到 `src/main`。产物是原生可执行文件，双击或用命令行直接运行都会出现同样的窗口，不再需要 `el`。
+`el build` 只编译不运行，默认输出到当前工作目录，把入口文件名的扩展名换成本平台可执行后缀，并把绝对路径写到标准输出。Windows 上得到 `main.exe`，Linux 与 macOS 上得到 `main`。产物是原生可执行文件，双击或用命令行直接运行都会出现同样的窗口，不再需要 `el`。
 
 ```text
 el build -o build/counter.exe src/main.el
@@ -265,7 +265,7 @@ el build --release src/main.el
 给程序传参数时写在入口文件之后，`el run` 会原样转交并保持次序：`el run src/main.el --demo`。
 
 !!! success "检查点"
-    - [ ] `el build src/main.el` 打印产物的绝对路径，Windows 上是 `src\main.exe`
+    - [ ] `el build src/main.el` 打印产物的绝对路径，Windows 上是 `main.exe`
     - [ ] 双击产物，出现同样的窗口，不经过 `el`
 
 ## 完整源码
@@ -339,7 +339,7 @@ let root = buildCounterView(counter)
 let window = showWindow(root, "EL 计数器", 380, 320)
 let clock = window.getById("clock")
 let seconds = 0
-discard(window.every(1000, (tick) => {
+discard(window.every(1s, (tick) => {
 	seconds++
 	clock.text = "运行 " + Text(seconds) + " 秒"
 }))

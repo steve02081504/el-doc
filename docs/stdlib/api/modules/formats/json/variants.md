@@ -6,6 +6,6 @@
 
 ## JSON 变体 {#api-f3092de54e2ef37bc977}
 
-源码：`src/stdlib/formats/json/variants.el:3` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/json/variants.el#L3)
+源码：`src/stdlib/formats/json/variants.el:2` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/json/variants.el#L2)
 
 提供 JSONC、JSON5 和 JSON Lines 的读取及写入入口。

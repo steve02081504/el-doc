@@ -141,6 +141,8 @@ switch (command) {
 - `case` 用 `=>` 分隔，不用冒号。
 - `switch` 的值由展开后的 `if` 链决定，因此同样遵守分支取值规则。
 
+构造器模式和载荷绑定使用 `match`；`switch case` 接收普通候选表达式或函数，不是模式分支。
+
 函数 case 写 `case predicate => ...`，会以 selector 为实参调用它，并沿用 `if` 的条件语义：
 
 ```el

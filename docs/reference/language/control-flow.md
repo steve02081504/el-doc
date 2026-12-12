@@ -2,7 +2,9 @@
 
 ## 条件表达式
 
-`if condition { consequent } else { alternative }` 是表达式，值来自被选中块；省略 `else` 且条件为假时结果为 `nil`。条件外层括号可省略。`switch (value) { case pattern => expression; default => expression }` 只求值一次 selector，分支不会贯穿。
+`if condition { consequent } else { alternative }` 是表达式，值来自被选中块；省略 `else` 且条件为假时结果为 `nil`。条件外层括号可省略。`switch (value) { case candidate => expression; default => expression }` 只求值一次 selector，分支不会贯穿。
+
+`switch` 的普通候选项按 `==` 比较；函数候选项以选择值为实参调用。构造器模式和载荷绑定使用 `match`，不属于 `switch case` 的模式语法。`matches` 与 `notmatches` 用模式检查值并返回布尔值，但不引入载荷绑定。完整依值模式的 parser 支持仍需按实际实现验证。
 
 ## 控制头绑定
 
@@ -36,7 +38,7 @@ if (const remaining = available - requested; remaining >= 0) {
 
 普通 `while` 的条件与循环体同一行时，写 `while (condition) body` 或 `while condition { body }`；也可以在条件后换行。
 
-循环结果为最后执行语句的值；零次迭代为 `nil`。带标签的 `break` 可退出目标循环或块，带标签的 `continue` 只用于循环。在 C 风格循环中，`continue` 先完成清理，再执行步进表达式并检查条件。
+循环结果为最后执行语句的值；零次迭代为 `nil`。带标签的 `break` 和 `continue` 都只选择词法包含它们的循环。在 C 风格循环中，`continue` 先完成清理，再执行步进表达式并检查条件。
 
 范围循环每轮读取推进结果的 `done`。若为假，本轮读取 `value`，即使它是 `nil` 或 `f` 也照常执行循环体。若为真，循环关闭游标，不读取 `value`。数组等可重复遍历的来源每次打开独立游标。单次读取的来源首次成功打开时就交出读取权，随后经原值或别名重新打开都会抛错。关闭游标也不会归还读取权，迭代适配器保留这项约束。
 

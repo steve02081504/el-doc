@@ -117,6 +117,7 @@
 - [concurrency/async.el](modules/concurrency/async.md)（2 个 API）
 - [concurrency/events/tasks.el](modules/concurrency/events/tasks.md)（1 个 API）
 - [concurrency/promises.el](modules/concurrency/promises.md)（2 个 API）
+- [concurrency/scheduling/plans.el](modules/concurrency/scheduling/plans.md)（3 个 API）
 - [concurrency/scheduling/runtime.el](modules/concurrency/scheduling/runtime.md)（2 个 API）
 - [concurrency/scheduling/timers.el](modules/concurrency/scheduling/timers.md)（1 个 API）
 - [concurrency/tasks/parallel.el](modules/concurrency/tasks/parallel.md)（2 个 API）
@@ -215,9 +216,12 @@
 
 ## devices
 
+- [devices/ambient-light.el](modules/devices/ambient-light.md)（1 个 API）
 - [devices/mmio.el](modules/devices/mmio.md)（0 个 API）
 - [devices/model.el](modules/devices/model.md)（0 个 API）
 - [devices/registers.el](modules/devices/registers.md)（0 个 API）
+- [devices/screen-port.el](modules/devices/screen-port.md)（2 个 API）
+- [devices/screen.el](modules/devices/screen.md)（2 个 API）
 
 ## documents
 
@@ -267,11 +271,12 @@
 
 - [formats/delimited-text/index.el](modules/formats/delimited-text/index.md)（3 个 API）
 - [formats/delimited-text/stream.el](modules/formats/delimited-text/stream.md)（3 个 API）
+- [formats/document-value.el](modules/formats/document-value.md)（1 个 API）
 - [formats/index.el](modules/formats/index.md)（13 个 API）
 - [formats/ini/index.el](modules/formats/ini/index.md)（0 个 API）
 - [formats/internal/reader.el](modules/formats/internal/reader.md)（1 个 API）
 - [formats/internal/writer.el](modules/formats/internal/writer.md)（1 个 API）
-- [formats/json/index.el](modules/formats/json/index.md)（1 个 API）
+- [formats/json/index.el](modules/formats/json/index.md)（0 个 API）
 - [formats/json/limits.el](modules/formats/json/limits.md)（1 个 API）
 - [formats/json/variants.el](modules/formats/json/variants.md)（0 个 API）
 - [formats/json/writer.el](modules/formats/json/writer.md)（0 个 API）
@@ -342,12 +347,13 @@
 ## intermediate-representation
 
 - [intermediate-representation/abi/execution/session-driver.el](modules/intermediate-representation/abi/execution/session-driver.md)（1 个 API）
+- [intermediate-representation/hosts/index.el](modules/intermediate-representation/hosts/index.md)（4 个 API）
 
 ## language
 
 - [language/contracts.el](modules/language/contracts.md)（2 个 API）
 - [language/layout/index.el](modules/language/layout/index.md)（6 个 API）
-- [language/objects.el](modules/language/objects.md)（2 个 API）
+- [language/objects.el](modules/language/objects.md)（4 个 API）
 - [language/proofs.el](modules/language/proofs.md)（4 个 API）
 - [language/syntax/index.el](modules/language/syntax/index.md)（1 个 API）
 - [language/value-operations.el](modules/language/value-operations.md)（1 个 API）
@@ -598,7 +604,7 @@
 - [numerical-computing/reductions.el](modules/numerical-computing/reductions.md)（4 个 API）
 - [numerical-computing/stochastic.el](modules/numerical-computing/stochastic.md)（0 个 API）
 - [numerical-computing/tensor-file.el](modules/numerical-computing/tensor-file.md)（1 个 API）
-- [numerical-computing/tensor.el](modules/numerical-computing/tensor.md)（23 个 API）
+- [numerical-computing/tensor.el](modules/numerical-computing/tensor.md)（25 个 API）
 
 ## operating-system
 
@@ -649,9 +655,8 @@
 
 ## random
 
-- [random/bits.el](modules/random/bits.md)（2 个 API）
 - [random/distributions.el](modules/random/distributions.md)（7 个 API）
-- [random/index.el](modules/random/index.md)（16 个 API）
+- [random/index.el](modules/random/index.md)（17 个 API）
 - [random/seed.el](modules/random/seed.md)（2 个 API）
 - [random/shuffled-indices.el](modules/random/shuffled-indices.md)（5 个 API）
 
@@ -734,6 +739,7 @@
 - [units/dits.el](modules/units/dits.md)（7 个 API）
 - [units/everyday.el](modules/units/everyday.md)（32 个 API）
 - [units/laboratory.el](modules/units/laboratory.md)（27 个 API）
+- [units/photometry.el](modules/units/photometry.md)（2 个 API）
 - [units/references.el](modules/units/references.md)（4 个 API）
 - [units/roots.el](modules/units/roots.md)（1 个 API）
 - [units/si.el](modules/units/si.md)（20 个 API）

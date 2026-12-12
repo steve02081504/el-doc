@@ -283,7 +283,7 @@ EL 没有 Rust 式显式生命周期参数（`'a`）；析构时机与引用寿�
 
 - `borrow`／`ref` 参数是借用，不接管所有权；`take` 接管，`rvalue` 限定实参为右值。
 - 返回引用写 `borrow T from source` 或 `ref T from source`；`: forward` 按返回表达式推断类别与来源。
-- `scope let` 与 `@destruct(mode: "scope")` 把对象至少保到名称作用域结束；`ptr<noescape>` 约束原生指针不被长期保存。
+- 具有 `scope` 析构策略的类型在词法作用域出口清理；绑定上的 `@destruct(mode: "scope")` 只检查策略，不改变生命周期；`ptr<noescape>` 约束原生指针不被长期保存。
 
 完整规则、析构时机与陷阱见[生命周期与析构](lifetimes.md)。
 

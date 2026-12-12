@@ -6,13 +6,13 @@
 
 ## 设备张量值 {#api-3e44b19315248867cc5a}
 
-源码：`src/stdlib/numerical-computing/device-value.el:2` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/device-value.el#L2)
+源码：`src/stdlib/numerical-computing/device-value.el:3` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/device-value.el#L3)
 
 设备张量值相关接口。
 
 ## DeviceTensor {#api-572c72917d65007ba8a7}
 
-源码：`src/stdlib/numerical-computing/device-value.el:80` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/device-value.el#L80)
+源码：`src/stdlib/numerical-computing/device-value.el:81` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/device-value.el#L81)
 
 按元素类型和精度生成设备张量值类型，设备分配的生命周期由其租约管理。
 

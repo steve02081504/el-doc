@@ -216,9 +216,9 @@ console.stdout.writeLine(a + b)
 用 `parseAs(formats.JSON, source)` 读取失败时抛 `ParseError`；`try` 表达式可以直接把“解析失败就退回空对象”写成一个值。
 
 ```el
-import { formats, parseAs } from "el:formats/"
+import { formats, parseAs, DocumentValue } from "el:formats/"
 
-fn settingsFrom(source: Text) {
+fn settingsFrom(source: Text): DocumentValue {
 	return try {
 		parseAs(formats.JSON, source)
 	} catch {
@@ -228,13 +228,13 @@ fn settingsFrom(source: Text) {
 
 fn nameFrom(source: Text) {
 	let config = settingsFrom(source)
-	let value = try { jsonField(config, "name") } catch { return "anonymous" }
+	let value = try { config["name"] } catch { return "anonymous" }
 	if (value is Text) return value
 	return "anonymous"
 }
 ```
 
-`settingsFrom` 解析失败时返回空的动态对象。`nameFrom` 用 `jsonField` 取成员，取值失败或成员不是 `Text` 时返回 `"anonymous"`。
+`settingsFrom` 解析失败时返回空的动态对象。`nameFrom` 用文档值下标取成员；字段缺失得到 `nil`，非对象取字段会抛错，取值失败或成员不是 `Text` 时返回 `"anonymous"`。
 
 ## 带走这三样
 

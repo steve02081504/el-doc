@@ -12,7 +12,7 @@
 
 ## encodeZlib {#api-b545c6d6d73a9840f9a6}
 
-源码：`src/stdlib/archives/zlib.el:32` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/archives/zlib.el#L32)
+源码：`src/stdlib/archives/zlib.el:33` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/archives/zlib.el#L33)
 
 将八位组数组包装为一个不带预设字典的 RFC 1950 流。
 
@@ -31,7 +31,7 @@ let compressed = encodeZlib(@[65, 66])
 
 ## decodeZlib {#api-8a24e66a24cb381ba0a2}
 
-源码：`src/stdlib/archives/zlib.el:48` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/archives/zlib.el#L48)
+源码：`src/stdlib/archives/zlib.el:49` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/archives/zlib.el#L49)
 
 解码一个完整的 zlib 流，校验其 Adler-32 及任何字典标识。
 

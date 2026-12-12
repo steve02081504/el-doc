@@ -5,7 +5,7 @@
 !!! abstract "🎯 做完这个项目，你能"
     - 用 `@(...)` 矩阵字面量与 `solve` 解方程组，并用残差验证解
     - 分清标量下标与范围下标，知道结果的轴为什么有时消失
-    - 用 `.*`、`.^` 广播与 `sum`／`mean` 做逐元素运算和归约
+    - 用张量的 `map`／`zip` 和 `sum`／`mean` 做逐元素运算和归约
     - 说清精确有理数解与浮点阈值两条路径的边界
 
     <span class="el-chip">⏱ 约 40 分钟</span> <span class="el-chip">用到的知识：[运算符与表达式](../language/operators.md)、矩阵字面量、精确数</span>
@@ -116,8 +116,10 @@ let m = @(1, 2, 3; 4, 5, 6)
 let x = @(2; 3)
 let product = a * x
 let transposed = m.T
-let elementwise = m .* m
-let broadcasted = @(1, 2; 3, 4) .* @(10; 20)
+let elementwise = m.map(value => value * value)
+let left = @(1, 2; 3, 4)
+let right = @(10; 20)
+let broadcasted = left.zip(right, (a, b) => a * b)
 let total = sum(a)
 let average = mean(a)
 let columnTotals = sum(m, 0)
@@ -127,7 +129,7 @@ let columnTotals = sum(m, 0)
 
 `m.T` 是转置：2×3 的 `m` 变成 3×2，第一行变成结果第一列，第二行变成第二列。`.T` 只交换两个轴；复数矩阵用 `.H` 取共轭转置。
 
-`m .* m` 是逐元素乘，得到 `[1, 4, 9; 16, 25, 36]`。`.*`、`./`、`.^` 是广播逐元素运算：对应轴对齐，短 shape 末尾补 1，轴相等或一侧为 1 时合法；矩阵乘与逐元素乘用不同运算符区分。
+`map` 对每个位置应用回调并保留原形状，这里得到 `[1, 4, 9; 16, 25, 36]`。`zip` 先按轴对两个张量广播，再把对应的两个元素传给回调。秩较小的形状在尾部补 1，对应的轴长度相等或其中一个为 1 即可对齐。
 
 `broadcasted` 把 2×2 与 2×1 相乘：列轴为 1 的一侧扩展到 2，第一行乘 10、第二行乘 20，得到 `[10, 20; 60, 80]`。广播只按轴规则扩展，不因数值碰巧相等改变形状。
 
@@ -137,7 +139,7 @@ let columnTotals = sum(m, 0)
 
 !!! success "检查点"
     - [ ] `product` 是 `[9; 8]`，`m.T` 的形状是 3×2
-    - [ ] `m .* m` 的位置与自身相乘，`broadcasted` 是 `[10, 20; 60, 80]`
+    - [ ] `elementwise` 的每个位置与自身相乘，`broadcasted` 是 `[10, 20; 60, 80]`
     - [ ] `mean(a)` 是 `7/4`；把它换成 `mean(@())` 会抛 `EmptyReduction`
 
 ## 第五步：精确解与浮点阈值
@@ -195,7 +197,7 @@ import { WorkingFloat } from "el:number/working-float.el"
 import { formats } from "el:formats/"
 
 let xs = col(linspace<element: WorkingFloat>(-1, 1, 101))
-let ys = 2 - 0.5 * xs + 0.25 * xs.^2
+let ys = xs.map(x => 2 - 0.5 * x + 0.25 * x * x)
 let figure = plot(xs, ys)
 let svg = figure.image(640, 480)
 figure.saveAs(formats.SVG, "curve.svg", @{ width: 640, height: 480 })
@@ -237,7 +239,7 @@ let secondColumn = m[:, 1..|1]
 let flattened = columnMajor(m)
 let product = a * x
 let transposed = m.T
-let elementwise = m .* m
+let elementwise = m.map(value => value * value)
 let total = sum(a)
 let average = mean(a)
 let columnTotals = sum(m, 0)
@@ -258,7 +260,7 @@ console.stdout.writeLine("residual: ", residual[0, 0], ", ", residual[1, 0])
 
 - **现象：`solve` 报 `ShapeError`，但矩阵看上去是方的。** 右端项 `@(9, 8)` 是一行两列。检查：`b` 的行数必须等于 `a` 的行数。
 - **现象：切片结果的维度比预期少一维。** 标量下标会删掉对应的轴。检查：想保留轴就用 `:` 或范围。
-- **现象：`.*` 报形状不匹配。** 广播只按轴规则扩展，不按数值。检查：两侧轴长要么相等，要么一侧为 1。
+- **现象：`zip` 报形状不匹配。** 广播只按轴规则扩展，不按数值。检查：两侧轴长要么相等，要么一侧为 1。
 - **现象：`NumericallySingular` 出现但你确信矩阵可逆。** 精确路径只找非零主元，浮点路径按阈值拒绝。检查：换用 `WorkingFloat`，用 `solveDiagnostic` 看实际主元与阈值，别混用两者结论。
 
 ??? question "合上页面：同样是“解不出来”，精确路径和 `WorkingFloat` 路径各自在检查什么？"

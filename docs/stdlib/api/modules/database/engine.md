@@ -80,7 +80,7 @@ let commit = transactionReceipt.requireCommitted().commit
 
 ## openDatabase {#api-e5ea93b339773da61f63}
 
-源码：`src/stdlib/database/engine.el:1225` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/engine.el#L1225)
+源码：`src/stdlib/database/engine.el:1210` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/engine.el#L1210)
 
 打开指定原生路径的数据库目录并构造引擎；目录及持久状态由引擎使用，已存在的不完整恢复目标会按选项拒绝。
 

@@ -121,7 +121,7 @@ Windows PowerShell 用 `$LASTEXITCODE` 查看上一条命令的退出码。
 
 ## 第三步：文件读不到，就以 1 退出
 
-文本读取用 `el:filesystem/index.el` 的 `readFileAs(formats.Text, reference)`，返回解码后的 `Text`；可用 `maximumBytes` 指定最大字节数，超过上限抛错而不是截断。相对路径按当前工作目录解析，需要显式确认时用 `currentDirectory()`。
+文本读取用 `el:filesystem/index.el` 的 `readFileAs(formats.Text, reference)`，返回解码后的 `Text`；可用 `maximumSize` 指定 `FileSize` 类型的读取上限，例如 `32kd`，超过上限抛错而不是截断。相对路径按当前工作目录解析，需要显式确认时用 `currentDirectory()`。
 
 ```el
 // @external path: Text
@@ -219,10 +219,10 @@ console.stdout.writeLine("lines: ", countLines(source), "  words: ", countWords(
 el build src/main.el
 ```
 
-只编译不运行，默认输出到入口文件旁边并换成平台可执行后缀，命令把产物绝对路径写到标准输出。Windows 得到 `src\main.exe`，Linux 与 macOS 得到 `src/main`。构建完成后直接运行产物：
+只编译不运行，默认输出到当前工作目录并使用平台可执行后缀，命令把产物绝对路径写到标准输出。Windows 得到 `main.exe`，Linux 与 macOS 得到 `main`。构建完成后直接运行产物：
 
 ```text
-src\main.exe sample.txt
+.\main.exe sample.txt
 el build -o build/words.exe src/main.el
 el build --release src/main.el
 ```

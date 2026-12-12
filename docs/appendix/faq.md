@@ -126,7 +126,7 @@ console.log.value(missing is nil_t)   // t
 
 ### 怎么运行一个文件？
 
-在入口文件所在目录执行 `el run main.el`：它编译入口、立即运行，退出后删掉临时产物。要留下可交付文件用 `el build main.el`，产物的运行方式见[命令行工具](../practice/cli-tool.md)。入口文件可以用 `.el` 或 `.els`，两者共享同一套顶层语句语义。
+在项目目录执行 `el run src/main.el`：它编译入口、立即运行，退出后删掉临时产物。要留下可交付文件用 `el build src/main.el`，产物的运行方式见[命令行工具](../practice/cli-tool.md)。入口文件可以用 `.el` 或 `.els`，两者共享同一套顶层语句语义。
 
 ```text
 el run src/main.el
@@ -136,7 +136,7 @@ el run src/main.el
 
 ### 怎么测试？
 
-最小检查用 `assert(condition, reason)`：条件为假时以第二参数为原因抛 `AssertionError`，为真时返回真值。项目级测试用 `el test`，它读取最近 `package.eol` 里的测试配置并默认增量运行，`--full` 强制重跑所有行为用例。测试文件与断言组织见[测试](../stdlib/testing.md)。
+最小检查用 `assert(condition, reason)`：条件为假时以第二参数为原因抛 `AssertionError`，为真时返回真值。项目级测试用 `el test`，它从最近的 `package.eol` 或 `package.eod` 确定项目根，按约定发现测试并默认增量运行，`--full` 强制重跑所有行为用例。测试文件与断言组织见[测试](../stdlib/testing.md)。
 
 详见 [测试](../stdlib/testing.md) 与 [工具链](../toolchain.md)。
 
@@ -156,7 +156,7 @@ el build --release src/main.el
 
 ### 怎么读文件？
 
-用 `el:filesystem/index.el` 的 `readFileAs(formats.Text, path)`，返回解码后的 `Text`；可选的 `maximumBytes` 参数限制最大字节数，超限抛错而不是截断。文件不存在、无权限或不是合法 UTF-8 都会抛异常，用 `try`／`catch` 处理。写文件用同模块的 `writeFileAs(formats.Text, path, value)`。
+用 `el:filesystem/index.el` 的 `readFileAs(formats.Text, path)`，返回解码后的 `Text`；可用 `maximumSize: FileSize` 传入限额，例如 `maximumSize: 32kd`。超限会抛异常。文件不存在、无权限或不是合法 UTF-8 都会抛异常，用 `try`／`catch` 处理。写文件用同模块的 `writeFileAs(formats.Text, path, value)`。
 
 ```el
 import { readFileAs, writeFileAs } from "el:filesystem/index.el"
@@ -200,7 +200,7 @@ fn fetchConfig(url: Text) {
 
 ### 能编译成网页吗？
 
-能，而且界面也一起过去：整份程序编成一个 HTML 文件，wasm 模块内嵌在页面里，`file://` 双击就能运行，不需要服务器。界面不是把 EL 翻译成 DOM 或 CSS，而是仍由 EL 在 Canvas 上自绘，浏览器提供画布、输入事件、字体度量和一层视觉不可见的语义 DOM；页面里还能跑 `el repl`、`eval` 与构建。当前发行还没接入这条链路：`wasm32-browser` 会在参数检查时被明确拒绝，仓库里的页面产物目前只有 wasm 验证夹具和控制台骨架，GUI 的浏览器后端仍在实现。
+源码中的原生编译入口会拒绝 `wasm32-browser`。浏览器目标的设计是把 wasm 内嵌进一个可直接打开的 HTML 文件，由 EL 在 Canvas 上绘制界面，浏览器提供输入事件、字体度量与语义 DOM。GUI 的浏览器后端仍待实现。
 
 写界面时不用为此换写法：按[图形界面](../stdlib/gui.md)的对象图与元素 API 写，目标接入后同一份界面就能出网页。
 

@@ -179,7 +179,7 @@ window.onArrow((horizontal, vertical) => {
 	if (mode == "local") right = move(right, horizontal)
 	paint()
 })
-window.every(200, (timer) => {
+window.every(200ms, (timer) => {
 	if (phase != "playing") return
 	if (mode == "cpu" & dx > 0) {
 		if (right + 1 < ballY) right = move(right, 1)

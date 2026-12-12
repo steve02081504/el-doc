@@ -16,7 +16,7 @@
 
 ## ResultQueryCursor {#api-53730a0335672e653525}
 
-源码：`src/stdlib/queries/index.el:63` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/queries/index.el#L63)
+源码：`src/stdlib/queries/index.el:65` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/queries/index.el#L65)
 
 按行类型生成有限查询的游标类型。游标从查询结果的 iterator 取得，可逐行推进并提前关闭。
 
@@ -38,7 +38,7 @@ finally { cursor.close(); result.close() }
 
 ## ResultQueryCursor.remainingHint {#api-e628634c0e1e18defd30}
 
-源码：`src/stdlib/queries/index.el:98` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/queries/index.el#L98)
+源码：`src/stdlib/queries/index.el:102` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/queries/index.el#L102)
 
 执行前只报告计划的上界。已有物化结果时报告实际剩余行，不触发求值或校验。
 
@@ -64,7 +64,7 @@ result.close()
 
 ## finiteQuery {#api-586cef9f047eb9613e32}
 
-源码：`src/stdlib/queries/index.el:450` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/queries/index.el#L450)
+源码：`src/stdlib/queries/index.el:432` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/queries/index.el#L432)
 
 把有限输入复制成查询快照，并在查询执行时再次用 copyRow 交付独立结果。可变行需要提供适当的复制函数。
 

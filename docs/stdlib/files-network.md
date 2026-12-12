@@ -154,16 +154,16 @@ writeFileAs(formats.Text, "file:./copy.txt", "already text")
 
 ## INI 配置：节和键保留名字，值保持文本
 
-下面是一个完整的内存解析示例；`jsonField` 也可以读取 INI 返回的动态对象成员：
+下面是一个完整的内存解析示例；`readField` 也可以读取 INI 返回的动态对象成员：
 
 ```el
 import { formats, parseAs } from "el:formats/"
-import { jsonField } from "el:formats/json/"
+import { readField } from "el:language/objects.el"
 
 let config = parseAs(formats.INI, "name=demo\n[server]\nport=8080\n")
-let server = jsonField(config, "server")
-console.stdout.writeLine(jsonField(config, "name"))
-console.stdout.writeLine(jsonField(server, "port"))
+let server = readField(config, "server")
+console.stdout.writeLine(readField(config, "name"))
+console.stdout.writeLine(readField(server, "port"))
 ```
 
 预期输出：
@@ -247,17 +247,17 @@ let options = HttpOptions(@{
 
 ## JSON 取到成员后，检查值的类型
 
-`readFileAs` 使用 `formats.JSON` 读取并解析文件。JSON 格式错误会抛出 `ParseError`。用 `jsonField(value, key)` 按成员名取值。
+`readFileAs` 使用 `formats.JSON` 读取并解析文件。JSON 格式错误会抛出 `ParseError`。解析后的文档值可以按文本键取成员。
 
 ```el
 let config = readFileAs(formats.JSON, "file:./config.json")
-let name = jsonField(config, "name")
+let name = config["name"]
 
 if (name is Text) console.stdout.writeLine("name: ", name)
 else console.stdout.writeLine("name 不是字符串")
 ```
 
-JSON 的 `null` 解析为 `nil`，布尔值解析为 `t` 或 `f`，字符串和数值分别解析为 `Text` 和 `Number`，数组和对象解析为对应的 EL 容器。读取对象成员后，可以用 `is` 检查值的类型。`maximumSize` 接受前文介绍的 `FileSize`，用来限制输入容量。
+JSON 的 `null` 解析为 `nil`；默认解析出的对象省略值为 `null` 的成员。布尔值解析为 `t` 或 `f`，字符串和数值分别解析为 `Text` 和 `Number`，数组和对象解析为对应的 EL 容器。读取对象成员后，可以用 `is` 检查值的类型。`maximumSize` 接受前文介绍的 `FileSize`，用来限制输入容量。
 
 ## 完整例子：读写配置文件
 
@@ -266,14 +266,14 @@ JSON 的 `null` 解析为 `nil`，布尔值解析为 `t` 或 `f`，字符串和�
 ```el
 import { readOptionalFileAs } from "el:filesystem/"
 import { formats } from "el:formats/"
-import { jsonField } from "el:formats/json/"
+import { DynamicObject, readField } from "el:language/objects.el"
 import { ParseError } from "el:text/patterns/"
 
 fn loadName() {
 	try {
 		let config = readOptionalFileAs(formats.JSON, "file:./config.json")
-		if (config is nil_t) return "anonymous"
-		let value = jsonField(config, "name")
+		if (config isnot DynamicObject) return "anonymous"
+		let value = readField(config, "name")
 		if (value is Text) return value
 		return "anonymous"
 	} catch (error) {
@@ -299,10 +299,11 @@ fn saveName(name: Text) {
 ```el
 import { fetchAs, HttpOptions, HttpStatusError, NetworkError } from "el:network/"
 import { formats } from "el:formats/"
+import { readField } from "el:language/objects.el"
 
 fn fetchName(url: Text) {
 	let config = fetchAs(formats.JSON, url, HttpOptions(@{ timeout: 5s }))
-	let value = jsonField(config, "name")
+	let value = readField(config, "name")
 	if (value is Text) return value
 	throw StateError("响应里没有 name 字符串")
 }
@@ -319,7 +320,7 @@ try {
 两个 `catch` 分别处理“服务器返回了错误状态”和“请求本身失败”，其余异常继续向外传播。`console.error.value(error)` 发出该等级的结构化展示记录，默认走 stderr。
 
 !!! warning "常见坑：错误发生在哪一层"
-    - 文件不存在却得到空串：那是代码把失败吞了。默认入口抛异常，只有 `...IfPresent` 系列返回 `nil`。
+    - 文件不存在却得到空串：那是代码把失败吞了。默认入口抛异常，`readOptionalFileAs` 在打开时确认文件缺失才返回 `nil`；如果格式本身也能解出 `nil`，还要按前文的方法区分两种情况。
     - 自定义 `TextFormat` 报“没有编码器”：构造它时需要传入 `write`；内置 INI 已提供编码器，值仍须符合其文本与节结构限制。
     - 404 之后程序继续往下跑：`request` 不抛 HTTP 错误，必须检查 `response.ok`，或用 `fetchAs`。
     - 用 `https://...` 去列目录或写文件：Web provider 只保证读，缺能力时返回明确错误。

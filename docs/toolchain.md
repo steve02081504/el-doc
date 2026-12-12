@@ -29,7 +29,7 @@
 el run src/main.el
 ```
 
-入口必须是文件路径，`.el` 与 `.els` 都接受。==`el run` 不读项目文件里的 `entry`==：项目里也要写出路径；`entry` 只是规范给项目级命令的默认入口，实际选项以 `el --help` 为准。
+入口必须是文件路径，`.el` 与 `.els` 都接受。==`el run` 要求显式入口==。要从项目配置读取默认入口，用 `el build`。
 
 程序参数写在入口之后，原样传递：
 
@@ -44,13 +44,14 @@ el run src/main.el --verbose input.txt
 
 ## 构建：`el build` 只产出文件，不运行
 
-`el build ENTRY` 编译显式入口，不运行程序；成功时把产物路径写到标准输出：
+`el build` 编译入口。成功时把产物路径写到标准输出。指定文件或使用最近项目的 `entry`：
 
 ```sh
 el build src/main.el -o build/app
+el build
 ```
 
-`-o` 与 `--output` 是同一个选项；输出不能等于入口文件，也不能是目录。不给输出时，产物放在入口旁边：文件名沿用入口名，扩展名换成宿主可执行后缀（Windows 是 `.exe`，Linux 没有后缀）；`-o` 的名字原样使用，不自动补后缀。`el build` 只接受一个入口文件，失败返回非零，同路径旧产物保留。
+`-o` 与 `--output` 是同一个选项；输出不能等于入口文件，也不能是目录。命令行指定的相对路径以当前工作目录为基准。省略 `-o` 时先读取 `build.output`，相对路径以项目根为基准。两者均省略时，当前工作目录下的产物沿用入口的文件名，并使用目标与产物类型决定的后缀。显式输出名原样使用。`el build` 最多接受一个入口，失败返回非零并保留同路径旧产物。
 
 ### 默认 debug，`--release` 只关掉运行期检查
 
@@ -63,19 +64,16 @@ el run --release src/main.el
 
 两种模式共用一条优化流水线，release 只省去标准库中防止违反调用前提的运行期安全检查，类型、借用、所有权、生命周期检查与接口承诺的失败仍在。
 
-## 跨平台：`el build` 没有 `--target`
+## 跨平台：用 `el build --target` 选择目标
 
-`el run`、`el build` 按宿主目标编译。为其他系统生成产物要直接调用编译器入口；`el` 把首个参数命中编译器选项的调用转发给编译器，所以下面三种写法是同一个入口：
+`el run` 按宿主目标编译并运行。`el build` 的 `--target` 和 `--artifact` 优先于项目配置。省略两层设置时生成宿主可执行文件。输出扩展名不参与目标选择。
 
 ```sh
-el --compile-native input.el out.elf --target linux-x64
-el compiler --compile-native input.el out.elf --target linux-x64
-elc --compile-native input.el out.elf --target linux-x64
+el build src/main.el --target linux-x64 -o build/app
+el build src/main.el --artifact eir -o build/app.eir
 ```
 
-`--compile-native INPUT OUTPUT` 是编译器操作及其两个操作数；`--target TARGET` 选目标（省略用宿主），`--no-cache` 关掉这一轮缓存读写，`--diagnostics=json` 输出结构化诊断。输出文件名由输出参数决定，扩展名不参与目标选择。
-
-当前原生产物路径覆盖 `windows-x64` 与 `linux-x64`；`wasm32-browser` 未接入，目标检查会明确拒绝，其他目标名以实际编译诊断为准。跨目标编译只生成目标格式的产物，能否运行取决于后端与标准库设施；GUI 网页产物在同一个 wasm 目标上，见[图形界面](stdlib/gui.md)。
+`--artifact` 接受 `executable`、`shared-library`、`eir` 和 `llvm-ir`。原生目标与跨链接所需的驱动、SDK 见[原生目标矩阵](https://github.com/steve02081504/el/blob/master/docs/implementation/compiler/hosted-targets.md)。`wasm32-browser` 尚未接入，见[图形界面](stdlib/gui.md)。
 
 ### 模块来源也能按目标选
 
@@ -88,7 +86,7 @@ import /.*/ as backend from @{
 
 平台映射没命中当前目标时是编译错误，并会列出已有键。
 
-## 项目配置：一个 `package.eol` 说清入口、导入和测试
+## 项目配置：用 `package.eol` 设置入口、构建和导入
 
 项目文件名固定为 `package.eol`（文本）或 `package.eod`（二进制），同一目录里两者都有时按歧义报错。
 
@@ -99,17 +97,18 @@ import /.*/ as backend from @{
 		"app/": ["./src/"],
 		"vendor/": ["https://cdn-a.example.test/el/", "https://cdn-b.example.test/el/"]
 	},
-	tests: {
-		include: ["tests/**/*.test.el"],
-		sources: ["src/**/*.el", "src/**/*.els"]
+	build: {
+		output: "build/app",
+		artifact: "executable"
 	}
 }
 ```
 
-- `entry`：规范约定的默认入口（当前发行不读，见上）。
+- `entry` 是 `el build` 省略入口时使用的文件路径，相对项目根解析。
 - `imports` 将一个说明符或前缀映射到非空来源数组。相对路径以项目配置所在目录为基准。前缀映射会将余下的路径拼到每个候选目录，候选按[镜像来源](reference/language/modules.md#mirror-sources)规则获取。
-- `tests`：测试发现范围，见[测试](stdlib/testing.md)。
-- `dependencies`、`targets`、`updates`、`cache`、`permissions`：规范定义的依赖、目标、更新策略、缓存与权限分区；当前构建路径不用 `targets` 切换目标，未知字段定位报错。
+- `build` 可设置 `output`、`target` 和 `artifact`。需要嵌入命令描述、校验进程实参时可用 `commandDescription` 和 `commandEntry`，对应 `--command-description` 和 `--command-entry`。
+- `docs` 为 `el docs` 配置内容，例如文档根 `root` 和 Markdown 页面 `pages`。
+- `el test` 通过同一份项目文件定位根目录，并按约定发现测试，见[测试](stdlib/testing.md)。项目读取器会拒绝未知字段。
 - 内部格式不加版本号，也不读旧格式；项目文件是数据，不是 EL 源码。
 
 `el test` 等命令从当前目录向上查找最近的 `package.eol`/`package.eod` 确定项目根；找不到时明确报错，不猜入口文件名。
@@ -168,13 +167,15 @@ el clean --repo .
 | --- | --- |
 | `el clean --repo ROOT` | 清理该根目录下可重建的产物与缓存 |
 | `el compiler ...` | 直接调用编译器（参数同 `elc`） |
-| `el shell SCRIPT` / `esh` | 编译并执行 `.esh` 脚本文件 |
+| `el shell` / `esh` | 打开交互式 shell，或执行指定命令或 `.esh` 脚本 |
+| `el watch [ENTRY]` | 使用构建配置监视输入并重新构建，用 Ctrl+C 停止 |
+| `el docs --dump eol -o wiki.eol` | 导出项目的 Wiki 内容对象 |
 | `el eir ...` | 编译内部 ABI EIR 或处理执行 profile；见 [EIR 参考](reference/language/eir.md) |
 | `el debug ...` | 检查并执行带预算的 ABI EIR，预算选项见 `el debug --help` |
 | `el exec ...` | 启动外部程序 |
 | `el publish SOURCE TARGET` | 发布已完成的候选文件 |
 
-`el debug` 是否运行程序视输入而定；`el shell`/`esh` 会执行脚本，`el exec` 启动外部程序，其余不运行程序。`el shell` 与 `esh` 是同一套 shell 前端的两个入口，加载同一模块，不是第二套工具链；`.esh` 与普通 `.el`/`.els` 语法域分开，当前只接文件入口，交互式输入尚未接入。
+`el debug` 是否运行程序视输入而定；`el shell`/`esh` 会执行脚本，`el exec` 启动外部程序，其余不运行程序。`el shell` 与 `esh` 加载同一个 shell 前端。省略入口时进入交互式提示符，也可指定命令或脚本并传入参数。脚本语法见 [EL Shell](language/shell.md)。
 
 扩展名约定：`.el` 源码模块，`.els` 可执行脚本，`.eol`/`.eod` 对象图的文本／二进制形式（项目配置同名），`.eir` 低层 EIR 源码，`.edb` 数据库文件，`*.test.el` 测试源码。工具源码随发行提供，调用子命令时才编译加载，不预编成另一组对外工具。
 
@@ -183,7 +184,7 @@ el clean --repo .
 | 你看到的 | 原因 | 怎么改 |
 | --- | --- | --- |
 | `el: command not found` | 发行目录没进 `PATH`，或终端是加 `PATH` 之前的进程 | 重开终端 |
-| 找不到项目 | `el test` 等命令从当前目录向上找 `package.eol`/`package.eod` | 补项目文件；`el run`/`el build` 必须显式给入口，不猜入口名 |
+| 找不到项目 | `el test` 等命令从当前目录向上找 `package.eol`/`package.eod` | 补项目文件，或在构建命令上显式给出入口文件。`el run` 始终要求路径 |
 | 缺少编译服务 | `el run`/`el build` 需要 `src/` 与 `lib/compiler-service.eir` | 重新解压完整发行，或用 `EL_COMPILER_SERVICE` 指向现成映像；只复制 `el` 一个文件不能编译 |
 | 改了源码但行为没变 | 缓存没失效，或导入了别的同名模块 | 先 `ELC_CACHE=0` 重跑，再检查导入来源 |
 

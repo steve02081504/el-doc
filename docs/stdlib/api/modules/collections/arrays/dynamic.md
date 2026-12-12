@@ -607,7 +607,7 @@ console.stdout.writeLine(@["red", "blue"].has("blue"))
 
 ## ResizableArray {#api-14bf2452083fbf2cbefc}
 
-源码：`src/stdlib/collections/arrays/dynamic.el:456` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L456)
+源码：`src/stdlib/collections/arrays/dynamic.el:457` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L457)
 
 按元素类型构造可变长数组的共享基类，供动态数组等实现提供保留元素类型的访问。
 
@@ -631,7 +631,7 @@ console.stdout.writeLine(readings[1])
 
 ## ResizableArray.push {#api-e350fd886f0f6440e62e}
 
-源码：`src/stdlib/collections/arrays/dynamic.el:475` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L475)
+源码：`src/stdlib/collections/arrays/dynamic.el:476` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L476)
 
 将一个元素追加到数组末尾，并返回数组以便继续链式操作。
 
@@ -656,7 +656,7 @@ console.stdout.writeLine(values[1])
 
 ## ResizableArray.pushIfAbsent {#api-0e88e5a16d979ae3c554}
 
-源码：`src/stdlib/collections/arrays/dynamic.el:487` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L487)
+源码：`src/stdlib/collections/arrays/dynamic.el:488` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L488)
 
 按 has 检查元素，缺失时追加到末尾。
 
@@ -682,7 +682,7 @@ values.pushIfAbsent(3)
 
 ## ResizableArray.pop {#api-bfa906633a204ece71ed}
 
-源码：`src/stdlib/collections/arrays/dynamic.el:503` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L503)
+源码：`src/stdlib/collections/arrays/dynamic.el:504` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L504)
 
 移除并返回数组末尾元素。
 
@@ -690,7 +690,7 @@ values.pushIfAbsent(3)
 @discardable virtual fn pop(): element
 ```
 
-**返回类型**：[`element`](../../../types.md#api-e672d86bde1d5f9637e4)
+**返回类型**：[`element`](../../../types.md#api-129f39035ffde8c7afb8)
 
 **返回值**：原末尾元素。
 
@@ -707,7 +707,7 @@ console.stdout.writeLine(last)
 
 ## ResizableArray.shift {#api-6620d3710c5ac05bd068}
 
-源码：`src/stdlib/collections/arrays/dynamic.el:516` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L516)
+源码：`src/stdlib/collections/arrays/dynamic.el:517` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L517)
 
 移除并返回数组首元素。
 
@@ -715,7 +715,7 @@ console.stdout.writeLine(last)
 @discardable virtual fn shift(): element
 ```
 
-**返回类型**：[`element`](../../../types.md#api-e672d86bde1d5f9637e4)
+**返回类型**：[`element`](../../../types.md#api-129f39035ffde8c7afb8)
 
 **返回值**：原首元素。
 
@@ -732,7 +732,7 @@ console.stdout.writeLine(first)
 
 ## ResizableArray.clear {#api-a614e36ac0d263686cf2}
 
-源码：`src/stdlib/collections/arrays/dynamic.el:530` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L530)
+源码：`src/stdlib/collections/arrays/dynamic.el:531` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L531)
 
 原地移除全部元素；空数组调用后仍为空。
 
@@ -757,7 +757,7 @@ console.stdout.writeLine(values.count)
 
 ## ResizableArray.findOrAdd {#api-a54b44c3eea34dab6d75}
 
-源码：`src/stdlib/collections/arrays/dynamic.el:540` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L540)
+源码：`src/stdlib/collections/arrays/dynamic.el:541` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L541)
 
 返回首个满足谓词的元素。未命中时调用零参数回调 create，追加并返回所得元素。
 
@@ -776,7 +776,7 @@ console.stdout.writeLine(tags.count)
 
 ## DynamicArray {#api-1d30e7929db536315a31}
 
-源码：`src/stdlib/collections/arrays/dynamic.el:579` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L579)
+源码：`src/stdlib/collections/arrays/dynamic.el:580` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L580)
 
 构造可伸缩数组的类型，按元素类型约束读写。可以指定最多容纳多少个元素。
 

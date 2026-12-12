@@ -32,7 +32,7 @@ export let DistributionDraw: type = fn(bound: Number): Number
 
 ```el
 import { DistributionDraw, Random } from "el:random/index.el"
-let random = Random(42)
+let random = Random(72)
 let draw: DistributionDraw = (bound: Number) => random.betweenExclusive(0, bound)
 let faces = draw(6) + 1
 ```
@@ -152,6 +152,6 @@ export fn Mixture(distribution: type): type
 ```el
 import { Random, Normal, Mixture } from "el:random/index.el"
 let points = Mixture<distribution: Normal>(@[Normal(mean: 10, sd: 0), Normal(mean: 17, sd: 0)], @[1, 3])
-let sample = Random(42).sample(points)
+let sample = Random(72).sample(points)
 ```
 预期结果：`sample` 为 10 或 17，权重分别为 1 和 3。

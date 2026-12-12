@@ -4,7 +4,7 @@
 
 !!! abstract "🎯 读完这页，你能"
     - 用三种 `import` 写法从别的模块取名字，并解释为什么没有 `import *`
-    - 用 `export` 和 `package.eol` 把脚本拆成几个模块，让 `el run` 找得到入口
+    - 用 `export` 和 `package.eol` 把脚本拆成几个模块，并指定构建入口
     - 判断目录、`index.el`、`.el` 与 `.els` 在导入时分别意味着什么
 
     <span class="el-chip">⏱ 约 12 分钟</span> <span class="el-chip">前置：[函数与闭包](functions.md)</span>
@@ -131,31 +131,25 @@ import { greeting } from "file:./a.el"
 console.stdout.writeLine(greeting())
 ```
 
-导入 `a.el` 时先执行它的顶层语句；`a.el` 里的 import 又先执行 `b.el`，如此深度优先，回到 `main.els` 后才轮到那行 `writeLine`。程序的入口由项目配置的 `entry` 或 `el run` 的参数指定；顶层结束后进程还会等待已经启动的异步活动自然结束。
+导入 `a.el` 时先执行它的顶层语句；`a.el` 里的 import 又先执行 `b.el`，如此深度优先，回到 `main.els` 后才轮到那行 `writeLine`。`el run` 要求显式指定入口；`el build` 未指定入口时使用项目配置的 `entry`；顶层结束后进程还会等待已经启动的异步活动自然结束。
 
 ??? question "先猜：`a.el` 和 `b.el` 互相导入时，还能读对方顶层声明的 `let` 吗？"
     能否读取取决于目标绑定是否已初始化。函数可以提前登记，但如果在顶层调用函数，函数间接读取尚未初始化的 `let` 也会失败。可以把跨模块读写放入函数，并在双方初始化完毕之后再调用。
 
 ## `package.eol`：项目配置
 
-项目根用一个配置文件描述入口、来源映射与测试范围，文件名固定为 `package.eol`，二进制形式是 `package.eod`。两者同时出现在同一目录会按歧义报错。
+项目根用一个配置文件描述入口、构建选项和来源映射，文件名固定为 `package.eol`，二进制形式是 `package.eod`。两者同时出现在同一目录会按歧义报错。
 
 ```eol
 @{
 	entry: "src/main.els",
-	imports: { "app/": ["./src/"] },
-	tests: {
-		include: ["tests/**/*.test.el"],
-		sources: ["src/**/*.el", "src/**/*.els"],
-		exclude: [],
-		inputs: []
-	}
+	imports: { "app/": ["./src/"] }
 }
 ```
 
-这里用 `entry` 指定入口，用 `imports` 给项目内的模块分配前缀，用 `tests` 设置测试的发现范围。例中的相对路径以项目根为基准。`el run`、`el build`、`el test`、`el docs` 会从当前目录向上找最近的 `package.eol`／`package.eod` 来确定项目根。
+这里用 `entry` 指定入口，用 `imports` 给项目内的模块分配前缀，项目配置还支持 `build` 和 `docs`；测试发现由测试命令及其选项控制。例中的相对路径以项目根为基准。`el build`、`el test` 和默认调用的 `el docs` 从当前目录向上找项目文件。`el run` 编译显式入口时，从入口文件所在目录向上查找项目配置。
 
-`.el` 是普通源码模块，后缀在 import 里必须显式写出来。`.els` 是执行入口使用的同一 EL 语言，执行命令同样接受它；import 的文件仍然只认 `.el`，目录仍然展开 `index.el`。把入口写成 `.els` 只是一种约定，方便宿主做双击执行的文件关联，它不改变语言语义。
+`.el` 是普通源码模块，后缀在 import 里必须显式写出来。`.els` 是执行入口使用的同一 EL 语言，执行命令同样接受它；import 的文件仍然只认 `.el`，目录仍然展开 `index.el`。两种入口共享 EL 的顶层语义。运行 `.els` 时，`el run` 还会按脚本的命令头校验实参。
 
 ## 目录怎么摆：一个入口，若干模块
 
@@ -225,7 +219,7 @@ console.stdout.writeLine(rightGreeting())
 
 - 一个模块就是一个文件，只有 `export` 的名字对外可见；模块来源每进程只初始化一次。
 - 三种 import 都要写出拿哪些名字；命名空间只在编译期存在，没有 `import *`。
-- `package.eol` 的 `entry` 决定入口，`imports` 决定来源映射；`file:` 相对路径以模块文件为基准，目录自动找 `index.el`。
+- `package.eol` 的 `entry` 提供构建默认入口，`imports` 决定来源映射；`file:` 相对路径以模块文件为基准，目录自动找 `index.el`。
 
 ## 下一站：文件预处理
 
