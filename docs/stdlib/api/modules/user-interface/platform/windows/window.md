@@ -14,13 +14,13 @@
 
 ## Windows 窗口后端 {#api-d5cc2fc198b485a29d89}
 
-源码：`src/stdlib/user-interface/platform/windows/window.el:18` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/platform/windows/window.el#L18)
+源码：`src/stdlib/user-interface/platform/windows/window.el:21` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/platform/windows/window.el#L21)
 
 实现 Windows 原生窗口、窗口事件循环、定时器和界面元素查找接口。
 
 ## WindowTimer {#api-9b651467460e89936d5f}
 
-源码：`src/stdlib/user-interface/platform/windows/window.el:247` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/platform/windows/window.el#L247)
+源码：`src/stdlib/user-interface/platform/windows/window.el:250` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/platform/windows/window.el#L250)
 
 由窗口拥有的定时器句柄；取消会停止后续回调并释放回调捕获。
 
@@ -38,7 +38,7 @@ let timer = window.every(1s, tick => updateClock())
 
 ## WindowTimer.cancel {#api-8629377d5cfbe5cd888b}
 
-源码：`src/stdlib/user-interface/platform/windows/window.el:266` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/platform/windows/window.el#L266)
+源码：`src/stdlib/user-interface/platform/windows/window.el:269` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/platform/windows/window.el#L269)
 
 停止定时器并释放其回调；重复调用不会产生额外副作用。
 
@@ -56,7 +56,7 @@ timer.cancel()
 
 ## Window {#api-9dc34e68c5ad778621d4}
 
-源码：`src/stdlib/user-interface/platform/windows/window.el:292` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/platform/windows/window.el#L292)
+源码：`src/stdlib/user-interface/platform/windows/window.el:295` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/platform/windows/window.el#L295)
 
 表示一个原生窗口及其界面视图、输入状态、绘制主题和窗口级资源。
 
@@ -73,7 +73,7 @@ let window = showWindow(element("label", "你好", "status"))
 
 ## Window.theme {#api-e300f3030755d4c6f210}
 
-源码：`src/stdlib/user-interface/platform/windows/window.el:347` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/platform/windows/window.el#L347)
+源码：`src/stdlib/user-interface/platform/windows/window.el:354` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/platform/windows/window.el#L354)
 
 读取或替换窗口的绘制主题；赋值后立即刷新绘制。
 
@@ -91,7 +91,7 @@ window.theme = darkPaintTheme()
 
 ## Window.onArrow {#api-0d5ac5569f84380b00ef}
 
-源码：`src/stdlib/user-interface/platform/windows/window.el:912` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/platform/windows/window.el#L912)
+源码：`src/stdlib/user-interface/platform/windows/window.el:954` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/platform/windows/window.el#L954)
 
 设置窗口级方向键处理器；没有元素焦点时接收方向键按下事件。
 
@@ -110,7 +110,7 @@ window.onArrow((dx, dy) => moveSelection(dx, dy))
 
 ## Window.every {#api-397c3dde87e61de92229}
 
-源码：`src/stdlib/user-interface/platform/windows/window.el:929` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/platform/windows/window.el#L929)
+源码：`src/stdlib/user-interface/platform/windows/window.el:971` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/platform/windows/window.el#L971)
 
 注册窗口级近似定时器，窗口关闭时自动取消。
 
@@ -137,7 +137,7 @@ discard(window.every(1s, tick => label.text = "更新"))
 
 ## Window.getById {#api-10abbed4e4f712c61c10}
 
-源码：`src/stdlib/user-interface/platform/windows/window.el:964` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/platform/windows/window.el#L964)
+源码：`src/stdlib/user-interface/platform/windows/window.el:1020` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/platform/windows/window.el#L1020)
 
 按精确 id 获取当前呈现中的元素句柄。
 
@@ -162,7 +162,7 @@ label.text = "就绪"
 
 ## runWindow {#api-5a35178b26a593b8361d}
 
-源码：`src/stdlib/user-interface/platform/windows/window.el:1081` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/platform/windows/window.el#L1081)
+源码：`src/stdlib/user-interface/platform/windows/window.el:1141` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/platform/windows/window.el#L1141)
 
 运行单个窗口的事件循环，并在退出时关闭窗口。
 
@@ -181,7 +181,7 @@ runWindow(window)
 
 ## runWindows {#api-d58299be18ae530eb594}
 
-源码：`src/stdlib/user-interface/platform/windows/window.el:1106` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/platform/windows/window.el#L1106)
+源码：`src/stdlib/user-interface/platform/windows/window.el:1166` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/platform/windows/window.el#L1166)
 
 在同一事件循环中运行多个窗口；循环退出时关闭列表中的窗口。
 

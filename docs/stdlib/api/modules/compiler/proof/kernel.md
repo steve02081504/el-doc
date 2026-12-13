@@ -12,7 +12,7 @@
 
 ## KernelEnvironment {#api-8e328cd33d4187104a5b}
 
-源码：`src/stdlib/compiler/proof/kernel.el:47` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/proof/kernel.el#L47)
+源码：`src/stdlib/compiler/proof/kernel.el:46` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/proof/kernel.el#L46)
 
 保存证明声明并执行核心项类型检查的环境。
 

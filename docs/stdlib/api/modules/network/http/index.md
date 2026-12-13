@@ -36,7 +36,7 @@ finally { pool.close() }
 
 ## request {#api-12cc1d63b1d2ff501929}
 
-源码：`src/stdlib/network/http/index.el:235` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/index.el#L235)
+源码：`src/stdlib/network/http/index.el:232` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/index.el#L232)
 
 发送 HTTP 请求并返回状态、响应头与响应体。
 
@@ -66,7 +66,7 @@ console.stdout.writeLine(response.status)
 
 ## requestRanges {#api-f651311221161ad9952e}
 
-源码：`src/stdlib/network/http/index.el:255` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/index.el#L255)
+源码：`src/stdlib/network/http/index.el:252` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/index.el#L252)
 
 用一次 GET 请求一个或多个字节区间，返回服务器实际返回的区间。
 
@@ -74,7 +74,9 @@ console.stdout.writeLine(response.status)
 export fn requestRanges(url: Text, intervals: Text[], options: HttpOptions = HttpOptions()): HttpRangePart[]
 ```
 
-**返回类型**：[`HttpRangePart`](multipart-range.md#api-4e3002d123526baf0007)[]
+**返回类型**：`HttpRangePart`[]
+
+未解析：`HttpRangePart`
 
 **参数**：url HTTP 或 HTTPS URL。
 
@@ -95,7 +97,7 @@ let parts = requestRanges("https://example.com/data.bin", @["0-15"])
 
 ## fetchResponse {#api-ca8da462853c61d0dde8}
 
-源码：`src/stdlib/network/http/index.el:279` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/index.el#L279)
+源码：`src/stdlib/network/http/index.el:276` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/index.el#L276)
 
 使用标准 HTTP 缓存获取响应；过期响应按服务器验证信息重新校验。
 
@@ -123,7 +125,7 @@ console.stdout.writeLine(response.status)
 
 ## fetchAs {#api-fe57871ae4aba18485ea}
 
-源码：`src/stdlib/network/http/index.el:301` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/index.el#L301)
+源码：`src/stdlib/network/http/index.el:296` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/index.el#L296)
 
 请求 URL，并用指定格式解码成功响应体。
 

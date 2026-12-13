@@ -4,7 +4,7 @@
 
 [库分类](../../categories/desktop-automation.md) · [模块索引](../../modules.md) · [符号索引](../../symbols.md)
 
-## 文件选择模式 {#api-4d3191e64114246d9275}
+## 桌面提示状态和文件选择模式 {#api-4d3191e64114246d9275}
 
 源码：`src/stdlib/desktop-automation/dialog-model.el:1` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/desktop-automation/dialog-model.el#L1)
 
@@ -12,7 +12,7 @@
 
 ## DesktopFileDialogMode {#api-0cea57697e4efa0049ab}
 
-源码：`src/stdlib/desktop-automation/dialog-model.el:10` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/desktop-automation/dialog-model.el#L10)
+源码：`src/stdlib/desktop-automation/dialog-model.el:12` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/desktop-automation/dialog-model.el#L12)
 
 指定桌面对话框用于打开文件、选择保存路径或选择目录。依次使用 `OpenFile`、`SaveFile` 和 `Directory`。
 

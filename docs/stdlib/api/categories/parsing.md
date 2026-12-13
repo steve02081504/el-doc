@@ -6,4 +6,5 @@
 
 | 模块 | 接口 |
 | --- | --- |
+| [parsing/format.el](../modules/parsing/format.md) | 模块说明 |
 | [parsing/tokens.el](../modules/parsing/tokens.md) | [decimal](../modules/parsing/tokens.md#api-5f3b4e076722a4edc4ee) |

@@ -12,7 +12,7 @@
 
 ## integer {#api-05bb58ab88da201c5d66}
 
-源码：`src/stdlib/text/patterns/lexical.el:23` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/lexical.el#L23)
+源码：`src/stdlib/text/patterns/lexical.el:25` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/lexical.el#L25)
 
 创建匹配可选符号和十进制数字的整数模式，转换后的值受指定数值约束。
 

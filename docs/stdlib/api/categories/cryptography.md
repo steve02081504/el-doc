@@ -9,7 +9,7 @@
 | [cryptography/aead.el](../modules/cryptography/aead.md) | [chacha20_poly1305_encrypt](../modules/cryptography/aead.md#api-08ed02675294d0f1cc7d)、[chacha20_poly1305_decrypt](../modules/cryptography/aead.md#api-12a7d04f1b0e750acedd) |
 | [cryptography/argon2id.el](../modules/cryptography/argon2id.md) | 模块说明 |
 | [cryptography/blake2b.el](../modules/cryptography/blake2b.md) | 模块说明 |
-| [cryptography/bytes.el](../modules/cryptography/bytes.md) | [append_u32le](../modules/cryptography/bytes.md#api-62c62e0594b0769368fd)、[read_u32le](../modules/cryptography/bytes.md#api-af807339462b26e6a4b9)、[hex_of](../modules/cryptography/bytes.md#api-44c4d8572ee965483683)、[hex_bytes](../modules/cryptography/bytes.md#api-aa9c1315980ca9917228)、[constant_time_equal](../modules/cryptography/bytes.md#api-8d93c2aef9939ebe4a96)、[zeroize_bytes](../modules/cryptography/bytes.md#api-0affb2db7e102aabf8fa) |
+| [cryptography/bytes.el](../modules/cryptography/bytes.md) | [constant_time_equal](../modules/cryptography/bytes.md#api-8d93c2aef9939ebe4a96)、[zeroize_bytes](../modules/cryptography/bytes.md#api-0affb2db7e102aabf8fa) |
 | [cryptography/chacha20.el](../modules/cryptography/chacha20.md) | [chacha20_xor](../modules/cryptography/chacha20.md#api-bc7a25de7cb7e0682650) |
 | [cryptography/ed25519-signing.el](../modules/cryptography/ed25519-signing.md) | 模块说明 |
 | [cryptography/ed25519.el](../modules/cryptography/ed25519.md) | [ed25519_verify](../modules/cryptography/ed25519.md#api-b5bc67185dcd1bd0e9b9) |
@@ -18,10 +18,13 @@
 | [cryptography/hmac.el](../modules/cryptography/hmac.md) | [hmac_sha256](../modules/cryptography/hmac.md#api-da94cb9868cf324a8d93)、[hmac_verify](../modules/cryptography/hmac.md#api-f40a87cdd333f18b2bac) |
 | [cryptography/internal/edwards-scalar.el](../modules/cryptography/internal/edwards-scalar.md) | 模块说明 |
 | [cryptography/internal/edwards-sha512.el](../modules/cryptography/internal/edwards-sha512.md) | 模块说明 |
+| [cryptography/internal/mldsa-polynomials.el](../modules/cryptography/internal/mldsa-polynomials.md) | 模块说明 |
+| [cryptography/internal/mldsa65.el](../modules/cryptography/internal/mldsa65.md) | 模块说明 |
 | [cryptography/internal/montgomery-256.el](../modules/cryptography/internal/montgomery-256.md) | 模块说明 |
 | [cryptography/internal/p256-private.el](../modules/cryptography/internal/p256-private.md) | 模块说明 |
 | [cryptography/internal/secp256k1-scalar.el](../modules/cryptography/internal/secp256k1-scalar.md) | 模块说明 |
 | [cryptography/internal/secp256k1-sha256.el](../modules/cryptography/internal/secp256k1-sha256.md) | 模块说明 |
+| [cryptography/internal/shake.el](../modules/cryptography/internal/shake.md) | 模块说明 |
 | [cryptography/internal/x25519-words.el](../modules/cryptography/internal/x25519-words.md) | 模块说明 |
 | [cryptography/md5.el](../modules/cryptography/md5.md) | 模块说明 |
 | [cryptography/ml-kem-platform.el](../modules/cryptography/ml-kem-platform.md) | 模块说明 |

@@ -244,7 +244,7 @@ f
 
 ## contentGuidanceFor {#api-77739587a5b94e02f8a0}
 
-源码：`src/stdlib/culture/index.el:209` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/culture/index.el#L209)
+源码：`src/stdlib/culture/index.el:211` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/culture/index.el#L211)
 
 按目标发行地区查询内容与隐私开关。
 
@@ -279,7 +279,7 @@ t
 
 ## currentContentGuidance {#api-ca363d0876734e2aef0e}
 
-源码：`src/stdlib/culture/index.el:231` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/culture/index.el#L231)
+源码：`src/stdlib/culture/index.el:233` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/culture/index.el#L233)
 
 按主机当前配置的 locale 查询内容与隐私开关。locale 描述语言与地区偏好。
 

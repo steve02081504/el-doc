@@ -12,7 +12,7 @@
 
 ## TextFormat {#api-5d821ca4f8d541863abb}
 
-源码：`src/stdlib/formats/text-format.el:23` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/text-format.el#L23)
+源码：`src/stdlib/formats/text-format.el:24` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/text-format.el#L24)
 
 创建文本格式对象，按需解码文本，并可选提供反向编码器。
 

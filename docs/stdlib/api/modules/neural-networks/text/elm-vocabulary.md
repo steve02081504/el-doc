@@ -12,7 +12,7 @@
 
 ## elmRefreshVocabulary {#api-cd27be913de212021c28}
 
-源码：`src/stdlib/neural-networks/text/elm-vocabulary.el:83` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/text/elm-vocabulary.el#L83)
+源码：`src/stdlib/neural-networks/text/elm-vocabulary.el:84` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/text/elm-vocabulary.el#L84)
 
 全量刷新验算实际分词步数，增量更新只用新语料填充词表空位。
 

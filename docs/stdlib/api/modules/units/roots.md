@@ -12,7 +12,7 @@
 
 ## sqrt {#api-8adf5fd0a8ae84875eb2}
 
-源码：`src/stdlib/units/roots.el:22` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/roots.el#L22)
+源码：`src/stdlib/units/roots.el:38` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/roots.el#L38)
 
 计算量值的平方根，结果量纲的各指数为原指数的一半。
 

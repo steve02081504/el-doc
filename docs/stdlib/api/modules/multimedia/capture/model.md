@@ -56,7 +56,7 @@ let format = AudioFormat(48000, 2)
 
 ## PcmAudio {#api-cb1ec5de04201d03778d}
 
-源码：`src/stdlib/multimedia/capture/model.el:135` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/capture/model.el#L135)
+源码：`src/stdlib/multimedia/capture/model.el:137` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/capture/model.el#L137)
 
 拥有交错有符号 PCM16 小端样本的共享缓冲区，可按帧和声道读取或写入。
 
@@ -81,7 +81,7 @@ audio.setSample(0, 0, 12000)
 
 ## PcmAudio.sample {#api-8a550e9ca9ac7d948cde}
 
-源码：`src/stdlib/multimedia/capture/model.el:168` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/capture/model.el#L168)
+源码：`src/stdlib/multimedia/capture/model.el:170` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/capture/model.el#L170)
 
 读取指定帧和声道的有符号 PCM16 整数样本。
 
@@ -105,7 +105,7 @@ let value = audio.sample(0)
 
 ## PcmAudio.setSample {#api-5d599038539e68d30f37}
 
-源码：`src/stdlib/multimedia/capture/model.el:187` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/capture/model.el#L187)
+源码：`src/stdlib/multimedia/capture/model.el:189` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/capture/model.el#L189)
 
 设置指定帧和声道的有符号 PCM16 整数样本。
 

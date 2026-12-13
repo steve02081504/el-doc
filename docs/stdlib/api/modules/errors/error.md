@@ -29,7 +29,7 @@ let key = error.diagnosticKey
 
 ## StateError {#api-25ffa202d772fa517e70}
 
-源码：`src/stdlib/errors/error.el:84` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/errors/error.el#L84)
+源码：`src/stdlib/errors/error.el:87` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/errors/error.el#L87)
 
 表示操作所需状态不满足的错误，使用给定诊断键和可选原因。
 

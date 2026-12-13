@@ -31,7 +31,7 @@ console.stdout.writeLine(edge.capacity)
 
 ## ford_fulkerson {#api-eb760617722fdc7bcf82}
 
-源码：`src/stdlib/collections/graphs/maximum-flow.el:211` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/maximum-flow.el#L211)
+源码：`src/stdlib/collections/graphs/maximum-flow.el:213` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/maximum-flow.el#L213)
 
 用深度优先搜索选择增广路径。只接收非负整数容量；每次增广至少增加一单位流量。
 
@@ -52,7 +52,7 @@ console.stdout.writeLine(flow.value)
 
 ## edmonds_karp {#api-f5f066396c293c9afc7b}
 
-源码：`src/stdlib/collections/graphs/maximum-flow.el:224` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/maximum-flow.el#L224)
+源码：`src/stdlib/collections/graphs/maximum-flow.el:226` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/maximum-flow.el#L226)
 
 用广度优先搜索选择弧数最少的增广路径。支持有限非负有理容量。
 
@@ -73,7 +73,7 @@ console.stdout.writeLine(flow.value)
 
 ## dinic {#api-7e41cbb5ca2ecee5cc01}
 
-源码：`src/stdlib/collections/graphs/maximum-flow.el:237` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/maximum-flow.el#L237)
+源码：`src/stdlib/collections/graphs/maximum-flow.el:239` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/maximum-flow.el#L239)
 
 在分层残量网络上迭代构造阻塞流。支持有限非负有理容量。
 

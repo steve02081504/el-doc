@@ -44,7 +44,7 @@ writer.close()
 
 ## FileWriter.close {#api-95af169891a6620e73da}
 
-源码：`src/stdlib/filesystem/writer.el:222` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/writer.el#L222)
+源码：`src/stdlib/filesystem/writer.el:223` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/writer.el#L223)
 
 完成写入器并关闭底层资源。
 

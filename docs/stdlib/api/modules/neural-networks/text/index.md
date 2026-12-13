@@ -6,13 +6,13 @@
 
 ## 语言模型文本接口 {#api-7fd4ad34016e169a14da}
 
-源码：`src/stdlib/neural-networks/text/index.el:8` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/text/index.el#L8)
+源码：`src/stdlib/neural-networks/text/index.el:4` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/text/index.el#L4)
 
 汇总文本模型、分词器、检查点与生成接口，并提供显式宿主读取边界。
 
 ## generateText {#api-4cef645bf57c84498b12}
 
-源码：`src/stdlib/neural-networks/text/index.el:59` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/text/index.el#L59)
+源码：`src/stdlib/neural-networks/text/index.el:61` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/text/index.el#L61)
 
 对文本提示执行自回归生成，并使用 tokenizer 解码令牌。`readHost` 是显式的设备到主机边界，负责从当前模型输出中读取最后一个序列位置的词表 logits；缓存隔离、取消轮询和逐令牌通知遵循 `generateTokens` 的合同。
 

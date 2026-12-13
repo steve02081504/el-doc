@@ -191,7 +191,7 @@ console.stdout.writeLine(accepted)
 
 ```el
 import { openFileReader, openFileWriter } from "el:filesystem/"
-import { append_u32le, read_u32le } from "el:cryptography/"
+import { append_u32le, read_u32le } from "el:formats/binary/integers.el"
 
 let counts: Number[] = @[]
 for (let value = 0; value <= 65535; value++) counts.push(0)
@@ -240,7 +240,7 @@ try {
 ```el
 import { writeFileAs } from "el:filesystem/"
 import { formats, bufferFromBytes } from "el:formats/"
-import { append_u32le } from "el:cryptography/"
+import { append_u32le } from "el:formats/binary/integers.el"
 
 let bytes: Number[] = @[]
 for (let value in @[7, 0, 65535, 7, 2]) append_u32le(bytes, value)

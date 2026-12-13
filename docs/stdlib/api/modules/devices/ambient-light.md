@@ -12,7 +12,7 @@
 
 ## readAmbientIlluminance {#api-508f7aff24570f140502}
 
-源码：`src/stdlib/devices/ambient-light.el:24` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/devices/ambient-light.el#L24)
+源码：`src/stdlib/devices/ambient-light.el:25` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/devices/ambient-light.el#L25)
 
 读取实际环境照度。该接口不会开启相机，也不会用估计值伪装成传感器读数。
 
@@ -20,7 +20,9 @@
 export fn readAmbientIlluminance(): Illuminance | nil_t
 ```
 
-**返回类型**：[`Illuminance`](../units/photometry.md#api-5cb1e8d1bb54c14bbd75) | [`nil_t`](../language/values.md#api-86357ad50ef0535f6333)
+**返回类型**：`Illuminance` | [`nil_t`](../language/values.md#api-86357ad50ef0535f6333)
+
+未解析：`Illuminance`
 
 **返回值**：有效的照度值；传感器不可用或没有有效样本时返回 nil。
 

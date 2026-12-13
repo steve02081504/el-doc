@@ -10,6 +10,7 @@
 | [browser/crypto.el](../modules/browser/crypto.md) | 模块说明 |
 | [browser/entropy.el](../modules/browser/entropy.md) | 模块说明 |
 | [browser/file-digest.el](../modules/browser/file-digest.md) | 模块说明 |
+| [browser/game-input.el](../modules/browser/game-input.md) | 模块说明 |
 | [browser/process.el](../modules/browser/process.md) | 模块说明 |
 | [browser/startup.el](../modules/browser/startup.md) | 模块说明 |
 | [browser/time-zone.el](../modules/browser/time-zone.md) | 模块说明 |

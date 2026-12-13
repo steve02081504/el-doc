@@ -12,7 +12,7 @@
 
 ## first {#api-bb1c894f7b65a20d77fa}
 
-源码：`src/stdlib/foreign-functions/abi.el:601` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/foreign-functions/abi.el#L601)
+源码：`src/stdlib/foreign-functions/abi.el:602` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/foreign-functions/abi.el#L602)
 
 创建按顺序指定的外部调用通用寄存器参数规则。
 
@@ -36,7 +36,7 @@ let arguments = first(@[7, 6])
 
 ## abi {#api-3fe30725f2369ae272d6}
 
-源码：`src/stdlib/foreign-functions/abi.el:818` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/foreign-functions/abi.el#L818)
+源码：`src/stdlib/foreign-functions/abi.el:819` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/foreign-functions/abi.el#L819)
 
 ABI 描述符目录，提供各目标规则并可按目标事实选择。目标枚举存在不代表所有调用帧规划均已实现。
 

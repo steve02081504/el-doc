@@ -8,11 +8,11 @@
 
 源码：`src/stdlib/platform/embedded/register.el:1` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/platform/embedded/register.el#L1)
 
-提供受范围检查的无符号寄存器类型与 MMIO 区域访问原语。
+按位宽和访问效果为设备端口提供受检的寄存器类型。
 
 ## U8 {#api-86e8d3e236ed444e4ebc}
 
-源码：`src/stdlib/platform/embedded/register.el:19` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/platform/embedded/register.el#L19)
+源码：`src/stdlib/platform/embedded/register.el:13` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/platform/embedded/register.el#L13)
 
 取值范围为 0 到 255 的无符号整数类型；越界运算报错。
 
@@ -30,7 +30,7 @@ let byte: U8 = U8(255)
 
 ## U32 {#api-7426cc317fee3bd30c57}
 
-源码：`src/stdlib/platform/embedded/register.el:27` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/platform/embedded/register.el#L27)
+源码：`src/stdlib/platform/embedded/register.el:21` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/platform/embedded/register.el#L21)
 
 取值范围为 0 到 4294967295 的无符号整数类型；越界运算报错。
 

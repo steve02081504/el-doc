@@ -12,7 +12,7 @@
 
 ## copy_sort_input {#api-fde91638467437de3749}
 
-源码：`src/stdlib/collections/sorting/copy.el:23` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sorting/copy.el#L23)
+源码：`src/stdlib/collections/sorting/copy.el:24` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sorting/copy.el#L24)
 
 将输入复制到新的动态数组，供排序策略重排。
 
@@ -35,7 +35,7 @@ let working = copy_sort_input(@[3, 1, 2])
 
 源码：`src/stdlib/collections/sorting/copy.el:40` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sorting/copy.el#L40)
 
-使用稳定插入排序或稳定归并排序重排工作区；小于 32 项时选择插入排序。
+使用稳定插入排序或稳定归并排序重排工作区；按写入成本选择插入或归并。
 
 ```el-signature
 @discardable

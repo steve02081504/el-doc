@@ -6,13 +6,13 @@
 
 ## 文本模式解析器 {#api-891062a4954b954deeb8}
 
-源码：`src/stdlib/text/patterns/parsers.el:5` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/parsers.el#L5)
+源码：`src/stdlib/text/patterns/parsers.el:7` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/parsers.el#L7)
 
 提供从词法模式创建解析器的便捷构造入口。
 
 ## parsers {#api-a99b3fa5dc38a9c0e767}
 
-源码：`src/stdlib/text/patterns/parsers.el:20` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/parsers.el#L20)
+源码：`src/stdlib/text/patterns/parsers.el:33` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/parsers.el#L33)
 
 提供整数模式和定长文本读取解析器的构造方法。
 

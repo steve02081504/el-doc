@@ -7,6 +7,8 @@
 | 模块 | 接口 |
 | --- | --- |
 | [compiler/parser/documentation-comment.el](../modules/compiler/parser/documentation-comment.md) | 模块说明 |
+| [compiler/proof/affine-dense.el](../modules/compiler/proof/affine-dense.md) | 模块说明 |
+| [compiler/proof/affine.el](../modules/compiler/proof/affine.md) | 模块说明 |
 | [compiler/proof/kernel.el](../modules/compiler/proof/kernel.md) | [KernelEnvironment](../modules/compiler/proof/kernel.md#api-8e328cd33d4187104a5b) |
 | [compiler/proof/term.el](../modules/compiler/proof/term.md) | [proof_sort](../modules/compiler/proof/term.md#api-667d64d582cac9f0f2ce)、[proof_constant](../modules/compiler/proof/term.md#api-cd0dce69eb7ed98f96cd)、[proof_pi](../modules/compiler/proof/term.md#api-b37052d536b90ae3014d) |
 | [compiler/proof/work.el](../modules/compiler/proof/work.md) | [ProofBudget](../modules/compiler/proof/work.md#api-294098eebbd742684492) |

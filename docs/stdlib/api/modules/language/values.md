@@ -14,11 +14,11 @@
 
 源码：`src/stdlib/language/values.el:13` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/language/values.el#L13)
 
-真值 t 的类型，带 xata 条件属性；在条件中选择真分支。
+真值 t 的类型，带 truth 条件属性；在条件中选择真分支。
 
 ```el-signature
 @infer(type: f_t | t_t)
-export @builtin:jahu:xata class t_t
+export @builtin:jahu:condition:truth class t_t
 ```
 
 ### 示例：声明真值类型
@@ -31,11 +31,11 @@ let confirmed: t_t = t
 
 源码：`src/stdlib/language/values.el:21` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/language/values.el#L21)
 
-假值 f 的类型，带 netra 条件属性；在条件中选择假分支。
+假值 f 的类型，带 falsehood 条件属性；在条件中选择假分支。
 
 ```el-signature
 @infer(type: f_t | t_t)
-export @builtin:jahu:netra class f_t
+export @builtin:jahu:condition:falsehood class f_t
 ```
 
 ### 示例：声明假值类型
@@ -48,11 +48,11 @@ let rejected: f_t = f
 
 源码：`src/stdlib/language/values.el:29` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/language/values.el#L29)
 
-缺失值 nil 的类型，带 lohk 条件属性；与假值的 f_t 是不同类型。
+缺失值 nil 的类型，带 absence 条件属性；与假值的 f_t 是不同类型。
 
 ```el-signature
 @discardable
-export @builtin:jahu:lohk class nil_t
+export @builtin:jahu:condition:absence class nil_t
 ```
 
 ### 示例：声明缺失结果

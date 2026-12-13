@@ -20,7 +20,7 @@
 
 ```el
 import { listenTcp } from "el:network/"
-import { encodeUtf8 } from "el:network/bytes.el"
+import { encodeUtf8 } from "el:text/encoding/utf8.el"
 import { HttpWireReader } from "el:network/http/wire.el"
 
 fn response(status: Text, body: Text): Number[] {
@@ -106,7 +106,9 @@ curl -i http://127.0.0.1:8765/health
 ```el
 import { Path, make_directories } from "el:operating-system/paths/"
 import { EngineOptions, openDatabase, ColumnDefinition, TableDefinition, Row } from "el:database/"
-import { secure_random_bytes, text_bytes, pbkdf2_sha256, hex_of, hex_bytes, constant_time_equal } from "el:cryptography/"
+import { secure_random_bytes, pbkdf2_sha256, constant_time_equal } from "el:cryptography/"
+import { encodeUtf8 } from "el:text/encoding/utf8.el"
+import { hex_of, hex_bytes } from "el:text/encoding/hex.el"
 
 let path = make_directories(Path("accounts-demo"))
 let options = EngineOptions(@{node: "account-demo"})
@@ -120,7 +122,7 @@ try {
 	], @["name"]))
 	let salt = secure_random_bytes(16)
 	let iterations = 1000
-	let derived = pbkdf2_sha256(text_bytes("practice-only"), salt, iterations, 32)
+	let derived = pbkdf2_sha256(encodeUtf8("practice-only"), salt, iterations, 32)
 	let receipt = users.put(@["demo", hex_of(salt), iterations, hex_of(derived)])
 	if (!receipt.confirmed()) throw "注册提交没有确认"
 } finally {
@@ -136,8 +138,8 @@ try {
 	let salt = hex_bytes(Text(account.value(users.schema.findColumn("salt"))))
 	let iterations = Number(account.value(users.schema.findColumn("iterations")))
 	let expected = hex_bytes(Text(account.value(users.schema.findColumn("derived"))))
-	let actual = pbkdf2_sha256(text_bytes("practice-only"), salt, iterations, expected.count)
-	let wrong = pbkdf2_sha256(text_bytes("incorrect"), salt, iterations, expected.count)
+	let actual = pbkdf2_sha256(encodeUtf8("practice-only"), salt, iterations, expected.count)
+	let wrong = pbkdf2_sha256(encodeUtf8("incorrect"), salt, iterations, expected.count)
 	if (!constant_time_equal(actual, expected)) throw "正确口令应通过"
 	if (constant_time_equal(wrong, expected)) throw "错误口令应拒绝"
 	console.stdout.writeLine("重开后正确口令通过，错误口令拒绝")

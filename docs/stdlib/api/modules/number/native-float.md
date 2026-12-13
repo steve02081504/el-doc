@@ -25,9 +25,9 @@ export fn canRepresentExactly<T: type>(value: NumericRatio): Bool
 ### 示例：在使用二进制浮点编解码器的目标上检查二分之一
 
 ```el
-import { NativeFloatExponent5 } from "el:platform/machine/float-codec.el"
+import { NativeComputeFloat } from "el:platform/machine/float-codec.el"
 import { NumericRatio } from "el:number/index.el"
-let exact = canRepresentExactly<NativeFloatExponent5>(NumericRatio(1, 2))
+let exact = canRepresentExactly<NativeComputeFloat>(NumericRatio(1, 2))
 console.stdout.writeLine(if (exact) "exact" else "rounded")
 ```
 ```text

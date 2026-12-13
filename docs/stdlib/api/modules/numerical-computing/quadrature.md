@@ -24,7 +24,7 @@ breakpoints 为互异的内部点，可以任意排序。正反向使用相同�
 经验误差源自嵌入规则差和舍入尺度，可能漏报采样点之间的尖峰。
 
 ```el-signature
-export fn integrateAdaptive(evaluate: fn(F64): F64, start: F64, end: F64, maxEvaluations: Number, absoluteTolerance: Number, relativeTolerance: Number, breakpoints: F64[] = @[], cancel: fn(Number): Bool = fn(evaluations: Number): Bool { return f }): QuadratureReport
+export fn integrateAdaptive(evaluate: fn(WorkingFloat): WorkingFloat, start: WorkingFloat, end: WorkingFloat, maxEvaluations: Number, absoluteTolerance: Number, relativeTolerance: Number, breakpoints: WorkingFloat[] = @[], cancel: fn(Number): Bool = fn(evaluations: Number): Bool { return f }): QuadratureReport
 ```
 
 **返回类型**：[`QuadratureReport`](../../types.md#api-1d855034757e4d380b64)

@@ -6,13 +6,13 @@
 
 ## 数学初等函数 {#api-7d8af95145ca6c477bdb}
 
-源码：`src/stdlib/mathematics/functions/elementary.el:21` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/functions/elementary.el#L21)
+源码：`src/stdlib/mathematics/functions/elementary.el:19` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/functions/elementary.el#L19)
 
 提供常用初等函数与圆周率近似，精度遵循输入 Number 类型的数值合同。
 
 ## sqrt {#api-fb173a899ba66d1e403d}
 
-源码：`src/stdlib/mathematics/functions/elementary.el:36` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/functions/elementary.el#L36)
+源码：`src/stdlib/mathematics/functions/elementary.el:34` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/functions/elementary.el#L34)
 
 计算非负输入的平方根近似值。
 
@@ -40,7 +40,7 @@ let root = sqrt(9, 0.001)
 
 ## exp {#api-0eb3fa03c258f8a9125a}
 
-源码：`src/stdlib/mathematics/functions/elementary.el:77` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/functions/elementary.el#L77)
+源码：`src/stdlib/mathematics/functions/elementary.el:75` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/functions/elementary.el#L75)
 
 计算自然指数函数的近似值。
 
@@ -61,7 +61,7 @@ let growth = exp(1)
 
 ## log {#api-1c0e614a110e84422686}
 
-源码：`src/stdlib/mathematics/functions/elementary.el:92` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/functions/elementary.el#L92)
+源码：`src/stdlib/mathematics/functions/elementary.el:90` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/functions/elementary.el#L90)
 
 计算自然对数近似值。
 
@@ -84,7 +84,7 @@ let logarithm = log(2)
 
 ## sin {#api-b86d1300e2b18347e166}
 
-源码：`src/stdlib/mathematics/functions/elementary.el:159` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/functions/elementary.el#L159)
+源码：`src/stdlib/mathematics/functions/elementary.el:157` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/functions/elementary.el#L157)
 
 计算以弧度表示的正弦近似值。
 
@@ -110,7 +110,7 @@ let sample = sin(1.5707963267948966)
 
 ## pi~type {#api-db5eafc741d4b25c54c3}
 
-源码：`src/stdlib/mathematics/functions/elementary.el:267` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/functions/elementary.el#L267)
+源码：`src/stdlib/mathematics/functions/elementary.el:265` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/functions/elementary.el#L265)
 
 按指定数值类型的精度合同构造圆周率近似值。DitFloat 直接舍入已证明的区间，Number 使用其正误差界。
 
@@ -120,7 +120,7 @@ let sample = sin(1.5707963267948966)
 export fn pi(Result: type): Result
 ```
 
-**返回类型**：[`Result`](../../../types.md#api-63b6ec98d87cf422a548)
+**返回类型**：[`Result`](../../../types.md#api-fdd3b910ee3f30b2e8ec)
 
 **参数**：Result 有正误差界的 Number 类型或固定布局的 DitFloat 类型。
 
@@ -137,7 +137,7 @@ let circle = pi(Scalar)
 
 ## pi~tolerance {#api-62d37bbd0504bd7c32aa}
 
-源码：`src/stdlib/mathematics/functions/elementary.el:283` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/functions/elementary.el#L283)
+源码：`src/stdlib/mathematics/functions/elementary.el:281` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/functions/elementary.el#L281)
 
 计算与圆周率相差至多 epsilon 的具体有理近似值。
 
@@ -162,7 +162,7 @@ let circle = pi(1e-30)
 
 ## pow {#api-fa68c880d86864b1595c}
 
-源码：`src/stdlib/mathematics/functions/elementary.el:307` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/functions/elementary.el#L307)
+源码：`src/stdlib/mathematics/functions/elementary.el:305` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/functions/elementary.el#L305)
 
 计算底数的实数幂；省略 exponent 时计算平方。
 

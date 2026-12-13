@@ -6,13 +6,13 @@
 
 ## 执行计划策略 {#api-1a808f7c3c5411419010}
 
-源码：`src/stdlib/execution/plans/policy.el:8` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/execution/plans/policy.el#L8)
+源码：`src/stdlib/execution/plans/policy.el:7` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/execution/plans/policy.el#L7)
 
 定义执行候选的优先级策略及常用执行方式。
 
 ## ordered {#api-6f698621dbbade2900eb}
 
-源码：`src/stdlib/execution/plans/policy.el:24` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/execution/plans/policy.el#L24)
+源码：`src/stdlib/execution/plans/policy.el:23` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/execution/plans/policy.el#L23)
 
 按传入顺序拼接多个策略中的执行候选。
 
@@ -20,7 +20,9 @@
 export fn ordered(policies: ExecutionPolicy[]): ExecutionPolicy
 ```
 
-**返回类型**：[`ExecutionPolicy`](../../../types.md#api-c4e22112663baf382e33)
+**返回类型**：`ExecutionPolicy`
+
+未解析：`ExecutionPolicy`
 
 **参数**：policies 按优先顺序排列的执行策略。
 
@@ -34,7 +36,7 @@ let policy = ordered(@[native, normal])
 
 ## normal {#api-6cb84250e3385e250faf}
 
-源码：`src/stdlib/execution/plans/policy.el:36` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/execution/plans/policy.el#L36)
+源码：`src/stdlib/execution/plans/policy.el:35` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/execution/plans/policy.el#L35)
 
 选择普通 EL 执行候选。
 
@@ -50,7 +52,7 @@ let policy = normal
 
 ## native {#api-ead5f19b82668f54a168}
 
-源码：`src/stdlib/execution/plans/policy.el:43` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/execution/plans/policy.el#L43)
+源码：`src/stdlib/execution/plans/policy.el:42` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/execution/plans/policy.el#L42)
 
 选择原生执行候选。
 
@@ -66,7 +68,7 @@ let policy = native
 
 ## simd {#api-4c151a1c2a977576eed9}
 
-源码：`src/stdlib/execution/plans/policy.el:51` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/execution/plans/policy.el#L51)
+源码：`src/stdlib/execution/plans/policy.el:50` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/execution/plans/policy.el#L50)
 
 选择 SIMD 执行候选。
 

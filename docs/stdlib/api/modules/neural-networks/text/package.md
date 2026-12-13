@@ -6,13 +6,13 @@
 
 ## 语言模型检查点 {#api-6918ee0061f44a3e53b4}
 
-源码：`src/stdlib/neural-networks/text/package.el:14` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/text/package.el#L14)
+源码：`src/stdlib/neural-networks/text/package.el:13` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/text/package.el#L13)
 
 提供结构化语言模型包的布局、流式写入与读取操作。
 
 ## LanguageModelPackage {#api-a8856762f284ccee6452}
 
-源码：`src/stdlib/neural-networks/text/package.el:31` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/text/package.el#L31)
+源码：`src/stdlib/neural-networks/text/package.el:28` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/text/package.el#L28)
 
 返回适用于因果语言模型的检查点操作类。包使用结构化 EL 数据格式保存配置、分词器、权重及适配器；它不序列化类实例，参数元素类型、存储和分块读取方式由调用方决定。
 

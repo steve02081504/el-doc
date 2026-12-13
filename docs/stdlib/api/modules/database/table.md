@@ -6,13 +6,13 @@
 
 ## 数据库表定义 {#api-18a38e20f506824673c0}
 
-源码：`src/stdlib/database/table.el:14` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/table.el#L14)
+源码：`src/stdlib/database/table.el:15` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/table.el#L15)
 
 以 EL 原生类型、列定义和主键描述数据库表。
 
 ## ColumnDefinition {#api-cb75895abca603a8aef6}
 
-源码：`src/stdlib/database/table.el:30` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/table.el#L30)
+源码：`src/stdlib/database/table.el:31` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/table.el#L31)
 
 描述表中的一列及其数据库类型和可空性。
 
@@ -36,7 +36,7 @@ let column = ColumnDefinition("name", Text)
 
 ## TableDefinition {#api-0323b51e7a63835f6e30}
 
-源码：`src/stdlib/database/table.el:60` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/table.el#L60)
+源码：`src/stdlib/database/table.el:61` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/table.el#L61)
 
 描述由列集合和至少一个主键列组成的表。
 

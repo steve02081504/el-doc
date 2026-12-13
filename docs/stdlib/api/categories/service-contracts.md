@@ -7,6 +7,9 @@
 | 模块 | 接口 |
 | --- | --- |
 | [service-contracts/compatibility.el](../modules/service-contracts/compatibility.md) | 模块说明 |
+| [service-contracts/external/fhir.el](../modules/service-contracts/external/fhir.md) | 模块说明 |
+| [service-contracts/external/iso20022.el](../modules/service-contracts/external/iso20022.md) | 模块说明 |
+| [service-contracts/external/postgresql.el](../modules/service-contracts/external/postgresql.md) | 模块说明 |
 | [service-contracts/http.el](../modules/service-contracts/http.md) | 模块说明 |
 | [service-contracts/institution-access.el](../modules/service-contracts/institution-access.md) | 模块说明 |
 | [service-contracts/operation.el](../modules/service-contracts/operation.md) | 模块说明 |

@@ -12,7 +12,7 @@
 
 ## DocumentValue {#api-74045a5bdca44d96bfa0}
 
-源码：`src/stdlib/formats/document-value.el:18` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/document-value.el#L18)
+源码：`src/stdlib/formats/document-value.el:19` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/document-value.el#L19)
 
 结构化文档中的动态值。对象按文本键访问，数组按零基整数下标访问。
 缺失字段、越界下标和显式空值均得到 nil；对不匹配的值使用下标会抛出 ParseError。

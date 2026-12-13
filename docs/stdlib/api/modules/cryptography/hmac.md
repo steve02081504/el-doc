@@ -12,7 +12,7 @@
 
 ## hmac_sha256 {#api-da94cb9868cf324a8d93}
 
-源码：`src/stdlib/cryptography/hmac.el:80` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/cryptography/hmac.el#L80)
+源码：`src/stdlib/cryptography/hmac.el:82` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/cryptography/hmac.el#L82)
 
 使用 HMAC-SHA256 对消息生成认证标签。
 
@@ -39,7 +39,7 @@ let tag = hmac_sha256(@[1, 2, 3], @[4, 5])
 
 ## hmac_verify {#api-f40a87cdd333f18b2bac}
 
-源码：`src/stdlib/cryptography/hmac.el:102` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/cryptography/hmac.el#L102)
+源码：`src/stdlib/cryptography/hmac.el:104` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/cryptography/hmac.el#L104)
 
 验证消息的 HMAC-SHA256 标签；比较 32 字节标签时调用 constant_time_equal。
 

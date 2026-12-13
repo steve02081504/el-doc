@@ -10,14 +10,14 @@
 
 提供数位和标准图像编解码入口。
 
-## imageCodecSupport {#api-eb24081bf335eaa45247}
+## digitRecordImageCodecSupport {#api-3a45bc2624edf99c7cb4}
 
 源码：`src/stdlib/multimedia/image/codec.el:101` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/image/codec.el#L101)
 
 报告所选图像格式的数位编码支持。
 
 ```el-signature
-export fn imageCodecSupport(format: ImageFormat): ImageCodecSupport
+export fn digitRecordImageCodecSupport(format: ImageFormat): ImageCodecSupport
 ```
 
 **返回类型**：[`ImageCodecSupport`](../../../types.md#api-08a4b9b8e60e2f9a025a)
@@ -25,17 +25,17 @@ export fn imageCodecSupport(format: ImageFormat): ImageCodecSupport
 ### 示例：用法
 
 ```el
-let support = imageCodecSupport(ImageFormat.Png)
+let support = digitRecordImageCodecSupport(ImageFormat.Png)
 ```
 
-## detectImageFormat {#api-56a9120303e630c747c5}
+## detectDigitRecordImageFormat {#api-ad54257ba8ae10873366}
 
 源码：`src/stdlib/multimedia/image/codec.el:113` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/image/codec.el#L113)
 
 从头部识别 EL 数位图像的格式。
 
 ```el-signature
-export fn detectImageFormat(data: Number[]): ImageFormat
+export fn detectDigitRecordImageFormat(data: Number[]): ImageFormat
 ```
 
 **返回类型**：[`ImageFormat`](model.md#api-03af9bd9ab3a0721c70a)
@@ -44,17 +44,17 @@ export fn detectImageFormat(data: Number[]): ImageFormat
 
 ```el
 // @external data: Number[]
-let format = detectImageFormat(data)
+let format = detectDigitRecordImageFormat(data)
 ```
 
-## inspectImage {#api-f19d2a5d0c1f5c98e0d9}
+## inspectDigitRecordImage {#api-cab4c78985979fee7d35}
 
 源码：`src/stdlib/multimedia/image/codec.el:122` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/image/codec.el#L122)
 
 校验数位图像并返回格式、尺寸和帧数。
 
 ```el-signature
-export fn inspectImage(data: Number[], options: ImageDecodeOptions = ImageDecodeOptions()): ImageInfo
+export fn inspectDigitRecordImage(data: Number[], options: ImageDecodeOptions = ImageDecodeOptions()): ImageInfo
 ```
 
 **返回类型**：[`ImageInfo`](../../../types.md#api-e25ec990dc1cf12364ab)
@@ -63,17 +63,17 @@ export fn inspectImage(data: Number[], options: ImageDecodeOptions = ImageDecode
 
 ```el
 // @external data: Number[]
-let info = inspectImage(data)
+let info = inspectDigitRecordImage(data)
 ```
 
-## decodeImage {#api-06ca12845379a23a45c2}
+## decodeDigitRecordImage {#api-6de160606b51e04a73da}
 
 源码：`src/stdlib/multimedia/image/codec.el:138` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/image/codec.el#L138)
 
 按请求的基数配置读取数位图像，保留 RGBA8 通道值。
 
 ```el-signature
-export fn decodeImage(data: Number[], options: ImageDecodeOptions = ImageDecodeOptions()): RgbaImage
+export fn decodeDigitRecordImage(data: Number[], options: ImageDecodeOptions = ImageDecodeOptions()): RgbaImage
 ```
 
 **返回类型**：[`RgbaImage`](../../../types.md#api-747cff86c10f647bf741)
@@ -82,17 +82,17 @@ export fn decodeImage(data: Number[], options: ImageDecodeOptions = ImageDecodeO
 
 ```el
 // @external data: Number[]
-let image = decodeImage(data)
+let image = decodeDigitRecordImage(data)
 ```
 
-## encodeImage {#api-83f1b4b6cacb666c10e8}
+## encodeDigitRecordImage {#api-07c130538ea46852eba0}
 
 源码：`src/stdlib/multimedia/image/codec.el:150` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/image/codec.el#L150)
 
 使用所选格式标识编码无损 RGBA8。基数缺省为目标数位基数。
 
 ```el-signature
-export fn encodeImage(image: RgbaImage, format: ImageFormat, options: ImageEncodeOptions = ImageEncodeOptions()): Number[]
+export fn encodeDigitRecordImage(image: RgbaImage, format: ImageFormat, options: ImageEncodeOptions = ImageEncodeOptions()): Number[]
 ```
 
 **返回类型**：[`Number`](../../number/number.md#api-3cc24d3ef702e8652fb4)[]
@@ -101,5 +101,5 @@ export fn encodeImage(image: RgbaImage, format: ImageFormat, options: ImageEncod
 
 ```el
 // @external image: RgbaImage
-let data = encodeImage(image, ImageFormat.Png)
+let data = encodeDigitRecordImage(image, ImageFormat.Png)
 ```

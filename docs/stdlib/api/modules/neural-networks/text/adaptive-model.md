@@ -6,4 +6,4 @@
 
 ## 确定性字节词表与上下文频数 {#api-edb9b4dfa8a1febc9c40}
 
-源码：`src/stdlib/neural-networks/text/adaptive-model.el:9` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/text/adaptive-model.el#L9)
+源码：`src/stdlib/neural-networks/text/adaptive-model.el:10` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/text/adaptive-model.el#L10)

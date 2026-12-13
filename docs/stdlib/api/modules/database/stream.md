@@ -10,13 +10,13 @@
 
 ## 数据库行流 {#api-048e250a619f71670cf3}
 
-源码：`src/stdlib/database/stream.el:1` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/stream.el#L1)
+源码：`src/stdlib/database/stream.el:2` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/stream.el#L2)
 
 按需交付行批次，并维护上游所有权。
 
 ## RowStream {#api-6955d28aebf4e39bc7b1}
 
-源码：`src/stdlib/database/stream.el:93` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/stream.el#L93)
+源码：`src/stdlib/database/stream.el:94` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/stream.el#L94)
 
 数据库拉取式行流的公共基类。调用 nextBatch 时最多交付请求的行数，返回 nil 表示结束。
 
@@ -38,7 +38,7 @@ finally { stream.close() }
 
 ## RowStream.remainingHint {#api-10b98941c95425baddf6}
 
-源码：`src/stdlib/database/stream.el:120` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/stream.el#L120)
+源码：`src/stdlib/database/stream.el:121` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/stream.el#L121)
 
 返回剩余输出行数的可选提示，不推进流、不读取上游。未知返回 nil。
 
@@ -64,7 +64,7 @@ try {
 
 ## arrayStream {#api-ce00591719b25ff32c7a}
 
-源码：`src/stdlib/database/stream.el:499` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/stream.el#L499)
+源码：`src/stdlib/database/stream.el:517` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/stream.el#L517)
 
 将已物化的行按给定批大小交给拉取式行流。
 

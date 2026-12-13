@@ -6,13 +6,13 @@
 
 ## 原生输入文件 {#api-e0a8d72b3ff014281d5f}
 
-源码：`src/stdlib/streams/input-file.el:3` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/streams/input-file.el#L3)
+源码：`src/stdlib/streams/input-file.el:4` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/streams/input-file.el#L4)
 
 提供面向原生文件句柄的输入所有权与关闭管理。
 
 ## openInputFile {#api-3457cba5be48dc94b859}
 
-源码：`src/stdlib/streams/input-file.el:151` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/streams/input-file.el#L151)
+源码：`src/stdlib/streams/input-file.el:152` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/streams/input-file.el#L152)
 
 打开原生文件作为顺序输入流。
 
@@ -43,7 +43,7 @@ input.close()
 
 ## openOptionalInputFile {#api-ee8a540efdae1657f07b}
 
-源码：`src/stdlib/streams/input-file.el:167` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/streams/input-file.el#L167)
+源码：`src/stdlib/streams/input-file.el:168` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/streams/input-file.el#L168)
 
 尝试打开原生输入文件；仅在平台报告文件缺失时返回 nil。
 

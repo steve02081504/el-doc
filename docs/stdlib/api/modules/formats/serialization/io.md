@@ -12,7 +12,7 @@
 
 ## writeFile {#api-dce886b7156dfdf64882}
 
-源码：`src/stdlib/formats/serialization/io.el:14` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/serialization/io.el#L14)
+源码：`src/stdlib/formats/serialization/io.el:13` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/serialization/io.el#L13)
 
 将值按目标数位配置序列化为 EOD 文件，返回写入的地址单元数。
 
@@ -31,7 +31,7 @@ discard(writeFile("file:./snapshot.eod", @[1, 2, 3]))
 
 ## readFile {#api-3c4981f21f454858a12a}
 
-源码：`src/stdlib/formats/serialization/io.el:22` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/serialization/io.el#L22)
+源码：`src/stdlib/formats/serialization/io.el:21` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/serialization/io.el#L21)
 
 读取符合目标数位配置的 EOD 文件并反序列化为 EL 值。
 
@@ -48,7 +48,7 @@ let snapshot = readFile("file:./snapshot.eod")
 
 ## printFile {#api-69f145632c056e9641a4}
 
-源码：`src/stdlib/formats/serialization/io.el:30` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/serialization/io.el#L30)
+源码：`src/stdlib/formats/serialization/io.el:29` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/serialization/io.el#L29)
 
 将值序列化为 EOL 文件并返回写入字节数。
 
@@ -67,7 +67,7 @@ discard(printFile("file:./snapshot.eol", @[1, 2, 3]))
 
 ## scanFile {#api-26698a25bfd82e6f43b6}
 
-源码：`src/stdlib/formats/serialization/io.el:38` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/serialization/io.el#L38)
+源码：`src/stdlib/formats/serialization/io.el:37` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/serialization/io.el#L37)
 
 读取 EOL 文件并反序列化为 EL 值。
 

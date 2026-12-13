@@ -12,7 +12,7 @@
 
 ## chacha20_poly1305_encrypt {#api-08ed02675294d0f1cc7d}
 
-源码：`src/stdlib/cryptography/aead.el:56` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/cryptography/aead.el#L56)
+源码：`src/stdlib/cryptography/aead.el:58` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/cryptography/aead.el#L58)
 
 使用 ChaCha20-Poly1305 加密并认证明文及关联数据。
 
@@ -45,7 +45,7 @@ let sealed = chacha20_poly1305_encrypt(key, nonce, @[], @[72, 105])
 
 ## chacha20_poly1305_decrypt {#api-12a7d04f1b0e750acedd}
 
-源码：`src/stdlib/cryptography/aead.el:92` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/cryptography/aead.el#L92)
+源码：`src/stdlib/cryptography/aead.el:94` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/cryptography/aead.el#L94)
 
 验证 ChaCha20-Poly1305 标签后解密密文。
 

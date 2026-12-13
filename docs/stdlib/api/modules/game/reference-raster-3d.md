@@ -14,13 +14,13 @@
 
 源码：`src/stdlib/game/reference-raster-3d.el:44` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/reference-raster-3d.el#L44)
 
-相机局部 +Z 朝前，+Y 朝上。垂直视场角以弧度表示。
+相机局部 −Z 朝前，+Y 朝上。垂直视场角以弧度表示。
 
 ```el-signature
 export @assign(mode: "copy") @readonly(fields: t) class Camera3D
 ```
 
-### 示例：建立看向正 Z 的相机
+### 示例：建立看向负 Z 的相机
 
 ```el
 import { Pose, Vec3 } from "el:game/geometry-3d.el"

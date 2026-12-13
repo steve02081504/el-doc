@@ -47,7 +47,7 @@ let input = Tensor<element: Number>(@[2], @[1, 2])
 
 ## Autograd.square {#api-c7cdb29630ea7e9ca4c3}
 
-源码：`src/stdlib/neural-networks/autograd.el:337` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/autograd.el#L337)
+源码：`src/stdlib/neural-networks/autograd.el:346` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/autograd.el#L346)
 
 对跟踪张量逐元素平方，并在 tape 上记录乘法节点。
 
@@ -66,7 +66,7 @@ let squared = x.square()
 
 ## Autograd.sum {#api-4c5a860a89bb4e088fe1}
 
-源码：`src/stdlib/neural-networks/autograd.el:347` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/autograd.el#L347)
+源码：`src/stdlib/neural-networks/autograd.el:356` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/autograd.el#L356)
 
 将跟踪张量所有元素相加，返回可继续参与求导的 rank-zero 值。
 
@@ -85,7 +85,7 @@ let loss = x.square().sum()
 
 ## Autograd.mean {#api-31175d2b66a5ce9e4d5f}
 
-源码：`src/stdlib/neural-networks/autograd.el:357` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/autograd.el#L357)
+源码：`src/stdlib/neural-networks/autograd.el:366` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/autograd.el#L366)
 
 对跟踪张量所有元素求平均并在 tape 上记录归约。
 
@@ -105,7 +105,7 @@ let loss = (prediction - target).square().mean()
 
 ## Autograd.variable {#api-ab3276f9117e60133442}
 
-源码：`src/stdlib/neural-networks/autograd.el:452` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/autograd.el#L452)
+源码：`src/stdlib/neural-networks/autograd.el:488` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/autograd.el#L488)
 
 将输入张量注册为需要对其求导的叶变量。
 
@@ -113,7 +113,7 @@ let loss = (prediction - target).square().mean()
 fn variable(value: Dense): Tracked
 ```
 
-**返回类型**：[`Tracked`](../../types.md#api-6f2eec45a420f9ad0cd0)
+**返回类型**：[`Tracked`](../../types.md#api-318a4fa3c3a271ace383)
 
 **参数**：value 作为叶节点的张量值。
 
@@ -127,7 +127,7 @@ let x = tape.variable(input)
 
 ## Autograd.valueAndGrad {#api-2c37c8b473d37f9243b7}
 
-源码：`src/stdlib/neural-networks/autograd.el:741` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/autograd.el#L741)
+源码：`src/stdlib/neural-networks/autograd.el:792` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/autograd.el#L792)
 
 对 rank-zero 跟踪损失反向传播，返回损失值及各变量梯度。
 

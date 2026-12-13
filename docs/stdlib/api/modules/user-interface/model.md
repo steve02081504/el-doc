@@ -75,7 +75,7 @@ title.theme = Theme(@{primary: 0x80A7F0})
 
 ## Definition.textStyles {#api-17b4cb6f496ef3775518}
 
-源码：`src/stdlib/user-interface/model.el:178` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/model.el#L178)
+源码：`src/stdlib/user-interface/model.el:179` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/model.el#L179)
 
 标签、按钮和未掩蔽输入框的语义颜色范围，使用当前定义文本的半开 Unicode 标量索引。修改文本会清除旧范围。
 
@@ -83,7 +83,9 @@ title.theme = Theme(@{primary: 0x80A7F0})
 get textStyles(): TextStyleSpan[]
 ```
 
-**返回类型**：[`TextStyleSpan`](text-style-span.md#api-dccbb4a2ddbad7e58592)[]
+**返回类型**：`TextStyleSpan`[]
+
+未解析：`TextStyleSpan`
 
 ### 示例：标记标签中的代码片段
 
@@ -95,7 +97,7 @@ label.textStyles = @[TextStyleSpan(3, 7, "code")]
 
 ## Definition.accessibilityName {#api-1a52e6beceb9104ba8b1}
 
-源码：`src/stdlib/user-interface/model.el:195` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/model.el#L195)
+源码：`src/stdlib/user-interface/model.el:196` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/model.el#L196)
 
 为辅助技术提供控件名称。标记可用 accessibility-name 设置。
 
@@ -115,7 +117,7 @@ button.accessibilityName = "添加条目"
 
 ## Definition.textMask {#api-b3f8e6d993e4cc443109}
 
-源码：`src/stdlib/user-interface/model.el:208` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/model.el#L208)
+源码：`src/stdlib/user-interface/model.el:211` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/model.el#L211)
 
 用一个 Unicode 标量替代每个绘制的文本标量。设置后，输入框跳过热字符串匹配。
 
@@ -134,7 +136,7 @@ password.textMask = "•"
 
 ## GuiEvent {#api-d0161616ebcc781b1631}
 
-源码：`src/stdlib/user-interface/model.el:229` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/model.el#L229)
+源码：`src/stdlib/user-interface/model.el:232` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/model.el#L232)
 
 一次 GUI 输入事件的可变传播状态与载荷；监听器可停止传播或阻止默认处理。
 
@@ -152,7 +154,7 @@ on(sampleButton, "click", (event: GuiEvent) => event.preventDefault())
 
 ## on {#api-bec5c16251ba4e97600c}
 
-源码：`src/stdlib/user-interface/model.el:275` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/model.el#L275)
+源码：`src/stdlib/user-interface/model.el:278` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/model.el#L278)
 
 为定义节点注册指定类型的事件监听器，可选择在捕获阶段运行。
 
@@ -177,7 +179,7 @@ on(sampleButton, "click", (event: GuiEvent) => status.text = "已点击")
 
 ## element {#api-8fd177f7546412758246}
 
-源码：`src/stdlib/user-interface/model.el:290` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/model.el#L290)
+源码：`src/stdlib/user-interface/model.el:293` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/model.el#L293)
 
 创建 `column`、`row`、`label`、`button` 或 `input` 定义；未知种类会抛出错误。
 
@@ -205,7 +207,7 @@ let save = element("button", "保存", "save")
 
 ## label {#api-74210693dd3ba429f81b}
 
-源码：`src/stdlib/user-interface/model.el:315` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/model.el#L315)
+源码：`src/stdlib/user-interface/model.el:318` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/model.el#L318)
 
 创建用于显示文本的标签定义。
 
@@ -228,7 +230,7 @@ let greeting = label("你好，EL")
 
 ## input {#api-4c809bf86e4614195e8f}
 
-源码：`src/stdlib/user-interface/model.el:325` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/model.el#L325)
+源码：`src/stdlib/user-interface/model.el:328` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/model.el#L328)
 
 创建可编辑的单行文本输入定义。
 
@@ -251,12 +253,12 @@ let nameField = input(id: "name")
 
 ## button {#api-cde9db4de9290eaf80ac}
 
-源码：`src/stdlib/user-interface/model.el:334` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/model.el#L334)
+源码：`src/stdlib/user-interface/model.el:337` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/model.el#L337)
 
 创建按钮；onClick 接收目标或冒泡阶段的点击事件。
 
 ```el-signature
-export fn button(text: Text, onClick: (fn(GuiEvent): void) | nil_t = nil, id: Text = ""): Definition
+export fn button(text: Text, onClick: (fn(GuiEvent): nil_t) | nil_t = nil, id: Text = ""): Definition
 ```
 
 **返回类型**：[`Definition`](model.md#api-92b8f0fb1d93b4e22dc2)
@@ -271,7 +273,7 @@ let save = button("保存", onClick: (event: GuiEvent) => { status.text = "已�
 
 ## keyed {#api-970a70f44fb6846edccc}
 
-源码：`src/stdlib/user-interface/model.el:348` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/model.el#L348)
+源码：`src/stdlib/user-interface/model.el:351` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/model.el#L351)
 
 将显式键和子定义配成一条可用于 column 的子边。键的唯一性在同一父节点内检查。
 
@@ -294,7 +296,7 @@ let form = column(@[keyed("name", input())])
 
 ## column {#api-ad08bcc7e036e4e05885}
 
-源码：`src/stdlib/user-interface/model.el:357` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/model.el#L357)
+源码：`src/stdlib/user-interface/model.el:360` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/model.el#L360)
 
 子定义可重复挂载。自动键只在本次构造时分配，移动边时沿用原键。
 
@@ -313,7 +315,7 @@ let form = column(@[label("姓名"), keyed("name", input())], gap: 8)
 
 ## ChildEdgeEdit {#api-56ca6e6dc79d6e795046}
 
-源码：`src/stdlib/user-interface/model.el:396` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/model.el#L396)
+源码：`src/stdlib/user-interface/model.el:399` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/model.el#L399)
 
 描述批量子边编辑。第三个参数为定义时追加，为数字时移动到最终索引，省略时按键删除。
 
@@ -332,7 +334,7 @@ let edit = ChildEdgeEdit(root, "heading", element("label", "设置"))
 
 ## editChildren {#api-0506041f7050f5478eb7}
 
-源码：`src/stdlib/user-interface/model.el:467` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/model.el#L467)
+源码：`src/stdlib/user-interface/model.el:470` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/model.el#L470)
 
 在同一个 GUI 状态域中按给定顺序批量编辑父节点。先校验整批，再更新所有受影响父节点，随后每个父节点发布一次通知。
 校验失败不改变子边或发布通知。订阅回调的异常在提交之后报告。
@@ -359,7 +361,7 @@ discard(editChildren(@[
 
 ## appendChild {#api-cdf7dba1323f03ef85c8}
 
-源码：`src/stdlib/user-interface/model.el:504` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/model.el#L504)
+源码：`src/stdlib/user-interface/model.el:507` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/model.el#L507)
 
 将目标定义作为带键子边追加到父节点，并发布父节点变化。
 
@@ -384,7 +386,7 @@ appendChild(root, "heading", element("label", "设置"))
 
 ## removeChild {#api-89c99015e38050658540}
 
-源码：`src/stdlib/user-interface/model.el:518` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/model.el#L518)
+源码：`src/stdlib/user-interface/model.el:521` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/model.el#L521)
 
 按子边键移除第一个匹配项；未找到时不修改模型。
 
@@ -409,7 +411,7 @@ let removed = removeChild(root, "hint")
 
 ## moveChild {#api-0a122f09a5627320ce81}
 
-源码：`src/stdlib/user-interface/model.el:534` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/model.el#L534)
+源码：`src/stdlib/user-interface/model.el:537` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/model.el#L537)
 
 将已有子边移动到指定的最终索引；这是重排，不会创建新的边。
 

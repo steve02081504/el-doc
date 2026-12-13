@@ -6,13 +6,13 @@
 
 ## 原生窗口 {#api-1c0e1a4b5f5d4b810589}
 
-源码：`src/stdlib/user-interface/window.el:13` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/window.el#L13)
+源码：`src/stdlib/user-interface/window.el:16` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/window.el#L16)
 
 将界面定义或数据视图挂接到宿主窗口，并提供事件循环入口；具体绘制由当前平台后端完成。
 
 ## installWindowThemes {#api-9b300e6c002e44fe8077}
 
-源码：`src/stdlib/user-interface/window.el:63` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/window.el#L63)
+源码：`src/stdlib/user-interface/window.el:97` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/window.el#L97)
 
 将主题加载与刷新生命周期绑定到窗口；窗口关闭时刷新控制器随 View 释放。
 
@@ -45,7 +45,7 @@ runWindow(window)
 
 ## showWindow~definition {#api-7620d642b498e399181d}
 
-源码：`src/stdlib/user-interface/window.el:131` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/window.el#L131)
+源码：`src/stdlib/user-interface/window.el:165` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/window.el#L165)
 
 根据界面定义创建并显示原生窗口，安装默认主题刷新。
 
@@ -76,7 +76,7 @@ runWindow(window)
 
 ## runWindow~definition {#api-95c50f058a1ef0f4b539}
 
-源码：`src/stdlib/user-interface/window.el:142` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/window.el#L142)
+源码：`src/stdlib/user-interface/window.el:176` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/window.el#L176)
 
 打开根定义，安装主题并运行事件循环，退出时关闭窗口。
 
@@ -93,7 +93,7 @@ runWindow(label("欢迎"), title: "问候")
 
 ## showWindow~data {#api-e81851aac339b39d7c75}
 
-源码：`src/stdlib/user-interface/window.el:159` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/window.el#L159)
+源码：`src/stdlib/user-interface/window.el:193` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/window.el#L193)
 
 将网格或受支持的数据源包装为数据视图后创建原生窗口。
 
@@ -121,7 +121,7 @@ runWindow(window)
 
 ## showWindow~description {#api-a2854832980685a2c064}
 
-源码：`src/stdlib/user-interface/window.el:177` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/window.el#L177)
+源码：`src/stdlib/user-interface/window.el:211` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/window.el#L211)
 
 将受限的界面描述文本解析为对象图，再创建原生窗口。
 
@@ -150,7 +150,7 @@ runWindow(window)
 
 ## showWindow~description-data {#api-a2a3a0d3094ea4e44215}
 
-源码：`src/stdlib/user-interface/window.el:195` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/window.el#L195)
+源码：`src/stdlib/user-interface/window.el:229` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/window.el#L229)
 
 将描述文本解析为对象图，并把数据源作为描述中的显式绑定。
 

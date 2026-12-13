@@ -18,7 +18,7 @@
 
 ## Unit {#api-59cfa52bcbc40973a040}
 
-源码：`src/stdlib/units/core.el:26` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/core.el#L26)
+源码：`src/stdlib/units/core.el:47` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/core.el#L47)
 
 带量纲、比例和符号的线性单位。比例必须为有限正数。
 
@@ -36,12 +36,12 @@ let length = 2metre
 
 ## Quantity {#api-e3b39160772294c021c5}
 
-源码：`src/stdlib/units/core.el:123` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/core.el#L123)
+源码：`src/stdlib/units/core.el:149` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/core.el#L149)
 
 携带数值及其表示单位的量类型。同量纲单位之间可转换。
 
 ```el-signature
-export fn Quantity(element: type): type
+export fn Quantity(element: type = Number, dimension: type = Dimension, contract: PrecisionKind | nil_t = nil): type
 ```
 
 **返回类型**：[`type`](../../../../reference/language/types.md)
@@ -56,7 +56,7 @@ let length = 125centimetre
 
 ## Quantity.valueIn {#api-9f5927927fcab644bfd3}
 
-源码：`src/stdlib/units/core.el:142` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/core.el#L142)
+源码：`src/stdlib/units/core.el:186` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/core.el#L186)
 
 将量转换为指定同量纲单位并返回数值。
 
@@ -64,7 +64,7 @@ let length = 125centimetre
 fn valueIn(unit: Unit): element
 ```
 
-**返回类型**：[`element`](../../types.md#api-0207b8365b9e7d0aef27)
+**返回类型**：[`element`](../../types.md#api-47490df00194ec01ee20)
 
 ### 示例：使用示例
 
@@ -77,7 +77,7 @@ let metres = length.valueIn(metre)
 
 ## Quantity.inUnit {#api-2750ca6f68ab784c1945}
 
-源码：`src/stdlib/units/core.el:154` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/core.el#L154)
+源码：`src/stdlib/units/core.el:203` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/core.el#L203)
 
 返回以指定同量纲单位表示的量。
 
@@ -85,7 +85,7 @@ let metres = length.valueIn(metre)
 fn inUnit(unit: Unit): Value
 ```
 
-**返回类型**：[`Value`](../../types.md#api-a61a51033be4e8caaec6)
+**返回类型**：[`Value`](../../types.md#api-77fd46358b7782bf0a92)
 
 ### 示例：使用示例
 
@@ -98,9 +98,9 @@ let converted = length.inUnit(metre)
 
 ## Quantity.standardText {#api-4ac6cde63fa13cc83ff3}
 
-源码：`src/stdlib/units/core.el:178` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/core.el#L178)
+源码：`src/stdlib/units/core.el:248` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/core.el#L248)
 
-以数值和单位符号组成文本。
+以基准单位显示中心和误差界，也可显式选择输出单位。
 
 ```el-signature
 fn standardText(): Text

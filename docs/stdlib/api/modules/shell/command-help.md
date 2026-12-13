@@ -12,7 +12,7 @@
 
 ## shellCommandHelp {#api-7d16cc1e2d5ec5db9ace}
 
-源码：`src/stdlib/shell/command-help.el:157` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/shell/command-help.el#L157)
+源码：`src/stdlib/shell/command-help.el:158` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/shell/command-help.el#L158)
 
 渲染公开的 argv 合同，而不调用所描述的命令。
 

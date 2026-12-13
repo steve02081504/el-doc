@@ -6,6 +6,6 @@
 
 ## INI {#api-5b373451fbea9ce8c4c7}
 
-源码：`src/stdlib/formats/ini/index.el:5` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/ini/index.el#L5)
+源码：`src/stdlib/formats/ini/index.el:6` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/ini/index.el#L6)
 
 解析本模块定义的轻量 INI 方言。

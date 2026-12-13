@@ -20,7 +20,7 @@
 
 ## PcmOutput {#api-07a36f3fcbe4431833df}
 
-源码：`src/stdlib/multimedia/audio/macos-output.el:60` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/audio/macos-output.el#L60)
+源码：`src/stdlib/multimedia/audio/macos-output.el:88` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/audio/macos-output.el#L88)
 
 拥有单线程有界 PCM16 设备队列；入队时复制音频块，队列满时立即返回假。
 
@@ -32,7 +32,7 @@ export @assign(mode: "shared") class PcmOutput
 
 **参数**：queueChunks 正整数设备队列容量。
 
-**参数**：maximumFrames 每个块允许的最大帧数，正整数。
+**参数**：maximumFrames 每块最大帧数，正整数。默认按采样率取 100 ms 的完整帧，至少容纳一个流式播放块。
 
 **失败与异常**：设备不可用、参数无效或原生初始化失败时抛出 CaptureError。
 
@@ -46,7 +46,7 @@ let accepted = output.enqueue(audio)
 
 ## PcmOutput.enqueue {#api-f7fc20d16cdc9fcf6a7f}
 
-源码：`src/stdlib/multimedia/audio/macos-output.el:113` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/audio/macos-output.el#L113)
+源码：`src/stdlib/multimedia/audio/macos-output.el:134` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/audio/macos-output.el#L134)
 
 尝试提交音频块；样本在返回前复制，队列无空槽时不等待并返回假。
 
@@ -71,7 +71,7 @@ if (!output.enqueue(chunk)) sleep(2ms)
 
 ## PcmOutput.finish {#api-a9232d52a82db940d1c1}
 
-源码：`src/stdlib/multimedia/audio/macos-output.el:147` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/audio/macos-output.el#L147)
+源码：`src/stdlib/multimedia/audio/macos-output.el:167` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/audio/macos-output.el#L167)
 
 标记不再提交新块；设备继续播放已经提交的音频。
 
@@ -88,7 +88,7 @@ while (!output.idle()) sleep(2ms)
 
 ## PcmOutput.idle {#api-252297757c2e3d93dbbb}
 
-源码：`src/stdlib/multimedia/audio/macos-output.el:155` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/audio/macos-output.el#L155)
+源码：`src/stdlib/multimedia/audio/macos-output.el:175` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/audio/macos-output.el#L175)
 
 检查音频队列中的所有缓冲区是否已完成。
 
@@ -108,7 +108,7 @@ while (!output.idle()) sleep(2ms)
 
 ## PcmOutput.clear {#api-022cec408375d7d0fe85}
 
-源码：`src/stdlib/multimedia/audio/macos-output.el:170` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/audio/macos-output.el#L170)
+源码：`src/stdlib/multimedia/audio/macos-output.el:190` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/audio/macos-output.el#L190)
 
 清除设备当前排队的音频块。
 
@@ -124,7 +124,7 @@ output.clear()
 
 ## PcmOutput.close {#api-098b06b79bc52eca15af}
 
-源码：`src/stdlib/multimedia/audio/macos-output.el:186` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/audio/macos-output.el#L186)
+源码：`src/stdlib/multimedia/audio/macos-output.el:206` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/audio/macos-output.el#L206)
 
 停止播放并释放设备队列及原生句柄。
 

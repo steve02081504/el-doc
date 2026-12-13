@@ -16,7 +16,7 @@
 
 源码：`src/stdlib/numerical-computing/diagnostics.el:214` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/diagnostics.el#L214)
 
-用 F64 稠密 LU 求解并返回残差与主元阈值诊断。
+用 WorkingFloat 稠密 LU 求解并返回残差与主元阈值诊断。
 
 ```el-signature
 export fn solveDiagnostic(a: Matrix, b: Matrix, policy: NumericsPolicy = NumericsPolicy(), estimate: Bool = t): SolveReport
@@ -44,7 +44,7 @@ let residualMagnitude = report.residualNorm
 
 源码：`src/stdlib/numerical-computing/diagnostics.el:281` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/diagnostics.el#L281)
 
-用 F64 列主元 QR 求最小二乘解并返回残差与秩阈值诊断。
+用 WorkingFloat 列主元 QR 求最小二乘解并返回残差与秩阈值诊断。
 
 ```el-signature
 export fn leastSquaresDiagnostic(a: Matrix, b: Matrix, policy: NumericsPolicy = NumericsPolicy(), estimate: Bool = t): SolveReport

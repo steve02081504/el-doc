@@ -12,7 +12,7 @@
 
 ## EodDigitProfile {#api-99be3934839f1ead7921}
 
-源码：`src/stdlib/formats/serialization/digit-profile.el:16` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/serialization/digit-profile.el#L16)
+源码：`src/stdlib/formats/serialization/digit-profile.el:17` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/serialization/digit-profile.el#L17)
 
 指定 EOD 数位载荷的基数和每地址单元数位数。直接构造可在内存中使用合成目标。
 
@@ -29,7 +29,7 @@ let profile = EodDigitProfile(3, 5)
 
 ## targetEodDigitProfile {#api-c80af33e1eb6c69c7d01}
 
-源码：`src/stdlib/formats/serialization/digit-profile.el:44` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/serialization/digit-profile.el#L44)
+源码：`src/stdlib/formats/serialization/digit-profile.el:45` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/serialization/digit-profile.el#L45)
 
 按目标地址宽度及选定基数创建 EOD 数位载荷配置。缺省使用目标基数。
 

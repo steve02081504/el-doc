@@ -12,7 +12,7 @@
 
 ## mldsa65_available {#api-2432b08a209e23a8b3a5}
 
-源码：`src/stdlib/cryptography/mldsa65.el:33` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/cryptography/mldsa65.el#L33)
+源码：`src/stdlib/cryptography/mldsa65.el:38` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/cryptography/mldsa65.el#L38)
 
 运行环境是否提供 ML-DSA-65；缺少实现不会回退到别的签名算法。
 
@@ -31,7 +31,7 @@ if (!mldsa65_available()) console.stdout.writeLine("ML-DSA-65 is unavailable")
 
 ## Mldsa65SigningKey {#api-72ab4aad9e9bdcfbeb69}
 
-源码：`src/stdlib/cryptography/mldsa65.el:49` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/cryptography/mldsa65.el#L49)
+源码：`src/stdlib/cryptography/mldsa65.el:54` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/cryptography/mldsa65.el#L54)
 
 从 32 个八位组的私钥种子恢复签名密钥。publicKey 返回 1952 个八位组，sign 返回 3309 个八位组。
 
@@ -56,7 +56,7 @@ finally { key.close() }
 
 ## mldsa65_verify {#api-b07a6c454bf3d1ac777e}
 
-源码：`src/stdlib/cryptography/mldsa65.el:65` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/cryptography/mldsa65.el#L65)
+源码：`src/stdlib/cryptography/mldsa65.el:70` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/cryptography/mldsa65.el#L70)
 
 以纯 ML-DSA-65 核对原始消息，长度不合法或签名不匹配返回假；本机不支持时抛出 CryptoError。
 

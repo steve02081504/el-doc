@@ -23,7 +23,7 @@ export @builtin:vome:signed:integer class NativeSignedInteger
 ??? note "完整声明与属性"
 
 	```el-signature
-	@optimize(using: optimize_number, data: @{ model: "integer", zero: NativeSignedInteger(0) }, proof: @{
+	@optimize(using: optimize_number, data: @{ model: "integer", storage: "fixed", zero: NativeSignedInteger(0) }, proof: @{
 		relation: NumberPolicy, rules: NumberPolicy,
 		trusted: "registered exact numerical evaluation policy; native types, effects and resources remain checked",
 		reify: @{

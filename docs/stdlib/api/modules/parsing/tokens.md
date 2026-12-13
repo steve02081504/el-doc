@@ -12,7 +12,7 @@
 
 ## decimal {#api-5f3b4e076722a4edc4ee}
 
-源码：`src/stdlib/parsing/tokens.el:31` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/parsing/tokens.el#L31)
+源码：`src/stdlib/parsing/tokens.el:53` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/parsing/tokens.el#L53)
 
 构造解析十进制数字记号的解析器；前导 ASCII 空白会被跳过。
 

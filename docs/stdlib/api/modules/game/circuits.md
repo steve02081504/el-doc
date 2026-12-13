@@ -12,7 +12,7 @@
 
 ## CircuitOperation {#api-82ad24a1ad74d47e72ab}
 
-源码：`src/stdlib/game/circuits.el:15` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/circuits.el#L15)
+源码：`src/stdlib/game/circuits.el:17` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/circuits.el#L17)
 
 指定门的逻辑操作。`Low` 和 `High` 不接输入，`Not` 接一个输入，二元逻辑门接两个输入。`Select` 按选择线、真分支、假分支的顺序接三条输入线。
 
@@ -29,7 +29,7 @@ let parityGate = CircuitGate("parity", CircuitOperation.Xor, @["a", "b"])
 
 ## CircuitGate {#api-8a0a465d4962cf4e8aac}
 
-源码：`src/stdlib/game/circuits.el:24` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/circuits.el#L24)
+源码：`src/stdlib/game/circuits.el:26` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/circuits.el#L26)
 
 声明一条输出线、逻辑操作和按操作要求排序的输入线。电路在构造网表时校验连线及输入数量。
 
@@ -46,7 +46,7 @@ let inverter = CircuitGate("inverted", CircuitOperation.Not, @["input"])
 
 ## CombinationalCircuitInstance {#api-155e927f67b2a53e1a0f}
 
-源码：`src/stdlib/game/circuits.el:226` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/circuits.el#L226)
+源码：`src/stdlib/game/circuits.el:190` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/circuits.el#L190)
 
 由已校验电路创建的独立组合线值。每次更新按声明顺序提交整个输入向量。
 
@@ -66,7 +66,7 @@ let outputs = instance.outputs()
 
 ## CombinationalCircuit {#api-29e0452944cef243dc55}
 
-源码：`src/stdlib/game/circuits.el:278` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/circuits.el#L278)
+源码：`src/stdlib/game/circuits.el:242` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/circuits.el#L242)
 
 校验单驱动、无延迟组合网表。输入与输出的值按声明顺序排列。
 
@@ -90,7 +90,7 @@ let outputs = definition.evaluate(@[t, f])
 
 ## CircuitRegister {#api-b48486952d990ac17762}
 
-源码：`src/stdlib/game/circuits.el:303` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/circuits.el#L303)
+源码：`src/stdlib/game/circuits.el:268` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/circuits.el#L268)
 
 单比特寄存器。在指定时钟边沿读取数据线的旧阶段值。
 
@@ -107,7 +107,7 @@ let register = CircuitRegister("stored", "data", "clock")
 
 ## ClockedCircuitInstance {#api-7681f724532e71d256bb}
 
-源码：`src/stdlib/game/circuits.el:407` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/circuits.el#L407)
+源码：`src/stdlib/game/circuits.el:379` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/circuits.el#L379)
 
 单所有者按顺序调用 step。对同一拍的所有数据线采样完成后才发布状态。
 
@@ -127,7 +127,7 @@ let outputs = instance.outputs()
 
 ## ClockedCircuit {#api-c542a927ee91ad7e4e2d}
 
-源码：`src/stdlib/game/circuits.el:437` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/circuits.el#L437)
+源码：`src/stdlib/game/circuits.el:420` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/circuits.el#L420)
 
 校验共享组合计划和有初值的单比特寄存器。数值按各自的声明次序排列。
 

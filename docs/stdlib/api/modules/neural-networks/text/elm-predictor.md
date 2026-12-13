@@ -6,13 +6,13 @@
 
 ## ELM 定点词元嵌入与递推预测 {#api-68c1afe5ea28fa5a9d24}
 
-源码：`src/stdlib/neural-networks/text/elm-predictor.el:8` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/text/elm-predictor.el#L8)
+源码：`src/stdlib/neural-networks/text/elm-predictor.el:9` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/text/elm-predictor.el#L9)
 
 
 
 ## elmZeroParameters {#api-f24740525f0c14166f20}
 
-源码：`src/stdlib/neural-networks/text/elm-predictor.el:126` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/text/elm-predictor.el#L126)
+源码：`src/stdlib/neural-networks/text/elm-predictor.el:127` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/text/elm-predictor.el#L127)
 
 为指定数位配置构造宽度为 1 的全零预测器参数，不包含组合词元。
 

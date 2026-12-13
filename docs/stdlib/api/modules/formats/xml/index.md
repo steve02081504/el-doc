@@ -6,6 +6,6 @@
 
 ## XML {#api-797d9c3d02dc77067666}
 
-源码：`src/stdlib/formats/xml/index.el:2` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/xml/index.el#L2)
+源码：`src/stdlib/formats/xml/index.el:4` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/xml/index.el#L4)
 
 解析受限 XML 文档并保留节点结构。

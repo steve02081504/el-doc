@@ -49,7 +49,7 @@
 
 ## ConsoleInputPort {#api-81b920eaf28d6a885747}
 
-源码：`src/stdlib/console/facade.el:57` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/facade.el#L57)
+源码：`src/stdlib/console/facade.el:60` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/facade.el#L60)
 
 控制台输入端口；通过当前目标查询能力并使用解析器读取输入。
 
@@ -65,7 +65,7 @@ let input = console.stdin
 
 ## ConsoleInputPort.isTTY {#api-ccb3fadaed7b080568fb}
 
-源码：`src/stdlib/console/facade.el:66` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/facade.el#L66)
+源码：`src/stdlib/console/facade.el:69` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/facade.el#L69)
 
 当前输入端是否为终端。
 
@@ -83,7 +83,7 @@ let terminal = console.stdin.isTTY
 
 ## ConsoleInputPort.supportsAnsi {#api-2ce95abce8884c0190ff}
 
-源码：`src/stdlib/console/facade.el:73` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/facade.el#L73)
+源码：`src/stdlib/console/facade.el:76` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/facade.el#L76)
 
 当前输入端是否支持 ANSI。
 
@@ -101,12 +101,13 @@ let ansi = console.stdin.supportsAnsi
 
 ## ConsoleInputPort.readAs {#api-9e35bff3f1a3cb34dff2}
 
-源码：`src/stdlib/console/facade.el:84` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/facade.el#L84)
+源码：`src/stdlib/console/facade.el:87` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/facade.el#L87)
 
 使用解析器从当前目标的输入会话读取并返回解析结果。
 
 ```el-signature
-fn readAs(parser)
+@optimize(using: optimizeIntegerInput, contextual: t, data: @{ numberLiteral: 0, inputPermit: unobservedInputFailure, projectArguments: t })
+	fn readAs(parser)
 ```
 
 **参数**：parser 输入解析器。
@@ -124,12 +125,13 @@ let value = console.stdin.readAs(decimal(min: unbounded, max: unbounded, epsilon
 
 ## ConsoleInputPort.readAs~key {#api-f5d10a20aab0e4d0f5d6}
 
-源码：`src/stdlib/console/facade.el:94` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/facade.el#L94)
+源码：`src/stdlib/console/facade.el:98` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/facade.el#L98)
 
 使用当前 ConsoleFacade 的 i18n 服务显示提示并读取。同一终端上的积压输入会在显示前清理。
 
 ```el-signature
-fn readAs(parser, key: Text, parameters = nil)
+@optimize(using: optimizeIntegerInput, contextual: t, data: @{ numberLiteral: 0 })
+	fn readAs(parser, key: Text, parameters = nil)
 ```
 
 **参数**：parser 输入解析器。
@@ -146,12 +148,13 @@ let value = console.stdin.readAs(parsers.integer(), "app.enterNumber", parameter
 
 ## ConsoleInputPort.readAs~localized {#api-2be82159c61deced4686}
 
-源码：`src/stdlib/console/facade.el:104` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/facade.el#L104)
+源码：`src/stdlib/console/facade.el:109` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/facade.el#L109)
 
 显示已选本地化内容并读取。
 
 ```el-signature
-fn readAs(parser, prompt: LocalizedMessage | LocalizedContent)
+@optimize(using: optimizeIntegerInput, contextual: t, data: @{ numberLiteral: 0 })
+	fn readAs(parser, prompt: LocalizedMessage | LocalizedContent)
 ```
 
 **参数**：parser 输入解析器。
@@ -167,7 +170,7 @@ let value = console.stdin.readAs(parsers.integer(), prompt)
 
 ## ConsoleInputPort.readLineAs {#api-00d315c84b632c0dbea0}
 
-源码：`src/stdlib/console/facade.el:113` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/facade.el#L113)
+源码：`src/stdlib/console/facade.el:119` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/facade.el#L119)
 
 消费一行输入，再用解析器匹配整行。换行符不传给解析器。
 
@@ -187,7 +190,7 @@ let value = console.stdin.readLineAs(parsers.integer(min: 80, max: 560))
 
 ## ConsoleInputPort.readLineAs~key {#api-0da505a7e456a47368b9}
 
-源码：`src/stdlib/console/facade.el:123` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/facade.el#L123)
+源码：`src/stdlib/console/facade.el:129` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/facade.el#L129)
 
 用 i18n 键显示提示，再读取并解析整行。
 
@@ -209,7 +212,7 @@ let value = console.stdin.readLineAs(parsers.integer(), "app.enterNumber", param
 
 ## ConsoleInputPort.readLineAs~localized {#api-40dacde7307346e1fb95}
 
-源码：`src/stdlib/console/facade.el:133` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/facade.el#L133)
+源码：`src/stdlib/console/facade.el:139` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/facade.el#L139)
 
 显示已选本地化内容，再读取并解析整行。
 
@@ -230,7 +233,7 @@ let value = console.stdin.readLineAs(parsers.integer(), prompt)
 
 ## ConsolePort {#api-1e5cdfe9e38e075d126d}
 
-源码：`src/stdlib/console/facade.el:162` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/facade.el#L162)
+源码：`src/stdlib/console/facade.el:170` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/facade.el#L170)
 
 控制台逻辑输出端口；每次操作解析当前目标。
 
@@ -246,7 +249,7 @@ let output = console.stdout
 
 ## ConsolePort.channel {#api-4b82c445007a4ad3eb60}
 
-源码：`src/stdlib/console/facade.el:171` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/facade.el#L171)
+源码：`src/stdlib/console/facade.el:179` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/facade.el#L179)
 
 此端口的逻辑通道。
 
@@ -264,7 +267,7 @@ let channel = console.stdout.channel
 
 ## ConsolePort.isTTY {#api-8a808ef9be8eea53ac99}
 
-源码：`src/stdlib/console/facade.el:178` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/facade.el#L178)
+源码：`src/stdlib/console/facade.el:186` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/facade.el#L186)
 
 当前目标对应输出端是否为终端。
 
@@ -282,7 +285,7 @@ let terminal = console.stdout.isTTY
 
 ## ConsolePort.supportsAnsi {#api-1e14baa2ed802955a261}
 
-源码：`src/stdlib/console/facade.el:185` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/facade.el#L185)
+源码：`src/stdlib/console/facade.el:193` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/facade.el#L193)
 
 当前目标对应输出端是否支持 ANSI。
 
@@ -300,12 +303,14 @@ let ansi = console.stdout.supportsAnsi
 
 ## ConsolePort.writeText {#api-fae6bc208bf9391a9866}
 
-源码：`src/stdlib/console/facade.el:195` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/facade.el#L195)
+源码：`src/stdlib/console/facade.el:203` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/facade.el#L203)
 
 将已确定的文本直接写到对应通道，不调用任意值的文本转换。
 
 ```el-signature
-@discardable fn writeText(text: Text): Number
+@optimize(using: optimizeOutput, contextual: t, data: @{ operation: "writeText", segment: consoleOutputSegment, textLiteral: "" })
+	@effects(ConsoleAccess)
+	@discardable fn writeText(text: Text): Number
 ```
 
 **返回类型**：[`Number`](../number/number.md#api-3cc24d3ef702e8652fb4)
@@ -322,12 +327,13 @@ console.stdout.writeText("already text")
 
 ## ConsolePort.write {#api-54304963a81ae8272c7a}
 
-源码：`src/stdlib/console/facade.el:208` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/facade.el#L208)
+源码：`src/stdlib/console/facade.el:218` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/facade.el#L218)
 
 将参数依次转换为文本写到对应通道，不追加换行或分隔符。
 
 ```el-signature
-@discardable fn write(...values): Number
+@optimize(using: optimizeDecimalOutput, contextual: t, data: @{ operation: "write", segment: consoleOutputSegment, counter: decimalCounter, numberLiteral: 0, textLiteral: "" })
+	@discardable fn write(...values): Number
 ```
 
 **返回类型**：[`Number`](../number/number.md#api-3cc24d3ef702e8652fb4)
@@ -344,12 +350,13 @@ console.stdout.write("ready")
 
 ## ConsolePort.writeLine {#api-e81005183e8ea76848da}
 
-源码：`src/stdlib/console/facade.el:221` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/facade.el#L221)
+源码：`src/stdlib/console/facade.el:232` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/facade.el#L232)
 
 将参数依次转换为文本并写到对应通道，最后追加一个 LF。
 
 ```el-signature
-@discardable fn writeLine(...values): Number
+@optimize(using: optimizeDecimalOutput, contextual: t, data: @{ operation: "writeLine", segment: consoleOutputSegment, counter: decimalCounter, numberLiteral: 0, textLiteral: "" })
+	@discardable fn writeLine(...values): Number
 ```
 
 **返回类型**：[`Number`](../number/number.md#api-3cc24d3ef702e8652fb4)
@@ -366,12 +373,13 @@ console.stdout.writeLine("count: ", 3)
 
 ## ConsolePort.writeBytes {#api-fe5fbcd5c1d1a9dfc277}
 
-源码：`src/stdlib/console/facade.el:236` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/facade.el#L236)
+源码：`src/stdlib/console/facade.el:248` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/facade.el#L248)
 
 将字节缓冲原样写到对应通道，不进行文本编码。
 
 ```el-signature
-@discardable fn writeBytes(bytes: Buffer): Number
+@effects(ConsoleAccess)
+	@discardable fn writeBytes(bytes: Buffer): Number
 ```
 
 **返回类型**：[`Number`](../number/number.md#api-3cc24d3ef702e8652fb4)
@@ -389,12 +397,13 @@ console.stdout.writeBytes(bufferFromBytes(@[72, 105]))
 
 ## ConsolePort.emit {#api-74e095bfa3652f82157f}
 
-源码：`src/stdlib/console/facade.el:249` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/facade.el#L249)
+源码：`src/stdlib/console/facade.el:263` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/facade.el#L263)
 
 将值作为数据记录发送到对应通道，不转换成文本或结构化展示记录。
 
 ```el-signature
-fn emit(value): nil_t
+@effects(ConsoleAccess)
+	fn emit(value): nil_t
 ```
 
 **返回类型**：[`nil_t`](../language/values.md#api-86357ad50ef0535f6333)
@@ -411,7 +420,7 @@ console.stdout.emit(@{ status: "ready" })
 
 ## capture {#api-db1d137769d65c8ddae2}
 
-源码：`src/stdlib/console/facade.el:287` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/facade.el#L287)
+源码：`src/stdlib/console/facade.el:303` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/facade.el#L303)
 
 在临时控制台目标中执行回调，并返回回调结果与捕获的输出记录。
 
@@ -439,7 +448,7 @@ console.stdout.writeLine(captured.output.records.count)
 
 ## ConsoleLevelPort {#api-82d3368b956700e55610}
 
-源码：`src/stdlib/console/facade.el:303` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/facade.el#L303)
+源码：`src/stdlib/console/facade.el:319` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/facade.el#L319)
 
 可调用的等级端口，发送本地化消息或结构化展示记录。
 
@@ -455,7 +464,7 @@ console.info.value(@{ count: 3 })
 
 ## ConsoleLevelPort.level {#api-2bc02e9669478eb95148}
 
-源码：`src/stdlib/console/facade.el:321` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/facade.el#L321)
+源码：`src/stdlib/console/facade.el:337` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/facade.el#L337)
 
 此端口的日志等级。
 
@@ -473,7 +482,7 @@ let level = console.info.level
 
 ## ConsoleLevelPort.channel {#api-2a13aa2e4751d13d3f75}
 
-源码：`src/stdlib/console/facade.el:328` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/facade.el#L328)
+源码：`src/stdlib/console/facade.el:344` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/facade.el#L344)
 
 此端口的默认通道。
 
@@ -491,7 +500,7 @@ let channel = console.info.channel
 
 ## ConsoleLevelPort.enabled {#api-f6892480137e18260442}
 
-源码：`src/stdlib/console/facade.el:336` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/facade.el#L336)
+源码：`src/stdlib/console/facade.el:352` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/facade.el#L352)
 
 查询此端口的等级是否被当前筛选器和纯上下文规则允许。
 
@@ -511,7 +520,7 @@ let active = console.info.enabled()
 
 ## ConsoleLevelPort.operator {#api-975f263a222f7699e4e2}
 
-源码：`src/stdlib/console/facade.el:346` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/facade.el#L346)
+源码：`src/stdlib/console/facade.el:362` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/facade.el#L362)
 
 发送本地化消息 key 或已构造的本地化内容，并附带参数对象。
 
@@ -535,7 +544,7 @@ console.info("task.done", @{ count: 3 })
 
 ## ConsoleLevelPort.value~snapshot {#api-4f80af39229b7be2b8ea}
 
-源码：`src/stdlib/console/facade.el:362` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/facade.el#L362)
+源码：`src/stdlib/console/facade.el:379` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/facade.el#L379)
 
 将已有安全快照作为指定等级的结构化展示记录发送。
 
@@ -560,7 +569,7 @@ console.info.value(consoleSnapshot(@{ count: 3 }))
 
 ## ConsoleLevelPort.value~value {#api-0cfa9b1274a2860fc25e}
 
-源码：`src/stdlib/console/facade.el:377` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/facade.el#L377)
+源码：`src/stdlib/console/facade.el:395` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/facade.el#L395)
 
 获取值的安全快照并作为结构化展示记录发送，不调用 getter、转换或迭代器。
 
@@ -584,7 +593,7 @@ console.info.value(@{ count: 3, names: @["Ada", "Grace"] })
 
 ## ConsoleFacade {#api-b279f598543f0f517e5b}
 
-源码：`src/stdlib/console/facade.el:392` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/facade.el#L392)
+源码：`src/stdlib/console/facade.el:411` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/facade.el#L411)
 
 控制台入口，提供输入、输出端口、等级端口和捕获操作。
 
@@ -600,7 +609,7 @@ console.stdout.writeLine("ready")
 
 ## ConsoleFacade.stdin {#api-f8dcccc707db3d761e8e}
 
-源码：`src/stdlib/console/facade.el:400` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/facade.el#L400)
+源码：`src/stdlib/console/facade.el:419` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/facade.el#L419)
 
 输入端口。
 
@@ -618,12 +627,13 @@ let input = console.stdin
 
 ## ConsoleFacade.stdout {#api-d561aca3c282a561a29d}
 
-源码：`src/stdlib/console/facade.el:433` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/facade.el#L433)
+源码：`src/stdlib/console/facade.el:452` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/facade.el#L452)
 
 标准输出逻辑端口；每次操作使用当前控制台目标。
 
 ```el-signature
-get stdout(): ConsolePort
+@optimize(data: @{ segment: consoleOutputSegment })
+	get stdout(): ConsolePort
 ```
 
 **返回类型**：[`ConsolePort`](facade.md#api-1e5cdfe9e38e075d126d)
@@ -639,12 +649,13 @@ ready
 
 ## ConsoleFacade.stderr {#api-65f237ddbf56eb1f2356}
 
-源码：`src/stdlib/console/facade.el:441` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/facade.el#L441)
+源码：`src/stdlib/console/facade.el:461` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/facade.el#L461)
 
 标准错误逻辑端口；每次操作使用当前控制台目标。
 
 ```el-signature
-get stderr(): ConsolePort
+@optimize(data: @{ segment: consoleOutputSegment })
+	get stderr(): ConsolePort
 ```
 
 **返回类型**：[`ConsolePort`](facade.md#api-1e5cdfe9e38e075d126d)
@@ -658,7 +669,7 @@ console.stderr.writeLine("failed")
 
 ## ConsoleFacade.log {#api-92438e496693c0cffd45}
 
-源码：`src/stdlib/console/facade.el:448` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/facade.el#L448)
+源码：`src/stdlib/console/facade.el:469` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/facade.el#L469)
 
 日志等级端口，用于本地化消息或结构化展示。
 
@@ -676,7 +687,7 @@ console.log("cache.hit", @{ key: "index" })
 
 ## ConsoleFacade.info {#api-a2bee699cc550babdfbb}
 
-源码：`src/stdlib/console/facade.el:455` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/facade.el#L455)
+源码：`src/stdlib/console/facade.el:476` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/facade.el#L476)
 
 信息等级端口；直接调用时第一个参数是本地化消息 key。
 
@@ -694,7 +705,7 @@ console.info("task.done", @{ count: 3 })
 
 ## ConsoleFacade.warning {#api-580597298bc5bf52b50c}
 
-源码：`src/stdlib/console/facade.el:462` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/facade.el#L462)
+源码：`src/stdlib/console/facade.el:483` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/facade.el#L483)
 
 警告等级端口。
 
@@ -712,7 +723,7 @@ console.warning("cache.stale", @{})
 
 ## ConsoleFacade.error {#api-1e98a963c922a8010dcc}
 
-源码：`src/stdlib/console/facade.el:469` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/facade.el#L469)
+源码：`src/stdlib/console/facade.el:490` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/facade.el#L490)
 
 错误等级端口。
 
@@ -730,7 +741,7 @@ console.error("http.failed", @{ status: 500 })
 
 ## ConsoleFacade.fatal {#api-ea2f5c4637892df4ad82}
 
-源码：`src/stdlib/console/facade.el:476` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/facade.el#L476)
+源码：`src/stdlib/console/facade.el:497` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/facade.el#L497)
 
 致命错误等级端口。
 
@@ -748,7 +759,7 @@ console.fatal("app.unrecoverable", @{})
 
 ## ConsoleFacade.debug {#api-c49cfbb9a0f6d0235a35}
 
-源码：`src/stdlib/console/facade.el:483` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/facade.el#L483)
+源码：`src/stdlib/console/facade.el:504` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/facade.el#L504)
 
 调试等级端口。
 
@@ -766,7 +777,7 @@ console.debug("cache.miss", @{ key: "index" })
 
 ## ConsoleFacade.trace {#api-d101bdd8b41f988731ea}
 
-源码：`src/stdlib/console/facade.el:490` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/facade.el#L490)
+源码：`src/stdlib/console/facade.el:511` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/facade.el#L511)
 
 跟踪等级端口。
 
@@ -784,7 +795,7 @@ console.trace("request.start", @{ path: "/" })
 
 ## ConsoleFacade.enabled {#api-a56189a904459d7e2b3b}
 
-源码：`src/stdlib/console/facade.el:500` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/facade.el#L500)
+源码：`src/stdlib/console/facade.el:521` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/facade.el#L521)
 
 查询指定等级是否被此 facade 的筛选器和纯上下文规则允许。
 
@@ -807,7 +818,7 @@ let active = console.enabled(ConsoleLevel.Info)
 
 ## ConsoleFacade.capture {#api-e6bf6c1b6908518cacea}
 
-源码：`src/stdlib/console/facade.el:513` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/facade.el#L513)
+源码：`src/stdlib/console/facade.el:534` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/facade.el#L534)
 
 在临时控制台目标中执行回调，返回结果和捕获的记录。
 
@@ -834,7 +845,7 @@ console.stdout.write(captured.output.text())
 
 ## console {#api-b4ac6973d3d99a3bab2a}
 
-源码：`src/stdlib/console/facade.el:528` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/facade.el#L528)
+源码：`src/stdlib/console/facade.el:549` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/facade.el#L549)
 
 默认控制台对象，类型为 ConsoleFacade；标准库入口通过 prelude 提供此绑定。
 

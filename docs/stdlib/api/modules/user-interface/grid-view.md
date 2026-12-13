@@ -6,13 +6,13 @@
 
 ## 网格数据视图 {#api-7aee84e1930c2e236823}
 
-源码：`src/stdlib/user-interface/grid-view.el:7` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/grid-view.el#L7)
+源码：`src/stdlib/user-interface/grid-view.el:8` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/grid-view.el#L8)
 
 将二维数据源转换为可按坐标读取的呈现视图。
 
 ## dataView {#api-f2ebc0934aca73231ec0}
 
-源码：`src/stdlib/user-interface/grid-view.el:69` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/grid-view.el#L69)
+源码：`src/stdlib/user-interface/grid-view.el:70` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/grid-view.el#L70)
 
 将二维数据源包装为网格视图，并把每个单元转换为 DataCell。
 

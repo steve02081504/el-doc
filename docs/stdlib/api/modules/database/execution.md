@@ -6,13 +6,13 @@
 
 ## 数据库执行资源 {#api-5e5658efa2e1c4957297}
 
-源码：`src/stdlib/database/execution.el:1` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/execution.el#L1)
+源码：`src/stdlib/database/execution.el:2` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/execution.el#L2)
 
 管理查询执行的工作池、分批大小、内存预算及溢写资源。
 
 ## Execution {#api-e2ad4bd72f4ec7c53a3a}
 
-源码：`src/stdlib/database/execution.el:167` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/execution.el#L167)
+源码：`src/stdlib/database/execution.el:174` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/execution.el#L174)
 
 一次执行的资源上下文。配置工作线程数量、默认批大小及内存预算，用完后调用 close。
 

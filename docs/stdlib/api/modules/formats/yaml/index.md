@@ -6,6 +6,6 @@
 
 ## YAML {#api-22f418b16890bb65cf80}
 
-源码：`src/stdlib/formats/yaml/index.el:5` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/yaml/index.el#L5)
+源码：`src/stdlib/formats/yaml/index.el:6` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/yaml/index.el#L6)
 
 解析与编码本实现支持的 YAML 文档子集。

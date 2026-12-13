@@ -6,13 +6,13 @@
 
 ## 因果语言模型解码器 {#api-558a0ca8faf38193f7a7}
 
-源码：`src/stdlib/neural-networks/text/decoder.el:17` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/text/decoder.el#L17)
+源码：`src/stdlib/neural-networks/text/decoder.el:21` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/text/decoder.el#L21)
 
 提供按配置构造的自回归 Transformer 模型类型。
 
 ## CausalLanguageModel {#api-f1bfef9fe7b41a7e212c}
 
-源码：`src/stdlib/neural-networks/text/decoder.el:37` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/text/decoder.el#L37)
+源码：`src/stdlib/neural-networks/text/decoder.el:41` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/text/decoder.el#L41)
 
 创建因果语言模型类工厂。元素类型、权重存储类型和参数库类型由调用方提供；返回的模型以 `DecoderConfig` 定义结构，并通过调用方传入的上传回调初始化或载入参数。
 

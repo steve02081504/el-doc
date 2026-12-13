@@ -12,7 +12,7 @@
 
 ## NumericInt {#api-185a41c160696f925b31}
 
-源码：`src/stdlib/number/arithmetic.el:112` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/number/arithmetic.el#L112)
+源码：`src/stdlib/number/arithmetic.el:114` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/number/arithmetic.el#L114)
 
 表示以目标基本数码为基数存储的任意精度有符号整数。
 
@@ -32,7 +32,7 @@ console.stdout.writeLine(sum)
 
 ## add~integer {#api-2722253a063082140483}
 
-源码：`src/stdlib/number/arithmetic.el:348` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/number/arithmetic.el#L348)
+源码：`src/stdlib/number/arithmetic.el:350` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/number/arithmetic.el#L350)
 
 计算两个精确整数的和。
 
@@ -53,7 +53,7 @@ let sum = add(NumericInt(2), NumericInt(3))
 
 ## pow {#api-0b03a198b48f8e46a3fc}
 
-源码：`src/stdlib/number/arithmetic.el:779` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/number/arithmetic.el#L779)
+源码：`src/stdlib/number/arithmetic.el:793` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/number/arithmetic.el#L793)
 
 对精确整数或有理数执行整数指数幂；负指数只适用于非零有理数。
 
@@ -77,7 +77,7 @@ let cube = pow(NumericInt(2), 3)
 
 ## compare_magnitude_to_power {#api-f075b3427bfa19d31840}
 
-源码：`src/stdlib/number/arithmetic.el:811` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/number/arithmetic.el#L811)
+源码：`src/stdlib/number/arithmetic.el:825` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/number/arithmetic.el#L825)
 
 比较 |value| 与 |base|^exponent；超过 |value| 后停止，不物化更大的幂。
 
@@ -99,7 +99,7 @@ console.stdout.writeLine(order)
 
 ## NumericRatio {#api-5d824c7b2238be4ee74d}
 
-源码：`src/stdlib/number/arithmetic.el:983` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/number/arithmetic.el#L983)
+源码：`src/stdlib/number/arithmetic.el:997` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/number/arithmetic.el#L997)
 
 表示规范化的任意精度有理数，分母不得为零。
 
@@ -119,7 +119,7 @@ console.stdout.writeLine(sum)
 
 ## add~ratio {#api-4e965155c389d4df4882}
 
-源码：`src/stdlib/number/arithmetic.el:1069` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/number/arithmetic.el#L1069)
+源码：`src/stdlib/number/arithmetic.el:1083` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/number/arithmetic.el#L1083)
 
 计算两个精确有理数的和。
 

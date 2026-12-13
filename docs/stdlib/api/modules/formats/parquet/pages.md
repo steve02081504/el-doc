@@ -12,7 +12,7 @@
 
 ## decodeParquetChunk {#api-7a2a75a3bad00a0ea7ca}
 
-源码：`src/stdlib/formats/parquet/pages.el:147` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/parquet/pages.el#L147)
+源码：`src/stdlib/formats/parquet/pages.el:148` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/parquet/pages.el#L148)
 
 解码一个已验证的列块。调用方拥有输入字节，并负责分配与释放预算回调。
 

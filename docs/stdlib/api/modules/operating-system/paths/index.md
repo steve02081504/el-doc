@@ -41,7 +41,9 @@ POSIX 跟随最后一个符号链接；Windows 使用条目的文件属性。
 export fn path_info(path: Path): PathInfo | nil_t
 ```
 
-**返回类型**：[`PathInfo`](../../../types.md#api-cdbba152d1c8e387a921) | [`nil_t`](../../language/values.md#api-86357ad50ef0535f6333)
+**返回类型**：`PathInfo` | [`nil_t`](../../language/values.md#api-86357ad50ef0535f6333)
+
+未解析：`PathInfo`
 
 ### 示例：查询当前工作目录是否为目录
 

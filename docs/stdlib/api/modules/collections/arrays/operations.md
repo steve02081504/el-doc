@@ -138,7 +138,7 @@ concat(@[1, 2], @[3])
 对输入副本排序并返回排序结果，输入保持不变。
 
 ```el-signature
-@optimize(using: optimize_sort, data: @{ receiver: "argument", independent: t, copy: copy_sort_input, dispatch: automatic_sort_with, pass: insertion_pass, tail: insertion_tail, ascending: ascending, merge: merge_sort, adaptive: adaptive_number_sort, insertion: insertion_sort, bucket: bounded_number_sort })
+@optimize(using: optimize_sort, data: @{ receiver: "argument", independent: t, workspace: stable_memory_sort, workspaceSample: @[0], copy: copy_sort_input, dispatch: automatic_sort_with, pass: insertion_pass, tail: insertion_tail, ascending: ascending, merge: merge_sort, adaptive: adaptive_number_sort, insertion: insertion_sort, bucket: bounded_number_sort })
 export fn sorted(values, less = (left, right) => left < right, strategy = nil)
 ```
 
@@ -148,7 +148,7 @@ export fn sorted(values, less = (left, right) => left < right, strategy = nil)
 
 **参数**：strategy 显式策略使用独立内存工作区。省略时按数组能力选择稳定排序。
 
-**返回值**：排序后的新序列；输入通过复制路径排序，不原地修改。
+**返回值**：排序后的独立序列，已有输入保持不变。
 
 ### 示例：排序数组副本
 

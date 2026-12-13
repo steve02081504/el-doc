@@ -12,7 +12,7 @@
 
 ## TrueTypeFace {#api-66d13e32cb7f458d1867}
 
-源码：`src/stdlib/graphics/vector/true-type.el:69` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/vector/true-type.el#L69)
+源码：`src/stdlib/graphics/vector/true-type.el:70` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/vector/true-type.el#L70)
 
 从固定 TrueType 文件读取一个字面。输入缓冲区的所有权转交给字体对象。
 

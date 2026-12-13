@@ -12,7 +12,7 @@
 
 ## DitInt {#api-f257d1fae552cc435b0b}
 
-源码：`src/stdlib/number/dit-int.el:42` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/number/dit-int.el#L42)
+源码：`src/stdlib/number/dit-int.el:43` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/number/dit-int.el#L43)
 
 创建按目标基数解释的固定数位整数 Number 类型。
 无符号域为 `[0, R^N-1]`；有符号域为 `[-floor(R^N/2), ceil(R^N/2)-1]`，负值以不小于 `ceil(R^N/2)` 的模余数保存。

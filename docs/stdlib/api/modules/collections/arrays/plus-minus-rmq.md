@@ -12,7 +12,7 @@
 
 ## plus_minus_rmq {#api-a9b09a48c1e38238e73b}
 
-源码：`src/stdlib/collections/arrays/plus-minus-rmq.el:170` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/plus-minus-rmq.el#L170)
+源码：`src/stdlib/collections/arrays/plus-minus-rmq.el:171` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/plus-minus-rmq.el#L171)
 
 从相邻差严格为 ±1 的数值数组建立区间 argmin 索引。
 

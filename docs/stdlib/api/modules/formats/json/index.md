@@ -6,6 +6,6 @@
 
 ## JSON 解码 {#api-7ea00058a6d26927fcd0}
 
-源码：`src/stdlib/formats/json/index.el:5` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/json/index.el#L5)
+源码：`src/stdlib/formats/json/index.el:6` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/json/index.el#L6)
 
 将严格 JSON 文本解析为 EL 的动态对象、数组、文本、数值与布尔/空值。

@@ -17,7 +17,7 @@
 
 ## DesktopInput {#api-568554f4935ccab451b7}
 
-源码：`src/stdlib/desktop-automation/input.el:56` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/desktop-automation/input.el#L56)
+源码：`src/stdlib/desktop-automation/input.el:57` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/desktop-automation/input.el#L57)
 
 持有一个桌面输入后端会话。合成按键/点击会配对释放；`keyDown`、`keyUp`、`buttonDown` 与 `buttonUp` 则由调用方显式配对。
 会话关闭后再次操作会抛出 `DesktopError(Closed)`；`close()` 可重复调用，析构时也会关闭后端。
@@ -36,7 +36,7 @@ finally { input.close() }
 
 ## DesktopInput.clickRepeated {#api-adc489d13e8e00da0216}
 
-源码：`src/stdlib/desktop-automation/input.el:177` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/desktop-automation/input.el#L177)
+源码：`src/stdlib/desktop-automation/input.el:207` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/desktop-automation/input.el#L207)
 
 重复点击同一桌面坐标。仅在两次点击之间等待；显式 interval 覆盖策略默认间隔。
 

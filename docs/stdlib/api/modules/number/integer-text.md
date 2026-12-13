@@ -14,7 +14,7 @@
 
 ## parse_integer~decimal {#api-c06d67ac4215f21403f4}
 
-源码：`src/stdlib/number/integer-text.el:64` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/number/integer-text.el#L64)
+源码：`src/stdlib/number/integer-text.el:67` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/number/integer-text.el#L67)
 
 将十进制文本解析为大整数；支持符号和数字分隔符，非法或空文本触发数值诊断。
 
@@ -33,7 +33,7 @@ let value = parse_integer("123_456")
 
 ## parse_integer~radix {#api-375b627d008e11d6cb38}
 
-源码：`src/stdlib/number/integer-text.el:104` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/number/integer-text.el#L104)
+源码：`src/stdlib/number/integer-text.el:107` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/number/integer-text.el#L107)
 
 按 2 至 36 的指定进制解析大整数，允许符号、匹配进制的前缀和下划线分隔符；非法输入触发数值诊断。
 

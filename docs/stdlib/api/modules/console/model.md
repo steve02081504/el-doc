@@ -12,7 +12,7 @@
 
 ## stdoutChannel {#api-52fbcf8e92e35a2e0242}
 
-源码：`src/stdlib/console/model.el:59` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/model.el#L59)
+源码：`src/stdlib/console/model.el:61` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/model.el#L61)
 
 标准输出的逻辑通道；通道标识目的地，不表示日志级别。
 
@@ -31,7 +31,7 @@ let name = stdoutChannel.name
 
 ## ConsoleLevel {#api-bcca0db28d7f511b4f1f}
 
-源码：`src/stdlib/console/model.el:69` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/model.el#L69)
+源码：`src/stdlib/console/model.el:71` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/model.el#L71)
 
 控制台记录的日志等级，从 None 到 Fatal。
 

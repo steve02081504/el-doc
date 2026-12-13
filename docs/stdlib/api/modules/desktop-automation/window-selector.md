@@ -13,7 +13,7 @@
 
 ## WindowSelector {#api-6647b3c427285c6b8da9}
 
-源码：`src/stdlib/desktop-automation/window-selector.el:25` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/desktop-automation/window-selector.el#L25)
+源码：`src/stdlib/desktop-automation/window-selector.el:24` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/desktop-automation/window-selector.el#L24)
 
 按可选属性组合筛选窗口。字符串字段可使用精确、前缀、包含或模式匹配；可访问树文本可通过 `text`/`excludeText` 匹配。
 `processId` 必须为正整数，`executablePath` 必须为绝对路径，`workspaceId` 不得为空；未指定的条件不参与筛选。
@@ -33,7 +33,7 @@ let matches = selectDesktopWindows(selector)
 
 ## selectDesktopWindows {#api-6e7d2ef1321480dba3a1}
 
-源码：`src/stdlib/desktop-automation/window-selector.el:169` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/desktop-automation/window-selector.el#L169)
+源码：`src/stdlib/desktop-automation/window-selector.el:168` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/desktop-automation/window-selector.el#L168)
 
 按选择条件筛选窗口；已失效的窗口会被忽略。
 
@@ -59,7 +59,7 @@ let matches = selectDesktopWindows(WindowSelector())
 
 ## findActiveDesktopWindow {#api-e8eccc1eedc881c42d08}
 
-源码：`src/stdlib/desktop-automation/window-selector.el:196` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/desktop-automation/window-selector.el#L196)
+源码：`src/stdlib/desktop-automation/window-selector.el:195` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/desktop-automation/window-selector.el#L195)
 
 检查当前活动窗口是否符合选择器；若窗口已消失或不匹配则返回 `nil`。选择器显式要求 `active: f` 属于无效输入。
 

@@ -17,7 +17,7 @@
 
 ## EngineOptions {#api-6a6621c3f7cdee0ffcec}
 
-源码：`src/stdlib/database/engine.el:47` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/engine.el#L47)
+源码：`src/stdlib/database/engine.el:48` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/engine.el#L48)
 
 配置数据库目录、存储与日志、节点/目录标识、扫描边界、复制身份及显式恢复行为。
 可选的 `journal` 是借用的持久事务日志；引擎不会关闭它。`restore_resume` 仅供显式恢复入口使用，普通打开仍拒绝带恢复围栏的目录。
@@ -37,7 +37,7 @@ let db = openDatabase(Path("/var/lib/app"), options)
 
 ## CommitReceipt {#api-44932a21a817f90a9655}
 
-源码：`src/stdlib/database/engine.el:99` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/engine.el#L99)
+源码：`src/stdlib/database/engine.el:100` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/engine.el#L100)
 
 保存提交结果、请求令牌与事务身份。未知结果的回执仍可用原请求令牌查询或恢复。
 `detail` 在读取时呈现保留的诊断，也可提供调用方给出的文本。
@@ -56,7 +56,7 @@ let committed = transactionReceipt.confirmed()
 
 ## CommitReceipt.requireCommitted {#api-6cc2b741a10b8eebbbf0}
 
-源码：`src/stdlib/database/engine.el:133` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/engine.el#L133)
+源码：`src/stdlib/database/engine.el:134` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/engine.el#L134)
 
 取得已确认的提交回执，才能使用其中的提交编号。
 
@@ -80,7 +80,7 @@ let commit = transactionReceipt.requireCommitted().commit
 
 ## openDatabase {#api-e5ea93b339773da61f63}
 
-源码：`src/stdlib/database/engine.el:1210` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/engine.el#L1210)
+源码：`src/stdlib/database/engine.el:1211` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/engine.el#L1211)
 
 打开指定原生路径的数据库目录并构造引擎；目录及持久状态由引擎使用，已存在的不完整恢复目标会按选项拒绝。
 

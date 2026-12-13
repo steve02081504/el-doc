@@ -10,18 +10,35 @@
 
 声明目标相关的浮点存储载体和可选编解码器描述接口。
 
-## NativeFloatExponent5 {#api-f145036e3b661f9b51a3}
+## NativeComputeFloat {#api-77d57da240b0550691a4}
 
-源码：`src/stdlib/platform/machine/float-codec.el:13` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/platform/machine/float-codec.el#L13)
+源码：`src/stdlib/platform/machine/float-codec.el:14` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/platform/machine/float-codec.el#L14)
 
-表示存储指数位数为 5 的目标原生浮点数载体；具体格式由目标编解码器决定。
+用于普通主机计算及精确数值的紧凑存储候选。
 
 ```el-signature
-export @builtin:vome:float:number(exponent: 5) class NativeFloatExponent5
+export @builtin:vome:float:number(exponent: 5) class NativeComputeFloat
 ```
 
-### 示例：选择五位指数浮点载体
+### 示例：选择主机计算载体
 
 ```el
-let Carrier: type = NativeFloatExponent5
+let Carrier: type = NativeComputeFloat
+```
+
+## NativeAccumulationFloat {#api-62867ef04f262ea82a56}
+
+源码：`src/stdlib/platform/machine/float-codec.el:22` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/platform/machine/float-codec.el#L22)
+
+用于较宽的主机累加和主模型存储。使用前核对目标精度和范围。
+
+```el-signature
+export @builtin:vome:float:number(exponent: 6) class NativeAccumulationFloat
+```
+
+### 示例：选择累加载体
+
+```el
+import { NativeAccumulationFloat } from "el:platform/machine/float-codec.el"
+let Carrier: type = NativeAccumulationFloat
 ```

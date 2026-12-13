@@ -6,13 +6,13 @@
 
 ## 测试声明语法 {#api-c3b5570499ded5141ba0}
 
-源码：`src/stdlib/tools/testing/declarations.el:6` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/testing/declarations.el#L6)
+源码：`src/stdlib/tools/testing/declarations.el:7` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/testing/declarations.el#L7)
 
 将测试声明体转换为测试注册集合，并提供按类型注册的测试语法。
 
 ## tests {#api-6f26c498861625049404}
 
-源码：`src/stdlib/tools/testing/declarations.el:19` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/testing/declarations.el#L19)
+源码：`src/stdlib/tools/testing/declarations.el:20` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/testing/declarations.el#L20)
 
 将花括号中的声明体收集为测试注册作用域。
 

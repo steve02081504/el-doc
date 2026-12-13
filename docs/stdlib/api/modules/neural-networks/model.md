@@ -92,17 +92,19 @@ let model = Network(@[Linear(2, 4), ReLU(), Linear(4, 1)], seed: 1)
 
 ## Sequential.forward {#api-daa36f8828e242c94dc1}
 
-源码：`src/stdlib/neural-networks/model.el:416` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/model.el#L416)
+源码：`src/stdlib/neural-networks/model.el:458` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/model.el#L458)
 
 依次执行模型中的各层并返回前向结果；Linear 使用权重转置与偏置，ReLU 对负值置零。
 
 ```el-signature
-fn forward(input: Values): Values
+fn forward(input: Values, syncBatchNorm: any = nil): Values
 ```
 
 **返回类型**：[`Values`](../../types.md#api-9e63fa98172bded718e6)
 
 **参数**：input 形状符合首层输入特征数的张量。
+
+**参数**：syncBatchNorm 可选的 SyncBatchNorm 适配器，已跟踪统计的层在 eval 时只读本地缓冲。
 
 **返回值**：按层列表变换后的张量。
 
@@ -117,13 +119,15 @@ let prediction = model.forward(sampleBatch)
 
 ## Sequential.valueAndGrad {#api-b110e0a242d250ad6166}
 
-源码：`src/stdlib/neural-networks/model.el:502` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/model.el#L502)
+源码：`src/stdlib/neural-networks/model.el:556` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/model.el#L556)
 
 对模型闭包返回的标量损失求值并计算模型参数梯度。
 
 ```el-signature
-fn valueAndGrad(function)
+fn valueAndGrad(function, syncBatchNorm: any = nil)
 ```
+
+**参数**：syncBatchNorm 可选的 SyncBatchNorm 适配器，作用于此次调用内所有使用批统计的 BatchNorm 层。
 
 **参数**：function 接收模型并返回秩为零的损失张量的闭包。
 
