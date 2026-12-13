@@ -712,7 +712,7 @@
 	"modules/text/character.md": "5fae4c4ca535feb2e268ec2cc6f3a860948a55fbc66fbca0ab8c7320c0c37e05",
 	"modules/text/encoding/base64.md": "fa063706cbfb756fac0022a1bd2daeea941c4b39802aedb8d4a448125b871f2d",
 	"modules/text/encoding/hex.md": "eb7488997f407c54e7dd17e0a19da555657206de86bdb29195eda7c23ebd5a64",
-	"modules/text/encoding/utf8.md": "6de86dcd28146cac04ebd3434c1cfdb866a9d41dae7bf3a57aa385fe24ddc9db",
+	"modules/text/encoding/utf8.md": "456ed556afa7803c53adaf5be2c57c31c61e8bfb7eb23b21897b6b72b83dd4a1",
 	"modules/text/graphemes.md": "eee2580ad37b4b90a39b7f01f67cd686941637d22d1e8d9e85327a1189fdb82c",
 	"modules/text/operations.md": "65904a47ee6517c365a83e009b0615ed84e154c87d8ea17388ae09c37a509eb5",
 	"modules/text/patterns/combinators.md": "0b8a984ea53aa23d5a6471a539c070fdd08ee9bb591b40e7059afa97e91263c5",
@@ -744,7 +744,7 @@
 	"modules/tools/elm/repl-word.md": "8d0d6b1ebe4fe1a22fb0360132ae185d67cab260efeea5857df31f7778865381",
 	"modules/tools/elm/repl.md": "d0aa176f1c9968ba580f58c77cb8cb04465aa9c9ca4eef0cb2fd93a3e214df72",
 	"modules/tools/elm/session.md": "f6dfeff40b8c689d92dec279ade1e842ba3425b373070e6fa5bcbac99fb9bc6b",
-	"modules/tools/formatter/scan.md": "d8d1ee23ad0da40567ba15c3daad043a6b91afd596e03c1bd668ad74704e21d2",
+	"modules/tools/formatter/scan.md": "d4ce909419e7160648a9f2df5240f763fcfecc01c4659306ac9e698bbaf5cbd1",
 	"modules/tools/testing/causal-replay.md": "660a93e849bc793bd82b3597807c2a43efa919a2793109a479bb55297e69f2ae",
 	"modules/tools/testing/check.md": "12155dd5775e73b8fc632198dac22e9e134676c82cab5096d972e4a72856455d",
 	"modules/tools/testing/compiler.md": "87b3eaf515c5dda1973f1073bfcaf3b5d95b6404e371bfe7dae3834559143814",
@@ -796,5 +796,5 @@
 	"modules/user-interface/virtual-table.md": "feb66982ec1388d3464a09a667b4bb4e64b15fbdec4d9225da50b011d6e627ec",
 	"modules/user-interface/window.md": "e011de09be972b6709413bf001e83da557759f719c18e80c06aee76db6ce196e",
 	"index.md": "463df7a5fae55b7ca26f5a43ed64266d709256bc53e55844dffddc2276a31afc",
-	"api.json": "9fc7eba04e0040df281547d6c9a12c5c1854f1e48cf93815a803e66bd7ae0b37"
+	"api.json": "88bd1e443a25dd2e239aee7e0f8628c634eccc2ac731aa0a7d64b95464725c1f"
 }

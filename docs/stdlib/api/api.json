@@ -292972,7 +292972,7 @@
 			"encodeUtf8": {
 				"id": "text/encoding/utf8::encodeUtf8",
 				"source": "text/encoding/utf8.el",
-				"line": 88,
+				"line": 89,
 				"value_type": null
 			},
 			"readUtf8Char": {
@@ -296896,7 +296896,7 @@
 			"scan": {
 				"id": "tools/formatter/scan::scan",
 				"source": "tools/formatter/scan.el",
-				"line": 314,
+				"line": 315,
 				"value_type": null
 			},
 			"scan_style": {
@@ -297168,7 +297168,7 @@
 			"scan": {
 				"id": "tools/formatter/scan::scan",
 				"source": "tools/formatter/scan.el",
-				"line": 314,
+				"line": 315,
 				"value_type": null
 			},
 			"scan_name_char": {
@@ -367747,7 +367747,7 @@
 			"anchor": "api-47490df00194ec01ee20"
 		}
 	],
-	"source_digest": "14f3309cbd38cc420c6a32bb578c05db4c241445297e5c0b70989fd8a0e05e79",
+	"source_digest": "924aa0fa82efe71f6aa371ea59403cacf2d97293fdac755908b1fa0250e6201d",
 	"files": [
 		{
 			"path": "archives/binary.el",
@@ -370379,7 +370379,7 @@
 		},
 		{
 			"path": "text/encoding/utf8.el",
-			"sha256": "fae54247e052d4d8e07fa684d85768eb01fe19923fb69f0fe48e8089ffeb8034"
+			"sha256": "5639356204d64901164111763483234a3eba7385383e43ea1b2696f4ad4b718d"
 		},
 		{
 			"path": "text/graphemes.el",
@@ -370507,7 +370507,7 @@
 		},
 		{
 			"path": "tools/formatter/scan.el",
-			"sha256": "4be8ff7ba8156f5e8c3413b51207dcbe94bb99d240b1444888f78456d698df84"
+			"sha256": "bfd766bf53f82d6e25cc502e2f1a415a8564bf41b1bc0240baad4328e7ddf4e9"
 		},
 		{
 			"path": "tools/testing/causal-replay.el",
@@ -431128,8 +431128,8 @@
 				{
 					"tag": "example",
 					"value": "编码文本",
-					"markdown": "```el\nlet bytes = encodeUtf8(\"hello\")\n```",
-					"code": "let bytes = encodeUtf8(\"hello\")\n",
+					"markdown": "```el\nimport { encodeUtf8 } from \"el:text/encoding/utf8.el\"\nlet bytes = encodeUtf8(\"hello\")\n```",
+					"code": "import { encodeUtf8 } from \"el:text/encoding/utf8.el\"\nlet bytes = encodeUtf8(\"hello\")\n",
 					"expected_stdout": null,
 					"source_line": 86,
 					"external": [],
@@ -431140,7 +431140,7 @@
 			"source": "text/encoding/utf8.el",
 			"line": 80,
 			"signature": "export fn encodeUtf8(text: Text): Number[]",
-			"declaration_line": 88,
+			"declaration_line": 89,
 			"id": "text/encoding/utf8::encodeUtf8",
 			"value_type": null,
 			"owner": null,
@@ -435559,8 +435559,8 @@
 				{
 					"tag": "example",
 					"value": "扫描一段源码",
-					"markdown": "```el\nlet result = scan(\"let value = 1\\\\n\")\n```",
-					"code": "let result = scan(\"let value = 1\\\\n\")\n",
+					"markdown": "```el\nimport { scan } from \"el:tools/formatter/scan.el\"\nlet result = scan(\"let value = 1\\\\n\")\n```",
+					"code": "import { scan } from \"el:tools/formatter/scan.el\"\nlet result = scan(\"let value = 1\\\\n\")\n",
 					"expected_stdout": null,
 					"source_line": 312,
 					"external": [],
@@ -435571,7 +435571,7 @@
 			"source": "tools/formatter/scan.el",
 			"line": 306,
 			"signature": "export fn scan(text: Text): ScanResult",
-			"declaration_line": 314,
+			"declaration_line": 315,
 			"id": "tools/formatter/scan::scan",
 			"value_type": null,
 			"owner": null,

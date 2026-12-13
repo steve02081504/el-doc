@@ -12,7 +12,7 @@
 
 ## encodeUtf8 {#api-c1f27de8163403b7c981}
 
-源码：`src/stdlib/text/encoding/utf8.el:88` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/encoding/utf8.el#L88)
+源码：`src/stdlib/text/encoding/utf8.el:89` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/encoding/utf8.el#L89)
 
 将文本编码为 UTF-8 字节数组。
 
@@ -29,5 +29,6 @@ export fn encodeUtf8(text: Text): Number[]
 ### 示例：编码文本
 
 ```el
+import { encodeUtf8 } from "el:text/encoding/utf8.el"
 let bytes = encodeUtf8("hello")
 ```

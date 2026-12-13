@@ -12,7 +12,7 @@
 
 ## scan {#api-e0817f615a6c850f7872}
 
-源码：`src/stdlib/tools/formatter/scan.el:314` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/formatter/scan.el#L314)
+源码：`src/stdlib/tools/formatter/scan.el:315` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/formatter/scan.el#L315)
 
 单遍扫描源码，收集可省略分号、缩进信息及 ELF 属性问题。
 
@@ -29,5 +29,6 @@ export fn scan(text: Text): ScanResult
 ### 示例：扫描一段源码
 
 ```el
+import { scan } from "el:tools/formatter/scan.el"
 let result = scan("let value = 1\\n")
 ```
