@@ -159,7 +159,7 @@ console.stdout.writeLine(counter.advance(3))
 - **把 `^` 当异或。** `Number` 的 `^` 是乘方，`2 ^ 10` 得 1024，右侧允许带符号，`2 ^ -3` 合法。`DitSet` 不提供 `^`。迁移旧代码时，先分清它是在[组合、撤销，还是操作固定二进制格式](../language/why-no-xor.md)。
 - **默认的 `double`、`int`。** EL 的 `Number` 是精确有理数，`1 / 3` 保留精确值；需要机器浮点或定宽整数要显式选类型。
 - **`main()`。** 没有 `main`：模块顶层语句就是入口，按书写顺序执行；入口文件可以叫 `main.el`，也可以叫别的名字。
-- **`import *` 或裸导入。** 必须写清楚要哪些名字：`import /.*/ from "来源"`、`import /.*/ as m`、`import { a, b as c }`；没有 `import *`，也没有只执行副作用的裸导入。
+- **`import *`。** 用 `import /.*/ from "来源"` 选择全部公开名，或用 `import /.*/ as m from "来源"` 建立命名空间。名称导入按需激活，只依赖初始化就写 `import "来源"`。见[模块与导入](../reference/language/modules.md#imports)。
 - **`print()`。** 没有全局输出函数：文字用 `console.stdout.write`／`writeLine`，结构化值用 `console.log.value(...)`。
 - **直接写类。** 类必须写 `@assign(mode: "copy")` 或 `@assign(mode: "shared")`，没写就是编译错误。
 - **`{}` 对象字面量。** 对象字面量必须带 `@`，写 `@{ name: "x" }`；裸 `{}` 在语句位置是块。

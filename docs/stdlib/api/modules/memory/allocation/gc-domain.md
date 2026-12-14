@@ -10,9 +10,47 @@
 
 一个控制句柄可为多个分配资源选择同一组根和回收策略。
 
+## mark_sweep {#api-cee2f9914a7d7d465a38}
+
+源码：`src/stdlib/memory/allocation/gc-domain.el:36` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/gc-domain.el#L36)
+
+返回标记清扫策略。将它传给收集域构造器时，存活对象在收集过程中保持地址稳定。
+
+```el-signature
+export fn mark_sweep(): CollectionPolicy
+```
+
+**返回类型**：[`CollectionPolicy`](../../../types.md#api-500e40d76cdf0d53a449)
+
+### 示例：选择标记清扫
+
+```el
+import { mark_sweep } from "el:memory/"
+let policy = mark_sweep()
+```
+
+## generational_evacuation {#api-2f05a906d0a7263fa68b}
+
+源码：`src/stdlib/memory/allocation/gc-domain.el:44` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/gc-domain.el#L44)
+
+返回分代疏散策略。需要存活对象地址稳定时应选择标记清扫。
+
+```el-signature
+export fn generational_evacuation(): CollectionPolicy
+```
+
+**返回类型**：[`CollectionPolicy`](../../../types.md#api-500e40d76cdf0d53a449)
+
+### 示例：选择分代疏散
+
+```el
+import { generational_evacuation } from "el:memory/allocation/gc-domain.el"
+let policy = generational_evacuation()
+```
+
 ## collect_allocation_domains {#api-c9ac6845374990d14fee}
 
-源码：`src/stdlib/memory/allocation/gc-domain.el:93` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/gc-domain.el#L93)
+源码：`src/stdlib/memory/allocation/gc-domain.el:107` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/gc-domain.el#L107)
 
 请求默认域及所有已登记域的全量收集，每个域返回一份本轮回执。
 
@@ -31,7 +69,7 @@ let reports = collect_allocation_domains()
 
 ## AllocationGcDomain {#api-93184d11934fffeeeaad}
 
-源码：`src/stdlib/memory/allocation/gc-domain.el:114` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/gc-domain.el#L114)
+源码：`src/stdlib/memory/allocation/gc-domain.el:128` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/gc-domain.el#L128)
 
 共享句柄管理一个域。绑定不转移原资源的关闭权。关闭受阻时先退役持有者，再重试。
 

@@ -20,9 +20,7 @@
 export fn ordered(policies: ExecutionPolicy[]): ExecutionPolicy
 ```
 
-**返回类型**：`ExecutionPolicy`
-
-未解析：`ExecutionPolicy`
+**返回类型**：[`ExecutionPolicy`](../../../types.md#api-c4e22112663baf382e33)
 
 **参数**：policies 按优先顺序排列的执行策略。
 

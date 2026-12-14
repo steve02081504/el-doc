@@ -53,9 +53,7 @@ let context = OptimizationContext()
 export fn unchanged(input: OptimizationInput, context: OptimizationContext): UncheckedSyntax
 ```
 
-**返回类型**：`UncheckedSyntax`
-
-未解析：`UncheckedSyntax`
+**返回类型**：[`UncheckedSyntax`](../language/syntax/index.md#api-3628c09626a9be6ba1ba)
 
 **参数**：input 待优化的输入。
 

@@ -306,7 +306,7 @@ console.stdout.writeLine(await(work))   // 6
 - `async` 表达式执行时活动已启动，不会等到 `await`。
 - `await(p)` 只生成一次 `p.get()`，接收者只求值一次；不复制 `Promise`，不捕获错误，也不递归展平结果仍是 `Promise` 的情况。
 - `async` 里的普通 `return` 属于那个 callback，不是外围函数；独立 task 之间的定向返回仍受“执行边界”约束。
-- 关闭默认前导或写自定义模块时，从 `el:concurrency/` 普通导入 `async` 与 `await`；默认标准库用惰性导出提供它们。
+- 关闭默认前导或写自定义模块时，从 `el:concurrency/` 普通导入 `async` 与 `await`；默认标准库已重导出这两个名字。
 - `spawn` 显式启动独立任务并返回 `Promise`；保存 `Promise` 不会等待，`get()` 才等待结果。
 
 并发写法、`Promise` 组合与取消见[错误处理与异步](errors-async.md)。

@@ -8,4 +8,4 @@
 
 源码：`src/stdlib/operating-system/files/index.el:1` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/operating-system/files/index.el#L1)
 
-接收宿主 Path 的文件操作与拥有资源的读写会话。
+接收宿主 Path 的整文件操作。

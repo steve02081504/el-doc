@@ -12,7 +12,7 @@
 
 ## FormatWriteError {#api-c764748c8516ed415ecb}
 
-源码：`src/stdlib/formats/internal/writer.el:18` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/internal/writer.el#L18)
+源码：`src/stdlib/formats/internal/writer.el:19` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/internal/writer.el#L19)
 
 表示值无法无损编码为所选文本格式，或输出超过字节限制。
 

@@ -11,4 +11,4 @@
 | [console/model.el](../modules/console/model.md) | [stdoutChannel](../modules/console/model.md#api-52fbcf8e92e35a2e0242)、[ConsoleLevel](../modules/console/model.md#api-bcca0db28d7f511b4f1f) |
 | [console/output-batch.el](../modules/console/output-batch.md) | 模块说明 |
 | [console/raw-target.el](../modules/console/raw-target.md) | [rawStdout](../modules/console/raw-target.md#api-ca81568025084c9c0796) |
-| [console/target.el](../modules/console/target.md) | [ConsoleTarget.acceptText](../modules/console/target.md#api-013b5f2fb691d685bab9) |
+| [console/target.el](../modules/console/target.md) | [ConsoleTarget.acceptText](../modules/console/target.md#api-013b5f2fb691d685bab9)、[currentConsoleTarget](../modules/console/target.md#api-789610037c54b1d74f7b) |

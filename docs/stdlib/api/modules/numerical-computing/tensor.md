@@ -33,13 +33,13 @@
 
 ## 数值张量 {#api-0c5b8f6b01bf3f9f281e}
 
-源码：`src/stdlib/numerical-computing/tensor.el:33` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/tensor.el#L33)
+源码：`src/stdlib/numerical-computing/tensor.el:34` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/tensor.el#L34)
 
 提供带元素类型、形状、广播与线性代数运算的多维稠密张量。
 
 ## Tensor {#api-7c7e7cebd20d307966e1}
 
-源码：`src/stdlib/numerical-computing/tensor.el:46` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/tensor.el#L46)
+源码：`src/stdlib/numerical-computing/tensor.el:47` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/tensor.el#L47)
 
 创建指定元素类型的张量类型；实例由形状和按列优先排列的元素构成。
 
@@ -63,7 +63,7 @@ let matrix = Dense(@[2, 2], @[1, 2, 3, 4])
 
 ## Tensor.rank {#api-8989b012c5ff4897d155}
 
-源码：`src/stdlib/numerical-computing/tensor.el:161` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/tensor.el#L161)
+源码：`src/stdlib/numerical-computing/tensor.el:162` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/tensor.el#L162)
 
 返回张量的轴数；标量张量的 rank 为 0。
 
@@ -84,7 +84,7 @@ let dimensions = tensor.rank
 
 ## Tensor.count {#api-8f71ce2d0b728ce22cc4}
 
-源码：`src/stdlib/numerical-computing/tensor.el:179` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/tensor.el#L179)
+源码：`src/stdlib/numerical-computing/tensor.el:180` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/tensor.el#L180)
 
 返回张量包含的逻辑元素数。
 
@@ -105,7 +105,7 @@ let elements = tensor.count
 
 ## Tensor.extent {#api-38b5b9e81e2498a3e6bb}
 
-源码：`src/stdlib/numerical-computing/tensor.el:189` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/tensor.el#L189)
+源码：`src/stdlib/numerical-computing/tensor.el:190` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/tensor.el#L190)
 
 返回指定轴的长度。
 
@@ -129,7 +129,7 @@ let columns = matrix.extent(1)
 
 ## Tensor.shape {#api-8a47192a9a127d6b6d2b}
 
-源码：`src/stdlib/numerical-computing/tensor.el:198` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/tensor.el#L198)
+源码：`src/stdlib/numerical-computing/tensor.el:199` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/tensor.el#L199)
 
 返回描述各轴长度的独立数组快照。
 
@@ -150,7 +150,7 @@ let dimensions = tensor.shape()
 
 ## Tensor.flat {#api-825767ce76fe7eef8efd}
 
-源码：`src/stdlib/numerical-computing/tensor.el:209` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/tensor.el#L209)
+源码：`src/stdlib/numerical-computing/tensor.el:210` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/tensor.el#L210)
 
 按列优先线性索引读取一个元素。
 
@@ -159,7 +159,7 @@ let dimensions = tensor.shape()
 		fn flat(index: Number): element
 ```
 
-**返回类型**：[`element`](../../types.md#api-01dd00a24d70357814de)
+**返回类型**：[`element`](../../types.md#api-7d770bab4d33199d16cd)
 
 **参数**：index 零基逻辑元素索引。
 
@@ -176,7 +176,7 @@ let first = tensor.flat(0)
 
 ## Tensor.map {#api-4c846c62ea411cb388c1}
 
-源码：`src/stdlib/numerical-computing/tensor.el:251` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/tensor.el#L251)
+源码：`src/stdlib/numerical-computing/tensor.el:252` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/tensor.el#L252)
 
 将回调应用于每个元素，返回同形状、元素类型由回调结果决定的张量。
 
@@ -192,7 +192,7 @@ let squared = matrix.map(value => value * value)
 
 ## Tensor.zip {#api-0d0cd7323a4559e508d0}
 
-源码：`src/stdlib/numerical-computing/tensor.el:265` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/tensor.el#L265)
+源码：`src/stdlib/numerical-computing/tensor.el:266` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/tensor.el#L266)
 
 将两个同元素类型的张量按轴广播，将每对对应元素传给回调。
 
@@ -212,7 +212,7 @@ let product = matrix.zip(matrix, (left, right) => left * right)
 
 ## Tensor.select {#api-d8dd2e62324729c9b49e}
 
-源码：`src/stdlib/numerical-computing/tensor.el:293` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/tensor.el#L293)
+源码：`src/stdlib/numerical-computing/tensor.el:294` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/tensor.el#L294)
 
 按每个轴的标量或选择器抽取张量；标量选择会移除对应结果轴，范围选择保留该轴。
 
@@ -221,7 +221,7 @@ let product = matrix.zip(matrix, (left, right) => left * right)
 		fn select(selectors: Selector[]): Value
 ```
 
-**返回类型**：[`Value`](../../types.md#api-1e7bd2038be339813364)
+**返回类型**：[`Value`](../../types.md#api-6587b99089d011d88a5c)
 
 **参数**：selectors 按轴顺序提供、长度等于 rank 的选择器数组。
 
@@ -237,7 +237,7 @@ let selected = matrix.select(@[1, (0..3)])
 
 ## Tensor.transpose {#api-7e4fb4ba61b8777c2bf6}
 
-源码：`src/stdlib/numerical-computing/tensor.el:402` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/tensor.el#L402)
+源码：`src/stdlib/numerical-computing/tensor.el:403` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/tensor.el#L403)
 
 交换 rank-2 张量的两个轴并返回转置值。
 
@@ -246,7 +246,7 @@ let selected = matrix.select(@[1, (0..3)])
 		fn transpose(): Value
 ```
 
-**返回类型**：[`Value`](../../types.md#api-1e7bd2038be339813364)
+**返回类型**：[`Value`](../../types.md#api-6587b99089d011d88a5c)
 
 **返回值**：行列交换后的新张量。
 
@@ -260,7 +260,7 @@ let transposed = matrix.transpose()
 
 ## Tensor.T {#api-fbb3a0168dd46111c500}
 
-源码：`src/stdlib/numerical-computing/tensor.el:411` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/tensor.el#L411)
+源码：`src/stdlib/numerical-computing/tensor.el:412` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/tensor.el#L412)
 
 返回二维张量的转置；等价于调用 transpose()。
 
@@ -278,7 +278,7 @@ let transposed = matrix.T
 
 ## Tensor.matmul {#api-0cc7fa30cddda72138c2}
 
-源码：`src/stdlib/numerical-computing/tensor.el:430` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/tensor.el#L430)
+源码：`src/stdlib/numerical-computing/tensor.el:431` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/tensor.el#L431)
 
 执行张量矩阵乘法，包含批次轴时按广播后的批次形状计算。
 
@@ -301,7 +301,7 @@ let result = matrixInput.matmul(columnVector)
 
 ## Tensor.slice {#api-9144b6f4fe4ac3b11647}
 
-源码：`src/stdlib/numerical-computing/tensor.el:529` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/tensor.el#L529)
+源码：`src/stdlib/numerical-computing/tensor.el:539` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/tensor.el#L539)
 
 沿指定轴从 start 开始截取 count 个连续元素，其他轴保持不变。
 
@@ -309,7 +309,7 @@ let result = matrixInput.matmul(columnVector)
 fn slice(axis: Number, start: Number, count: Number): Value
 ```
 
-**返回类型**：[`Value`](../../types.md#api-1e7bd2038be339813364)
+**返回类型**：[`Value`](../../types.md#api-6587b99089d011d88a5c)
 
 **参数**：axis 要切片的轴。
 
@@ -329,7 +329,7 @@ let leading = matrix.slice(1, 0, 2)
 
 ## Tensor.scalar {#api-b1378abafa0ef3b02d23}
 
-源码：`src/stdlib/numerical-computing/tensor.el:583` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/tensor.el#L583)
+源码：`src/stdlib/numerical-computing/tensor.el:593` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/tensor.el#L593)
 
 读取 rank-zero 张量唯一的标量元素。
 
@@ -337,7 +337,7 @@ let leading = matrix.slice(1, 0, 2)
 fn scalar(): element
 ```
 
-**返回类型**：[`element`](../../types.md#api-01dd00a24d70357814de)
+**返回类型**：[`element`](../../types.md#api-7d770bab4d33199d16cd)
 
 **返回值**：标量张量所含元素。
 
@@ -352,7 +352,7 @@ let lossValue = loss.scalar()
 
 ## Tensor.square {#api-3199e5962816d7efaa4d}
 
-源码：`src/stdlib/numerical-computing/tensor.el:632` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/tensor.el#L632)
+源码：`src/stdlib/numerical-computing/tensor.el:642` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/tensor.el#L642)
 
 对张量逐元素平方。
 
@@ -360,7 +360,7 @@ let lossValue = loss.scalar()
 fn square(): Value
 ```
 
-**返回类型**：[`Value`](../../types.md#api-1e7bd2038be339813364)
+**返回类型**：[`Value`](../../types.md#api-6587b99089d011d88a5c)
 
 **返回值**：与输入形状相同的平方结果。
 
@@ -373,7 +373,7 @@ let squared = error.square()
 
 ## Tensor.softmax {#api-18f23e95fa35139dfaf3}
 
-源码：`src/stdlib/numerical-computing/tensor.el:699` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/tensor.el#L699)
+源码：`src/stdlib/numerical-computing/tensor.el:709` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/tensor.el#L709)
 
 沿指定轴将输入转换为和为 1 的指数归一化值。
 
@@ -381,7 +381,7 @@ let squared = error.square()
 fn softmax(axis: Number = 1, policy: TensorMathPolicy = TensorMathPolicy()): Value
 ```
 
-**返回类型**：[`Value`](../../types.md#api-1e7bd2038be339813364)
+**返回类型**：[`Value`](../../types.md#api-6587b99089d011d88a5c)
 
 **参数**：axis 归一化轴，默认是 1。
 
@@ -396,7 +396,7 @@ let probabilities = logits.softmax(axis: 1)
 
 ## Tensor.logSoftmax {#api-ec3bc66be4d4c444a81d}
 
-源码：`src/stdlib/numerical-computing/tensor.el:713` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/tensor.el#L713)
+源码：`src/stdlib/numerical-computing/tensor.el:723` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/tensor.el#L723)
 
 沿指定轴计算数值稳定的对数 softmax。
 
@@ -404,7 +404,7 @@ let probabilities = logits.softmax(axis: 1)
 fn logSoftmax(axis: Number = 1, policy: TensorMathPolicy = TensorMathPolicy()): Value
 ```
 
-**返回类型**：[`Value`](../../types.md#api-1e7bd2038be339813364)
+**返回类型**：[`Value`](../../types.md#api-6587b99089d011d88a5c)
 
 **参数**：axis 归一化轴，默认是 1。
 
@@ -419,7 +419,7 @@ let logProbabilities = logits.logSoftmax(axis: 1)
 
 ## Tensor.operator[] {#api-5fecdaf1aca28b5f3863}
 
-源码：`src/stdlib/numerical-computing/tensor.el:743` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/tensor.el#L743)
+源码：`src/stdlib/numerical-computing/tensor.el:753` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/tensor.el#L753)
 
 用方括号按轴索引张量；标量下标移除对应轴，范围和冒号选择保留轴。
 
@@ -443,7 +443,7 @@ let selected = matrix[1, 0..3]
 
 ## Tensor.operator+~tensor {#api-51f9006e889164679433}
 
-源码：`src/stdlib/numerical-computing/tensor.el:780` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/tensor.el#L780)
+源码：`src/stdlib/numerical-computing/tensor.el:790` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/tensor.el#L790)
 
 对两个张量逐元素相加，形状按轴对齐的广播规则兼容。
 
@@ -466,7 +466,7 @@ let shifted = batch + bias
 
 ## Tensor.operator+~scalar {#api-011941fe7f27cae1385a}
 
-源码：`src/stdlib/numerical-computing/tensor.el:789` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/tensor.el#L789)
+源码：`src/stdlib/numerical-computing/tensor.el:799` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/tensor.el#L799)
 
 将标量加到张量每个元素上，不改变张量形状。
 
@@ -488,7 +488,7 @@ let shifted = matrix + 1
 
 ## Tensor.operator*~matmul {#api-86ecd494e284cf6ea6d2}
 
-源码：`src/stdlib/numerical-computing/tensor.el:803` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/tensor.el#L803)
+源码：`src/stdlib/numerical-computing/tensor.el:813` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/tensor.el#L813)
 
 两侧均为张量时执行矩阵乘法，而不是逐元素乘法。
 
@@ -511,7 +511,7 @@ let result = matrixInput * columnVector
 
 ## Tensor.operator*~scalar {#api-f516ec5297f69640fe7b}
 
-源码：`src/stdlib/numerical-computing/tensor.el:812` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/tensor.el#L812)
+源码：`src/stdlib/numerical-computing/tensor.el:822` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/tensor.el#L822)
 
 将标量乘到张量每个元素上，不执行矩阵乘法。
 
@@ -533,7 +533,7 @@ let doubled = matrix * 2
 
 ## Tensor.operator.*~broadcast {#api-7c07d1978993329814a0}
 
-源码：`src/stdlib/numerical-computing/tensor.el:824` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/tensor.el#L824)
+源码：`src/stdlib/numerical-computing/tensor.el:834` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/tensor.el#L834)
 
 按广播规则逐元素相乘；与矩阵乘法运算符 * 区分。
 
@@ -556,7 +556,7 @@ let squares = values .* values
 
 ## Tensor.operator.*~scalar {#api-b9b6c6c9e508dff7f537}
 
-源码：`src/stdlib/numerical-computing/tensor.el:833` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/tensor.el#L833)
+源码：`src/stdlib/numerical-computing/tensor.el:843` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/tensor.el#L843)
 
 将标量乘到张量每个元素上，保持逐元素运算写法。
 
@@ -578,7 +578,7 @@ let scaled = matrix .* 2
 
 ## Tensor.operator.^~scalar {#api-14a097654827e65155e7}
 
-源码：`src/stdlib/numerical-computing/tensor.el:845` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/tensor.el#L845)
+源码：`src/stdlib/numerical-computing/tensor.el:855` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/tensor.el#L855)
 
 对张量每个元素分别计算指定标量指数的幂。
 

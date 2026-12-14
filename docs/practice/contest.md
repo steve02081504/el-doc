@@ -190,13 +190,13 @@ console.stdout.writeLine(accepted)
 把 `sort-file.el`、`input.bin` 放进一个空目录，执行 `el run sort-file.el`。示例使用同名练习输出文件，已有 `sorted.bin` 会被覆盖。
 
 ```el
-import { openFileReader, openFileWriter } from "el:filesystem/"
+import { openFileReader, openFileWriter } from "el:filesystem/low-level.el"
 import { append_u32le, read_u32le } from "el:formats/binary/integers.el"
 
 let counts: Number[] = @[]
 for (let value = 0; value <= 65535; value++) counts.push(0)
 
-let input = openFileReader("input.bin")
+let input = openFileReader("file:./input.bin")
 try {
 	let pending: Number[] = @[]
 	while (t) {
@@ -216,7 +216,7 @@ try {
 	input.close()
 }
 
-let output = openFileWriter("sorted.bin")
+let output = openFileWriter("file:./sorted.bin")
 try {
 	let bytes: Number[] = @[]
 	for (let value = 0; value <= 65535; value++) {

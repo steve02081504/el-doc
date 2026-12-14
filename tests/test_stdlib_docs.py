@@ -3,6 +3,7 @@ from pathlib import Path
 import sys
 import tempfile
 import unittest
+from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 from stdlib_docs import DocumentationError, collect, declares_instance, extract, render, write_pages
@@ -152,7 +153,7 @@ class ExtractionTests(unittest.TestCase):
 			extract(DOCUMENT.replace("@api increment", "@api missing"), "math.el")
 
 	def test_cannot_bind_across_other_statements(self):
-		for prefix in ('export import { x } from "x"\n', 'other()\n'):
+		for prefix in ('export { x } from "x"\n', 'export x as y from "x"\n', 'other()\n'):
 			with self.subTest(prefix=prefix), self.assertRaises(DocumentationError):
 				extract(DOCUMENT.replace("export fn", prefix + "export fn"), "math.el")
 
@@ -271,9 +272,9 @@ class GenerationTests(unittest.TestCase):
 		self.assertFalse(declares_instance(setup + "let callback = makeWindow\ncallback.every()", "Window", member="every"))
 
 	def test_environment_alias_cycles_and_source_link(self):
-		(self.stdlib / "index.el").write_text('export lazy import { increment as count } from "file:./bridge.el"\nexport import { mystery } from "file:./missing.el"\nexport import { cycle } from "file:./cycle.el"\n')
-		(self.stdlib / "bridge.el").write_text('export import { increment } from "file:./math.el"\n')
-		(self.stdlib / "cycle.el").write_text('export lazy import { cycle } from "file:./index.el"\n')
+		(self.stdlib / "index.el").write_text('export increment as count from "file:./bridge.el"\nexport { mystery } from "file:./missing.el"\nexport { cycle } from "file:./cycle.el"\n')
+		(self.stdlib / "bridge.el").write_text('export increment from "file:./math.el"\n')
+		(self.stdlib / "cycle.el").write_text('export { cycle } from "file:./index.el"\n')
 		model = collect(self.root)
 		items = {item["name"]: item for item in model["environment"]}
 		self.assertEqual(items["count"]["id"], "math::increment")
@@ -285,7 +286,7 @@ class GenerationTests(unittest.TestCase):
 		self.assertIn("`count`", page)
 
 	def test_environment_follows_declarations_with_qualified_attributes(self):
-		(self.stdlib / "index.el").write_text('export lazy import { Truth } from "file:./truth.el"\n')
+		(self.stdlib / "index.el").write_text('export { Truth } from "file:./truth.el"\n')
 		(self.stdlib / "truth.el").write_text('export @builtin:jahu:xata class Truth {}\n')
 		item, = collect(self.root)["environment"]
 		self.assertEqual(item["name"], "Truth")
@@ -299,7 +300,7 @@ class GenerationTests(unittest.TestCase):
 			["Alpha", "alpha", "Beta", "beta"])
 
 	def test_environment_keeps_same_module_overload_families(self):
-		(self.stdlib / "index.el").write_text('export lazy import { increment, Widget } from "file:./math.el"\n')
+		(self.stdlib / "index.el").write_text('export { increment, Widget } from "file:./math.el"\n')
 		self.write_document("math.el", DOCUMENT + '\nexport fn increment(value: Text): Text => value\nexport class Widget {}\nexport fn Widget(): type {}\n')
 		items = {item["name"]: item for item in collect(self.root)["environment"]}
 		self.assertEqual(items["increment"]["id"], "math::increment")
@@ -308,7 +309,7 @@ class GenerationTests(unittest.TestCase):
 		self.assertIn("export fn Widget", items["Widget"]["signature"])
 
 	def test_environment_conservative_sources_and_anchors(self):
-		(self.stdlib / "index.el").write_text('export import { thing } from "file:./plain.el"\nexport import { absent } from "file:./conditional.el"\nexport import { outside } from "file:../../outside.el"\nlet fake = \'export import { invented } from "file:./plain.el"\'\n// export import { madeup } from "file:./plain.el"\n')
+		(self.stdlib / "index.el").write_text('export { thing } from "file:./plain.el"\nexport { absent } from "file:./conditional.el"\nexport { outside } from "file:../../outside.el"\nlet fake = \'export { invented } from "file:./plain.el"\'\n// export { madeup } from "file:./plain.el"\n')
 		(self.stdlib / "plain.el").write_text('export const thing = Widget()\n')
 		(self.stdlib / "conditional.el").write_text('#if FLAG\nexport const absent = Widget()\n#endif\n')
 		(self.root / "outside.el").write_text('export const outside = Widget()\n')
@@ -326,9 +327,32 @@ class GenerationTests(unittest.TestCase):
 		self.assertIn('`export const thing`', page)
 		self.assertIn('## T', page)
 
+	def test_declarations_and_exports_use_the_same_source_read(self):
+		path = self.stdlib / "math.el"
+		read_bytes = Path.read_bytes
+		def read_then_change(file):
+			data = read_bytes(file)
+			if file == path:
+				file.write_text("export class Different {}")
+			return data
+		with patch.object(Path, "read_bytes", read_then_change):
+			model = collect(self.root)
+		self.assertEqual(model["exports"]["math"]["increment"]["id"], "math::increment")
+		self.assertNotIn("Different", {item["name"] for item in model["types"]})
+
+	def test_single_reexport_type_is_visible_locally_and_downstream(self):
+		(self.stdlib / "types.el").write_text("export class Original {}")
+		doc = DOCUMENT.replace("): Number =>", "): Alias =>")
+		self.write_document("math.el", 'export Original as Alias from "el:types.el"\n' + doc)
+		model = collect(self.root)
+		entry = next(e for e in model["entries"] if e["id"] == "math::increment")
+		self.assertEqual(entry["type_references"]["return_type"][0]["target"]["name"], "Original")
+		self.assertEqual(model["exports"]["math"]["Alias"]["source"], "types.el")
+		self.assertNotIn("Original", model["exports"]["math"])
+
 	def test_public_module_exports_resolve_alias_identity(self):
 		(self.stdlib / "public").mkdir()
-		(self.stdlib / "public/index.el").write_text('export { increment as count } from "file:../math.el"\nexport import { unknown } from "file:../missing.el"\n')
+		(self.stdlib / "public/index.el").write_text('export increment as count from "file:../math.el"\nexport { unknown } from "file:../missing.el"\n')
 		model = collect(self.root)
 		self.assertEqual(model["exports"]["public/index"]["count"]["id"], "math::increment")
 		self.assertEqual(model["exports"]["math"]["increment"]["id"], "math::increment")
@@ -345,7 +369,7 @@ class GenerationTests(unittest.TestCase):
 		self.assertIsNone(bindings["answer"]["id"])
 
 	def test_explicit_names_are_indexed_without_choosing_a_platform(self):
-		(self.stdlib / "platform.el").write_text('#if FLAG\nexport const location = 1\n#endif\nexport import extern {\n  "odd$label"(value: ptr): ptr as nativeLabel,\n  regular(): ptr\n} from "library"\n', encoding="utf-8")
+		(self.stdlib / "platform.el").write_text('#if FLAG\nexport const location = 1\n#endif\nexport extern {\n  "odd$label"(value: ptr): ptr as nativeLabel,\n  @foreignControlSafe regular(): ptr\n} from "library"\n', encoding="utf-8")
 		bindings = collect(self.root)["exports"]["platform"]
 		self.assertEqual(set(bindings), {"location", "nativeLabel", "regular"})
 		self.assertTrue(all(binding["id"] is None for binding in bindings.values()))

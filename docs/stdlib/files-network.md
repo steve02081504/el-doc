@@ -66,6 +66,31 @@ if (missing is nil_t) {
 
 写入失败、读取失败、编码失败都抛语言异常，不会用零值或空串冒充成功。`maximumSize` 用于拒绝过大的输入；不传表示不额外限制，但仍受实际分配与传输限制。
 
+## 读取时文件还在被写入怎么办？
+
+如果只想在文件缺失时使用默认值，可以让 `readOptionalFileAs` 处理缺失，再单独选择读取期间的防写策略。下面的片段要求读取器先取得保护，最多读取 `32kd`。
+
+```el
+import { ReadProtection, readOptionalFileAs } from "el:filesystem/"
+import { formats } from "el:formats/"
+
+let notes = readOptionalFileAs(formats.Text, "file:./notes.txt",
+	protection: ReadProtection.Required, maximumSize: 32kd)
+if (notes is nil_t) console.stdout.writeLine("没有笔记文件")
+else console.stdout.writeLine(notes)
+```
+
+| `protection` | 如何读取 | 没有取得保护时 |
+| --- | --- | --- |
+| `.Default` | 直接读取字节 | 不要求保护 |
+| `.None` | 有读取器时使用它，明确不请求保护 | 可以退回字节读取 |
+| `.Preferred` | 尽力取得保护 | 允许无保护读取 |
+| `.Required` | 读取已有文件前检查是否取得保护 | 不支持或未取得就报错 |
+
+文件缺失时，支持可选打开的位置可以返回 `nil`。空文件会解码成空文本。权限不足、超过容量上限和解码失败都会向外报错。`.Preferred` 也不会吞掉这些错误。
+
+保护方式取决于文件提供方。协作式保护需要写入方配合，不能据此推断已取得文件快照。使用底层读取器时，`reader.readProtection.state` 记录打开时的结果，`releaseState` 记录后续释放情况。详见[文件读取保护](api/modules/filesystem/read-protection.md)。
+
 ## 用逻辑位置读本地文件和网络资源
 
 同一个默认文件 API 可以接收原生 `Path` 或逻辑引用。本节用逻辑引用访问文件，由 provider 把引用解析成 `Location`。想亲手比较同一个相对文件名在两层里如何解析，可以做 [Path 与 Location](path-and-location.md) 的练习。
@@ -222,7 +247,7 @@ console.stdout.writeLine("status: ", response.status)
 console.stdout.writeLine(response.text())
 ```
 
-`HttpResponse` 的常用成员：`status`、`ok`、`headers`、`body`、`url`、`header(name)`、`text()`、`json(limits)`、`as(format)`。
+`HttpResponse` 的常用成员：`status`、`ok`、`headers`、`body`、`url`、`header(name)`、`text()`、`parseAs(format)`、`validateAndParseAs(format)`。后两个方法只处理正文，调用前自己检查 `response.ok`。
 
 ### 一步取到解码后的结果
 
@@ -232,20 +257,24 @@ console.stdout.writeLine(response.text())
 let config = fetchAs(formats.JSON, "https://example.com/config.json", HttpOptions(@{ timeout: 5s }))
 ```
 
-### 选项都有默认值，超时不是重试
+### 限制响应大小和请求时间
 
-`HttpOptions` 的字段都有默认值，用对象字面量覆盖需要的项：`method`、`headers`、`body`、`timeout`（`TimeDiff`，默认 `30s`）、`maximumBodyBytes`、`maximumHeaderBytes`、`maximumRedirects`、`forceRefresh`、`tls`。
+`HttpOptions` 通过对象字面量覆盖默认值。下面的 POST 请求发送两个字节，设置十秒超时，并分别限制消息头和正文容量。
 
 ```el
 let options = HttpOptions(@{
 	method: "POST",
 	headers: @[HttpHeader("Content-Type", "text/plain")],
 	body: @[104, 105],
+	maximumHeaderBytes: 128kd,
+	maximumBodyBytes: 8md,
 	timeout: 10s
 })
 ```
 
-网络层的失败分两类：连接、DNS、超时、重定向失败抛 `NetworkError`；HTTP 状态不在成功范围时 `fetchAs` 抛 `HttpStatusError`，它的 `response` 字段保留完整响应以便读取状态码与响应头。超时不是重试，超时后请求就失败了。
+`maximumHeaderBytes`、`maximumBodyBytes` 和 `JsonLimits.bytes` 都接受 `FileSize`。在二进制、每个地址单元 8 位的目标上，`128kd` 对应 16 KiB，`8md` 对应 1 MiB。若已有以地址单元计的大小，用 `FileSize.fromAddressUnits(count)`。
+
+默认超时为 `30s`，默认不重试。缓冲的 GET 和 HEAD 请求可以用 `maximumRetries` 指定重试次数，等待和重试共享同一份超时预算。连接、DNS、超时或重定向失败会抛 `NetworkError`。`fetchAs` 和 `fetchAndValidateAs` 遇到非 2xx 状态会抛 `HttpStatusError`，可通过 `error.response` 查看响应。
 
 ## JSON 取到成员后，检查值的类型
 
@@ -299,12 +328,12 @@ fn saveName(name: Text) {
 ## 完整例子：请求并解析 JSON
 
 ```el
-import { fetchAs, HttpOptions, HttpStatusError, NetworkError } from "el:network/"
+import { fetchAndValidateAs, HttpOptions, HttpStatusError, NetworkError } from "el:network/"
 import { formats } from "el:formats/"
 import { readField } from "el:language/objects.el"
 
 fn fetchName(url: Text) {
-	let config = fetchAs(formats.JSON, url, HttpOptions(@{ timeout: 5s }))
+	let config = fetchAndValidateAs(formats.JSON, url, HttpOptions(@{ timeout: 5s }))
 	let value = readField(config, "name")
 	if (value is Text) return value
 	throw StateError("响应里没有 name 字符串")
@@ -319,7 +348,7 @@ try {
 }
 ```
 
-两个 `catch` 分别处理“服务器返回了错误状态”和“请求本身失败”，其余异常继续向外传播。`console.error.value(error)` 发出该等级的结构化展示记录，默认走 stderr。
+两个 `catch` 分别处理“服务器返回了错误状态”和“请求本身失败”，正文未通过 JSON 校验或缺少文本字段时，异常继续向外传播。`console.error.value(error)` 发出该等级的结构化展示记录，默认走 stderr。
 
 !!! warning "常见坑：错误发生在哪一层"
     - 文件不存在却得到空串：那是代码把失败吞了。默认入口抛异常，`readOptionalFileAs` 在打开时确认文件缺失才返回 `nil`；如果格式本身也能解出 `nil`，还要按前文的方法区分两种情况。
@@ -336,7 +365,7 @@ try {
 
 - 用 `formats.Text` 或 `formats.Buffer` 指定 `As` 读写的格式。允许文件缺失时用 `readOptionalFileAs`。
 - `file:` 和 `https:` 由不同 provider 处理，逻辑引用在解析时与当前上下文结合。
-- HTTP 错误状态不抛异常，`request` 要看 `response.ok`；`fetchAs` 把“请求 + 检查 + 解码”合成一步。
+- 用 `request` 时检查 `response.ok`。`fetchAs` 检查 HTTP 状态，`fetchAndValidateAs` 还检查正文格式。
 
 ## 下一站：图形界面
 

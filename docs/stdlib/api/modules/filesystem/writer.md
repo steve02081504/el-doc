@@ -36,7 +36,7 @@ fn write(units: Number[]): WriteReceipt
 ### 示例：写出二进制内容
 
 ```el
-import { openFileWriter } from "el:filesystem/"
+import { openFileWriter } from "el:filesystem/low-level.el"
 let writer = openFileWriter("file:./output.bin")
 let receipt = writer.write(@[72, 105])
 writer.close()
@@ -59,7 +59,7 @@ fn close(): nil_t
 ### 示例：关闭写入器
 
 ```el
-import { openFileWriter } from "el:filesystem/"
+import { openFileWriter } from "el:filesystem/low-level.el"
 let writer = openFileWriter("file:./output.bin")
 writer.close()
 ```

@@ -57,10 +57,12 @@ def build():
         config_path.unlink()
     site = ROOT / "site"
     load_hook("random_pages").write_page_list(ROOT / "docs", site)
-    result = load_hook("code_links").link_site(site, ROOT / "docs")
+    links = load_hook("code_links")
+    page_cache = {}
+    result = links.link_site(site, ROOT / "docs", page_cache=page_cache)
     print(f"Reference links: {result['linked_pages']} pages updated; {result['validated_links']} internal links verified.", flush=True)
     count = load_hook("virtual_content").virtualize_site(site)
-    load_hook("code_links").validate_site(site)
+    links.validate_site(site, page_cache=page_cache)
     print(f"Virtual content: {count} entries loaded on demand.", flush=True)
 
 

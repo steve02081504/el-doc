@@ -12,7 +12,7 @@
 
 ## TimeResolution {#api-9d758eb17ca9b412a29d}
 
-源码：`src/stdlib/time/instant.el:31` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/time/instant.el#L31)
+源码：`src/stdlib/time/instant.el:32` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/time/instant.el#L32)
 
 选择本地时间映射到多个或零个时间点时的处理策略。
 
@@ -30,7 +30,7 @@ TimeResolution.Earlier
 
 ## MonthOverflow {#api-759d477c1154e5461c89}
 
-源码：`src/stdlib/time/instant.el:40` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/time/instant.el#L40)
+源码：`src/stdlib/time/instant.el:41` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/time/instant.el#L41)
 
 选择按日历月移动时目标月份没有原日期的处理策略。
 

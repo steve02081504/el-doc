@@ -12,7 +12,7 @@
 
 ## JsonLimits {#api-0b8ce6a01434f6c89e99}
 
-源码：`src/stdlib/formats/json/limits.el:17` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/json/limits.el#L17)
+源码：`src/stdlib/formats/json/limits.el:16` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/json/limits.el#L16)
 
 配置 JSON 文本的最大字节数、解析限制和重复键策略。
 
@@ -24,5 +24,5 @@ export class JsonLimits
 
 ```el
 import { JsonLimits } from "el:formats/json/"
-let limits = JsonLimits(@{ bytes: 1048576 })
+let limits = JsonLimits(@{ bytes: 8md })
 ```

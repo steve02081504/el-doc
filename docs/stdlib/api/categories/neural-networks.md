@@ -15,7 +15,8 @@
 | [neural-networks/data/video.el](../modules/neural-networks/data/video.md) | 模块说明 |
 | [neural-networks/functional.el](../modules/neural-networks/functional.md) | [crossEntropy](../modules/neural-networks/functional.md#api-6cc740068d672b42626f)、[oneHot](../modules/neural-networks/functional.md#api-956d05922bbc9c543e7d) |
 | [neural-networks/index.el](../modules/neural-networks/index.md) | 模块说明 |
-| [neural-networks/losses/index.el](../modules/neural-networks/losses/index.md) | [reduceLoss](../modules/neural-networks/losses/index.md#api-a63260eef4f189bf2f49)、[maeLoss](../modules/neural-networks/losses/index.md#api-cc55a668339edc941395)、[huberLoss](../modules/neural-networks/losses/index.md#api-86753a5a07c600430493) |
+| [neural-networks/losses/index.el](../modules/neural-networks/losses/index.md) | [maeLoss](../modules/neural-networks/losses/index.md#api-cc55a668339edc941395)、[huberLoss](../modules/neural-networks/losses/index.md#api-86753a5a07c600430493) |
+| [neural-networks/losses/reduction.el](../modules/neural-networks/losses/reduction.md) | [reduceLoss](../modules/neural-networks/losses/reduction.md#api-071d1875e8a548a9528d) |
 | [neural-networks/model.el](../modules/neural-networks/model.md) | [Linear](../modules/neural-networks/model.md#api-f9616a28e08030b55cfb)、[ReLU](../modules/neural-networks/model.md#api-f46f2b7a970cd6420534)、[Sequential](../modules/neural-networks/model.md#api-3de3a8b723127e06dd74)、[Sequential.forward](../modules/neural-networks/model.md#api-daa36f8828e242c94dc1)、[Sequential.valueAndGrad](../modules/neural-networks/model.md#api-b110e0a242d250ad6166) |
 | [neural-networks/optimizer.el](../modules/neural-networks/optimizer.md) | [SGD](../modules/neural-networks/optimizer.md#api-6d3c31621381d78a2d47)、[SGD.update](../modules/neural-networks/optimizer.md#api-fda9885666e0c1fb1e9b) |
 | [neural-networks/text/adaptive-codec.el](../modules/neural-networks/text/adaptive-codec.md) | 模块说明 |

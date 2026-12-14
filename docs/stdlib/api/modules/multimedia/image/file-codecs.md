@@ -12,7 +12,7 @@
 
 ## nativeImageFileCodec {#api-e08c79e02f406f3b3231}
 
-源码：`src/stdlib/multimedia/image/file-codecs.el:21` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/image/file-codecs.el#L21)
+源码：`src/stdlib/multimedia/image/file-codecs.el:37` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/image/file-codecs.el#L37)
 
 创建读写均使用所选数位配置的图像文件格式对象。
 
@@ -28,7 +28,7 @@ let format = nativeImageFileCodec(ImageFormat.Png)
 
 ## standardImageFileCodec {#api-6676145ad12ed3113070}
 
-源码：`src/stdlib/multimedia/image/file-codecs.el:38` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/image/file-codecs.el#L38)
+源码：`src/stdlib/multimedia/image/file-codecs.el:58` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/image/file-codecs.el#L58)
 
 显式创建使用固定 PNG、JPEG 或 AVIF 协议的文件格式对象。
 

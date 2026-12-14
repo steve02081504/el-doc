@@ -28,7 +28,7 @@ export @assign(mode: "shared") class CsvRowReader
 
 ```el
 import { CsvRowReader } from "el:formats/delimited-text/stream.el"
-import { openFileReader } from "el:filesystem/index.el"
+import { openFileReader } from "el:filesystem/low-level.el"
 let rows = CsvRowReader(openFileReader("file:./readings.csv"))
 try { for (let row in rows) console.stdout.writeLine(row[0]) }
 finally { rows.close() }
@@ -51,7 +51,7 @@ fn remainingHint(): RemainingCountHint | nil_t
 
 ```el
 import { CsvRowReader } from "el:formats/delimited-text/stream.el"
-import { openFileReader } from "el:filesystem/index.el"
+import { openFileReader } from "el:filesystem/low-level.el"
 let rows = CsvRowReader(openFileReader("file:./readings.csv"))
 try {
 	let hint = rows.remainingHint()

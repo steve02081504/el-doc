@@ -17,4 +17,4 @@
 | [concurrency/tasks/parallel.el](../modules/concurrency/tasks/parallel.md) | [parallel_map](../modules/concurrency/tasks/parallel.md#api-ff4dc52370410fcff59a)、[parallel_divide](../modules/concurrency/tasks/parallel.md#api-dac72591c8ac45297242) |
 | [concurrency/tasks/thread-entry.el](../modules/concurrency/tasks/thread-entry.md) | 模块说明 |
 | [concurrency/tasks/thread-scope.el](../modules/concurrency/tasks/thread-scope.md) | 模块说明 |
-| [concurrency/wait.el](../modules/concurrency/wait.md) | 模块说明 |
+| [concurrency/wait.el](../modules/concurrency/wait.md) | [retry](../modules/concurrency/wait.md#api-3a230fdd9a1aa6bd5254) |

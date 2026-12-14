@@ -8,13 +8,13 @@
 
 源码：`src/stdlib/formats/parquet/pages.el:1` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/parquet/pages.el#L1)
 
-从已验证的列块逐值解码。
+支持单独校验、解析合法输入和校验时逐值交付。
 
 ## decodeParquetChunk {#api-7a2a75a3bad00a0ea7ca}
 
-源码：`src/stdlib/formats/parquet/pages.el:148` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/parquet/pages.el#L148)
+源码：`src/stdlib/formats/parquet/pages.el:188` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/parquet/pages.el#L188)
 
-解码一个已验证的列块。调用方拥有输入字节，并负责分配与释放预算回调。
+校验并逐值解码一个列块。后续页面无效时已交付的值不会撤回。调用方拥有输入字节，并负责分配与释放预算回调。
 
 ```el-signature
 export fn decodeParquetChunk(bytes: Number[], chunk: ParquetChunk, field: ParquetField, accept: fn(any): nil_t, reserve: fn(Number): nil_t, release: fn(Number): nil_t)

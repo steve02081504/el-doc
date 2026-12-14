@@ -6,18 +6,18 @@
 
 ## 设备张量值 {#api-3e44b19315248867cc5a}
 
-源码：`src/stdlib/numerical-computing/device-value.el:5` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/device-value.el#L5)
+源码：`src/stdlib/numerical-computing/device-value.el:7` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/device-value.el#L7)
 
 设备张量值相关接口。
 
 ## DeviceTensor {#api-572c72917d65007ba8a7}
 
-源码：`src/stdlib/numerical-computing/device-value.el:83` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/device-value.el#L83)
+源码：`src/stdlib/numerical-computing/device-value.el:85` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/device-value.el#L85)
 
 按元素类型和精度生成设备张量值类型，设备分配的生命周期由其租约管理。
 
 ```el-signature
-export fn DeviceTensor(element: type, precision: Text = ""): type
+export fn DeviceTensor(element: type, precision: DevicePrecision = .Native): type
 ```
 
 **返回类型**：[`type`](../../../../reference/language/types.md)

@@ -74,9 +74,7 @@ console.stdout.writeLine(response.status)
 export fn requestRanges(url: Text, intervals: Text[], options: HttpOptions = HttpOptions()): HttpRangePart[]
 ```
 
-**返回类型**：`HttpRangePart`[]
-
-未解析：`HttpRangePart`
+**返回类型**：[`HttpRangePart`](multipart-range.md#api-4e3002d123526baf0007)[]
 
 **参数**：url HTTP 或 HTTPS URL。
 
@@ -133,7 +131,7 @@ console.stdout.writeLine(response.status)
 export fn fetchAs(format, url: Text, options: HttpOptions = HttpOptions())
 ```
 
-**参数**：format 提供 decode 方法的格式对象。
+**参数**：format 提供 parse 方法的格式对象。调用方接受服务端按约定格式返回数据，若要检测格式错误则使用 fetchAndValidateAs。
 
 **参数**：url HTTP 或 HTTPS URL。
 
@@ -149,4 +147,21 @@ export fn fetchAs(format, url: Text, options: HttpOptions = HttpOptions())
 import { fetchAs, HttpOptions } from "el:network/"
 import { formats } from "el:formats/"
 let config = fetchAs(formats.JSON, "https://example.com/config.json", HttpOptions(@{ timeout: 5s }))
+```
+
+## fetchAndValidateAs {#api-f56d2c006d743dd3f4df}
+
+源码：`src/stdlib/network/http/index.el:307` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/index.el#L307)
+
+请求成功后在解码过程中校验响应正文，保留格式错误的诊断。
+
+```el-signature
+export fn fetchAndValidateAs(format, url: Text, options: HttpOptions = HttpOptions())
+```
+
+### 示例：检查响应正文并读取 JSON
+
+```el
+// @external url: Text
+let config = fetchAndValidateAs(formats.JSON, url)
 ```

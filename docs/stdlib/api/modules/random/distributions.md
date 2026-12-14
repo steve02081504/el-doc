@@ -33,7 +33,7 @@ export let DistributionDraw: type = fn(bound: Number): Number
 ```el
 import { DistributionDraw, Random } from "el:random/index.el"
 let random = Random(72)
-let draw: DistributionDraw = (bound: Number) => random.betweenExclusive(0, bound)
+let draw: DistributionDraw = (bound: Number) => random.integer(bound)
 let faces = draw(6) + 1
 ```
 预期结果：`faces` 是 1 到 6 的整数。

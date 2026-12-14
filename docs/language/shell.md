@@ -46,7 +46,7 @@ sum of squares: 30
 
 | 你在哪 | shell 语法怎么进来 |
 | --- | --- |
-| `.esh` 文件 | 顶层直接是 shell 语法域；`import`（含 `lazy import`）与 `@module`、`@runtime` 声明仍是普通 EL |
+| `.esh` 文件 | 顶层直接是 shell 语法域；`import`（含副作用导入）与 `@module`、`@runtime` 声明仍是普通 EL |
 | `.el`、`.els`、`el repl` | 普通 EL 域；导入 `shell` 宏后写 `shell { ... }` 块 |
 | 普通 `fn` 的函数体 | 仍是 EL；函数体里需要外部命令时，写显式的 `shell { ... }` 块 |
 

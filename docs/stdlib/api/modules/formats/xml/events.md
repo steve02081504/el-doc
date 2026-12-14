@@ -10,13 +10,13 @@
 
 ## XML 事件读取 {#api-6b4c18242de8e2d6a123}
 
-源码：`src/stdlib/formats/xml/events.el:1` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/xml/events.el#L1)
+源码：`src/stdlib/formats/xml/events.el:3` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/xml/events.el#L3)
 
 逐项读取 XML 事件和校验文档边界。
 
 ## XmlEventReader {#api-9da77276f6b6713cc845}
 
-源码：`src/stdlib/formats/xml/events.el:48` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/xml/events.el#L48)
+源码：`src/stdlib/formats/xml/events.el:50` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/xml/events.el#L50)
 
 逐项解析 XML 事件，并跟踪未闭合的元素。构造时可以传入一个标量读取器。
 
@@ -36,7 +36,7 @@ let first = events.next()
 
 ## XmlEventReader.remainingHint {#api-b601cd87a029d2475c68}
 
-源码：`src/stdlib/formats/xml/events.el:338` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/xml/events.el#L338)
+源码：`src/stdlib/formats/xml/events.el:354` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/xml/events.el#L354)
 
 只用现有状态报告剩余 XML 事件数上界，不调用 pull。提示不代替读至 EOF 的文档校验。
 

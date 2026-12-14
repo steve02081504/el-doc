@@ -10,13 +10,13 @@
 
 ## 分隔文本 {#api-7a8d075e6bc770430c89}
 
-源码：`src/stdlib/formats/delimited-text/index.el:3` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/delimited-text/index.el#L3)
+源码：`src/stdlib/formats/delimited-text/index.el:6` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/delimited-text/index.el#L6)
 
 提供 RFC 4180 风格 CSV 与制表符分隔文本的解析和编码。
 
 ## CsvRowWriter {#api-ed8b9a1c196cad0dc6d6}
 
-源码：`src/stdlib/formats/delimited-text/index.el:118` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/delimited-text/index.el#L118)
+源码：`src/stdlib/formats/delimited-text/index.el:120` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/delimited-text/index.el#L120)
 
 持有一个 CSV 输出流。每次写入按 UTF-8 追加一批完整的 CRLF 记录。
 
@@ -35,7 +35,7 @@ writer.close()
 
 ## CsvRowWriter.writeBatch {#api-7e1dbba9af5c9b6c1b6b}
 
-源码：`src/stdlib/formats/delimited-text/index.el:133` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/delimited-text/index.el#L133)
+源码：`src/stdlib/formats/delimited-text/index.el:135` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/delimited-text/index.el#L135)
 
 编码并写出一批记录。编码限制按批应用，批内编码成功后才开始写入。
 
@@ -62,7 +62,7 @@ writer.close()
 
 ## openCSVWriter {#api-6bc989c7af5ed7660d74}
 
-源码：`src/stdlib/formats/delimited-text/index.el:149` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/delimited-text/index.el#L149)
+源码：`src/stdlib/formats/delimited-text/index.el:151` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/delimited-text/index.el#L151)
 
 创建或截断目标文件并打开 UTF-8 CSV 写入器。调用方应在完成后关闭。
 
@@ -82,4 +82,54 @@ export fn openCSVWriter(reference): CsvRowWriter
 import { openCSVWriter } from "el:formats/delimited-text/index.el"
 let writer = openCSVWriter("output.csv")
 writer.close()
+```
+
+## DelimitedColumn {#api-7f8dd1bedcfc61bb3457}
+
+源码：`src/stdlib/formats/delimited-text/index.el:166` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/delimited-text/index.el#L166)
+
+为选中的列指定文本转换函数。转换须纯且可重复调用。未转换的列保留原文，空字符串也算出现。
+
+```el-signature
+export @assign(mode: "copy") class DelimitedColumn
+```
+
+### 示例：将编号列转成数值
+
+```el
+let idColumn = DelimitedColumn("id", text => Number(text))
+```
+
+## csvRecords {#api-ed2ce9e22ec00a0ed975}
+
+源码：`src/stdlib/formats/delimited-text/index.el:257` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/delimited-text/index.el#L257)
+
+创建 CSV 记录格式。header 为 nil 时以第一条记录命名列，显式传入列名时从第一条记录读取数据。
+
+```el-signature
+export fn csvRecords(header: Text[] | nil_t, columns: DelimitedColumn[] = @[], limits: JsonLimits = JsonLimits())
+```
+
+### 示例：从首行读取列名
+
+```el
+let csv = csvRecords(nil).of(arrayOf(fields(@{name: Text})))
+let rows = validateAndParseAs(csv, "name\r\nAda\r\n")
+```
+
+## tsvRecords {#api-1f437363b18bcf8ee1bf}
+
+源码：`src/stdlib/formats/delimited-text/index.el:268` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/delimited-text/index.el#L268)
+
+按 csvRecords 的表头与列转换规则读取制表符分隔的记录。
+
+```el-signature
+export fn tsvRecords(header: Text[] | nil_t, columns: DelimitedColumn[] = @[], limits: JsonLimits = JsonLimits())
+```
+
+### 示例：为没有表头的数据指定列名
+
+```el
+let tsv = tsvRecords(@["name", "city"]).of(arrayOf(fields(@{name: Text})))
+let rows = validateAndParseAs(tsv, "Ada\tLondon\n")
 ```

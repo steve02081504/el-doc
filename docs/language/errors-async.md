@@ -124,7 +124,7 @@ assert(port > 0, "端口必须为正")
 `finally` 用于保证清理一定执行，无论 try 块是正常完成、抛错还是提前 return。
 
 ```el
-import { openFileReader } from "el:filesystem/"
+import { openFileReader } from "el:filesystem/low-level.el"
 
 let reader = openFileReader("file:./data.txt")
 try {
@@ -166,7 +166,7 @@ console.stdout.writeLine("loaded ", pages.count, " files")
 
 `async { ... }` 与 `await(p)` 是标准库提供的 Expr 宏，不是关键字。`async { ... }` 把块内容解析成一个新的零参 callback，再立即 `spawn` 它：表达式执行时活动就已经发布，返回 `Promise`，不等 callback 完成。`await(p)` 只生成一次 `p.get()`：接收者只求值一次，保留真实的成员选择、返回类型与类别、异常、挂起效果和来源生命周期，不额外复制 `Promise`，也不捕获错误。
 
-默认标准库通过显式的惰性导出提供这两个名字；关闭默认 prelude 或写自定义模块时，照常导入：
+默认标准库从 `el:concurrency/` 重导出这两个名字；关闭默认 prelude 或写自定义模块时，照常导入：
 
 ```el
 import { async, await } from "el:concurrency/"

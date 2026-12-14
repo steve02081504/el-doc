@@ -27,5 +27,5 @@ export fn readBytes(location: Location, maximumSize: FileSize | nil_t = nil): Nu
 ```el
 import { resolvePath } from "el:filesystem/paths.el"
 import { readBytes } from "el:filesystem/location-bytes.el"
-let content = readBytes(resolvePath("file:./data.bin"), FileSize.fromAddressUnits(1024))
+let content = readBytes(resolvePath("file:./data.bin"), 8kd)
 ```

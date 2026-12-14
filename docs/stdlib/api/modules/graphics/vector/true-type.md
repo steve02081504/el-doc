@@ -24,7 +24,7 @@ export @assign(mode: "shared") class TrueTypeFace
 
 ```el
 import { TrueTypeFace } from "el:graphics/vector/true-type.el"
-import { readFileBuffer } from "el:filesystem/"
+import { readFileBuffer } from "el:filesystem/low-level.el"
 let face = TrueTypeFace(readFileBuffer("system.ttf"))
 try { let glyph = face.glyph(65) }
 finally { face.close() }

@@ -134,9 +134,26 @@ import { Vec3 } from "el:game/geometry-3d.el"
 let impact = findDeformableImpact(clothSpec, clothBefore, clothNext, clothWeights, volumeSpec, volumeBefore, volumeNext, volumeWeights)
 ```
 
+## DeformableContactState {#api-4c7966c659195c31dc9b}
+
+源码：`src/stdlib/game/deformable-contact.el:923` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/deformable-contact.el#L923)
+
+同一个网格在当前子步的输入。求解器只读这些数组，结果使用独立的位置数组。
+
+```el-signature
+export @assign(mode: "shared") class DeformableContactState
+```
+
+### 示例：为三个顶点提供预测位置和逆质量
+
+```el
+// @external shell: DeformableSpec, positions: Vec3[]
+let state = DeformableContactState(shell, positions, @[1, 1, 1])
+```
+
 ## solveDeformableContact {#api-7362a0c0ee49d777979d}
 
-源码：`src/stdlib/game/deformable-contact.el:933` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/deformable-contact.el#L933)
+源码：`src/stdlib/game/deformable-contact.el:974` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/deformable-contact.el#L974)
 
 对同一子步的世界坐标预测位置求解布料与体积软体接触。零逆质量固定顶点。
 返回独立数组，保持各自静止网格的顶点顺序。接触柔度使用子步秒数换算。
@@ -147,7 +164,7 @@ let impact = findDeformableImpact(clothSpec, clothBefore, clothNext, clothWeight
 深重叠恢复仅对具有闭合拓扑边界及全体定向一致单元的体积启用。
 
 ```el-signature
-export fn solveDeformableContact(shell: DeformableSpec, shellPrediction: Vec3[], shellInverseMasses: Number[], volume: DeformableSpec, volumePrediction: Vec3[], volumeInverseMasses: Number[], timeStep: Number, compliance: Number, iterations: Number, shellPrevious: Vec3[] | nil_t = nil, volumePrevious: Vec3[] | nil_t = nil, solveMaterials: Bool = f, splitSweeps: Bool = f, detectSweeps: Bool = t, recoverDeepOverlap: Bool = f): DeformableContactResult
+export fn solveDeformableContact(shellState: DeformableContactState, volumeState: DeformableContactState, timeStep: Number, options: DeformableContactOptions = DeformableContactOptions()): DeformableContactResult
 ```
 
 **返回类型**：[`DeformableContactResult`](../../types.md#api-4b3665ea9030b88a20de)
@@ -157,8 +174,10 @@ export fn solveDeformableContact(shell: DeformableSpec, shellPrediction: Vec3[],
 ```el
 // @external clothSpec: DeformableSpec, volumeSpec: DeformableSpec
 // @external clothNext: Vec3[], volumeNext: Vec3[], clothWeights: Number[], volumeWeights: Number[]
-import { solveDeformableContact } from "el:game/deformable-contact.el"
+import { DeformableContactState, solveDeformableContact } from "el:game/deformable-contact.el"
 import { DeformableSpec } from "el:game/deformable.el"
 import { Vec3 } from "el:game/geometry-3d.el"
-let solved = solveDeformableContact(clothSpec, clothNext, clothWeights, volumeSpec, volumeNext, volumeWeights, 1 / 60, 0, 4)
+let cloth = DeformableContactState(clothSpec, clothNext, clothWeights)
+let volume = DeformableContactState(volumeSpec, volumeNext, volumeWeights)
+let solved = solveDeformableContact(cloth, volume, 1 / 60)
 ```

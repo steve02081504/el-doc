@@ -3,7 +3,7 @@
 > 一个只做两件事的 `main.els`：导入 `a.el`，打印一句话。可 `a.el` 又导入了 `b.el`——程序到底从哪一行开始跑？
 
 !!! abstract "🎯 读完这页，你能"
-    - 用三种 `import` 写法从别的模块取名字，并解释为什么没有 `import *`
+    - 选择按名称导入或只执行初始化，并预测输出顺序
     - 用 `export` 和 `package.eol` 把脚本拆成几个模块，并指定构建入口
     - 判断目录、`index.el`、`.el` 与 `.els` 在导入时分别意味着什么
 
@@ -25,20 +25,26 @@ export let version = 1
 同一个模块来源在一次进程里只初始化一次，重复导入共享同一份模块状态（语言规范第 8 章）。这条规则让模块顶层成为放常量、配置表和一次性初始化的地方，而不是每次导入都执行一遍的脚本。
 
 !!! example "动手 30 秒"
-    把 `math.el` 里的 `export let version = 1` 改成 `let version = 1`，再在另一个文件里 `import { version }`。编译器报找不到导出；看到这个错误，就说明没有 `export` 的声明确实是模块私有的。
+    在同一目录新建 `main.els`，写下下面两行，运行 `el run main.els`，预期看到 `1`。再删掉 `math.el` 中 `version` 前的 `export`。第二行仍然要读这个名字，编译器就会报告找不到导出。
 
-## `import` 必须写出你要哪些名字
+    ```el
+    import { version } from "file:./math.el"
+    console.stdout.writeLine(version)
+    ```
 
-导入必须写出你要哪些名字，这是 EL 与 JavaScript 最大的不同。
+## 选名字，还是只运行初始化？
+
+如果要调用另一个文件里的函数，选它导出的名字。如果只想让它执行顶层代码，直接写文件来源。
 
 | 写法 | 绑定什么 | 典型用途 |
 | --- | --- | --- |
+| `import "file:./register.el"` | 不引入名字 | 运行注册代码 |
 | `import { a, b as c } from "..."` | 具名导入，`as` 在本模块换名 | 明确知道要哪几个名字 |
 | `import /模式/ from "..."` | 名字匹配模式的全部导出，绑定名就是导出名 | 按前缀取一组名字 |
 | `import /模式/ as m from "..."` | 编译期命名空间，用 `m.名字` 访问 | 保留来源、避免同名冲突 |
 
 ```el
-// 1. 具名导入，b 在本模块叫 c
+// 1. 具名导入，writeFileAs 在本模块叫 write
 import { readFileAs, writeFileAs as write } from "el:filesystem/"
 
 // 2. 正则导入：把名字匹配 /^parse/ 的导出全部绑定到当前作用域
@@ -50,7 +56,7 @@ import /.*/ as text from "file:./text.el"
 
 模式是写在两个斜杠之间的正则字面量，只在 `import` 或 `export` 之后的名字位置成立；其它位置的 `/` 仍然是除号。名字没被任何一条 import 选中的导出，在模块外不可见。命名空间是编译期的，不是运行期对象：`text.count` 这类访问在编译期解析到具体导出，`m` 本身不能保存、传递或比较。
 
-EL 不提供 `import *`，也不提供只执行、不绑定名字的副作用导入。需要“导入即执行”的效果时，导入那个模块导出的函数并显式调用，或者把初始化写在模块顶层，让真正导入其名字的模块在初始化时执行它。所有 import 写法引入的名字都是只读绑定，给导入名赋值是编译期错误；要修改模块状态，必须通过模块导出的函数或它交出的共享对象。
+导入的名字只读。`math.el` 可以更新自己的 `version`，导入方下次读取就能看到新值。直接在导入方写 `version = 2` 会报错。
 
 ## `export` 可以加在任意顶层声明前
 
@@ -64,7 +70,7 @@ export let limit = 10
 export interface Named { fn name(): Text }
 ```
 
-除了逐条标注，还可以把别处的导出转发出去，转发保持原声明身份和活绑定，不建立本模块的普通导入绑定：
+还可以把别处的导出转发出去。下面的模块自己也能用 `parse` 和 `render`。原名 `format` 改为 `render` 后，本地和下游都用新名字。
 
 ```el
 export { parse, format as render } from "file:./text.el"
@@ -90,7 +96,7 @@ import /.*/ from "https://example.com/lib.el"     // HTTPS 来源
 import /.*/ from "el:filesystem/"                 // 标准库来源
 ```
 
-上面的 HTTPS 导入在构建期取得并编译源码。FTP 与 EL 网络的 `evil:` 位置也可以作为来源，所需 provider 由工具环境提供。程序需要在执行中再决定加载哪个 EL 模块时，使用标准库函数 `import(source)`。获取时机和当前实现见[网络导入](../reference/language/modules.md#network-imports)。
+若用到 HTTPS 来源的导出，编译器会在构建期取得并编译源码。FTP 与 EL 网络的 `evil:` 位置也可以作为来源，所需 provider 由工具环境提供。程序需要在执行中再决定加载哪个 EL 模块时，使用标准库函数 `import(source)`。获取时机和当前实现见[网络导入](../reference/language/modules.md#network-imports)。
 
 `file:` 相对路径以引用它的模块文件所在目录解析，不受进程工作目录影响。`el:` 是标准库前缀，背后是一张统一的来源映射表（项目配置的 `imports` 可以覆盖它），并不给标准库任何类型或初始化特权。
 
@@ -106,23 +112,41 @@ import /.*/ as backend from @{ windows-x64: "file:./backend-win.el"; linux-x64: 
 
 同一个文件发布在多个镜像时，用 `from @["https://cdn-a.example.test/util.el", "https://cdn-b.example.test/util.el"]` 把来源列在同一条导入上。通常优先尝试数组前面的地址，也可以并行请求后选先成功的。镜像提供相同内容，程序才能在换镜像时得到同一模块。见[多个来源提供同一文件](../reference/language/modules.md#mirror-sources)。
 
-## `lazy import` 由编译期的名称引用触发
+## 动手看初始化顺序
 
-用 `lazy import { renderReport } from "file:./report.el"` 声明一条按需的来源依赖。编译器解析到实际引用并选中这条导入绑定时，才打开来源并检查导出。运行期仍按下面的模块初始化顺序执行。
+在空目录里保存以下两个文件。在这个目录运行 `el run main.els`。
 
-| 写法 | 哪一步等待什么 |
-| --- | --- |
-| `lazy import { renderReport } from "file:./report.el"` | 编译时等到名称解析选中该绑定，再打开来源 |
-| `lazy const report = renderReport()` | 运行时等到第一次需要该值，再执行一次初始化器 |
+```el
+// tools.el
+console.stdout.writeLine("工具就绪")
+export fn double(value: Number) { return value * 2 }
+```
 
-??? question "先猜 · 调用写在运行时条件里，编译器要等条件成立才打开来源吗？"
-    编译时就需要打开。只要保留在编译中的调用解析到了导入的 `renderReport`，即使本次运行没走进那个分支，依赖也已经建立。若同名函数参数遮蔽了导入，参数引用只解析到局部绑定。
+```el
+// main.els
+console.stdout.writeLine("开始")
+import { double } from "file:./tools.el"
+console.stdout.writeLine(double(3))
+```
 
-`lazy import` 与 `export lazy import` 都要求非空的具名列表，正则形式只用于普通导入和重导出。惰性重导出的名字在消费者实际引用它时才把需求传到原来源。详见[惰性具名导入](../reference/language/modules.md#lazy-imports)。
+预期输出如下。
+
+```text
+开始
+工具就绪
+6
+```
+
+??? question "先猜 · 把最后一行改成 `console.stdout.writeLine(6)`，还会看到「工具就绪」吗？"
+    不会。程序已经用不到 `double`，只列出名字不会激活 `tools.el`。如果仍要看到「工具就绪」，把中间一行改成 `import "file:./tools.el"`。这条语句只要求初始化，不引入 `double`。
+
+把最后一行恢复成 `console.stdout.writeLine(double(3))`，再把导入改成 `import /.*/ from "file:./tools.el"`。输出仍是三行。全匹配允许从全部公开名里查找，实际用到哪个名字仍由编译器判断。
+
+编译时只要调用解析到了导入的函数，依赖就成立，即使调用位于本次没有执行的运行期分支里。要把某个值的计算推迟到第一次读取，可以写 `lazy const result = double(3)`。详见[按需导入与惰性绑定](../reference/language/modules.md#lazy-imports)。
 
 ## 模块没有 `main`：顶层代码就是入口
 
-模块没有 `main` 函数。导入一个模块时，它的顶层语句按源码顺序逐条执行；执行到某条 `import` 时先递归初始化目标模块，目标完成后才回到当前位置继续（语言规范第 8 章）。入口模块也一样。
+模块没有 `main` 函数。导入一个模块时，它的顶层语句按源码顺序逐条执行；执行到已激活的 `import` 时先递归初始化目标模块，目标完成后才回到当前位置继续（语言规范第 8 章）。入口模块也一样。
 
 ```el
 // main.els
@@ -210,7 +234,7 @@ console.stdout.writeLine(rightGreeting())
 从 `main.els` 导入 `a.el` 时，先递归执行 `b.el`，建立 `rightName`，再回到 `a.el` 建立 `leftName`。入口对 `b.el` 的导入复用已经初始化的模块。两次调用都发生在双方初始化完毕之后。
 
 !!! warning "常见坑：四个导入期的错误"
-    - **写 `import *`。** EL 没有这个写法，按正则全量导入要写 `import /.*/ from "..."`；只想执行不绑定名字的副作用导入也没有。
+    - **写 `import *`。** EL 没有这个写法，按正则全量导入要写 `import /.*/ from "..."`。只依赖初始化时写 `import "file:./register.el"`。
     - **目录少 `index.el`。** 导入目录会报读不到，并在错误里给出它找的路径；补上 `index.el`，或把说明符写成完整文件名。
     - **把 `.els` 写进 import。** import 只认 `.el`；`.els` 只是入口约定，不改变语言语义，也不能被导入。
     - **把命名空间当值。** `m` 是编译期命名空间，不能保存、传递或比较；需要传递行为时传导出的函数或对象。
@@ -218,7 +242,7 @@ console.stdout.writeLine(rightGreeting())
 ## 带走这三样
 
 - 一个模块就是一个文件，只有 `export` 的名字对外可见；模块来源每进程只初始化一次。
-- 三种 import 都要写出拿哪些名字；命名空间只在编译期存在，没有 `import *`。
+- 名称导入按需激活。只想执行初始化就直接写 `import "来源"`。
 - `package.eol` 的 `entry` 提供构建默认入口，`imports` 决定来源映射；`file:` 相对路径以模块文件为基准，目录自动找 `index.el`。
 
 ## 下一站：文件预处理

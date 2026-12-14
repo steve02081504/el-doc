@@ -44,7 +44,7 @@ export fn importTrueTypeGlyphs(face: TrueTypeFace, codes: Number[]): DigitFontFa
 ```el
 import { importTrueTypeGlyphs } from "el:graphics/vector/digit-font.el"
 import { TrueTypeFace } from "el:graphics/vector/true-type.el"
-import { readFileBuffer } from "el:filesystem/"
+import { readFileBuffer } from "el:filesystem/low-level.el"
 let face = TrueTypeFace(readFileBuffer("system.ttf"))
 try { let glyphs = importTrueTypeGlyphs(face, @[65, 66]) }
 finally { face.close() }

@@ -12,7 +12,7 @@
 
 ## decodeOffice {#api-883cff65608e857e1b28}
 
-源码：`src/stdlib/documents/package.el:142` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/documents/package.el#L142)
+源码：`src/stdlib/documents/package.el:162` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/documents/package.el#L162)
 
 读取使用目标或指定基数的 Office 包。
 
@@ -33,7 +33,7 @@ let package = decodeOffice(readBytes(resolvePath("notes.docx")))
 
 ## decodeStandardOffice {#api-ade927989703a058998d}
 
-源码：`src/stdlib/documents/package.el:155` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/documents/package.el#L155)
+源码：`src/stdlib/documents/package.el:175` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/documents/package.el#L175)
 
 显式读取按固定 PK ZIP 协议编码的 OOXML 或 OpenDocument 包。
 

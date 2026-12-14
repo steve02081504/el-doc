@@ -10,26 +10,60 @@
 
 按格式读写内存中的文本或字节。
 
-## parseAs {#api-ea08b9e7893fb3fb521d}
+## validateAndParseAs {#api-cf413d2c1ed35d48725a}
 
 源码：`src/stdlib/formats/value-io.el:11` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/value-io.el#L11)
 
 使用所选格式读取内存里的文本或字节。
 
 ```el-signature
-export fn parseAs(format, source: Text)
+export fn validateAndParseAs(format, source: Text)
 ```
 
 ### 示例：从已有的 JSON 文本读取值
 
 ```el
-import { parseAs, formats } from "el:formats/"
-let value = parseAs(formats.JSON, "{\"enabled\":true}")
+import { validateAndParseAs, formats } from "el:formats/"
+let value = validateAndParseAs(formats.JSON, "{\"enabled\":true}")
+```
+
+## validateAs {#api-9b06b3ecbf0055c47ef0}
+
+源码：`src/stdlib/formats/value-io.el:20` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/value-io.el#L20)
+
+按所选格式和限制检查完整输入。校验成功不保证可变输入此后仍然有效。
+
+```el-signature
+export fn validateAs(format, source: Text): Bool
+```
+
+**返回类型**：[`Bool`](../language/values.md#api-3f0af31783849ef30c6e)
+
+### 示例：检查 JSON 数组
+
+```el
+let valid = validateAs(formats.JSON, "[1, 2]")
+```
+
+## parseAs {#api-ea08b9e7893fb3fb521d}
+
+源码：`src/stdlib/formats/value-io.el:29` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/value-io.el#L29)
+
+调用者保证输入符合所选格式、编码及配置。格式错误时值无保证，不能据此判断合法性。
+
+```el-signature
+export fn parseAs(format, source: Text)
+```
+
+### 示例：读取已知合法的 JSON 数组
+
+```el
+let values = parseAs(formats.JSON, "[1, 2]")
 ```
 
 ## serializeAs {#api-f5c7b4e7bf5e8f2e2a57}
 
-源码：`src/stdlib/formats/value-io.el:21` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/value-io.el#L21)
+源码：`src/stdlib/formats/value-io.el:39` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/value-io.el#L39)
 
 将值写入内存。文本格式返回 Text，二进制格式返回字节数组。
 

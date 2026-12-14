@@ -20,9 +20,7 @@
 export fn readRegistryValue(reference, name: Text = ""): WindowsRegistryValue
 ```
 
-**返回类型**：`WindowsRegistryValue`
-
-未解析：`WindowsRegistryValue`
+**返回类型**：[`WindowsRegistryValue`](../../types.md#api-89fe5362b390d048a1a9)
 
 ### 示例：读取 Windows 当前用户控制台的字号值
 

@@ -51,6 +51,18 @@ class CodeLinkTests(unittest.TestCase):
 			'fn local(rand) { rand.shuffledIndices(6) }')
 		self.assertNotIn("shuffledIndices", targets)
 
+	def test_obsolete_import_declarations_report_the_import_token(self):
+		for prefix in ("lazy ", "export ", "export lazy ", ""):
+			code = prefix + 'import { capture } from "el:console/"'
+			issues = []
+			code_targets(code, self.catalog, report=lambda offset, message: issues.append(offset))
+			self.assertEqual(issues, [len(prefix)] if prefix else [])
+
+	def test_single_reexport_alias_is_available_locally(self):
+		targets = self.names('export console as output from "el:console/"\noutput.stdout.writeLine("ok")')
+		self.assertEqual(targets["output"].fragment, anchor("console/facade::console"))
+		self.assertEqual(targets["writeLine"].fragment, anchor("console/facade::ConsolePort.writeLine"))
+
 	def test_hook_loads_without_repository_on_python_path(self):
 		script = '''import importlib.util, sys
 spec = importlib.util.spec_from_file_location("standalone_code_links", sys.argv[1])
@@ -437,16 +449,40 @@ consume(fn() { for let row in rows consume(row) })
 		self.assertEqual(targets[13][1].fragment, "custom-number")
 		self.assertEqual(targets[22][1].path, "reference/language/foreign.md")
 
+	def test_article_offsets_preserve_navigation_and_code_links(self):
+		prefix = "<header>Guide</header>\n<nav>Menu</nav>\n  "
+		body = '<article>\n<pre class="language-el"><code>console</code></pre></article>'
+		def linked(html):
+			return CodeLinker(html, self.catalog, lambda target: "/console/").render()
+		self.assertIn('href="/console/"', linked(body))
+		self.assertEqual(linked(prefix + body), prefix + linked(body))
+		self.assertEqual(linked(body + body), linked(body) * 2)
+
+	def test_site_links_use_published_path_spelling(self):
+		with tempfile.TemporaryDirectory() as directory:
+			root = Path(directory)
+			(root / "index.html").write_text('<h1 id="home"></h1>', encoding="utf-8")
+			(root / "nested").mkdir()
+			page = root / "nested/index.html"
+			page.write_text('<a href="../#home">Home</a>', encoding="utf-8")
+			self.assertEqual(validate_site(root), 1)
+			for href in ("../INDEX.html", "../../index.html", "%2Findex.html"):
+				page.write_text(f'<a href="{href}">Home</a>', encoding="utf-8")
+				with self.assertRaisesRegex(ValueError, "missing site link"):
+					validate_site(root)
+
 	def test_rendered_site_validator_checks_real_targets_and_fragments(self):
 		with tempfile.TemporaryDirectory() as directory:
 			root = Path(directory)
 			(root / "index.html").write_text('<a href="type/#number">Number</a>', encoding="utf-8")
 			(root / "type").mkdir()
 			(root / "type/index.html").write_text('<h1 id="number">Number</h1>', encoding="utf-8")
-			self.assertEqual(validate_site(root), 1)
+			page_cache = {}
+			self.assertEqual(validate_site(root, page_cache=page_cache), 1)
+			self.assertEqual(validate_site(root, page_cache=page_cache), 1)
 			(root / "type/index.html").write_text('<h1 id="other">Other</h1>', encoding="utf-8")
 			with self.assertRaisesRegex(ValueError, "missing site anchor"):
-				validate_site(root)
+				validate_site(root, page_cache=page_cache)
 
 	def test_identical_member_signatures_share_only_identical_type_targets(self):
 		one = entry("First.channel", source="ports.el")

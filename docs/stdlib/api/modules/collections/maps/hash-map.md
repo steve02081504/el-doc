@@ -78,16 +78,16 @@ console.stdout.writeLine(scores.count)
 写入键值；若键已存在则保留原键并替换原值。
 
 ```el-signature
-@discardable override fn set(lookupKey: key, newValue: value | nil_t): Bool
+@discardable override fn set(lookupKey: key, newValue: value | nil_t): MapChange
 ```
 
-**返回类型**：[`Bool`](../../language/values.md#api-3f0af31783849ef30c6e)
+**返回类型**：[`MapChange`](../../../types.md#api-f5401a94f1b88df288ca)
 
 **参数**：lookupKey 要写入的键。
 
 **参数**：newValue 要关联的值；nil 删除键。
 
-**返回值**：新增键时为真，其他情况为假。
+**返回值**：新增 .Inserted、覆盖 .Replaced、删除 .Removed，删除缺失键时为 .Absent。
 
 ### 示例：保存分数
 

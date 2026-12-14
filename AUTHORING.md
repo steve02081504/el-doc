@@ -43,7 +43,7 @@
 
 - `async { ... }` 与 `await(p)` 是标准库宏，不是关键字；`async` 立即启动任务并返回 Promise，`await` 生成一次 `.get()`，普通调用仍自动等待。`spawn` 启动并发任务并返回 Promise，`.get()` 等待结果。
 - 没有 `main`；模块顶层代码就是入口。
-- 没有 `import * as m`、没有副作用导入；全量导入写 `import /.*/ from "..."`，命名空间写 `import /.*/ as m from "..."`，具名写 `import { a, b as c } from "..."`。
+- 静态名称导入默认按需。具名写 `import { a, b as c } from "..."`，全量选择写 `import /.*/ from "..."`，命名空间写 `import /.*/ as m from "..."`。只依赖初始化写 `import "..."`。重导出写 `export a as c from "..."`，本地和下游都用 `c`。不写 `lazy import` 或 `export import`。
 - `&&`、`||`、`**`、三目 `?:` 不是 EL 语法；逻辑运算是 `!`、`&`、`|`，乘方是 `^`。
 - `let`、`const`、`fn`、`class`、`import`/`export`、`if`/`while`/`for`/`switch` 等写法见规范 12。
 - 矩阵字面量 `@(1, 2; 3, 4)`，数组 `@[1, 2]`，对象 `@{ name: "x" }`。

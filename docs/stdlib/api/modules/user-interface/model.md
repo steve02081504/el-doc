@@ -83,9 +83,7 @@ title.theme = Theme(@{primary: 0x80A7F0})
 get textStyles(): TextStyleSpan[]
 ```
 
-**返回类型**：`TextStyleSpan`[]
-
-未解析：`TextStyleSpan`
+**返回类型**：[`TextStyleSpan`](text-style-span.md#api-dccbb4a2ddbad7e58592)[]
 
 ### 示例：标记标签中的代码片段
 

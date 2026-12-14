@@ -41,7 +41,7 @@ finally { input.close() }
 重复点击同一桌面坐标。仅在两次点击之间等待；显式 interval 覆盖策略默认间隔。
 
 ```el-signature
-fn clickRepeated(point: DesktopPoint, count: Number, button: MouseButton = MouseButton.Left, interval: ClickInterval | nil_t = nil, draw: fn(Number, Number): Number = (low: Number, high: Number) => rand.between(low, high))
+fn clickRepeated(point: DesktopPoint, count: Number, button: MouseButton = MouseButton.Left, interval: ClickInterval | nil_t = nil, draw: fn(Number, Number): Number = (low: Number, high: Number) => rand.integer(low..|high))
 ```
 
 ### 示例：用不操作桌面的测试后端记录两次点击

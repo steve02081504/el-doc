@@ -149,8 +149,8 @@ def signature(source, stream, start):
 		if kind in ("doc", "comment"):
 			raise DocumentationError("place @api directly before its declaration, including attributes")
 		if kind == "code":
-			if text == "import" and not depth and not seen_declaration:
-				raise DocumentationError("@api cannot bind across an import")
+			if text in ("import", "from", "{") and not depth and not seen_declaration:
+				raise DocumentationError("@api cannot bind across an import or re-export")
 			if text in DECLARATIONS and not depth:
 				seen_declaration = True
 			if text in ("{", "=", ";") and not depth and seen_declaration:
@@ -244,8 +244,20 @@ def declaration_metadata(sig, source, declaration_line, name):
 	return {"value_type": value_type, "owner": owner, "return_type": return_type}
 
 
+NAMED_SOURCE = re.compile(r'(?:export\s+(?P<single>\w+(?:\s+as\s+\w+)?)|(?:export|import)\s*\{(?P<group>[^{}]*)\})\s*from\s*"(?P<uri>(?:file|el):[^"\n]*)"')
+
+
+def named_source(text, start):
+	match = NAMED_SOURCE.match(text, start)
+	if match:
+		for item in (match["single"] or match["group"]).split(","):
+			part = re.fullmatch(r'\s*(\w+)(?:\s+as\s+(\w+))?\s*', item)
+			if part:
+				yield match["uri"], part[1], part[2] or part[1]
+
+
 def external_export_names(code, start):
-	"""Read the local names of an explicit export import extern declaration."""
+	"""Read the local names of an explicit export extern declaration."""
 	group = code[start][1] == "{"
 	position = start + group
 	stack = []
@@ -253,7 +265,7 @@ def external_export_names(code, start):
 	name = None
 	alias = False
 	closers = {"(": ")", "[": "]", "{": "}", "<": ">"}
-	for kind, token, _, _ in code[position:]:
+	for index, (kind, token, _, _) in enumerate(code[position:], position):
 		if not stack and kind == "code":
 			if token in (",", "}", "from"):
 				if name:
@@ -262,6 +274,8 @@ def external_export_names(code, start):
 				alias = False
 				if token != "," or not group:
 					break
+			elif token == "@" or code[index - 1][1] == "@":
+				continue
 			elif token == "as":
 				alias = True
 			elif token.isidentifier() and (name is None or alias):
@@ -278,8 +292,18 @@ def external_export_names(code, start):
 	return names
 
 
-def prelude_environment(stdlib, entries):
-	"""Follow explicit file re-export name lists without evaluating modules."""
+def source_path(sources, path, uri):
+	"""Resolve only modules present in the same source snapshot as the declarations."""
+	target = uri[3:].lstrip("/") if uri.startswith("el:") else posixpath.join(posixpath.dirname(path), uri[5:])
+	target = posixpath.normpath(target)
+	if target in sources:
+		return target
+	index = posixpath.normpath(posixpath.join(target, "index.el"))
+	return index if index in sources else None
+
+
+def prelude_environment(sources, entries):
+	"""Follow named and regex re-exports without evaluating modules."""
 	by_identity = {}
 	for entry in entries:
 		name = entry["name"].split("~")[0]
@@ -287,27 +311,13 @@ def prelude_environment(stdlib, entries):
 			by_identity.setdefault((entry["source"], name), entry)
 	cache = {}
 	patterns = {}
-	real_root = stdlib.resolve()
-
-	def resolve_uri(path, uri):
-		if uri.startswith("el:"):
-			target = posixpath.normpath(uri[3:].lstrip("/"))
-		else:
-			target = posixpath.normpath(posixpath.join(posixpath.dirname(path), uri[5:]))
-		if not (stdlib / target).resolve().is_relative_to(real_root):
-			return '../__outside_stdlib__'
-		if (stdlib / target).is_dir():
-			target = posixpath.join(target, 'index.el')
-		return target
 
 	def module(path):
+		if path not in sources:
+			return {}, {}
 		if path in cache:
 			return cache[path]
-		file = stdlib / path
-		if not file.is_file() or not file.resolve().is_relative_to(real_root):
-			cache[path] = ({}, {})
-			return cache[path]
-		text = file.read_text(encoding="utf-8-sig").replace("\r\n", "\n")
+		text = sources[path]
 		stream = list(tokens(text))
 		preprocessed = any(kind == "code" and token == "#" and not text[text.rfind("\n", 0, start) + 1:start].strip()
 			for kind, token, start, _ in stream)
@@ -319,20 +329,15 @@ def prelude_environment(stdlib, entries):
 			if kind != "code":
 				continue
 			if token == "export":
-				is_foreign = [item[1] for item in code[i + 1:i + 3]] == ["import", "extern"]
-				if is_foreign and i + 3 < len(code):
-					for name in external_export_names(code, i + 3):
+				if i + 2 < len(code) and code[i + 1][1] == "extern":
+					for name in external_export_names(code, i + 2):
 						declarations.setdefault(name, [])
 					continue
-				match = re.match(r'export\s+(?:(?:lazy\s+)?import\s*)?\{([^{}]*)\}\s*from\s*"((?:file|el):[^"\n]*)"', text[start:])
-				if match:
-					target = resolve_uri(path, match[2])
-					for item in match[1].split(','):
-						part = re.fullmatch(r'\s*(\w+)(?:\s+as\s+(\w+))?\s*', item)
-						if part:
-							exports.setdefault(part[2] or part[1], []).append((target, part[1]))
-				elif selector := re.match(r'export\s+(?:import\s+)?/((?:\\.|[^/\n])*)/\s+from\s+"((?:file|el):[^"\n]*)"', text[start:]):
-					target = resolve_uri(path, selector[2])
+				if names := list(named_source(text, start)):
+					for uri, original, local in names:
+						exports.setdefault(local, []).append((source_path(sources, path, uri), original))
+				elif selector := re.match(r'export\s+/((?:\\.|[^/\n])*)/\s+from\s+"((?:file|el):[^"\n]*)"', text[start:]):
+					target = source_path(sources, path, selector[2])
 					try:
 						patterns.setdefault(path, []).append((target, re.compile(selector[1])))
 					except re.error:
@@ -353,7 +358,7 @@ def prelude_environment(stdlib, entries):
 						items.append((line, sig, metadata["value_type"]))
 		cache[path] = exports, declarations
 		return exports, declarations
-	paths = [file.relative_to(stdlib).as_posix() for file in sorted(stdlib.rglob("*.el"))]
+	paths = sources.keys()
 	for path in paths:
 		module(path)
 	changed = True
@@ -419,7 +424,7 @@ def prelude_environment(stdlib, entries):
 	return result, public_exports
 
 
-def type_index(stdlib, entries):
+def type_index(sources, entries):
 	"""Index lexical type declarations and resolve names in their defining module."""
 	documented = {}
 	for e in entries:
@@ -428,9 +433,7 @@ def type_index(stdlib, entries):
 		kind_match = re.search(r"\b(class|interface|enum|data|fn|let|const)\s+" + re.escape(name) + r"\b", e["signature"])
 		if kind_match: documented.setdefault((e["source"], name, kind_match[1]), []).append(e["id"])
 	modules, definitions = {}, []
-	for file in sorted(stdlib.rglob("*.el")):
-		path = file.relative_to(stdlib).as_posix()
-		text = file.read_text(encoding="utf-8-sig").replace("\r\n", "\n")
+	for path, text in sources.items():
 		stream = list(tokens(text))
 		if any(k == "code" and t == "#" and not text[text.rfind("\n", 0, a) + 1:a].strip() for k,t,a,_ in stream):
 			continue
@@ -439,19 +442,12 @@ def type_index(stdlib, entries):
 		for i, (kind, token, start, end) in enumerate(stream):
 			if kind != "code": continue
 			if depth == 0 and token in ("import", "export"):
-				pattern = r'(?:export\s+(?:(?:lazy\s+)?import\s*)?|import\s+)\{([^{}]*)\}\s*from\s*"(file:[^"\n]+)"'
-				match = re.match(pattern, text[start:])
-				if match:
-					target = posixpath.normpath(posixpath.join(posixpath.dirname(path), match[2][5:]))
-					if not (stdlib / target).resolve().is_relative_to(stdlib.resolve()): continue
-					if not target.endswith(".el"):
-						if (stdlib / (target + ".el")).is_file(): target += ".el"
-						elif (stdlib / target / "index.el").is_file(): target += "/index.el"
-					for item in match[1].split(","):
-						part = re.fullmatch(r'\s*(\w+)(?:\s+as\s+(\w+))?\s*', item)
-						if part:
-							mapping = reexports if token == "export" else imports
-							mapping.setdefault(part[2] or part[1], []).append((target, part[1]))
+				for uri, original, name in named_source(text, start):
+					target = source_path(sources, path, uri)
+					if target is None: continue
+					imports.setdefault(name, []).append((target, original))
+					if token == "export":
+						reexports.setdefault(name, []).append((target, original))
 			if depth == 0 and token in ("class", "interface", "enum", "data", "fn", "let", "const"):
 				try: sig, line = signature(text, stream, i)
 				except DocumentationError: continue
@@ -498,7 +494,7 @@ def type_index(stdlib, entries):
 		if key in conditional_cache: return conditional_cache[key]
 		conditional_cache[key] = None
 		if path not in modules: return None
-		text = (stdlib / path).read_text(encoding="utf-8-sig").replace("\r\n", "\n")
+		text = sources[path]
 		stream = [item for item in tokens(text) if item[0] not in ("space", "comment", "doc")]
 		depth = 0
 		for i, (kind, token, start, end) in enumerate(stream):
@@ -534,11 +530,7 @@ def type_index(stdlib, entries):
 						k, t, a, _ = stream[n]
 						if k != "code": continue
 						if level == 0 and t == "export":
-							match = re.match(r'export\s+(?:(?:lazy\s+)?import\s*)?\{([^{}]*)\}\s*from\s*"(file:[^"\n]+)"', text[a:])
-							if match:
-								for piece in match[1].split(","):
-									part = re.fullmatch(r'\s*(\w+)(?:\s+as\s+(\w+))?\s*', piece)
-									if part and (part[2] or part[1]) == name: found.append(match[2])
+							found.extend(uri for uri, _, local in named_source(text, a) if local == name)
 						if t == "{": level += 1
 						elif t == "}": level -= 1
 					return found
@@ -591,7 +583,7 @@ def type_index(stdlib, entries):
 	return definitions
 
 
-def lexical_type_scopes(stdlib, entries, definitions):
+def lexical_type_scopes(sources, entries, definitions):
 	"""Resolve visible factory parameters and local type bindings from lexical blocks."""
 	by_source = {}
 	for entry in entries:
@@ -599,7 +591,7 @@ def lexical_type_scopes(stdlib, entries, definitions):
 			by_source.setdefault(entry["source"], []).append(entry)
 	parameters = []
 	for source, source_entries in by_source.items():
-		text = (stdlib / source).read_text(encoding="utf-8-sig").replace("\r\n", "\n")
+		text = sources[source]
 		stream = list(tokens(text))
 		# Pair brace tokens once; literals and comments cannot introduce scopes.
 		stack, pairs = [], {}
@@ -1049,7 +1041,7 @@ def annotated_members(source, stream, values):
 				position += 1
 	return {member: types.pop() for member, types in results.items() if len(types) == 1 and None not in types}
 
-def infer_documented_returns(stdlib, entries, types):
+def infer_documented_returns(sources, entries, types):
 	by_source = {}
 	for entry in entries:
 		if entry["kind"] == "api":
@@ -1063,7 +1055,7 @@ def infer_documented_returns(stdlib, entries, types):
 			and re.search(r"\bfn\s+" + re.escape(entry["name"].split("~")[0]) + r"\s*\(", entry["signature"])]
 		if not candidates and not any(entry.get("owner") for entry in declarations):
 			continue
-		source = (stdlib / path).read_text(encoding="utf-8-sig")
+		source = sources[path]
 		stream = type_tokens(source)
 		values = [value if kind == "code" else "" for kind, value, _, _ in stream]
 		results = simple_function_returns(source, stream, values,
@@ -1249,11 +1241,13 @@ def collect(root):
 		raise DocumentationError(f"missing source directory: {stdlib}")
 	entries = []
 	files = []
+	sources = {}
 	for path in sorted(stdlib.rglob("*.el")):
 		data = path.read_bytes()
 		relative = path.relative_to(stdlib).as_posix()
 		files.append({"path": relative, "sha256": hashlib.sha256(data).hexdigest()})
-		entries.extend(extract(data.decode("utf-8-sig").replace("\r\n", "\n"), relative))
+		sources[relative] = data.decode("utf-8-sig").replace("\r\n", "\n")
+		entries.extend(extract(sources[relative], relative))
 	validate_module_docs(entries)
 	identities = set()
 	for entry in entries:
@@ -1266,11 +1260,11 @@ def collect(root):
 				raise DocumentationError(f"{entry['source']}:{entry['line']}: unknown @see {section['value']}")
 	documented = {entry['source'] for entry in entries}
 	digest = hashlib.sha256(json.dumps(files, ensure_ascii=False, separators=(",", ":")).encode()).hexdigest()
-	environment, exports = prelude_environment(stdlib, entries)
-	types = type_index(stdlib, entries)
-	module_returns = infer_documented_returns(stdlib, entries, types)
+	environment, exports = prelude_environment(sources, entries)
+	types = type_index(sources, entries)
+	module_returns = infer_documented_returns(sources, entries, types)
 	validate_member_examples(entries, types, module_returns)
-	parameters = lexical_type_scopes(stdlib, entries, types)
+	parameters = lexical_type_scopes(sources, entries, types)
 	return {"environment": environment, "exports": exports, "types": types, "module_return_types": module_returns, "type_parameters": parameters, "source_digest": digest, "files": [file for file in files if file['path'] in documented], "entries": entries, "coverage": {"source_files": len(files), "documented_files": len(documented), "documented_apis": sum(entry['kind'] == 'api' for entry in entries)}}
 
 

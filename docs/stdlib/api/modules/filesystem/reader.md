@@ -32,7 +32,7 @@ class FileReader
 ### 示例：打开文件并读取一小段
 
 ```el
-import { FileReader, openFileReader } from "el:filesystem/index.el"
+import { FileReader, openFileReader } from "el:filesystem/low-level.el"
 let file: FileReader = openFileReader("file:./data.bin")
 try { let prefix = file.read(FileSize.fromAddressUnits(16)) }
 finally { file.close() }
@@ -75,7 +75,7 @@ fn remainingBytesHint(): RemainingCountHint | nil_t
 ### 示例：读取本地文件之前查看可用的字节提示
 
 ```el
-import { FileReader, openFileReader } from "el:filesystem/index.el"
+import { FileReader, openFileReader } from "el:filesystem/low-level.el"
 let reader: FileReader = openFileReader("file:./logo.png")
 try {
 	let hint = reader.remainingBytesHint()

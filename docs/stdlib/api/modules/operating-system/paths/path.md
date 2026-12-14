@@ -6,13 +6,13 @@
 
 ## 原生路径 {#api-cf10f19bd39a545017c3}
 
-源码：`src/stdlib/operating-system/paths/path.el:1` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/operating-system/paths/path.el#L1)
+源码：`src/stdlib/operating-system/paths/path.el:2` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/operating-system/paths/path.el#L2)
 
 提供原生文件系统路径表示和操作。
 
 ## Path {#api-c0394889c4c86e2384bc}
 
-源码：`src/stdlib/operating-system/paths/path.el:187` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/operating-system/paths/path.el#L187)
+源码：`src/stdlib/operating-system/paths/path.el:188` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/operating-system/paths/path.el#L188)
 
 表示原生文件系统路径；支持查询父路径、名称及使用 / 拼接路径。
 

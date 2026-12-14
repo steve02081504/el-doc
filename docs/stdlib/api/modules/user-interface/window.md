@@ -41,34 +41,40 @@ let window = showWindow(element("label", "欢迎"))
 runWindow(window)
 ```
 
-<span id="api-3906d489e4796caf3b0c"></span>
+## showWindow {#api-3906d489e4796caf3b0c}
 
-## showWindow~definition {#api-7620d642b498e399181d}
+源码：`src/stdlib/user-interface/window.el:176` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/window.el#L176)
 
-源码：`src/stdlib/user-interface/window.el:165` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/window.el#L165)
-
-根据界面定义创建并显示原生窗口，安装默认主题刷新。
+直接显示文本、界面定义或表格数据。只有 layout 会作为界面描述解析。
 
 ```el-signature
-export fn showWindow(definition: Definition, title: Text = "EL", width: Number = 480, height: Number = 360)
+export fn showWindow(content = nil, title: Text = "EL", width: Number = 480, height: Number = 360, layout: Text | nil_t = nil)
 ```
 
-**参数**：definition 窗口根定义。
+**参数**：content 窗口内容。有布局时绑定到 `<data/>`，无绑定的布局可省略内容。
 
-**参数**：title 窗口标题。
+**参数**：title 默认窗口标题，布局可声明自己的标题。
 
 **参数**：width 初始宽度。
 
 **参数**：height 初始高度。
 
-**返回值**：新建窗口句柄。
+**参数**：layout 可选的受限界面描述文本。
 
-**失败与异常**：当前目标没有原生窗口实现或窗口创建失败时抛出错误。
+**返回值**：安装默认主题的新窗口。
 
-### 示例：显示一个简单窗口
+### 示例：显示文字
 
 ```el
-let window = showWindow(element("label", "欢迎"), "问候", 480, 320)
+let window = showWindow("欢迎", title: "问候")
+runWindow(window)
+```
+
+### 示例：在布局中显示表格
+
+```el
+// @external rows: Tensor<element: Number>
+let window = showWindow(rows, layout: "<column><data/></column>")
 runWindow(window)
 ```
 
@@ -76,7 +82,7 @@ runWindow(window)
 
 ## runWindow~definition {#api-95c50f058a1ef0f4b539}
 
-源码：`src/stdlib/user-interface/window.el:176` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/window.el#L176)
+源码：`src/stdlib/user-interface/window.el:194` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/window.el#L194)
 
 打开根定义，安装主题并运行事件循环，退出时关闭窗口。
 
@@ -89,89 +95,4 @@ export fn runWindow(root: Definition, title: Text = "EL", width: Number = 480, h
 ```el
 import { label, runWindow } from "el:user-interface/"
 runWindow(label("欢迎"), title: "问候")
-```
-
-## showWindow~data {#api-e81851aac339b39d7c75}
-
-源码：`src/stdlib/user-interface/window.el:193` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/window.el#L193)
-
-将网格或受支持的数据源包装为数据视图后创建原生窗口。
-
-```el-signature
-export fn showWindow(source, title: Text = "EL", width: Number = 480, height: Number = 360)
-```
-
-**参数**：source 由 dataView 支持的数据源。
-
-**参数**：title 窗口标题。
-
-**参数**：width 初始宽度。
-
-**参数**：height 初始高度。
-
-**返回值**：新建窗口句柄。
-
-### 示例：显示网格数据
-
-```el
-// @external rows: Tensor<element: Number>
-let window = showWindow(rows, "数据")
-runWindow(window)
-```
-
-## showWindow~description {#api-a2854832980685a2c064}
-
-源码：`src/stdlib/user-interface/window.el:211` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/window.el#L211)
-
-将受限的界面描述文本解析为对象图，再创建原生窗口。
-
-```el-signature
-export fn showWindow(description: Text, title: Text = "EL", width: Number = 480, height: Number = 360)
-```
-
-**参数**：description 界面描述文本，不会作为 EL 源码求值。
-
-**参数**：title 窗口标题。
-
-**参数**：width 初始宽度。
-
-**参数**：height 初始高度。
-
-**返回值**：新建窗口句柄。
-
-**失败与异常**：描述格式错误或窗口创建失败时抛出错误。
-
-### 示例：从描述创建窗口
-
-```el
-let window = showWindow("column { label: \\\"你好\\\" }", "问候")
-runWindow(window)
-```
-
-## showWindow~description-data {#api-a2a3a0d3094ea4e44215}
-
-源码：`src/stdlib/user-interface/window.el:229` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/window.el#L229)
-
-将描述文本解析为对象图，并把数据源作为描述中的显式绑定。
-
-```el-signature
-export fn showWindow(description: Text, source, width: Number = 480, height: Number = 360)
-```
-
-**参数**：description 界面描述文本。
-
-**参数**：source 绑定到描述中的数据视图数据源。
-
-**参数**：width 初始宽度。
-
-**参数**：height 初始高度。
-
-**返回值**：新建窗口句柄。
-
-### 示例：在描述窗口中绑定数据
-
-```el
-// @external rows: Tensor<element: Number>
-let window = showWindow("column { grid: $0 }", rows)
-runWindow(window)
 ```

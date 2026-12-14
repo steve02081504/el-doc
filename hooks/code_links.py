@@ -3,12 +3,12 @@
 from bisect import bisect_right
 from collections import defaultdict
 from dataclasses import dataclass
+from functools import cache
 import hashlib
 import importlib.util
 from html import escape, unescape
 from html.parser import HTMLParser
 import json
-import os
 from pathlib import Path
 import posixpath
 import re
@@ -307,6 +307,13 @@ def code_imports(stream):
 			if position >= len(code) or code[position][1] != "}":
 				continue
 			position += 1
+		elif value == "export" and prefix.isidentifier():
+			position += 1
+			alias = prefix
+			if position + 1 < len(code) and code[position][1] == "as":
+				alias = code[position + 1][1]
+				position += 2
+			names.append((prefix, alias, start))
 		elif kind == "literal" and prefix.startswith("/"):
 			pattern = prefix[1:-1]
 			position += 1
@@ -826,6 +833,8 @@ def code_targets(code, catalog, source=None, *, report=None, setup="", check_mar
 				callee = resolved.get(opening - 1)
 				if callee and callee.value_type:
 					resolved[index] = callee
+		if report and value == "import" and previous in ("lazy", "export") and following != "(":
+			report(offset, f"unsupported {previous} import declaration; name imports are on demand and re-exports use export directly")
 		if report and value in ("&&", "||"):
 			report(offset, f"{value!r} is not an EL operator; use {value[0]!r}")
 		if report and value in ("let", "const") and following == "=":
@@ -918,6 +927,13 @@ class CodeLinker(HTMLParser):
 		self.stack = []
 		self.code = None
 		self.replacements = []
+		# Zensical repeats the entire navigation tree before every article.
+		# Keep the original line positions for replacements in the full page.
+		start = html.find("<article")
+		if start > 0 and "language-" not in html[:start]:
+			line_start = html.rfind("\n", 0, start) + 1
+			self.lines = self.lines[bisect_right(self.lines, line_start) - 1:]
+			html = html[line_start:]
 		self.feed(html)
 
 	def raw_offset(self):
@@ -1062,13 +1078,11 @@ class FragmentIndex(HTMLParser):
 			self.ids.add(identity)
 
 
-def on_post_build(config):
+def check_code_targets(pages):
 	"""Validate generated code links against the final HTML, including anchors."""
-	fragments = {}
-	for target in sorted(_used_targets, key=lambda item: (item.path, item.fragment)):
-		if target.path not in fragments:
-			fragments[target.path] = FragmentIndex(Path(_destinations[target.path]).read_text(encoding="utf-8")).ids
-		if target.fragment and target.fragment not in fragments[target.path]:
+	for target in _used_targets:
+		page = pages[Path(_destinations[target.path])]
+		if target.fragment and target.fragment not in page.ids:
 			raise ValueError(f"missing code reference anchor: {target.path}#{target.fragment}")
 
 
@@ -1084,29 +1098,56 @@ class PageIndex(FragmentIndex):
 			self.links.append(attributes["href"])
 
 
-def validate_site(site_dir):
+def validate_site(site_dir, *, page_cache=None, check_targets=False):
 	"""Check actual rendered internal hyperlinks, including generated type links."""
 	site_dir = Path(site_dir).resolve()
 	files = {path for path in site_dir.rglob("*") if path.is_file()}
-	pages = {path: PageIndex(path.read_text(encoding="utf-8")) for path in files if path.suffix == ".html"}
+	pages = {}
+	for path in files:
+		if path.suffix != ".html":
+			continue
+		content = path.read_bytes()
+		if page_cache is None:
+			pages[path] = PageIndex(content.decode("utf-8"))
+			continue
+		digest = hashlib.sha256(content).digest()
+		if path not in page_cache or page_cache[path][0] != digest:
+			page_cache[path] = digest, PageIndex(content.decode("utf-8"))
+		pages[path] = page_cache[path][1]
+	if check_targets:
+		check_code_targets(pages)
+	# Published URLs use case-sensitive POSIX paths, including on a Windows build host.
+	paths = {path.relative_to(site_dir).as_posix() for path in files}
+	by_url = {path.relative_to(site_dir).as_posix(): page for path, page in pages.items()}
+
+	@cache
+	def local_link(href):
+		url = urlsplit(href)
+		if url.scheme or url.netloc or url.path.startswith("/"):
+			return None
+		return unquote(url.path), unquote(url.fragment)
+
 	count = 0
-	for path, page in pages.items():
+	for path, page in by_url.items():
+		parent = posixpath.dirname(path)
 		for href in page.links:
-			url = urlsplit(href)
-			if url.scheme or url.netloc or url.path.startswith("/"):
+			link = local_link(href)
+			if link is None:
 				continue
-			target = Path(os.path.normpath(path.parent / unquote(url.path))) if url.path else path
-			if target / "index.html" in pages:
-				target /= "index.html"
-			if not target.is_relative_to(site_dir) or target not in files:
-				raise ValueError(f"missing site link: {path.relative_to(site_dir)} -> {href}")
-			if url.fragment and target in pages and unquote(url.fragment) not in pages[target].ids:
-				raise ValueError(f"missing site anchor: {path.relative_to(site_dir)} -> {href}")
+			relative, fragment = link
+			target = posixpath.normpath(posixpath.join(parent, relative)) if relative else path
+			index = "index.html" if target == "." else target + "/index.html"
+			if index in by_url:
+				target = index
+			if target not in paths:
+				raise ValueError(f"missing site link: {path} -> {href}")
+			if fragment and target in by_url and fragment not in by_url[target].ids:
+				raise ValueError(f"missing site anchor: {path} -> {href}")
 			count += 1
 	return count
 
 
-def link_site(site_dir, docs_dir, *, use_directory_urls=True):
+def link_site(site_dir, docs_dir, *, use_directory_urls=True, page_cache=None):
 	"""Apply reference links to a built static site without builder plugin APIs."""
 	site_dir, docs_dir = Path(site_dir).resolve(), Path(docs_dir).resolve()
 	files = []
@@ -1135,5 +1176,4 @@ def link_site(site_dir, docs_dir, *, use_directory_urls=True):
 			changed += 1
 	if diagnostics:
 		raise DocumentationError("\n".join(diagnostics))
-	on_post_build(config)
-	return {"linked_pages": changed, "validated_links": validate_site(site_dir)}
+	return {"linked_pages": changed, "validated_links": validate_site(site_dir, page_cache=page_cache, check_targets=True)}

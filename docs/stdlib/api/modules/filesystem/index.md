@@ -8,27 +8,25 @@
 
 源码：`src/stdlib/filesystem/index.el:1` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/index.el#L1)
 
-按逻辑地址读写文件、管理读写会话和发布内容。
+按逻辑地址读写文件和发布内容。
 
 ## readFileAs {#api-cff0ea6ed476cb036085}
 
-源码：`src/stdlib/filesystem/index.el:45` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/index.el#L45)
+源码：`src/stdlib/filesystem/index.el:40` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/index.el#L40)
 
 读取文件字节并使用指定格式解码。
 
 ```el-signature
-export fn readFileAs(format, reference, lock: Bool | nil_t = nil, maximumSize: FileSize | nil_t = nil, requireProtection: Bool = t)
+export fn readFileAs(format, reference, protection: ReadProtection = ReadProtection.Default, maximumSize: FileSize | nil_t = nil)
 ```
 
 **参数**：format 提供 decode 方法的格式对象。
 
 **参数**：reference 文件或 provider 位置引用。
 
-**参数**：lock 传入 t 请求读取期间的防写保护。
+**参数**：protection 默认按字节读取，.None 不请求保护，.Preferred 尽力防写，.Required 要求取得防写保护。
 
 **参数**：maximumSize 可选的最大读取字节数，与格式自身的限制同时生效。
-
-**参数**：requireProtection 默认要求取得所请求的保护。传入 f 允许在保护不可用时继续读取。
 
 **返回值**：格式解码得到的值。
 
@@ -52,19 +50,19 @@ let notes = readFileAs(formats.Text, "file:./notes.txt", maximumSize: 32kd)
 
 ## readOptionalFileAs {#api-1e9c0261ade2b51546c3}
 
-源码：`src/stdlib/filesystem/index.el:63` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/index.el#L63)
+源码：`src/stdlib/filesystem/index.el:58` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/index.el#L58)
 
 读取文件并使用指定格式解码。目标缺失时跳过解码并返回 nil，空文件照常解码。
 
 ```el-signature
-export fn readOptionalFileAs(format, reference, lock: Bool | nil_t = nil, maximumSize: FileSize | nil_t = nil)
+export fn readOptionalFileAs(format, reference, protection: ReadProtection = ReadProtection.Default, maximumSize: FileSize | nil_t = nil)
 ```
 
 **参数**：format 提供 inputSizeLimit 和 decode 方法的格式对象。
 
 **参数**：reference 文件或 provider 位置引用。
 
-**参数**：lock 可选的读取保护配置。
+**参数**：protection 默认按字节读取，.None 不请求保护，.Preferred 尽力防写，.Required 要求取得防写保护。
 
 **参数**：maximumSize 可选的最大读取字节数，与格式自身的限制同时生效。
 
@@ -82,7 +80,7 @@ let config = readOptionalFileAs(formats.JSON, "file:./config.json")
 
 ## writeFileAs {#api-5ea2e001353e67ba555f}
 
-源码：`src/stdlib/filesystem/index.el:80` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/index.el#L80)
+源码：`src/stdlib/filesystem/index.el:75` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/index.el#L75)
 
 使用指定格式编码完整内容。provider 能安全比较时，只写变化的区间，必要时调整文件长度。
 
@@ -112,7 +110,7 @@ writeFileAs(formats.Text, "file:./copy.txt", "already text")
 
 ## exists {#api-d5557a390b8cdcda4bc0}
 
-源码：`src/stdlib/filesystem/index.el:102` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/index.el#L102)
+源码：`src/stdlib/filesystem/index.el:93` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/index.el#L93)
 
 查询逻辑位置当前是否存在。与同一路径的单条 writeFileAs 搭配时，条件由只打开已有文件的结果决定。
 
@@ -140,7 +138,7 @@ if (exists(path)) { discard(writeFileAs(formats.Text, path, "updated")) }
 
 ## removeFile {#api-9fe2fe3278290a7205a1}
 
-源码：`src/stdlib/filesystem/index.el:115` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/index.el#L115)
+源码：`src/stdlib/filesystem/index.el:106` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/index.el#L106)
 
 删除指定文件。
 
@@ -165,7 +163,7 @@ removeFile("file:./temporary.txt")
 
 ## replaceFile {#api-801d5c08c7f9a46b97dd}
 
-源码：`src/stdlib/filesystem/index.el:126` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/index.el#L126)
+源码：`src/stdlib/filesystem/index.el:117` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/index.el#L117)
 
 将源文件原子替换到目标位置。
 
@@ -190,7 +188,7 @@ replaceFile("file:./report.tmp", "file:./report.txt")
 
 ## copyFile {#api-3600e50270be961b4bb9}
 
-源码：`src/stdlib/filesystem/index.el:143` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/index.el#L143)
+源码：`src/stdlib/filesystem/index.el:134` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/index.el#L134)
 
 将源文件内容复制到目标位置。同一 provider 支持 `copy-file` 时可分块复制。
 
@@ -218,7 +216,7 @@ console.stdout.writeLine(copied)
 
 ## publishFileAs {#api-9ade59f34a4d7ffcf8cd}
 
-源码：`src/stdlib/filesystem/index.el:190` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/index.el#L190)
+源码：`src/stdlib/filesystem/index.el:181` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/index.el#L181)
 
 编码并完整写入暂存文件，关闭成功后原子替换目标。
 

@@ -31,7 +31,7 @@ let pointer = null_pointer()
 
 ## byte_load {#api-d255f2a912ce7e585dc1}
 
-源码：`src/stdlib/memory/storage/raw.el:51` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/storage/raw.el#L51)
+源码：`src/stdlib/memory/storage/raw.el:52` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/storage/raw.el#L52)
 
 按原始存储偏移读取一个目标字节。调用方须保证该位置可读。
 
@@ -53,7 +53,7 @@ fn readFirstByte(buffer: ptr): Number {
 
 ## byte_store {#api-5ee41bf147840ce929cc}
 
-源码：`src/stdlib/memory/storage/raw.el:62` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/storage/raw.el#L62)
+源码：`src/stdlib/memory/storage/raw.el:63` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/storage/raw.el#L63)
 
 按原始存储偏移写入一个目标字节。调用方须保证该位置可写。
 
@@ -75,7 +75,7 @@ fn clearFirstByte(buffer: ptr) {
 
 ## scalar_load {#api-434a60afcb17b8b68d9c}
 
-源码：`src/stdlib/memory/storage/raw.el:70` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/storage/raw.el#L70)
+源码：`src/stdlib/memory/storage/raw.el:71` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/storage/raw.el#L71)
 
 从 pointer 的 byte_offset 处读取标量；调用方须保证存储有效、范围和对齐满足原生访问要求。
 
@@ -94,7 +94,7 @@ fn readScalar(pointer: ptr) { return scalar_load(pointer, 0) }
 
 ## scalar_store {#api-fd0e9c100c89857ad579}
 
-源码：`src/stdlib/memory/storage/raw.el:78` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/storage/raw.el#L78)
+源码：`src/stdlib/memory/storage/raw.el:79` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/storage/raw.el#L79)
 
 向 pointer 的 byte_offset 处写入标量；调用方须保证存储可写且范围、对齐满足原生访问要求。
 

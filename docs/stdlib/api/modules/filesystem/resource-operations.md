@@ -33,7 +33,7 @@ export fn openFileReader(reference, lock: Bool | nil_t = nil): FileReader
 ### 示例：打开文件读取器
 
 ```el
-import { openFileReader } from "el:filesystem/"
+import { openFileReader } from "el:filesystem/low-level.el"
 let reader = openFileReader("file:./logo.png")
 let bytes = reader.read(8kd)
 reader.close()
@@ -62,7 +62,7 @@ export fn openRandomFileReader(reference, lock: Bool | nil_t = nil): FileReader
 ### 示例：按需读取文件内容
 
 ```el
-import { openRandomFileReader } from "el:filesystem/"
+import { openRandomFileReader } from "el:filesystem/low-level.el"
 let reader = openRandomFileReader("file:./archive.bin")
 let prefix = reader.readAt(0dit, FileSize.fromAddressUnits(8))
 reader.close()
@@ -89,7 +89,7 @@ export fn openFileWriter(reference): FileWriter
 ### 示例：打开文件写入器
 
 ```el
-import { openFileWriter } from "el:filesystem/"
+import { openFileWriter } from "el:filesystem/low-level.el"
 let writer = openFileWriter("file:./output.bin")
 writer.write(@[72, 105])
 writer.close()
@@ -122,7 +122,7 @@ export fn withFileReaderAsync(owner: ActivityOwner, reference, work, randomAcces
 ### 示例：异步读取文件开头
 
 ```el
-import { withFileReaderAsync } from "el:filesystem/"
+import { withFileReaderAsync } from "el:filesystem/low-level.el"
 let owner = ActivityOwner()
 try {
     let prefix = withFileReaderAsync(owner, "image.bin", reader => reader.read(8dit)).get()
@@ -152,7 +152,7 @@ export fn withFileWriterAsync(owner: ActivityOwner, reference, work)
 ### 示例：写出两个地址单元并等待文件关闭
 
 ```el
-import { withFileWriterAsync } from "el:filesystem/"
+import { withFileWriterAsync } from "el:filesystem/low-level.el"
 let owner = ActivityOwner()
 try {
     let receipt = withFileWriterAsync(owner, "output.bin", writer => writer.write(@[65, 66])).get()
@@ -182,7 +182,7 @@ export fn readFileBuffer(reference, maximumSize: FileSize | nil_t = nil): FileBu
 ### 示例：读取并释放文件缓冲区
 
 ```el
-import { readFileBuffer } from "el:filesystem/"
+import { readFileBuffer } from "el:filesystem/low-level.el"
 let buffer = readFileBuffer("file:./image.bin")
 let size = buffer.count
 buffer.close()
