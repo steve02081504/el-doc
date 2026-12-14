@@ -9,13 +9,15 @@
 </div>
 <div class="el-hero__code" markdown>
 ```el
-fn greet(name: Text = "world") => "hello " + name
+import { label, runWindow } from "el:user-interface/"
 
-console.stdout.writeLine(greet())
-console.info.value(@{ language: "EL" })
+let greeting = label("你好，EL！")
+runWindow(greeting, title: "第一个窗口")
 ```
 </div>
 </div>
+
+把示例保存为 `hello.el`，在已配置标准库的项目中用 `el run hello.el` 试开原生窗口。继续做一个[带按钮的计数器](practice/gui-app.md)，或查看[网页构建支持范围](stdlib/gui.md#browser-target)。这段 GUI 示例尚未完成浏览器端验收。
 
 ## EL 是什么味道
 
@@ -24,7 +26,7 @@ console.info.value(@{ language: "EL" })
 - **资源规则是语言的一部分。** 对象明确选择复制还是共享，构造与析构有固定时机，需要时能直接指定存储位置与借用来源。
 - **Debug 护具穿满，Release 跑得快。** 两种模式共用一条优化流水线；安全检查可以关闭，但语言合同不会因此改变。
 
-想先看它长什么样，读[15 分钟速览](tour.md)；想直接动手，去[安装与第一个程序](getting-started.md)。
+想先看它长什么样，读[15 分钟速览](tour.md)；想直接动手，去[准备工具与第一个程序](getting-started.md)。
 
 ## 参考目录
 

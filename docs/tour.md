@@ -7,7 +7,7 @@
     - 写出函数、集合、类、错误处理和并发的最小例子
     - 说清三处最容易从别的语言带过来的错觉
 
-    <span class="el-chip">⏱ 约 15 分钟</span> <span class="el-chip">前置：[安装与第一个程序](getting-started.md)</span>
+    <span class="el-chip">⏱ 约 15 分钟</span> <span class="el-chip">前置：[准备工具与第一个程序](getting-started.md)</span>
 
 这一页适合已经会编程、想快速比较写法的读者。第一次学编程时，先走[零基础路线](beginner/index.md)，不用在一页里同时掌握函数、类和并发。下面各段是独立片段，不需要依次拼进同一个文件。
 

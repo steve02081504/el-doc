@@ -5,6 +5,7 @@
   var script = document.currentScript;
   var siteRoot = new URL("../", script ? script.src : window.location.href);
   var pages = [];
+  var routes = [];
 
   function render() {
     var content = document.querySelector(".md-content__inner");
@@ -36,7 +37,12 @@
 
   function pick() {
     var here = new URL(window.location.href).pathname;
-    var all = pages.map(function (url) {
+    var route = routes.find(function (group) {
+      return group.length > 1 && group.some(function (path) {
+        return new URL(path, siteRoot).pathname === here;
+      });
+    });
+    var all = (route || pages).map(function (url) {
       return new URL(url || ".", siteRoot);
     });
     var candidates = all.filter(function (url) {
@@ -47,6 +53,10 @@
   }
 
   function load() {
+    fetch(new URL("assets/learning-groups.json", siteRoot))
+      .then(function (response) { return response.json(); })
+      .then(function (groups) { routes = Object.values(groups); })
+      .catch(function () { routes = []; });
     fetch(new URL("assets/random-pages.json", siteRoot), { cache: "no-cache" })
       .then(function (response) {
         if (!response.ok) throw new Error("random page list unavailable");

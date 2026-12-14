@@ -29,7 +29,7 @@ python scripts/build_site.py serve
 | 工具链参考 | `docs/toolchain.md` 与实现边界说明 |
 | 教程与指南 | `docs/tutorials/index.md`；原有 `beginner/`、`language/`、`stdlib/` 和 `practice/` 页面保留 URL |
 
-参考页按查询主题组织，不要求按章节顺序阅读。教程集中在导航中的一个分区，继续保留学习路线和练习。
+参考页按查询主题组织，不要求按章节顺序阅读。入门和实战按导航生成阅读路线。语言与标准库各自收录指南和参考。
 
 ## 从源码生成标准库参考
 
@@ -55,7 +55,7 @@ python scripts/build_site.py build
 
 ## 站点功能与发布
 
-`hooks/el_lexer.py` 注册 EL 代码高亮；`hooks/random_pages.py` 与 `docs/assets/random-page.js` 提供随机页面；`docs/assets/learning.js` 提供本机阅读记录与进度组件，教程可按需使用。样式位于 `docs/stylesheets/extra.css`。
+`hooks/el_lexer.py` 注册 EL 代码高亮；`hooks/random_pages.py` 与 `docs/assets/random-page.js` 优先推荐同路线文章，其余页面从人工编写的内容中选取；`docs/assets/learning.js` 提供本机阅读记录与进度组件，教程可按需使用。样式位于 `docs/stylesheets/extra.css`。
 
 `hooks/code_links.py` 使用生成的声明模型，把 EL 代码块中的标准环境名字、可确定的导入和成员链接到参考条目，关键词链接到语言参考。构建时报告缺少导出或 API 注释的名字，并检查生成链接的页面和锚点。需要上文绑定的示例使用 `// @external` 声明名称与类型。按住 Alt 可显示代码块里的所有链接。正文和代码块中的站内文档链接都支持悬浮和键盘焦点速览。
 

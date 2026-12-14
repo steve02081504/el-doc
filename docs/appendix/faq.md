@@ -200,9 +200,9 @@ fn fetchConfig(url: Text) {
 
 ### 能编译成网页吗？
 
-源码中的原生编译入口会拒绝 `wasm32-browser`。浏览器目标的设计是把 wasm 内嵌进一个可直接打开的 HTML 文件，由 EL 在 Canvas 上绘制界面，浏览器提供输入事件、字体度量与语义 DOM。GUI 的浏览器后端仍待实现。
+可以为满足入口与运行时约束的程序生成单文件 HTML。参见[构建命令和限制](../stdlib/gui.md#browser-target)。
 
-写界面时不用为此换写法：按[图形界面](../stdlib/gui.md)的对象图与元素 API 写，目标接入后同一份界面就能出网页。
+普通窗口示例仍需单独验证浏览器构建、绘制和交互。
 
 详见 [图形界面](../stdlib/gui.md) 与 [规范与实现边界](implementation-status.md)。
 

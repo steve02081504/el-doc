@@ -657,48 +657,6 @@ pre {
   display: none;
 }
 
-.el-progress__head {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.2rem 0.6rem;
-  align-items: baseline;
-  justify-content: space-between;
-}
-
-.el-progress__count {
-  margin: 0;
-  font-size: 0.96rem;
-  font-weight: 800;
-  letter-spacing: -0.01em;
-}
-
-.el-progress__count small {
-  color: var(--md-default-fg-color--light);
-  font-size: 0.66rem;
-  font-weight: 600;
-}
-
-.el-progress__label {
-  margin: 0;
-  color: var(--md-default-fg-color--light);
-  font-size: 0.66rem;
-}
-
-.el-progress__track {
-  height: 0.38rem;
-  overflow: hidden;
-  border-radius: 999px;
-  background: var(--md-default-fg-color--lightest);
-}
-
-.el-progress__fill {
-  width: 0;
-  height: 100%;
-  border-radius: 999px;
-  background: linear-gradient(90deg, var(--el-accent), var(--el-cyan));
-  transition: width 420ms ease;
-}
-
 .el-progress__resume {
   margin: 0;
   font-size: 0.72rem;
@@ -721,10 +679,6 @@ pre {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .el-progress__fill {
-    transition: none;
-  }
-
   .el-card,
   .el-card__num {
     transition: none;
@@ -846,4 +800,17 @@ pre {
 [data-type-results] {
 	max-height: 20rem;
 	overflow: auto;
+}
+
+.el-routes {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  gap: .45rem 1rem;
+  align-items: center;
+  margin-block: .8rem;
+}
+
+.el-routes progress {
+  width: 100%;
+  accent-color: var(--md-accent-fg-color);
 }

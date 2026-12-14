@@ -1,14 +1,8 @@
-/* Reading progress: a thin scroll bar plus the landing page's "continue" card.
- *
- * Two small promises to the reader: the page visibly advances while you read,
- * and the tutorial remembers where you stopped. Everything stays in
- * localStorage; nothing is sent anywhere.
- */
+/* Keep route visits separate from the scroll indicator on individual pages. */
 (function () {
   "use strict";
 
   var STORE_KEY = "el-doc-progress-v1";
-  var MAX_ENTRIES = 80;
   var script = document.currentScript;
   var siteRoot = new URL("../", script ? script.src : window.location.href);
 
@@ -36,97 +30,54 @@
     return path.replace(/index\.html$/, "");
   }
 
+  var groups = {};
+  var lessons = new Set();
+
   function visitCurrentPage() {
     var key = siteRelativePath(window.location.href);
-    if (key === "404.html") return;
+    if (!lessons.has(key)) return;
     var heading = document.querySelector(".md-content h1");
     var data = store();
     data[key] = {
-      title: (heading ? heading.textContent : document.title)
-        .replace(/[\u00b6#]/g, "")
-        .trim(),
+      title: (heading ? heading.textContent : document.title).replace(/¶/g, "").trim(),
       at: Date.now(),
     };
-    var keys = Object.keys(data);
-    if (keys.length > MAX_ENTRIES) {
-      keys
-        .sort(function (a, b) {
-          return data[a].at - data[b].at;
-        })
-        .slice(0, keys.length - MAX_ENTRIES)
-        .forEach(function (old) {
-          delete data[old];
-        });
-    }
     remember(data);
-  }
-
-  var pageList = null;
-  function loadPages() {
-    if (!pageList) {
-      pageList = fetch(new URL("assets/random-pages.json", siteRoot), { cache: "no-cache" })
-        .then(function (response) {
-          if (!response.ok) throw new Error("page list unavailable");
-          return response.json();
-        })
-        .then(function (urls) {
-          return urls.map(function (url) {
-            return siteRelativePath(new URL(url || ".", siteRoot).href);
-          });
-        })
-        .catch(function () {
-          return [];
-        });
-    }
-    return pageList;
   }
 
   function renderProgress() {
     var box = document.querySelector("[data-el-progress]");
-    if (!box) return;
-    loadPages().then(function (pages) {
-      if (!pages.length) {
-        box.hidden = true;
-        return;
-      }
-      var data = store();
-      var visited = pages.filter(function (page) {
-        return data[page];
-      }).length;
-      var count = box.querySelector("[data-el-progress-count]");
-      var total = box.querySelector("[data-el-progress-total]");
-      var fill = box.querySelector("[data-el-progress-fill]");
-      var resume = box.querySelector("[data-el-progress-resume]");
-      var reset = box.querySelector("[data-el-progress-reset]");
-      if (count) count.textContent = String(visited);
-      if (total) total.textContent = " / " + pages.length + " 页";
-      if (fill) fill.style.width = Math.round((visited / pages.length) * 100) + "%";
-
-      var here = siteRelativePath(window.location.href);
-      var latest = Object.keys(data)
-        .filter(function (page) {
-          return page !== here && data[page] && pages.indexOf(page) !== -1;
-        })
-        .sort(function (a, b) {
-          return data[b].at - data[a].at;
-        })[0];
-      if (resume && latest !== undefined) {
-        var link = document.createElement("a");
-        link.href = new URL(latest, siteRoot).href;
-        link.textContent = "继续读：" + data[latest].title;
-        resume.replaceChildren("上次读到 ", link);
-        resume.hidden = false;
-      }
-
-      if (reset && !reset.dataset.bound) {
-        reset.dataset.bound = "1";
-        reset.addEventListener("click", function () {
-          remember({});
-          renderProgress();
-        });
-      }
-      box.hidden = false;
+    if (!box || !lessons.size) return;
+    var data = store();
+    var list = box.querySelector("[data-el-routes]");
+    list.replaceChildren();
+    Object.entries(groups).forEach(function ([name, pages]) {
+      var count = pages.filter(function (page) { return data[page]; }).length;
+      var link = document.createElement("a");
+      link.href = new URL(pages.find(function (page) { return !data[page]; }) || pages[0], siteRoot).href;
+      link.textContent = name + " · " + count + " / " + pages.length;
+      var meter = document.createElement("progress");
+      meter.setAttribute("aria-label", name);
+      meter.max = pages.length;
+      meter.value = count;
+      list.append(link, meter);
     });
+    var latest = Array.from(lessons).filter(function (page) { return data[page]; })
+      .sort(function (a, b) { return data[b].at - data[a].at; })[0];
+    var resume = box.querySelector("[data-el-progress-resume]");
+    resume.replaceChildren();
+    resume.hidden = !latest;
+    if (latest) {
+      var link = document.createElement("a");
+      link.href = new URL(latest, siteRoot).href;
+      link.textContent = data[latest].title;
+      resume.append("上次打开的教程 · ", link);
+    }
+    box.querySelector("[data-el-progress-reset]").onclick = function () {
+      remember({});
+      renderProgress();
+    };
+    box.hidden = false;
   }
 
   var bar = null;
@@ -177,4 +128,15 @@
   }
 
   start();
+  fetch(new URL("assets/learning-groups.json", siteRoot))
+    .then(function (response) {
+      if (!response.ok) throw new Error("learning routes unavailable");
+      return response.json();
+    })
+    .then(function (routes) {
+      groups = routes;
+      lessons = new Set(Object.values(groups).flat());
+      render();
+    })
+    .catch(function () { /* Keep the scroll indicator usable offline. */ });
 })();

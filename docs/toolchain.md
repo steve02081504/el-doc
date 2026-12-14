@@ -73,7 +73,7 @@ el build src/main.el --target linux-x64 -o build/app
 el build src/main.el --artifact eir -o build/app.eir
 ```
 
-`--artifact` 接受 `executable`、`shared-library`、`eir` 和 `llvm-ir`。原生目标与跨链接所需的驱动、SDK 见[原生目标矩阵](https://github.com/steve02081504/el/blob/master/docs/implementation/compiler/hosted-targets.md)。`wasm32-browser` 尚未接入，见[图形界面](stdlib/gui.md)。
+`--artifact` 接受 `executable`、`shared-library`、`eir` 和 `llvm-ir`。原生目标与跨链接所需的驱动、SDK 见[原生目标矩阵](https://github.com/steve02081504/el/blob/master/docs/implementation/compiler/hosted-targets.md)。`wasm32-browser` 使用受限入口，见[网页构建](stdlib/gui.md#browser-target)。
 
 ### 模块来源也能按目标选
 

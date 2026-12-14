@@ -45,6 +45,8 @@ def build():
     config = yaml.safe_load((ROOT / "mkdocs.yml").read_text(encoding="utf-8"))
     config["site_dir"] = "site"
     config["docs_dir"] = str(ROOT / "docs")
+    routes = load_hook("random_pages")
+    groups = routes.learning_groups(config["nav"])
     load_hook("api_navigation").expand_navigation(config)
     config["docs_dir"] = "docs"
     load_hook("el_lexer")
@@ -56,7 +58,7 @@ def build():
     finally:
         config_path.unlink()
     site = ROOT / "site"
-    load_hook("random_pages").write_page_list(ROOT / "docs", site)
+    routes.write_page_list(ROOT / "docs", site, groups)
     links = load_hook("code_links")
     page_cache = {}
     result = links.link_site(site, ROOT / "docs", page_cache=page_cache)
@@ -80,4 +82,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-

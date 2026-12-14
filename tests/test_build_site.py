@@ -39,11 +39,27 @@ class SiteAssetsTest(unittest.TestCase):
             root = Path(temp)
             docs = root / "docs"
             (docs / "guide").mkdir(parents=True)
-            for path in ("index.md", "404.md", "guide/index.md", "guide/start.md"):
+            for path in ("index.md", "404.md", "guide/index.md", "guide/start.md", "stdlib/api/index.md"):
+                (docs / path).parent.mkdir(parents=True, exist_ok=True)
                 (docs / path).write_text("# Page", encoding="utf-8")
-            load("random_pages").write_page_list(docs, root / "site")
+            load("random_pages").write_page_list(docs, root / "site", {})
             pages = json.loads((root / "site/assets/random-pages.json").read_text(encoding="utf-8"))
-            self.assertEqual(pages, ["", "guide/", "guide/start/"])
+            self.assertEqual(pages, ["guide/", "guide/start/"])
+
+    def test_learning_routes_cover_each_lesson_once(self):
+        import yaml
+
+        nav = yaml.safe_load((ROOT / "mkdocs.yml").read_text(encoding="utf-8"))["nav"]
+        routes = load("random_pages").learning_groups(nav)
+        pages = [page for route in routes.values() for page in route]
+        self.assertTrue(all(routes.values()))
+        self.assertEqual(len(pages), len(set(pages)))
+        expected = {"getting-started/", "beginner/"}
+        for folder in ("practice", "beginner"):
+            expected.update(f"{folder}/{file.stem}/" for file in (ROOT / "docs" / folder).glob("*.md")
+                            if file.name != "index.md")
+        self.assertEqual(set(pages), expected)
+        self.assertEqual(routes["入门"][:2], ["beginner/", "getting-started/"])
 
     def test_navigation_includes_generated_modules(self):
         with tempfile.TemporaryDirectory() as temp:

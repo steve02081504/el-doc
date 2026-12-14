@@ -359,9 +359,4 @@ fn addOne(n: DemoNat): (demoAdd(n, succ(demoZero)) = succ(n)) => prove {
 - `all` 管分支、`case` 管控制、`calc`／`rewrite` 管等式推理；它们都只产生候选，内核重检才算数。
 - 洞让证明无法发布，`admit` 让证明带着假设发布并留下依赖；两者都不等于证明。
 
-## 下一站：[矩阵与数值脚本](numerics.md)
-
-> 证明关心“对所有输入都成立”，而数值脚本关心“这一组输入算出的结果够不够准”。同一门语言怎么处理这两种完全不同的确定性？
-
-- 主推进：[矩阵与数值脚本](numerics.md)：从 `solve` 到矩阵字面量、逐元素运算与精确／浮点两条路径。
-- 想补普通控制流：[控制流](../language/control-flow.md)：分支、模式匹配与块体返回值。
+更多例子见[语言参考](../reference/language/index.md)。

@@ -9,7 +9,7 @@
 
     <span class="el-chip">⏱ 约 15 分钟</span> <span class="el-chip">前置：[值与类型](../language/values.md)</span>
 
-这一页讲**原生窗口**，入口在 `el:user-interface/index.el`。网页产物（`wasm32-browser`）尚未接入，见最后一节；规范第 9 章是目标合同，本页以源码为准，`class` 与词法绑定会标“实现状态”。
+这一页讲**原生窗口**，入口在 `el:user-interface/index.el`。网页目标的入口与运行时限制见[浏览器构建](#browser-target)；规范第 9 章是目标合同，本页以源码为准，`class` 与词法绑定会标“实现状态”。
 
 ## 最小窗口：先让它出现
 
@@ -170,21 +170,23 @@ Windows 后端会合并迟到 tick，所以 `every` 是近似的界面节奏，�
 !!! note "实现状态：桌面无障碍"
     Windows UI Automation、X11 AT-SPI 和 macOS AppKit 源码已接入文本范围几何查询。Windows 还接入了范围移动、文本搜索和滚动对齐。跨平台仍要验收混排、屏幕坐标与读屏交互。
 
-## 可选 · 深入：同一份界面，也出网页
+## 哪些程序能生成单文件网页？ {#browser-target}
 
-界面不绑死在系统窗口上：换掉平台层就能在别处显示。目标里的浏览器后端把整份程序编译成一个 HTML 文件：wasm 内嵌，不需要服务器、构建工具或外部运行时，`file://` 双击就能跑；视觉由 EL 用 Canvas 自绘，浏览器只提供画布、输入事件、字体度量和不可见的语义 DOM，不用可见 DOM/CSS 排版，标签描述也不当 HTML 执行。文件、目录、时间、随机与摘要由页面胶水换成浏览器实现，语言层调用面不变。
+浏览器目标将 WebAssembly 与宿主脚本装入同一份 HTML。对符合入口要求的源文件，构建命令如下。
 
+```sh
+el build input.el --target wasm32-browser -o out.html
+```
 
-默认入口是 Canvas 自绘的控制台窗口；调用 `showWindow` 时，同一张定义图在页面里布局、绘制、命中与响应输入。页面还能内嵌开发链，`el repl`、`eval`、`el build` 都在浏览器里跑。
+当前[浏览器目标说明](https://github.com/steve02081504/el/blob/master/docs/implementation/platforms/wasm-target.md)限定了可达代码和宿主导入。程序导出无参数、无返回值的 `el_main`，或成对导出 `el_boot` 和 `el_boot_buffer`。普通托管对象、任务和模块初始化还受到限制。
 
-!!! note "实现状态：这条产物链路尚未接入"
-    当前编译器把 `wasm32-browser` 当未接入目标直接拒绝，GUI 也没有浏览器后端；本页其余行为以原生后端源码为准，目标合同见规范的 GUI-52 与 wasm 目标设计文档。
+标准库已有[浏览器窗口后端](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/platform/wasm/window.el)。本页的窗口示例依赖普通对象和顶层执行，不能据此推断它们已能直接用上面的命令构建。核对 GUI 时还要打开产物，实际检查绘制、焦点、输入和重绘。
 
 ## 带走这三样
 
 - 界面是 `Definition` 对象图；两种入口构造同一套对象，但只有元素对象 API 能挂事件。
 - 改公开字段会在下一帧合并重绘；节点用 `getById` 查，句柄随窗口关闭失效。
-- 样式只认 `LayoutStyle` 与 `theme`；`class`、自动绑定、网页产物都还没实现。
+- 样式只认 `LayoutStyle` 与 `theme`；`class`、自动绑定的支持范围见上文。
 
 ## 下一站：声音与音频
 

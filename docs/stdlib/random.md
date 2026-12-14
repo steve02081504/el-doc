@@ -23,7 +23,7 @@ for (let songIndex in order) {
 
 预期会打印四行，0、1、2、3 各出现一次，次序可以不同。一轮耗尽后，直接调用同一个游标的 [`next()`](api/modules/random/shuffled-indices.md#api-b0b947830c349ff074e0) 会返回 `nil`。下面的例子用它只取一首。
 
-??? question "如果每首都用 `rand.between(0, 3)` 来选呢？"
+??? question "如果每首都用 `rand.integer(4)` 来选呢？"
     每次都从四个编号里抽，可能得到 2、2、0、2。如果已有一份小歌单，且可以改动数组顺序，也可以用 `rand.shuffle(songs)` 原地打乱，再从头读。游标适合曲库能按编号读取、又不想先生成一份乱序编号表的情况。
 
 ## 播到一半，把两首新歌加进来
