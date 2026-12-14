@@ -213,14 +213,14 @@ console.stdout.writeLine(a + b)
 
 ## 完整例子：解析失败回退
 
-用 `parseAs(formats.JSON, source)` 读取失败时抛 `ParseError`；`try` 表达式可以直接把“解析失败就退回空对象”写成一个值。
+用 `validateAndParseAs(formats.JSON, source)` 读取失败时抛 `ParseError`；`try` 表达式可以直接把“解析失败就退回空对象”写成一个值。
 
 ```el
-import { formats, parseAs, DocumentValue } from "el:formats/"
+import { formats, validateAndParseAs, DocumentValue } from "el:formats/"
 
 fn settingsFrom(source: Text): DocumentValue {
 	return try {
-		parseAs(formats.JSON, source)
+		validateAndParseAs(formats.JSON, source)
 	} catch {
 		DynamicObject()
 	}

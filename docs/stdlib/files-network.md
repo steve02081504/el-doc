@@ -152,6 +152,8 @@ writeFileAs(formats.Text, "file:./copy.txt", "already text")
 !!! note "JSON 与 EL 序列化的用途"
     JSON 编码只接受编码器支持的值，并受格式预算限制。需要按 EL 序列化合同保存结构化值时，使用语言规范第 15 章的 EOL/EOD 入口生成文本或字节，再交给显式写入。
 
+如果你已经知道结果应该有哪些字段，可以给格式加上 `.of(User)`，也可以只选择需要的字段。见[按类型读取 JSON 与表格](typed-formats.md)。
+
 ## INI 配置：节和键保留名字，值保持文本
 
 下面是一个完整的内存解析示例；`readField` 也可以读取 INI 返回的动态对象成员：
@@ -224,7 +226,7 @@ console.stdout.writeLine(response.text())
 
 ### 一步取到解码后的结果
 
-`fetchAs(format, url, options)` 等于“请求 + 检查状态 + 解码”，状态不在 2xx 时直接抛 `HttpStatusError`：
+`fetchAs(format, url, options)` 检查 HTTP 状态，并按服务端约定直接读取响应体。状态不在 2xx 时抛 `HttpStatusError`。还需要确认正文格式时用 `fetchAndValidateAs`。
 
 ```el
 let config = fetchAs(formats.JSON, "https://example.com/config.json", HttpOptions(@{ timeout: 5s }))

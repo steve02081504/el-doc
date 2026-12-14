@@ -48,6 +48,11 @@
 <span class="el-card__meta">12 分钟 · 必读</span>
 </div>
 <div class="el-card" markdown>
+### [按类型读取 JSON 与表格](typed-formats.md)
+直接读取类和数组，选出需要的字段，找到类型不对的值。
+<span class="el-card__meta">8 分钟 · 按需阅读</span>
+</div>
+<div class="el-card" markdown>
 ### [图形界面](gui.md)
 同一份 GUI 代码既能开系统窗口，也能出单文件网页，界面由 EL 自绘。
 <span class="el-card__meta">15 分钟 · 看兴趣</span>

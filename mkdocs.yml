@@ -214,6 +214,7 @@ nav:
               - 用推导式列出组合: stdlib/comprehensions.md
               - 从遍历到函数组合: stdlib/function-composition.md
               - 文件与网络: stdlib/files-network.md
+              - 按类型读取 JSON 与表格: stdlib/typed-formats.md
               - Path 与 Location: stdlib/path-and-location.md
               - 发行地区与内容开关: stdlib/culture.md
               - 图形界面: stdlib/gui.md

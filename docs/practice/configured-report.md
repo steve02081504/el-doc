@@ -20,20 +20,15 @@
 
 ```el
 import { publishFileAs, readFileAs, readOptionalFileAs } from "el:filesystem/"
-import { formats, parseAs } from "el:formats/"
-import { DynamicObject, readField } from "el:language/objects.el"
+import { formats, fields, where } from "el:formats/"
 
 fn loadTitle(): Text {
-	let source = readOptionalFileAs(formats.Text, "file:./settings.json")
-	if (source is nil_t) return "读书记录"
-
-	let settings = parseAs(formats.JSON, source)
-	if (settings isnot DynamicObject) throw StateError("settings.json 的根值应是对象")
-
-	let title = readField(settings, "title")
-	if (title isnot Text) throw StateError("title 应是字符串")
-	if (title == "") throw StateError("title 不能为空")
-	return title
+	let settings = formats.JSON.of(fields(@{
+		title: where(Text, value => value.count > 0),
+	}))
+	let config = readOptionalFileAs(settings, "file:./settings.json")
+	if (config is nil_t) return "读书记录"
+	return config.title
 }
 
 let title = loadTitle()
@@ -69,18 +64,18 @@ console.stdout.writeLine("已发布 report.txt")
 | 文件缺失 | 用“读书记录”发布 |
 | 存在，内容是 `null` | 拒绝空根值，保留此前的报告 |
 | 存在，但为空文件，或内容是 `{"title":` | JSON 解码失败，保留此前的报告 |
-| 存在，内容是 `{}` | 缺少 `title`，标题类型检查失败，保留此前的报告 |
+| 存在，内容是 `{}` | 缺少必需的 `title`，保留此前的报告 |
 | 存在，内容是 `{"title": 12}` 或 `{"title": ""}` | 报告标题无效，保留此前的报告 |
 
 !!! example "检查读取失败"
     恢复一份有效配置，把 `notes.txt` 临时改名后再运行。读取笔记失败时，程序还没调用发布函数，报告应保留上一次成功生成的内容。
 
-## 为什么把读取与解码拆成两步？
+## 为什么只有文件缺失时才使用默认值？
 
 ??? question "先猜 · 直接用 `readOptionalFileAs(formats.JSON, ...)` 能通过返回值区分缺失和 `null` 吗？"
-    两者都会得到 `nil`。这个程序先按文本读取，所以只有 provider 确认文件缺失时才返回 `nil`。存在的文件会返回文本，包括空串和 `"null"`，随后交给 JSON 解析器各自处理。权限和 I/O 错误会继续传播。
+    两者都会得到 `nil`。这里传入的 `settings` 要求根值是对象，所以只有文件缺失时才返回 `nil`。文件里的 `null` 会触发字段错误，空文件则会触发语法错误。权限和 I/O 错误会继续传播。
 
-`parseAs` 检查输入的 JSON 语法。程序的配置合同还要求根值是对象，且 `title` 是非空字符串。`isnot DynamicObject` 检查根值，`readField` 读取成员，`isnot Text` 检查成员类型。默认 JSON 对象会省略值为 `null` 的成员，因此 `{"title": null}` 会和 `{}` 一样无法通过标题类型检查。
+这里的[字段规则](../stdlib/typed-formats.md)要求根值是对象，必须有 `title`，而且它是非空文本。`readOptionalFileAs` 读取到文件后同时检查 JSON 语法和这份规则。`{"title": null}` 提供了错误类型，`{}` 则缺少字段，两种情况都会在发布前失败。
 
 ## 完整报告何时替换旧文件？
 
@@ -91,7 +86,7 @@ console.stdout.writeLine("已发布 report.txt")
 ## 带走这三样
 
 - 配置文件缺失时可以用默认值，坏配置应按程序定义的规则处理。
-- JSON 解码成功后，还要检查配置所需的成员及其类型。
+- 用一份字段规则同时检查 JSON 和标题。
 - 完成输入检查和内容构建后，再原子发布整份输出。
 
 ## 下一站 · [测试输入与错误](../stdlib/testing.md)
