@@ -632,7 +632,7 @@ def guarded_receivers(code, tokens, pairs, declaration_counts):
 			_, _, spelling = tokens[position]
 			following = tokens[position + 1][2]
 			if spelling in ("fn", "class", "=>") or spelling == name and following in (
-					"=", "+=", "-=", "*=", "/=", "%=", "&=", "|=", "^=", "??=", "++", "--"):
+					"=", "+=", "-=", "*=", "/=", "%=", "&=", "|=", "^=", "?=", "++", "--"):
 				break
 			if spelling == name and following in (".", "?.") and tokens[position - 1][2] not in (".", "?."):
 				guards[position] = index + 4
