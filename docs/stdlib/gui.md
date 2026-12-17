@@ -161,7 +161,7 @@ Windows 后端会合并迟到 tick，所以 `every` 是近似的界面节奏，�
 
 ## 可选 · 深入：素材、帧与文字
 
-从 SVG 引入静态素材时，用 `el:graphics/vector/svg-import.el` 的 `importSvgFile` 转为 EVG。结果的 `image` 存在时可交给 `vectorImage` 加入定义树，转换报告会记录源位置和转换损失。
+从 SVG 引入静态素材时，用 `el:graphics/vector/svg-import.el` 的 `importSvgFile` 转为 EVD。结果的 `image` 存在时可交给 `vectorImage` 加入定义树，转换报告会记录源位置和转换损失。
 
 窗口通过 `captureFrames(clock)` 启用帧捕获。用 `currentFrame()` 读取已提交快照，首帧提交前返回 `nil`。快照关联该次呈现的布局、绘制、命中和语义数据，可用 `saveFramePng` 或 `saveFrameSvg` 导出。只需要对指定环境重新布局并生成图片时，用离屏入口 `renderFrame`。
 

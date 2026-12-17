@@ -4,7 +4,7 @@
 
 [库分类](../../../categories/graphics.md) · [模块索引](../../../modules.md) · [符号索引](../../../symbols.md)
 
-## EVG 渐变在形状局部坐标中的采样 {#api-bce245fceddd2afb8d04}
+## EVD 渐变在形状局部坐标中的采样 {#api-bce245fceddd2afb8d04}
 
 源码：`src/stdlib/graphics/raster/gradient.el:1` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/raster/gradient.el#L1)
 

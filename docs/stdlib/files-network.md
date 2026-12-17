@@ -148,7 +148,14 @@ writeFileAs(formats.Text, "file:./copy.txt", "already text")
 
 `writeFileAs` 需要所选格式提供编码器。用 `publishFileAs(formats.Text, path, value)` 可以先写入并关闭暂存文件，再原子替换目标。省略 `temporary` 时，file provider 在目标旁独占创建暂存文件。目标为 `a.exe` 时，自动暂存名为 `a.exe.<随机串>.tmp`。显式名称必须以 `.tmp` 结尾，发生碰撞时在 `.tmp` 前加入随机段重试。`formats.Text` 的编码就是原样输出文本；`formats.JSON` 编码支持的 JSON 值。自定义 `TextFormat` 如果没有提供编码器，调用它的 `encode` 会明确报“这个文本格式没有编码器”。
 
-EOL 和矢量图文本 EVL 共用[文件头与注释规则](../reference/language/lexical.md)。字符串里的 `//` 和对象图锚点 `@#id` 保持原意。读写 `.evl` 文件使用 `formats.EVL` 或 `readEvlFile`、`writeEvlFile`。二进制 EOD、EVG 和 EDB 不处理文本文件头或注释。
+EOL 和矢量图文本 EVL 共用[文件头与注释规则](../reference/language/lexical.md)。字符串里的 `//` 和对象图锚点 `@#id` 保持原意。二进制 EOD、EVD 和 EDB 不处理文本文件头或注释。
+
+`el:graphics/vector/evd.el` 提供两种矢量图格式的读写接口。
+
+| 格式 | 内存读写 | 文件读写 |
+| --- | --- | --- |
+| EVL 文本（`Text`） | `readEvl`、`writeEvl` | `readEvlFile`、`writeEvlFile` 或 `formats.EVL` |
+| EVD 二进制数据（`Number[]`） | `readEvd`、`writeEvd` | `readEvdFile`、`writeEvdFile` 或 `formats.EVD` |
 
 `el:formats/serialization/io.el` 提供文件读写简写。EOL 用 `scanFile(path)` 和 `printFile(path, value)`，EOD 用 `readFile(path)` 和 `writeFile(path, value)`。
 

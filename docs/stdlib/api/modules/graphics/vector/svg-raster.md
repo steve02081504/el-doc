@@ -4,7 +4,7 @@
 
 [库分类](../../../categories/graphics.md) · [模块索引](../../../modules.md) · [符号索引](../../../symbols.md)
 
-## SVG 附件通过 EVG 路径预览 {#api-8607378ea226f3e0a043}
+## SVG 附件通过 EVD 路径预览 {#api-8607378ea226f3e0a043}
 
 源码：`src/stdlib/graphics/vector/svg-raster.el:1` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/vector/svg-raster.el#L1)
 

@@ -180,7 +180,7 @@
 			"name": "abi_parse_input",
 			"id": null,
 			"source": "intermediate-representation/abi/parse.el",
-			"line": 26,
+			"line": 25,
 			"signature": "export fn abi_parse_input(path: Path, chunk_size: Number = 65536): AbiParseResult",
 			"value_type": null
 		},
@@ -91881,7 +91881,7 @@
 			"id": null,
 			"source": "user-interface/vector-image.el",
 			"line": 62,
-			"signature": "export fn vectorImage(image: Evg, palette: PaletteEntry[] = @[]): VectorImage",
+			"signature": "export fn vectorImage(image: Evd, palette: PaletteEntry[] = @[]): VectorImage",
 			"value_type": null
 		},
 		{
@@ -183804,7 +183804,7 @@
 			}
 		},
 		"graphics/plots/vector": {
-			"plotEvg": {
+			"plotEvd": {
 				"id": null,
 				"source": "graphics/plots/vector.el",
 				"line": 15,
@@ -183852,13 +183852,13 @@
 				"line": 232,
 				"value_type": null
 			},
-			"rasterizeEvg": {
+			"rasterizeEvd": {
 				"id": null,
 				"source": "graphics/raster/renderer.el",
 				"line": 346,
 				"value_type": null
 			},
-			"validateEvgPalette": {
+			"validateEvdPalette": {
 				"id": null,
 				"source": "graphics/raster/renderer.el",
 				"line": 140,
@@ -183872,7 +183872,7 @@
 			}
 		},
 		"graphics/vector/codec": {
-			"evgFileCodec": {
+			"evdFileCodec": {
 				"id": null,
 				"source": "graphics/vector/codec.el",
 				"line": 18,
@@ -183905,243 +183905,249 @@
 				"value_type": null
 			}
 		},
-		"graphics/vector/evg-format": {
-			"readEvgData": {
+		"graphics/vector/evd-format": {
+			"readEvd": {
 				"id": null,
-				"source": "graphics/vector/evg-format.el",
+				"source": "graphics/vector/evd-format.el",
 				"line": 318,
 				"value_type": null
 			},
-			"readEvlText": {
+			"readEvl": {
 				"id": null,
-				"source": "graphics/vector/evg-format.el",
+				"source": "graphics/vector/evd-format.el",
 				"line": 311,
 				"value_type": null
 			},
-			"writeEvgData": {
+			"writeEvd": {
 				"id": null,
-				"source": "graphics/vector/evg-format.el",
+				"source": "graphics/vector/evd-format.el",
 				"line": 326,
 				"value_type": null
 			},
-			"writeEvlText": {
+			"writeEvl": {
 				"id": null,
-				"source": "graphics/vector/evg-format.el",
+				"source": "graphics/vector/evd-format.el",
 				"line": 325,
 				"value_type": null
 			}
 		},
-		"graphics/vector/evg-tags": {
+		"graphics/vector/evd-tags": {
 			"capText": {
 				"id": null,
-				"source": "graphics/vector/evg-tags.el",
+				"source": "graphics/vector/evd-tags.el",
 				"line": 70,
 				"value_type": null
 			},
 			"fillRuleText": {
 				"id": null,
-				"source": "graphics/vector/evg-tags.el",
+				"source": "graphics/vector/evd-tags.el",
 				"line": 57,
 				"value_type": null
 			},
 			"interpolationText": {
 				"id": null,
-				"source": "graphics/vector/evg-tags.el",
+				"source": "graphics/vector/evd-tags.el",
 				"line": 44,
 				"value_type": null
 			},
 			"joinText": {
 				"id": null,
-				"source": "graphics/vector/evg-tags.el",
+				"source": "graphics/vector/evd-tags.el",
 				"line": 85,
 				"value_type": null
 			},
 			"kindText": {
 				"id": null,
-				"source": "graphics/vector/evg-tags.el",
+				"source": "graphics/vector/evd-tags.el",
 				"line": 3,
 				"value_type": null
 			},
 			"parseFillRule": {
 				"id": null,
-				"source": "graphics/vector/evg-tags.el",
+				"source": "graphics/vector/evd-tags.el",
 				"line": 64,
 				"value_type": null
 			},
 			"parseGradientInterpolation": {
 				"id": null,
-				"source": "graphics/vector/evg-tags.el",
+				"source": "graphics/vector/evd-tags.el",
 				"line": 51,
 				"value_type": null
 			},
 			"parseGradientKind": {
 				"id": null,
-				"source": "graphics/vector/evg-tags.el",
+				"source": "graphics/vector/evd-tags.el",
 				"line": 10,
 				"value_type": null
 			},
 			"parseGradientSpread": {
 				"id": null,
-				"source": "graphics/vector/evg-tags.el",
+				"source": "graphics/vector/evd-tags.el",
 				"line": 37,
 				"value_type": null
 			},
 			"parseGradientUnits": {
 				"id": null,
-				"source": "graphics/vector/evg-tags.el",
+				"source": "graphics/vector/evd-tags.el",
 				"line": 23,
 				"value_type": null
 			},
 			"parseStrokeCap": {
 				"id": null,
-				"source": "graphics/vector/evg-tags.el",
+				"source": "graphics/vector/evd-tags.el",
 				"line": 78,
 				"value_type": null
 			},
 			"parseStrokeJoin": {
 				"id": null,
-				"source": "graphics/vector/evg-tags.el",
+				"source": "graphics/vector/evd-tags.el",
 				"line": 93,
 				"value_type": null
 			},
 			"spreadText": {
 				"id": null,
-				"source": "graphics/vector/evg-tags.el",
+				"source": "graphics/vector/evd-tags.el",
 				"line": 29,
 				"value_type": null
 			},
 			"unitsText": {
 				"id": null,
-				"source": "graphics/vector/evg-tags.el",
+				"source": "graphics/vector/evd-tags.el",
 				"line": 16,
 				"value_type": null
 			}
 		},
-		"graphics/vector/evg": {
+		"graphics/vector/evd": {
 			"Brush": {
 				"id": null,
-				"source": "graphics/vector/evg.el",
+				"source": "graphics/vector/evd.el",
 				"line": 70,
 				"value_type": null
 			},
-			"Evg": {
+			"Evd": {
 				"id": null,
-				"source": "graphics/vector/evg.el",
+				"source": "graphics/vector/evd.el",
 				"line": 112,
 				"value_type": null
 			},
 			"FillRule": {
 				"id": null,
-				"source": "graphics/vector/evg.el",
+				"source": "graphics/vector/evd.el",
 				"line": 49,
 				"value_type": null
 			},
 			"Gradient": {
 				"id": null,
-				"source": "graphics/vector/evg.el",
+				"source": "graphics/vector/evd.el",
 				"line": 54,
 				"value_type": null
 			},
 			"GradientInterpolation": {
 				"id": null,
-				"source": "graphics/vector/evg.el",
+				"source": "graphics/vector/evd.el",
 				"line": 48,
 				"value_type": null
 			},
 			"GradientKind": {
 				"id": null,
-				"source": "graphics/vector/evg.el",
+				"source": "graphics/vector/evd.el",
 				"line": 45,
 				"value_type": null
 			},
 			"GradientSpread": {
 				"id": null,
-				"source": "graphics/vector/evg.el",
+				"source": "graphics/vector/evd.el",
 				"line": 47,
 				"value_type": null
 			},
 			"GradientStop": {
 				"id": null,
-				"source": "graphics/vector/evg.el",
+				"source": "graphics/vector/evd.el",
 				"line": 33,
 				"value_type": null
 			},
 			"GradientUnits": {
 				"id": null,
-				"source": "graphics/vector/evg.el",
+				"source": "graphics/vector/evd.el",
 				"line": 46,
 				"value_type": null
 			},
 			"Node": {
 				"id": null,
-				"source": "graphics/vector/evg.el",
+				"source": "graphics/vector/evd.el",
 				"line": 102,
 				"value_type": null
 			},
 			"Path": {
 				"id": null,
-				"source": "graphics/vector/evg.el",
+				"source": "graphics/vector/evd.el",
 				"line": 88,
 				"value_type": null
 			},
 			"Point": {
 				"id": null,
-				"source": "graphics/vector/evg.el",
+				"source": "graphics/vector/evd.el",
 				"line": 7,
 				"value_type": null
 			},
 			"Segment": {
 				"id": null,
-				"source": "graphics/vector/evg.el",
+				"source": "graphics/vector/evd.el",
 				"line": 79,
 				"value_type": null
 			},
 			"StrokeCap": {
 				"id": null,
-				"source": "graphics/vector/evg.el",
+				"source": "graphics/vector/evd.el",
 				"line": 50,
 				"value_type": null
 			},
 			"StrokeJoin": {
 				"id": null,
-				"source": "graphics/vector/evg.el",
+				"source": "graphics/vector/evd.el",
 				"line": 51,
 				"value_type": null
 			},
 			"Transform": {
 				"id": null,
-				"source": "graphics/vector/evg.el",
+				"source": "graphics/vector/evd.el",
 				"line": 23,
 				"value_type": null
 			},
 			"ViewBox": {
 				"id": null,
-				"source": "graphics/vector/evg.el",
+				"source": "graphics/vector/evd.el",
 				"line": 14,
 				"value_type": null
 			},
 			"polygon": {
 				"id": null,
-				"source": "graphics/vector/evg.el",
+				"source": "graphics/vector/evd.el",
 				"line": 118,
 				"value_type": null
 			},
 			"polyline": {
 				"id": null,
-				"source": "graphics/vector/evg.el",
+				"source": "graphics/vector/evd.el",
 				"line": 130,
 				"value_type": null
 			},
-			"readEvgData": {
+			"readEvd": {
 				"id": null,
-				"source": "graphics/vector/evg-format.el",
+				"source": "graphics/vector/evd-format.el",
 				"line": 318,
 				"value_type": null
 			},
-			"readEvgFile": {
+			"readEvdFile": {
 				"id": null,
 				"source": "graphics/vector/files.el",
 				"line": 9,
+				"value_type": null
+			},
+			"readEvl": {
+				"id": null,
+				"source": "graphics/vector/evd-format.el",
+				"line": 311,
 				"value_type": null
 			},
 			"readEvlFile": {
@@ -184150,34 +184156,34 @@
 				"line": 6,
 				"value_type": null
 			},
-			"readEvlText": {
+			"validateEvd": {
 				"id": null,
-				"source": "graphics/vector/evg-format.el",
-				"line": 311,
-				"value_type": null
-			},
-			"validateEvg": {
-				"id": null,
-				"source": "graphics/vector/evg.el",
+				"source": "graphics/vector/evd.el",
 				"line": 227,
 				"value_type": null
 			},
-			"validateEvgBrush": {
+			"validateEvdBrush": {
 				"id": null,
-				"source": "graphics/vector/evg.el",
+				"source": "graphics/vector/evd.el",
 				"line": 156,
 				"value_type": null
 			},
-			"writeEvgData": {
+			"writeEvd": {
 				"id": null,
-				"source": "graphics/vector/evg-format.el",
+				"source": "graphics/vector/evd-format.el",
 				"line": 326,
 				"value_type": null
 			},
-			"writeEvgFile": {
+			"writeEvdFile": {
 				"id": null,
 				"source": "graphics/vector/files.el",
 				"line": 13,
+				"value_type": null
+			},
+			"writeEvl": {
+				"id": null,
+				"source": "graphics/vector/evd-format.el",
+				"line": 325,
 				"value_type": null
 			},
 			"writeEvlFile": {
@@ -184185,16 +184191,10 @@
 				"source": "graphics/vector/files.el",
 				"line": 12,
 				"value_type": null
-			},
-			"writeEvlText": {
-				"id": null,
-				"source": "graphics/vector/evg-format.el",
-				"line": 325,
-				"value_type": null
 			}
 		},
 		"graphics/vector/files": {
-			"readEvgFile": {
+			"readEvdFile": {
 				"id": null,
 				"source": "graphics/vector/files.el",
 				"line": 9,
@@ -184206,7 +184206,7 @@
 				"line": 6,
 				"value_type": null
 			},
-			"writeEvgFile": {
+			"writeEvdFile": {
 				"id": null,
 				"source": "graphics/vector/files.el",
 				"line": 13,
@@ -184390,7 +184390,7 @@
 			}
 		},
 		"graphics/vector/svg-scene": {
-			"evgSvg": {
+			"evdSvg": {
 				"id": null,
 				"source": "graphics/vector/svg-scene.el",
 				"line": 109,
@@ -201014,7 +201014,7 @@
 			"abi_parse_input": {
 				"id": null,
 				"source": "intermediate-representation/abi/parse.el",
-				"line": 26,
+				"line": 25,
 				"value_type": null
 			},
 			"abi_pointer_effects": {
@@ -256763,7 +256763,7 @@
 			"abi_generate_input": {
 				"id": null,
 				"source": "intermediate-representation/abi/generation.el",
-				"line": 373,
+				"line": 372,
 				"value_type": null
 			}
 		},
@@ -258121,7 +258121,7 @@
 			"AbiFunctionInput": {
 				"id": null,
 				"source": "intermediate-representation/abi/parse.el",
-				"line": 67,
+				"line": 57,
 				"value_type": null
 			},
 			"AbiParseResult": {
@@ -258133,19 +258133,19 @@
 			"abi_function_input_close": {
 				"id": null,
 				"source": "intermediate-representation/abi/parse.el",
-				"line": 93,
+				"line": 82,
 				"value_type": null
 			},
 			"abi_function_input_next": {
 				"id": null,
 				"source": "intermediate-representation/abi/parse.el",
-				"line": 102,
+				"line": 91,
 				"value_type": null
 			},
 			"abi_function_input_open": {
 				"id": null,
 				"source": "intermediate-representation/abi/parse.el",
-				"line": 86,
+				"line": 75,
 				"value_type": null
 			},
 			"abi_parse": {
@@ -258157,7 +258157,7 @@
 			"abi_parse_input": {
 				"id": null,
 				"source": "intermediate-representation/abi/parse.el",
-				"line": 26,
+				"line": 25,
 				"value_type": null
 			}
 		},
@@ -259661,7 +259661,7 @@
 			"abi_parse_input": {
 				"id": null,
 				"source": "intermediate-representation/abi/parse.el",
-				"line": 26,
+				"line": 25,
 				"value_type": null
 			},
 			"abi_pointer_effects": {
@@ -260589,7 +260589,7 @@
 			"NativeCatalog": {
 				"id": null,
 				"source": "intermediate-representation/native/catalog.el",
-				"line": 90,
+				"line": 91,
 				"value_type": null
 			}
 		},
@@ -503902,7 +503902,7 @@
 		},
 		{
 			"name": "StoredGradient",
-			"source": "graphics/vector/evg-format.el",
+			"source": "graphics/vector/evd-format.el",
 			"line": 14,
 			"signature": "class StoredGradient",
 			"id": null,
@@ -503910,7 +503910,7 @@
 		},
 		{
 			"name": "StoredBrush",
-			"source": "graphics/vector/evg-format.el",
+			"source": "graphics/vector/evd-format.el",
 			"line": 30,
 			"signature": "class StoredBrush",
 			"id": null,
@@ -503918,7 +503918,7 @@
 		},
 		{
 			"name": "StoredSegment",
-			"source": "graphics/vector/evg-format.el",
+			"source": "graphics/vector/evd-format.el",
 			"line": 40,
 			"signature": "class StoredSegment",
 			"id": null,
@@ -503926,7 +503926,7 @@
 		},
 		{
 			"name": "StoredPath",
-			"source": "graphics/vector/evg-format.el",
+			"source": "graphics/vector/evd-format.el",
 			"line": 47,
 			"signature": "class StoredPath",
 			"id": null,
@@ -503934,23 +503934,23 @@
 		},
 		{
 			"name": "StoredNode",
-			"source": "graphics/vector/evg-format.el",
+			"source": "graphics/vector/evd-format.el",
 			"line": 61,
 			"signature": "class StoredNode",
 			"id": null,
 			"initializer": null
 		},
 		{
-			"name": "StoredEvg",
-			"source": "graphics/vector/evg-format.el",
+			"name": "StoredEvd",
+			"source": "graphics/vector/evd-format.el",
 			"line": 71,
-			"signature": "class StoredEvg",
+			"signature": "class StoredEvd",
 			"id": null,
 			"initializer": null
 		},
 		{
 			"name": "StoreGraph",
-			"source": "graphics/vector/evg-format.el",
+			"source": "graphics/vector/evd-format.el",
 			"line": 104,
 			"signature": "class StoreGraph",
 			"id": null,
@@ -503958,7 +503958,7 @@
 		},
 		{
 			"name": "LoadGraph",
-			"source": "graphics/vector/evg-format.el",
+			"source": "graphics/vector/evd-format.el",
 			"line": 201,
 			"signature": "class LoadGraph",
 			"id": null,
@@ -503966,7 +503966,7 @@
 		},
 		{
 			"name": "Point",
-			"source": "graphics/vector/evg.el",
+			"source": "graphics/vector/evd.el",
 			"line": 7,
 			"signature": "class Point",
 			"id": null,
@@ -503974,7 +503974,7 @@
 		},
 		{
 			"name": "ViewBox",
-			"source": "graphics/vector/evg.el",
+			"source": "graphics/vector/evd.el",
 			"line": 14,
 			"signature": "class ViewBox",
 			"id": null,
@@ -503982,7 +503982,7 @@
 		},
 		{
 			"name": "Transform",
-			"source": "graphics/vector/evg.el",
+			"source": "graphics/vector/evd.el",
 			"line": 23,
 			"signature": "class Transform",
 			"id": null,
@@ -503990,7 +503990,7 @@
 		},
 		{
 			"name": "GradientStop",
-			"source": "graphics/vector/evg.el",
+			"source": "graphics/vector/evd.el",
 			"line": 33,
 			"signature": "class GradientStop",
 			"id": null,
@@ -503998,7 +503998,7 @@
 		},
 		{
 			"name": "GradientKind",
-			"source": "graphics/vector/evg.el",
+			"source": "graphics/vector/evd.el",
 			"line": 45,
 			"signature": "enum GradientKind",
 			"id": null,
@@ -504006,7 +504006,7 @@
 		},
 		{
 			"name": "GradientUnits",
-			"source": "graphics/vector/evg.el",
+			"source": "graphics/vector/evd.el",
 			"line": 46,
 			"signature": "enum GradientUnits",
 			"id": null,
@@ -504014,7 +504014,7 @@
 		},
 		{
 			"name": "GradientSpread",
-			"source": "graphics/vector/evg.el",
+			"source": "graphics/vector/evd.el",
 			"line": 47,
 			"signature": "enum GradientSpread",
 			"id": null,
@@ -504022,7 +504022,7 @@
 		},
 		{
 			"name": "GradientInterpolation",
-			"source": "graphics/vector/evg.el",
+			"source": "graphics/vector/evd.el",
 			"line": 48,
 			"signature": "enum GradientInterpolation",
 			"id": null,
@@ -504030,7 +504030,7 @@
 		},
 		{
 			"name": "FillRule",
-			"source": "graphics/vector/evg.el",
+			"source": "graphics/vector/evd.el",
 			"line": 49,
 			"signature": "enum FillRule",
 			"id": null,
@@ -504038,7 +504038,7 @@
 		},
 		{
 			"name": "StrokeCap",
-			"source": "graphics/vector/evg.el",
+			"source": "graphics/vector/evd.el",
 			"line": 50,
 			"signature": "enum StrokeCap",
 			"id": null,
@@ -504046,7 +504046,7 @@
 		},
 		{
 			"name": "StrokeJoin",
-			"source": "graphics/vector/evg.el",
+			"source": "graphics/vector/evd.el",
 			"line": 51,
 			"signature": "enum StrokeJoin",
 			"id": null,
@@ -504054,7 +504054,7 @@
 		},
 		{
 			"name": "Gradient",
-			"source": "graphics/vector/evg.el",
+			"source": "graphics/vector/evd.el",
 			"line": 54,
 			"signature": "class Gradient",
 			"id": null,
@@ -504062,7 +504062,7 @@
 		},
 		{
 			"name": "Brush",
-			"source": "graphics/vector/evg.el",
+			"source": "graphics/vector/evd.el",
 			"line": 70,
 			"signature": "class Brush",
 			"id": null,
@@ -504070,7 +504070,7 @@
 		},
 		{
 			"name": "Segment",
-			"source": "graphics/vector/evg.el",
+			"source": "graphics/vector/evd.el",
 			"line": 79,
 			"signature": "data Segment",
 			"id": null,
@@ -504078,7 +504078,7 @@
 		},
 		{
 			"name": "Path",
-			"source": "graphics/vector/evg.el",
+			"source": "graphics/vector/evd.el",
 			"line": 88,
 			"signature": "class Path",
 			"id": null,
@@ -504086,17 +504086,17 @@
 		},
 		{
 			"name": "Node",
-			"source": "graphics/vector/evg.el",
+			"source": "graphics/vector/evd.el",
 			"line": 102,
 			"signature": "class Node",
 			"id": null,
 			"initializer": null
 		},
 		{
-			"name": "Evg",
-			"source": "graphics/vector/evg.el",
+			"name": "Evd",
+			"source": "graphics/vector/evd.el",
 			"line": 112,
-			"signature": "class Evg",
+			"signature": "class Evd",
 			"id": null,
 			"initializer": null
 		},
@@ -505623,7 +505623,7 @@
 		{
 			"name": "AbiFunctionInput",
 			"source": "intermediate-representation/abi/parse.el",
-			"line": 67,
+			"line": 57,
 			"signature": "class AbiFunctionInput",
 			"id": null,
 			"initializer": null
@@ -506207,7 +506207,7 @@
 		{
 			"name": "NativeCatalog",
 			"source": "intermediate-representation/native/catalog.el",
-			"line": 90,
+			"line": 91,
 			"signature": "class NativeCatalog",
 			"id": null,
 			"initializer": null
@@ -536467,7 +536467,7 @@
 		},
 		"user-interface/vector-image.el": {
 			"VectorHitRegion.hit()": "Point | nil_t",
-			"VectorImage.image": "Evg",
+			"VectorImage.image": "Evd",
 			"VectorImage.palette": "PaletteEntry[]",
 			"VectorImage.shapeHit": "Bool",
 			"vectorImage()": "VectorImage"
@@ -536590,7 +536590,7 @@
 			"anchor": "api-0c6fd2bf319fb614d8bf"
 		}
 	],
-	"source_digest": "410e96d737988e4c6713a2848e65b6f5644545b5de1227be803621509811ada9",
+	"source_digest": "4a8451d80f304460da38b98b84cb241855a8deb48b86cd2b5e527fcfe8792283",
 	"files": [
 		{
 			"path": "agent/shell.el",
@@ -537350,7 +537350,7 @@
 		},
 		{
 			"path": "desktop-automation/ocr.el",
-			"sha256": "4e0037ab2543e26ddf9f5c7f3321f7231e567adb5efa1182747bfacb4e0dd905"
+			"sha256": "d0cf4327c5f5be295a10f77bcd7e390b87994ce4adf9b0e750fa1217ce01ad00"
 		},
 		{
 			"path": "desktop-automation/platform/dbus-portal-body.el",
@@ -537622,7 +537622,7 @@
 		},
 		{
 			"path": "formats/catalog.el",
-			"sha256": "b663e8d01d641511db96a693d44af9d1f46ca47afe6ba4f774d117cce664fa40"
+			"sha256": "4da30b06b785f126fbfe999d45b29fb3143708a7be0f275373075ccd4a0d05a1"
 		},
 		{
 			"path": "formats/delimited-text/index.el",
@@ -537994,7 +537994,7 @@
 		},
 		{
 			"path": "game/two-dimensional.el",
-			"sha256": "9ec120b2b49f2ad1726b88813b4a71fee6aef0604b389df9856162f391d49a90"
+			"sha256": "8e2943849bc090d2b69c0093927ac3c6a79c8dbcf4272bd0a3914ea0420a843a"
 		},
 		{
 			"path": "game/view.el",
@@ -538022,7 +538022,7 @@
 		},
 		{
 			"path": "graphics/plots/font.el",
-			"sha256": "9c97ae76d22f84c520ad4193e4a06038e28f057d0e39b2918ff54bdeb9f5d44d"
+			"sha256": "58448e398415b21dd885eac119b272ae311844880380e09a650c4a1c052f670c"
 		},
 		{
 			"path": "graphics/plots/index.el",
@@ -538034,27 +538034,27 @@
 		},
 		{
 			"path": "graphics/raster/gradient.el",
-			"sha256": "68b80c66b9aef9c0ecb0607dfcee1e294737f3f6e4652d0944ba8b41a1eee719"
+			"sha256": "b40287c1540e4e570ec6608c71c30a83612ddfb594b40557e7310ca76bfd9613"
 		},
 		{
 			"path": "graphics/vector/digit-font.el",
-			"sha256": "d4698b90199969c40743147cf63054d7226628e644b3814d475a173f2335a59a"
+			"sha256": "cfb146db1581e2932fd92236dc1ba675b62dd80d2a506f20e81fe7be1ef56020"
 		},
 		{
 			"path": "graphics/vector/svg-geometry.el",
-			"sha256": "c117a0c002d202b1a3a70ad0ae80fe0e2d568296b1411d51fcb0ad9b25cba329"
+			"sha256": "d86ba632356ddea697585089c57b1e4d4db80a7f0e8f70bb1999f9a32bae0b2a"
 		},
 		{
 			"path": "graphics/vector/svg-import.el",
-			"sha256": "c9b6f6be4b37318723d4315a903ac53134dd5b26e523d34e86ff962459b53e7a"
+			"sha256": "73e06120ac41850b7fbde48e33940025573dbcde5b158c02567a5e27e0d2a642"
 		},
 		{
 			"path": "graphics/vector/svg-raster.el",
-			"sha256": "0e8e981f2dae5c7c2f651e985dd116d9025baa823b77e317bf685ed36de39318"
+			"sha256": "07737f8035fe97dc696733ed76222dc7e38fc20e1fbf8870158de02b8aef752b"
 		},
 		{
 			"path": "graphics/vector/svg-scene.el",
-			"sha256": "ded55d91012fef3bcce100880b342c2d7f559b70a4adbb469bdd0700ecc9dea5"
+			"sha256": "c41f67964e9a65f4edb44a18562a4955ed2793d2596b67001ec8883f19c884a4"
 		},
 		{
 			"path": "graphics/vector/svg-source.el",
@@ -538062,7 +538062,7 @@
 		},
 		{
 			"path": "graphics/vector/true-type.el",
-			"sha256": "d8dd605d1e7ae37044cdef381d3e10eada26e207168405c98a40984e933501e8"
+			"sha256": "25e01e5fffe3f25e867b99c05d96290a502258f978c39678add667b3daf32903"
 		},
 		{
 			"path": "i18n/components.el",
@@ -539758,15 +539758,15 @@
 		},
 		{
 			"path": "user-interface/committed-frame.el",
-			"sha256": "7a0f501674ffaf29e0be8198542c051a88654cc0c0a1cc5887b159c902ad679b"
+			"sha256": "c706a2452994e23d2efb10eaad4d6bd18ee74c6099c9aea3d8de2c1143d0621f"
 		},
 		{
 			"path": "user-interface/drawing.el",
-			"sha256": "1f0885bef713ea38ecc9c864d774bafc009cff2d1df39b85e8ee403f834311b8"
+			"sha256": "3dbf130ac0246866ca1ef53ecb6c5b62b0a21bb04988757e12e0876b4fc21550"
 		},
 		{
 			"path": "user-interface/frame-export.el",
-			"sha256": "dacc85829fd458d7fe7c39b5eaaedb5079093e69a4acb6a6744db4d1fdab5130"
+			"sha256": "a141bd964ebe8ebcb2ac0ccc55a964275640a9bf8cf46400e3f761a730af6fcd"
 		},
 		{
 			"path": "user-interface/frame-inspection.el",
@@ -539862,7 +539862,7 @@
 		},
 		{
 			"path": "user-interface/vector-image.el",
-			"sha256": "3affdade9d412213cc03819da3e568efae7cd4f8b188c97204d35435b41dd4d6"
+			"sha256": "a8cd15cffda4b2d4440f75a0f6767848a45acdb2f0cb8a0f2359dbf4f557371f"
 		},
 		{
 			"path": "user-interface/virtual-table-view.el",
@@ -571483,7 +571483,7 @@
 		},
 		{
 			"kind": "module",
-			"name": "EVG 渐变在形状局部坐标中的采样",
+			"name": "EVD 渐变在形状局部坐标中的采样",
 			"sections": [
 				{
 					"tag": "description",
@@ -571628,7 +571628,7 @@
 				{
 					"tag": "description",
 					"value": "",
-					"markdown": "将 SVG 属性和路径命令转换为 EVG 几何，解析受调用方提供的输入和转换预算约束。"
+					"markdown": "将 SVG 属性和路径命令转换为 EVD 几何，解析受调用方提供的输入和转换预算约束。"
 				}
 			],
 			"source": "graphics/vector/svg-geometry.el",
@@ -571642,7 +571642,7 @@
 				{
 					"tag": "description",
 					"value": "",
-					"markdown": "从 SVG 字节或文件构建 EVG，并返回不可转换的内容及对应来源位置。"
+					"markdown": "从 SVG 字节或文件构建 EVD，并返回不可转换的内容及对应来源位置。"
 				}
 			],
 			"source": "graphics/vector/svg-import.el",
@@ -571651,7 +571651,7 @@
 		},
 		{
 			"kind": "module",
-			"name": "SVG 附件通过 EVG 路径预览",
+			"name": "SVG 附件通过 EVD 路径预览",
 			"sections": [
 				{
 					"tag": "description",
@@ -571665,7 +571665,7 @@
 		},
 		{
 			"kind": "module",
-			"name": "将可表示的 EVG 路径和裁剪导出为 SVG",
+			"name": "将可表示的 EVD 路径和裁剪导出为 SVG",
 			"sections": [
 				{
 					"tag": "description",
@@ -616932,7 +616932,7 @@
 				{
 					"tag": "description",
 					"value": "",
-					"markdown": "将 EVG 图像用于界面布局和绘制，可按可见形状响应指针。"
+					"markdown": "将 EVD 图像用于界面布局和绘制，可按可见形状响应指针。"
 				}
 			],
 			"source": "user-interface/vector-image.el",
@@ -616946,19 +616946,19 @@
 				{
 					"tag": "description",
 					"value": "",
-					"markdown": "在界面中呈现 EVG 图像，初始宽高取自图像的视口。"
+					"markdown": "在界面中呈现 EVD 图像，初始宽高取自图像的视口。"
 				},
 				{
 					"tag": "example",
-					"value": "用现有 EVG 创建控件",
-					"markdown": "```el\n// @external vectorArtwork: Evg\nimport { VectorImage } from \"el:user-interface/\"\nlet pictureWidget: VectorImage = VectorImage(vectorArtwork)\n```",
-					"code": "// @external vectorArtwork: Evg\nimport { VectorImage } from \"el:user-interface/\"\nlet pictureWidget: VectorImage = VectorImage(vectorArtwork)\n",
+					"value": "用现有 EVD 创建控件",
+					"markdown": "```el\n// @external vectorArtwork: Evd\nimport { VectorImage } from \"el:user-interface/\"\nlet pictureWidget: VectorImage = VectorImage(vectorArtwork)\n```",
+					"code": "// @external vectorArtwork: Evd\nimport { VectorImage } from \"el:user-interface/\"\nlet pictureWidget: VectorImage = VectorImage(vectorArtwork)\n",
 					"expected_stdout": null,
 					"source_line": 32,
 					"external": [
 						{
 							"name": "vectorArtwork",
-							"type": "Evg"
+							"type": "Evd"
 						}
 					],
 					"verification": "not-run",

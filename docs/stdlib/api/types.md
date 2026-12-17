@@ -35484,201 +35484,201 @@ class DigitFontFormat
 class DigitGlyph
 ```
 
-## LoadGraph · graphics/vector/evg-format.el {#api-017a3045e81f5c7020e2}
+## LoadGraph · graphics/vector/evd-format.el {#api-885351c8045534cc0f04}
 
-[源码 graphics/vector/evg-format.el:201](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/vector/evg-format.el#L201)
+[源码 graphics/vector/evd-format.el:201](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/vector/evd-format.el#L201)
 
 ```el-signature
 class LoadGraph
 ```
 
-## StoreGraph · graphics/vector/evg-format.el {#api-98639ae8e86c4c3aaa58}
+## StoreGraph · graphics/vector/evd-format.el {#api-d61bfdb24588a3005d77}
 
-[源码 graphics/vector/evg-format.el:104](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/vector/evg-format.el#L104)
+[源码 graphics/vector/evd-format.el:104](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/vector/evd-format.el#L104)
 
 ```el-signature
 class StoreGraph
 ```
 
-## StoredBrush · graphics/vector/evg-format.el {#api-964fa015c845581b3734}
+## StoredBrush · graphics/vector/evd-format.el {#api-a3b91d9dd6de66041bb6}
 
-[源码 graphics/vector/evg-format.el:30](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/vector/evg-format.el#L30)
+[源码 graphics/vector/evd-format.el:30](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/vector/evd-format.el#L30)
 
 ```el-signature
 class StoredBrush
 ```
 
-## StoredEvg · graphics/vector/evg-format.el {#api-7eae02706a38ccf7a64b}
+## StoredEvd · graphics/vector/evd-format.el {#api-813a746f7e9a64aec890}
 
-[源码 graphics/vector/evg-format.el:71](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/vector/evg-format.el#L71)
+[源码 graphics/vector/evd-format.el:71](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/vector/evd-format.el#L71)
 
 ```el-signature
-class StoredEvg
+class StoredEvd
 ```
 
-## StoredGradient · graphics/vector/evg-format.el {#api-81ae45c5581d1adc1960}
+## StoredGradient · graphics/vector/evd-format.el {#api-41a0c80d598594ee8f53}
 
-[源码 graphics/vector/evg-format.el:14](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/vector/evg-format.el#L14)
+[源码 graphics/vector/evd-format.el:14](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/vector/evd-format.el#L14)
 
 ```el-signature
 class StoredGradient
 ```
 
-## StoredNode · graphics/vector/evg-format.el {#api-8af3b58df9142a666cc6}
+## StoredNode · graphics/vector/evd-format.el {#api-298340c6304ea113052d}
 
-[源码 graphics/vector/evg-format.el:61](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/vector/evg-format.el#L61)
+[源码 graphics/vector/evd-format.el:61](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/vector/evd-format.el#L61)
 
 ```el-signature
 class StoredNode
 ```
 
-## StoredPath · graphics/vector/evg-format.el {#api-69da07817253bccf709d}
+## StoredPath · graphics/vector/evd-format.el {#api-d68a9e72377918c19b7c}
 
-[源码 graphics/vector/evg-format.el:47](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/vector/evg-format.el#L47)
+[源码 graphics/vector/evd-format.el:47](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/vector/evd-format.el#L47)
 
 ```el-signature
 class StoredPath
 ```
 
-## StoredSegment · graphics/vector/evg-format.el {#api-0f9c5891a139ead08904}
+## StoredSegment · graphics/vector/evd-format.el {#api-9d62f2b67250fb60ae00}
 
-[源码 graphics/vector/evg-format.el:40](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/vector/evg-format.el#L40)
+[源码 graphics/vector/evd-format.el:40](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/vector/evd-format.el#L40)
 
 ```el-signature
 class StoredSegment
 ```
 
-## Brush · graphics/vector/evg.el {#api-8fb340118955452e6edb}
+## Brush · graphics/vector/evd.el {#api-5d9fc7c61dffd56416d3}
 
-[源码 graphics/vector/evg.el:70](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/vector/evg.el#L70)
+[源码 graphics/vector/evd.el:70](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/vector/evd.el#L70)
 
 ```el-signature
 class Brush
 ```
 
-## Evg · graphics/vector/evg.el {#api-05b61fce3a53147a7585}
+## Evd · graphics/vector/evd.el {#api-a40735388b01beb9de65}
 
-[源码 graphics/vector/evg.el:112](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/vector/evg.el#L112)
+[源码 graphics/vector/evd.el:112](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/vector/evd.el#L112)
 
 ```el-signature
-class Evg
+class Evd
 ```
 
-## FillRule · graphics/vector/evg.el {#api-7abe0a8f279b67349f0c}
+## FillRule · graphics/vector/evd.el {#api-758750d55e531f94d635}
 
-[源码 graphics/vector/evg.el:49](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/vector/evg.el#L49)
+[源码 graphics/vector/evd.el:49](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/vector/evd.el#L49)
 
 ```el-signature
 enum FillRule
 ```
 
-## Gradient · graphics/vector/evg.el {#api-5820540a6e60783ffa87}
+## Gradient · graphics/vector/evd.el {#api-d9352f672999b234f968}
 
-[源码 graphics/vector/evg.el:54](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/vector/evg.el#L54)
+[源码 graphics/vector/evd.el:54](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/vector/evd.el#L54)
 
 ```el-signature
 class Gradient
 ```
 
-## GradientInterpolation · graphics/vector/evg.el {#api-4b89b0d8e496eebf1535}
+## GradientInterpolation · graphics/vector/evd.el {#api-c76d686145f4bac52a83}
 
-[源码 graphics/vector/evg.el:48](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/vector/evg.el#L48)
+[源码 graphics/vector/evd.el:48](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/vector/evd.el#L48)
 
 ```el-signature
 enum GradientInterpolation
 ```
 
-## GradientKind · graphics/vector/evg.el {#api-5a53445c37e17e3e1f9c}
+## GradientKind · graphics/vector/evd.el {#api-770b8ebc78fb8ccade85}
 
-[源码 graphics/vector/evg.el:45](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/vector/evg.el#L45)
+[源码 graphics/vector/evd.el:45](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/vector/evd.el#L45)
 
 ```el-signature
 enum GradientKind
 ```
 
-## GradientSpread · graphics/vector/evg.el {#api-0157929865279c9853b8}
+## GradientSpread · graphics/vector/evd.el {#api-817b8226487381d80f3a}
 
-[源码 graphics/vector/evg.el:47](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/vector/evg.el#L47)
+[源码 graphics/vector/evd.el:47](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/vector/evd.el#L47)
 
 ```el-signature
 enum GradientSpread
 ```
 
-## GradientStop · graphics/vector/evg.el {#api-70c6e973a211499479ef}
+## GradientStop · graphics/vector/evd.el {#api-449251103805af410c96}
 
-[源码 graphics/vector/evg.el:33](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/vector/evg.el#L33)
+[源码 graphics/vector/evd.el:33](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/vector/evd.el#L33)
 
 ```el-signature
 class GradientStop
 ```
 
-## GradientUnits · graphics/vector/evg.el {#api-87f8e2d9126fcdcb9d8d}
+## GradientUnits · graphics/vector/evd.el {#api-a1eef3326a53055ec941}
 
-[源码 graphics/vector/evg.el:46](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/vector/evg.el#L46)
+[源码 graphics/vector/evd.el:46](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/vector/evd.el#L46)
 
 ```el-signature
 enum GradientUnits
 ```
 
-## Node · graphics/vector/evg.el {#api-cf8f9584fdd26f4059fa}
+## Node · graphics/vector/evd.el {#api-b07cb822472cd2904407}
 
-[源码 graphics/vector/evg.el:102](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/vector/evg.el#L102)
+[源码 graphics/vector/evd.el:102](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/vector/evd.el#L102)
 
 ```el-signature
 class Node
 ```
 
-## Path · graphics/vector/evg.el {#api-f11ca2c504805fdacfeb}
+## Path · graphics/vector/evd.el {#api-623d733442c81d158ca4}
 
-[源码 graphics/vector/evg.el:88](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/vector/evg.el#L88)
+[源码 graphics/vector/evd.el:88](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/vector/evd.el#L88)
 
 ```el-signature
 class Path
 ```
 
-## Point · graphics/vector/evg.el {#api-0d3ed7909bcf15695c44}
+## Point · graphics/vector/evd.el {#api-44e7b5a60298714374d3}
 
-[源码 graphics/vector/evg.el:7](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/vector/evg.el#L7)
+[源码 graphics/vector/evd.el:7](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/vector/evd.el#L7)
 
 ```el-signature
 class Point
 ```
 
-## Segment · graphics/vector/evg.el {#api-7e438693d75edcd90b1b}
+## Segment · graphics/vector/evd.el {#api-963f677d6949490b9880}
 
-[源码 graphics/vector/evg.el:79](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/vector/evg.el#L79)
+[源码 graphics/vector/evd.el:79](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/vector/evd.el#L79)
 
 ```el-signature
 data Segment
 ```
 
-## StrokeCap · graphics/vector/evg.el {#api-93b1ec6184a5d6f48008}
+## StrokeCap · graphics/vector/evd.el {#api-71c54cc9a3a390a64f47}
 
-[源码 graphics/vector/evg.el:50](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/vector/evg.el#L50)
+[源码 graphics/vector/evd.el:50](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/vector/evd.el#L50)
 
 ```el-signature
 enum StrokeCap
 ```
 
-## StrokeJoin · graphics/vector/evg.el {#api-1414cf769dec5b0eaf75}
+## StrokeJoin · graphics/vector/evd.el {#api-94bd864618d740863dcd}
 
-[源码 graphics/vector/evg.el:51](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/vector/evg.el#L51)
+[源码 graphics/vector/evd.el:51](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/vector/evd.el#L51)
 
 ```el-signature
 enum StrokeJoin
 ```
 
-## Transform · graphics/vector/evg.el {#api-ae8984cc54dcee13701c}
+## Transform · graphics/vector/evd.el {#api-a9dcebb92da590d728d3}
 
-[源码 graphics/vector/evg.el:23](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/vector/evg.el#L23)
+[源码 graphics/vector/evd.el:23](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/vector/evd.el#L23)
 
 ```el-signature
 class Transform
 ```
 
-## ViewBox · graphics/vector/evg.el {#api-2992051caa97591d034f}
+## ViewBox · graphics/vector/evd.el {#api-5e64270045a55729b18b}
 
-[源码 graphics/vector/evg.el:14](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/vector/evg.el#L14)
+[源码 graphics/vector/evd.el:14](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/vector/evd.el#L14)
 
 ```el-signature
 class ViewBox
@@ -37212,7 +37212,7 @@ enum AbiOpcodeKind
 
 ## AbiFunctionInput · intermediate-representation/abi/parse.el {#api-183cd84deb624acc62b4}
 
-[源码 intermediate-representation/abi/parse.el:67](https://github.com/steve02081504/el/blob/master/src/stdlib/intermediate-representation/abi/parse.el#L67)
+[源码 intermediate-representation/abi/parse.el:57](https://github.com/steve02081504/el/blob/master/src/stdlib/intermediate-representation/abi/parse.el#L57)
 
 ```el-signature
 class AbiFunctionInput
@@ -37800,7 +37800,7 @@ class CatalogEntry
 
 ## NativeCatalog · intermediate-representation/native/catalog.el {#api-803394bc2bd05fe0f143}
 
-[源码 intermediate-representation/native/catalog.el:90](https://github.com/steve02081504/el/blob/master/src/stdlib/intermediate-representation/native/catalog.el#L90)
+[源码 intermediate-representation/native/catalog.el:91](https://github.com/steve02081504/el/blob/master/src/stdlib/intermediate-representation/native/catalog.el#L91)
 
 ```el-signature
 class NativeCatalog

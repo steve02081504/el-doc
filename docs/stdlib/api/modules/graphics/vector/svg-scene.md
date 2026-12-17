@@ -4,7 +4,7 @@
 
 [库分类](../../../categories/graphics.md) · [模块索引](../../../modules.md) · [符号索引](../../../symbols.md)
 
-## 将可表示的 EVG 路径和裁剪导出为 SVG {#api-e019be6fcbabb042b151}
+## 将可表示的 EVD 路径和裁剪导出为 SVG {#api-e019be6fcbabb042b151}
 
 源码：`src/stdlib/graphics/vector/svg-scene.el:1` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/vector/svg-scene.el#L1)
 

@@ -8,4 +8,4 @@
 
 源码：`src/stdlib/graphics/vector/svg-import.el:1` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/vector/svg-import.el#L1)
 
-从 SVG 字节或文件构建 EVG，并返回不可转换的内容及对应来源位置。
+从 SVG 字节或文件构建 EVD，并返回不可转换的内容及对应来源位置。

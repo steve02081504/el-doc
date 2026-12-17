@@ -8,4 +8,4 @@
 
 源码：`src/stdlib/graphics/vector/svg-geometry.el:1` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/vector/svg-geometry.el#L1)
 
-将 SVG 属性和路径命令转换为 EVG 几何，解析受调用方提供的输入和转换预算约束。
+将 SVG 属性和路径命令转换为 EVD 几何，解析受调用方提供的输入和转换预算约束。
