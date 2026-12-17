@@ -14,10 +14,12 @@
 把下面的完整程序保存为 `release.el`。`CN` 是中国大陆的地区代码，`RealWorldMaps` 是现实地图的开关。
 
 ```el
-import { contentGuidanceFor } from "el:culture/"
+import { contentGuidanceFor } from "el:projects/content-guidance.el"
 
 let release = contentGuidanceFor("CN")
-if (release.RealWorldMaps) {
+if (release is nil_t) {
+	console.stdout.writeLine("未配置发行方案")
+} else if (release.RealWorldMaps) {
 	console.stdout.writeLine("显示现实地图")
 } else {
 	console.stdout.writeLine("隐藏现实地图")
@@ -30,59 +32,60 @@ if (release.RealWorldMaps) {
 隐藏现实地图
 ```
 
-`release` 是一份 `ContentGuidance`，每个字段各管一项内容或行为。字段为 `t` 时进入 `if` 的分支，为 `f` 时进入 `else` 的分支。放进游戏时，把输出语句换成对应的界面操作。
+`contentGuidanceFor` 可能返回一份 `ContentGuidance`，也可能返回 `nil`。先判断是否有预设，再读取开关。这样就能把“还没配置”和“明确关闭”分开处理。
 
-??? question "先猜：把 CN 换成 TW，地图会显示吗？"
-    会。当前 `TW` 没有预设，地图开关保持默认值 `t`。把 `CN` 改成 `TW` 后再次执行，预期输出是「显示现实地图」。
+??? question "把 CN 换成 TW，地图会显示吗？"
+    当前 `TW` 没有预设，程序会输出“未配置发行方案”。换成 `KR` 可以试到“显示现实地图”分支。只有查到了方案，才有字段值可读。
 
 !!! warning "发行入口接收两字母地区代码"
-    写 `CN` 或 `TW`。带语言的 `zh-CN` 和 `zh-TW` 是 locale 标签，传给 `contentGuidanceFor` 会抛出 `RangeError`。
+    写 `CN` 或 `TW`。直接传入语言标签 `zh-CN` 会抛出 `RangeError`。语言标签要先提取地区。
 
 ## 本机预览可以从主机读取地区
 
-把下面的完整程序另存为 `preview.el`，执行 `el run preview.el`。locale 是系统或进程记录的语言与地区偏好，例如 `zh-TW` 中的语言是中文，地区是 `TW`。
+把下面的完整程序另存为 `preview.el`，执行 `el run preview.el`。locale 是系统或进程配置的语言偏好。标签 `zh-Hant-TW` 中的 `TW` 明示地区，`zh-Hant` 只说明语言和书写系统。
 
 ```el
-import { currentContentGuidance } from "el:culture/"
+import { currentLocaleRegion, localeRegion } from "el:culture/"
 
-if (currentContentGuidance().RealWorldMaps) {
-	console.stdout.writeLine("显示现实地图")
-} else {
-	console.stdout.writeLine("隐藏现实地图")
-}
+console.stdout.writeLine(localeRegion("zh-Hant-TW") ? "未指定地区")
+console.stdout.writeLine(localeRegion("zh-Hant") ? "未指定地区")
+console.stdout.writeLine(currentLocaleRegion() ? "未指定地区")
 ```
 
-预期输出取决于进程的 locale。`zh-CN` 对应「隐藏现实地图」，`zh-TW` 和 `zh-Hant-TW` 对应「显示现实地图」。带有效地区的标签优先使用该地区。标签缺少有效地区时，才检查语言前缀。
+前两行预期分别是 `tw` 和“未指定地区”。最后一行取决于本机配置。拿到两字母代码后可以传给 `contentGuidanceFor` 预览。地区缺失时让预览者选择，正式发行仍使用明确的目标地区。
 
 ## 用地区设置和用户同意控制可选遥测
 
-可选遥测包括玩法统计和可选诊断上报。德国的地区方案把 `OptionalTelemetryWithoutConsent` 设为 `f`。下面的完整程序用 `t` 和 `f` 模拟两种用户选择，程序只输出判断结果。
+可选遥测包括玩法统计和可选诊断上报。`requiresTelemetryConsent` 查询产品预设，用户的选择由程序另行保存。下面的完整程序只打印判断结果，不发送数据。
 
 ```el
-import { contentGuidanceFor } from "el:culture/"
+import { requiresTelemetryConsent } from "el:projects/telemetry.el"
 
-let release = contentGuidanceFor("DE")
-
-fn printTelemetryDecision(withoutConsent: Bool, consentGiven: Bool) {
-	if (withoutConsent | consentGiven) {
-		console.stdout.writeLine("启用可选遥测")
+fn reportChoice(consent: Bool | nil_t) {
+	if (consent is nil_t) {
+		if (requiresTelemetryConsent("DE")) console.stdout.writeLine("等待同意")
+		else console.stdout.writeLine("尚未选择")
+	} else if (consent) {
+		console.stdout.writeLine("已同意")
 	} else {
-		console.stdout.writeLine("保持可选遥测关闭")
+		console.stdout.writeLine("保持关闭")
 	}
 }
 
-printTelemetryDecision(release.OptionalTelemetryWithoutConsent, f)
-printTelemetryDecision(release.OptionalTelemetryWithoutConsent, t)
+reportChoice(nil)
+reportChoice(t)
+reportChoice(f)
 ```
 
-保存为 `telemetry.el`，执行 `el run telemetry.el`，预期输出如下。
+把代码保存为 `consent.el`，执行 `el run consent.el`，预期输出如下。
 
 ```text
-保持可选遥测关闭
-启用可选遥测
+等待同意
+已同意
+保持关闭
 ```
 
-在应用里，把第二个参数换成用户对该用途的当前选择，并在用户撤回后重新应用开关。地区方案提供保守默认。判断具体采集用途时，还要核对适用的隐私要求。
+`nil` 表示还没有做出选择，`f` 表示拒绝或撤回。把 `DE` 改成 `CN`，第一行会变成“尚未选择”，最后一行仍是“保持关闭”。
 
 !!! example "换一个发行版本"
     把第一个例子的目标地区改成 `KR`，把地图开关换成 `SexualActivity`，并把两条输出改成场景提示。预期进入关闭场景的分支。
@@ -94,8 +97,8 @@ printTelemetryDecision(release.OptionalTelemetryWithoutConsent, t)
 
 ## 带走这三样
 
-发行版本查询目标地区，本机预览读取 locale。开关直接用于 `if`。需要同意的可选遥测还要读取用户当前的选择。
+发行内容先查预设，再读开关。本机预览只取标签中明示的地区。遥测预设和用户选择要分别判断。
 
 ## 下一站
 
-需要查其他字段或地区参数的异常时，打开 [文化库 API](api/modules/culture/index.md)。
+查阅[地区代码与语言标签](api/modules/culture/index.md)、[发行内容预设](api/modules/projects/content-guidance.md)和[可选遥测预设](api/modules/projects/telemetry.md)。

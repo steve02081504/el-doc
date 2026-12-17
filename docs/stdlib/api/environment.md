@@ -246,7 +246,7 @@
 | <span id="api-cef14d6db196539255c1"></span>`AllocationResourceError` | [memory/allocation/context.el:30](modules/memory/allocation/context.md#api-e79d20438debb0dadfd1)<br>`export @assign(mode: "copy") class AllocationResourceError extends Error` | 创建资源、运行作用域或采集快照失败时使用的错误。 |
 | <span id="api-a33309b9c99dbe79ed0f"></span>`AllocationSize` | [memory/allocation/types.el:13](modules/memory/allocation/types.md#api-4b4432c821d87942e622)<br>`export @builtin:vome:size:integer class AllocationSize` | 表示分配大小的底层无符号整数类型，其表示由目标平台确定。 |
 | <span id="api-d9c7c4e1b3e4254ae841"></span>`AllocationSnapshot` | [memory/allocation/resources.el:143](modules/memory/allocation/resources.md#api-2ebb6b2c7191b869a60b)<br>`export @assign(mode: "copy") class AllocationSnapshot` | 同一时刻的资源统计：存活分配数和字节、累计分配与释放次数、累计字节、存活峰值、物理字节、未完整观察次数及参与者数。计数使用目标原生表示。 |
-| <span id="api-63ca75e9300f8c371d7f"></span>`allOwned` | [concurrency/promises.el:644](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/promises.el#L644)<br>`export fn allOwned(work)` | 未标注文档 |
+| <span id="api-63ca75e9300f8c371d7f"></span>`allOwned` | [concurrency/promises.el:651](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/promises.el#L651)<br>`export fn allOwned(work)` | 未标注文档 |
 | <span id="api-1033d8f7d8b46798ae91"></span>`AlmostEverywhere` | [mathematics/measure/almost-everywhere.el:19](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/measure/almost-everywhere.el#L19)<br>`export fn AlmostEverywhere(A: Type(0), space: MeasurableSpace(A), measure: Measure(A, space), predicate: A -> Prop): Prop` | 未标注文档 |
 | <span id="api-52b33780a15a0b92f7de"></span>`almostEverywhereAlways` | [mathematics/measure/almost-everywhere.el:22](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/measure/almost-everywhere.el#L22)<br>`export fn almostEverywhereAlways(A: Type(0), space: MeasurableSpace(A), measure: Measure(A, space), predicate: A -> Prop, 	always: forall(value: A) => predicate(value)): AlmostEverywhere(A, space, measure, predicate)` | 未标注文档 |
 | <span id="api-3983bcb2543102a4ae5b"></span>`almostEverywhereAnd` | [mathematics/measure/almost-everywhere.el:101](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/measure/almost-everywhere.el#L101)<br>`export fn almostEverywhereAnd(A: Type(0), space: MeasurableSpace(A), measure: Measure(A, space), first: A -> Prop, second: A -> Prop, 	firstEvidence: AlmostEverywhere(A, space, measure, first), secondEvidence: AlmostEverywhere(A, space, measure, second)):` | 未标注文档 |
@@ -408,6 +408,11 @@
 | <span id="api-a9590ff1b4a17798174b"></span>`AutoIndex` | [database/auto/options.el:15](https://github.com/steve02081504/el/blob/master/src/stdlib/database/auto/options.el#L15)<br>`export class AutoIndex` | 未标注文档 |
 | <span id="api-3186d2dc965577620254"></span>`automaticClassLayout` | [language/layout/index.el:288](https://github.com/steve02081504/el/blob/master/src/stdlib/language/layout/index.el#L288)<br>`export fn automaticClassLayout(facts: LayoutFacts): LayoutExportResult` | 未标注文档 |
 | <span id="api-3987022c84fe8cb20fea"></span>`automaticSeed` | [random/seed.el:42](modules/random/seed.md#api-4425691b7b12732b9f8a)<br>`export fn automaticSeed(): Number` | 优先取得系统随机种子；熵不可用时使用当前墙上时间纳秒构造种子。 |
+
+### 从 `AutoOptions` 起
+
+| 名字 | 声明 | 说明 |
+| --- | --- | --- |
 | <span id="api-3c84bffed91b0c12574e"></span>`AutoOptions` | [database/auto/options.el:46](https://github.com/steve02081504/el/blob/master/src/stdlib/database/auto/options.el#L46)<br>`export class AutoOptions` | 未标注文档 |
 | <span id="api-476940c60c1895f98e2e"></span>`AutoSnapshot` | [database/auto/database.el:296](https://github.com/steve02081504/el/blob/master/src/stdlib/database/auto/database.el#L296)<br>`export fn AutoSnapshot(row: type): type` | 未标注文档 |
 | <span id="api-1cac26918972f6b19123"></span>`AutoTransaction` | [database/auto/database.el:80](https://github.com/steve02081504/el/blob/master/src/stdlib/database/auto/database.el#L80)<br>`export fn AutoTransaction(row: type): type` | 未标注文档 |
@@ -423,6 +428,7 @@
 | <span id="api-2e0c646fe4ec3f25a2bd"></span>`axisOne` | [mathematics/algebra/linear-algebra/bases/basis-two.el:20](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/algebra/linear-algebra/bases/basis-two.el#L20)<br>`export fn axisOne(R: Type(0), scalar: Semiring(R)): Pair(R, R)` | 未标注文档 |
 | <span id="api-37282504ac12f00e2c61"></span>`AxisSelection` | [numerical-computing/selection.el:6](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/selection.el#L6)<br>`export @assign(mode: "copy") class AxisSelection` | 未标注文档 |
 | <span id="api-0e5c596922c1a380687f"></span>`axisTwo` | [mathematics/algebra/linear-algebra/bases/basis-two.el:21](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/algebra/linear-algebra/bases/basis-two.el#L21)<br>`export fn axisTwo(R: Type(0), scalar: Semiring(R)): Pair(R, R)` | 未标注文档 |
+
 ## B
 
 | 名字 | 声明 | 说明 |
@@ -815,6 +821,7 @@
 | <span id="api-7a8b8e8ddc3b96d25ae3"></span>`bytesInput` | [shell/input.el:11](https://github.com/steve02081504/el/blob/master/src/stdlib/shell/input.el#L11)<br>`export fn bytesInput(values): ProcessPipelineInput` | 未标注文档 |
 | <span id="api-660394b027bcec9571c7"></span>`bytesType` | [database/schema.el:189](https://github.com/steve02081504/el/blob/master/src/stdlib/database/schema.el#L189)<br>`export fn bytesType(): ColumnType` | 未标注文档 |
 | <span id="api-19bb1e488f1c69dc8c02"></span>`bytesUntilEnd` | [parsing/bytes.el:93](https://github.com/steve02081504/el/blob/master/src/stdlib/parsing/bytes.el#L93)<br>`export fn bytesUntilEnd(maximum: Number<min: 0, integer>)` | 未标注文档 |
+
 ## C
 
 | 名字 | 声明 | 说明 |
@@ -1219,6 +1226,11 @@
 | <span id="api-91e9dc2a0eb6789f52fa"></span>`cauchyRealInfimumIsGLB` | [mathematics/analysis/real-numbers/cauchy-real-extrema.el:20](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/analysis/real-numbers/cauchy-real-extrema.el#L20)<br>`export fn cauchyRealInfimumIsGLB(set: fn(value: CauchyReal()): Prop, nonempty: Exists(CauchyReal(), set), bounded: BoundedBelow(CauchyReal(), cauchyRealPartialOrder(), set)): IsGreatestLowerBound(CauchyReal(), cauchyRealPartialOrder(), set, cauchyRealInfimum(set, nonempty, bounded))` | 未标注文档 |
 | <span id="api-75b0f67ec1c3411ba86c"></span>`cauchyRealInnerProduct` | [mathematics/algebra/linear-algebra/inner-products/real-inner-product.el:40](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/algebra/linear-algebra/inner-products/real-inner-product.el#L40)<br>`export fn cauchyRealInnerProduct(): RealInnerProduct(CauchyReal(), cauchyRealInnerProductGroup(), cauchyRealInnerProductModule())` | 未标注文档 |
 | <span id="api-849d376eb6af128e2f30"></span>`cauchyRealInnerProductGroup` | [mathematics/algebra/linear-algebra/inner-products/real-inner-product.el:34](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/algebra/linear-algebra/inner-products/real-inner-product.el#L34)<br>`export fn cauchyRealInnerProductGroup(): AdditiveCommGroup(CauchyReal())` | 未标注文档 |
+
+### 从 `cauchyRealInnerProductModule` 起
+
+| 名字 | 声明 | 说明 |
+| --- | --- | --- |
 | <span id="api-8c9f2bf200908d44a866"></span>`cauchyRealInnerProductModule` | [mathematics/algebra/linear-algebra/inner-products/real-inner-product.el:37](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/algebra/linear-algebra/inner-products/real-inner-product.el#L37)<br>`export fn cauchyRealInnerProductModule(): Module(CauchyReal(), CauchyReal(), cauchyRealSemiring(), cauchyRealInnerProductGroup().additive)` | 未标注文档 |
 | <span id="api-4816ea38938c82851371"></span>`cauchyRealIntermediateRoot` | [mathematics/analysis/real-numbers/cauchy-real-intermediate-root.el:12](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/analysis/real-numbers/cauchy-real-intermediate-root.el#L12)<br>`export fn cauchyRealIntermediateRoot( 	function: fn(value: CauchyReal()): CauchyReal(), lower: CauchyReal(), upper: CauchyReal(), 	ordered: cauchyRealLe(lower, upper), 	signs: Or(And(cauchyRealLe(function(lower), cauchyRealZero()), cauchyRealLe(cauchyRealZero(), function(upper))), And(cauchyRealLe(function(upper), cauchyRealZero()), cauchyRealLe(cauchyRealZero(), function(lower)))), 	continuous: ContinuousOn(CauchyReal(), CauchyReal(), cauchyRealTopology(), cauchyRealTopology(), function, fn(value: CauchyReal()): Prop => And(cauchyRealLe(lower, value), cauchyRealLe(value, upper))) ): Exists(CauchyReal(), fn(value: CauchyReal()): Prop => And(And(cauchyRealLe(lower, value), cauchyRealLe(value, upper)), Eq(CauchyReal(), function(value), cauchyRealZero())))` | 未标注文档 |
 | <span id="api-c98220528ff2c2899e15"></span>`cauchyRealIntermediateRootStrict` | [mathematics/analysis/real-numbers/cauchy-real-intermediate-root.el:20](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/analysis/real-numbers/cauchy-real-intermediate-root.el#L20)<br>`export fn cauchyRealIntermediateRootStrict( 	function: fn(value: CauchyReal()): CauchyReal(), lower: CauchyReal(), upper: CauchyReal(), 	ordered: cauchyRealLe(lower, upper), 	signs: Or(And(cauchyRealLt(function(lower), cauchyRealZero()), cauchyRealLt(cauchyRealZero(), function(upper))), And(cauchyRealLt(function(upper), cauchyRealZero()), cauchyRealLt(cauchyRealZero(), function(lower)))), 	continuous: ContinuousOn(CauchyReal(), CauchyReal(), cauchyRealTopology(), cauchyRealTopology(), function, fn(value: CauchyReal()): Prop => And(cauchyRealLe(lower, value), cauchyRealLe(value, upper))) ): Exists(CauchyReal(), fn(value: CauchyReal()): Prop => And(And(cauchyRealLt(lower, value), cauchyRealLt(value, upper)), Eq(CauchyReal(), function(value), cauchyRealZero())))` | 未标注文档 |
@@ -1619,6 +1631,11 @@
 | <span id="api-9d215d3f777ce8d4dfd1"></span>`chainQuasiIsoIffConeAcyclic` | [mathematics/algebra/homological-algebra/chain-complexes/chain-mapping-cone-criterion.el:13](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/algebra/homological-algebra/chain-complexes/chain-mapping-cone-criterion.el#L13)<br>`export fn chainQuasiIsoIffConeAcyclic(R: Type(0), ring: Ring(R), source: ChainComplex(R, ring), target: ChainComplex(R, ring), map: ChainMap(R, ring, source, target)):` | 未标注文档 |
 | <span id="api-2d1cceb25bfc00829f0a"></span>`chainQuasiIsoInnerOfComp` | [mathematics/algebra/homological-algebra/chain-complexes/chain-quasi-iso-composition.el:38](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/algebra/homological-algebra/chain-complexes/chain-quasi-iso-composition.el#L38)<br>`export fn chainQuasiIsoInnerOfComp(R: Type(0), ring: Ring(R), source: ChainComplex(R, ring), middle: ChainComplex(R, ring), target: ChainComplex(R, ring), outer: ChainMap(R, ring, middle, target), inner: ChainMap(R, ring, source, middle), compositeIso: ChainQuasiIso(R, ring, source, target, chainMapComp(R, ring, source, middle, target, outer, inner)), outerIso: ChainQuasiIso(R, ring, middle, target, outer)): ChainQuasiIso(R, ring, source, middle, inner)` | 未标注文档 |
 | <span id="api-bd8d2a9650c1fd6abb7b"></span>`chainQuasiIsoOuterOfComp` | [mathematics/algebra/homological-algebra/chain-complexes/chain-quasi-iso-composition.el:25](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/algebra/homological-algebra/chain-complexes/chain-quasi-iso-composition.el#L25)<br>`export fn chainQuasiIsoOuterOfComp(R: Type(0), ring: Ring(R), source: ChainComplex(R, ring), middle: ChainComplex(R, ring), target: ChainComplex(R, ring), outer: ChainMap(R, ring, middle, target), inner: ChainMap(R, ring, source, middle), compositeIso: ChainQuasiIso(R, ring, source, target, chainMapComp(R, ring, source, middle, target, outer, inner)), innerIso: ChainQuasiIso(R, ring, source, middle, inner)): ChainQuasiIso(R, ring, middle, target, outer)` | 未标注文档 |
+
+### 从 `chainShortComplex` 起
+
+| 名字 | 声明 | 说明 |
+| --- | --- | --- |
 | <span id="api-93debf40944857d6d469"></span>`chainShortComplex` | [mathematics/algebra/homological-algebra/chain-complexes/chain-complex.el:24](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/algebra/homological-algebra/chain-complexes/chain-complex.el#L24)<br>`export fn chainShortComplex(R: Type(0), ring: Ring(R), complex: ChainComplex(R, ring), n: Nat): ShortComplex(R, ring)` | 未标注文档 |
 | <span id="api-b3d73b66780df51ab7c2"></span>`chainShortComplexHomotopy` | [mathematics/algebra/homological-algebra/chain-complexes/chain-homotopy.el:21](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/algebra/homological-algebra/chain-complexes/chain-homotopy.el#L21)<br>`export fn chainShortComplexHomotopy(R: Type(0), ring: Ring(R), source: ChainComplex(R, ring), target: ChainComplex(R, ring), phi: ChainMap(R, ring, source, target), psi: ChainMap(R, ring, source, target), homotopy: ChainHomotopy(R, ring, source, target, phi, psi), n: Nat): ShortComplexHomotopy(R, ring, chainShortComplex(R, ring, source, n), chainShortComplex(R, ring, target, n), chainShortComplexMap(R, ring, source, target, phi, n), chainShortComplexMap(R, ring, source, target, psi, n))` | 未标注文档 |
 | <span id="api-5713668c0617c8b830b5"></span>`chainShortComplexMap` | [mathematics/algebra/homological-algebra/chain-complexes/chain-complex.el:54](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/algebra/homological-algebra/chain-complexes/chain-complex.el#L54)<br>`export fn chainShortComplexMap(R: Type(0), ring: Ring(R), source: ChainComplex(R, ring), target: ChainComplex(R, ring), map: ChainMap(R, ring, source, target), n: Nat): ShortComplexMap(R, ring, chainShortComplex(R, ring, source, n), chainShortComplex(R, ring, target, n))` | 未标注文档 |
@@ -1743,7 +1760,7 @@
 | <span id="api-edb0a3975b5c8b456613"></span>`coconeToOppositeCone` | [mathematics/category-theory/limits/diagram-cocone.el:17](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/category-theory/limits/diagram-cocone.el#L17)<br>`export fn coconeToOppositeCone<I: Sort(i), M: fn(a: I, b: I): Sort(j), P: Sort(w), K: fn(a: P, b: P): Sort(t)>(J: Category(I, M), D: Category(P, K), T: Functor(I, M, P, K, J, D), apex: P, cocone: DiagramCocone(I, M, P, K, J, D, T, apex)): DiagramCone(I, fn(a: I, b: I): Sort(j) => M(b, a), P, fn(a: P, b: P): Sort(t) => K(b, a), oppositeCategory(J), oppositeCategory(D), oppositeFunctor(J, D, T), apex)` | 未标注文档 |
 | <span id="api-340f463033e0fd5ddeab"></span>`Code` | [i18n/nodes.el:60](https://github.com/steve02081504/el/blob/master/src/stdlib/i18n/nodes.el#L60)<br>`export class Code extends MessageNode` | 未标注文档 |
 | <span id="api-fe8298edd63f94e01ca5"></span>`CodeDescriptor` | [formats/serialization/code-descriptor.el:26](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/serialization/code-descriptor.el#L26)<br>`export class CodeDescriptor` | 未标注文档 |
-| <span id="api-a167743e242a673a98e4"></span>`CodedFailure` | [errors/coded-failure.el:5](https://github.com/steve02081504/el/blob/master/src/stdlib/errors/coded-failure.el#L5)<br>`export @assign(mode: "copy") class CodedFailure extends Error` | 未标注文档 |
+| <span id="api-a167743e242a673a98e4"></span>`CodedFailure` | [errors/coded-failure.el:12](modules/errors/coded-failure.md#api-7c85575004a18219284e)<br>`export @assign(mode: "copy") class CodedFailure extends Error` | 保存错误码和详情。未指定诊断键时，文本转换默认拼接错误码与详情。传入 `displayCode: f` 只显示详情。指定诊断键后，读取消息时按当前语言渲染。 |
 | <span id="api-1081b470de330a8adc56"></span>`CodeModule` | [language/modules/code-graph.el:8](https://github.com/steve02081504/el/blob/master/src/stdlib/language/modules/code-graph.el#L8)<br>`export class CodeModule` | 未标注文档 |
 | <span id="api-62016312126fd2261f14"></span>`CodeOrigin` | [formats/serialization/code-descriptor.el:18](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/serialization/code-descriptor.el#L18)<br>`export data CodeOrigin` | 未标注文档 |
 | <span id="api-f4e2cd83557d02ee1728"></span>`CodePackage` | [formats/serialization/code-descriptor.el:8](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/serialization/code-descriptor.el#L8)<br>`export class CodePackage` | 未标注文档 |
@@ -2019,6 +2036,11 @@
 | <span id="api-77371f1fb7a54295d4c8"></span>`complexOperatorQuadraticRealSmul` | [mathematics/algebra/linear-algebra/inner-products/complex-inner-quadratic-scaling.el:55](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/algebra/linear-algebra/inner-products/complex-inner-quadratic-scaling.el#L55)<br>`export fn complexOperatorQuadraticRealSmul( 	V: Type(0), group: AdditiveCommGroup(V), module: Module(CauchyComplex(), V, cauchyComplexSemiring(), group.additive), 	inner: ComplexInnerProduct(V, group, module), 	operator: LinearMap(CauchyComplex(), V, V, cauchyComplexSemiring(), group.additive, group.additive, module, module), c: CauchyComplex(), x: V ): Eq(CauchyReal(), cauchyComplexReal(complexOperatorQuadratic(V, group, module, inner, operator, module.smul(c, x))), cauchyRealMul(cauchyComplexNormSquare(c), cauchyComplexReal(complexOperatorQuadratic(V, group, module, inner, operator, x))))` | 未标注文档 |
 | <span id="api-6e001727c861544e37c5"></span>`complexOperatorQuadraticSmul` | [mathematics/algebra/linear-algebra/inner-products/complex-inner-quadratic-scaling.el:46](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/algebra/linear-algebra/inner-products/complex-inner-quadratic-scaling.el#L46)<br>`export fn complexOperatorQuadraticSmul( 	V: Type(0), group: AdditiveCommGroup(V), module: Module(CauchyComplex(), V, cauchyComplexSemiring(), group.additive), 	inner: ComplexInnerProduct(V, group, module), 	operator: LinearMap(CauchyComplex(), V, V, cauchyComplexSemiring(), group.additive, group.additive, module, module), c: CauchyComplex(), x: V ): Eq(CauchyComplex(), complexOperatorQuadratic(V, group, module, inner, operator, module.smul(c, x)), cauchyComplexMul(cauchyComplexOfReal(cauchyComplexNormSquare(c)), complexOperatorQuadratic(V, group, module, inner, operator, x)))` | 未标注文档 |
 | <span id="api-5dddf17338f987ec2f34"></span>`complexOperatorQuadraticUnitEigenvector` | [mathematics/algebra/linear-algebra/inner-products/complex-quadratic-eigenvector.el:32](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/algebra/linear-algebra/inner-products/complex-quadratic-eigenvector.el#L32)<br>`export fn complexOperatorQuadraticUnitEigenvector( 	V: Type(0), group: AdditiveCommGroup(V), module: Module(CauchyComplex(), V, cauchyComplexSemiring(), group.additive), 	inner: ComplexInnerProduct(V, group, module), 	operator: LinearMap(CauchyComplex(), V, V, cauchyComplexSemiring(), group.additive, group.additive, module, module), 	x: V, eigenvalue: CauchyComplex(), eigenvector: Eq(V, operator.apply(x), module.smul(eigenvalue, x)), 	unit: Eq(CauchyReal(), inner.squaredNorm(x), cauchyRealOne()) ): Eq(CauchyComplex(), complexOperatorQuadratic(V, group, module, inner, operator, x), eigenvalue)` | 未标注文档 |
+
+### 从 `ComplexOrthogonal` 起
+
+| 名字 | 声明 | 说明 |
+| --- | --- | --- |
 | <span id="api-dcc2b3042f77c38019b5"></span>`ComplexOrthogonal` | [mathematics/algebra/linear-algebra/inner-products/cauchy-complex-orthogonality.el:17](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/algebra/linear-algebra/inner-products/cauchy-complex-orthogonality.el#L17)<br>`export fn ComplexOrthogonal( 	V: Type(0), group: AdditiveCommGroup(V), module: Module(CauchyComplex(), V, cauchyComplexSemiring(), group.additive), 	inner: ComplexInnerProduct(V, group, module), x: V, y: V ): Prop` | 未标注文档 |
 | <span id="api-64659e98f7a3594d7651"></span>`complexOrthogonalAddLeft` | [mathematics/algebra/linear-algebra/inner-products/cauchy-complex-orthogonality.el:62](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/algebra/linear-algebra/inner-products/cauchy-complex-orthogonality.el#L62)<br>`export fn complexOrthogonalAddLeft( 	V: Type(0), group: AdditiveCommGroup(V), module: Module(CauchyComplex(), V, cauchyComplexSemiring(), group.additive), 	inner: ComplexInnerProduct(V, group, module), x: V, y: V, z: V, 	first: ComplexOrthogonal(V, group, module, inner, x, z), second: ComplexOrthogonal(V, group, module, inner, y, z) ): ComplexOrthogonal(V, group, module, inner, group.additive.add(x, y), z)` | 未标注文档 |
 | <span id="api-09dde26872f98a1db5f6"></span>`complexOrthogonalAddRight` | [mathematics/algebra/linear-algebra/inner-products/cauchy-complex-orthogonality.el:53](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/algebra/linear-algebra/inner-products/cauchy-complex-orthogonality.el#L53)<br>`export fn complexOrthogonalAddRight( 	V: Type(0), group: AdditiveCommGroup(V), module: Module(CauchyComplex(), V, cauchyComplexSemiring(), group.additive), 	inner: ComplexInnerProduct(V, group, module), x: V, y: V, z: V, 	first: ComplexOrthogonal(V, group, module, inner, x, y), second: ComplexOrthogonal(V, group, module, inner, x, z) ): ComplexOrthogonal(V, group, module, inner, x, group.additive.add(y, z))` | 未标注文档 |
@@ -2419,6 +2441,11 @@
 | <span id="api-2e96fd4a68197b64b6d6"></span>`copyBytes` | [memory/native/bytes.el:10](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/native/bytes.el#L10)<br>`export @unsafeCall fn copyBytes(target, source, count: Number)` | 未标注文档 |
 | <span id="api-59f69895a2e0e7d2b7f3"></span>`copyFile` | — | 有多条 API 文档，具体来源取决于重载或目标 |
 | <span id="api-e512fd294ea1f639623d"></span>`copySet` | [collections/sets/algebra.el:2](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/algebra.el#L2)<br>`export fn copySet(source) export fn copySet(source, table, setType: type)` | 未标注文档 |
+
+### 从 `CoreBlock` 起
+
+| 名字 | 声明 | 说明 |
+| --- | --- | --- |
 | <span id="api-66ee1a42d835ba826ccb"></span>`CoreBlock` | [intermediate-representation/model.el:159](https://github.com/steve02081504/el/blob/master/src/stdlib/intermediate-representation/model.el#L159)<br>`export class CoreBlock` | 未标注文档 |
 | <span id="api-921c97392a5e164012f2"></span>`CoreData` | [intermediate-representation/model.el:203](https://github.com/steve02081504/el/blob/master/src/stdlib/intermediate-representation/model.el#L203)<br>`export class CoreData` | 未标注文档 |
 | <span id="api-18ec14af56ca23c77668"></span>`CoreFunction` | [intermediate-representation/model.el:176](https://github.com/steve02081504/el/blob/master/src/stdlib/intermediate-representation/model.el#L176)<br>`export class CoreFunction` | 未标注文档 |
@@ -2524,7 +2551,7 @@
 | <span id="api-5e4b6d0b6a3e176ed118"></span>`currentDirectory` | [filesystem/paths.el:27](modules/filesystem/paths.md#api-797dae5478733488cda5)<br>`export fn currentDirectory(): Location` | 返回当前逻辑文件系统上下文的位置。 |
 | <span id="api-0a504479d6b80ab2cc6c"></span>`currentFileSystemContext` | [filesystem/context.el:53](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/context.el#L53)<br>`export fn currentFileSystemContext(): FileSystemContext` | 未标注文档 |
 | <span id="api-f1998ebb5e11439bd14c"></span>`currentInputPolicy` | [desktop-automation/pointer-policy.el:121](modules/desktop-automation/pointer-policy.md#api-149df0acfd73c1c35b8c)<br>`export fn currentInputPolicy(): PointerPolicy` | 返回当前逻辑任务使用的指针策略。没有覆盖时返回平滑移动的默认策略。 |
-| <span id="api-b59baf0b8d2e40ab2a03"></span>`currentLocaleRegion` | [culture/index.el:39](https://github.com/steve02081504/el/blob/master/src/stdlib/culture/index.el#L39)<br>`export fn currentLocaleRegion(): Text \| nil_t` | 未标注文档 |
+| <span id="api-b59baf0b8d2e40ab2a03"></span>`currentLocaleRegion` | [culture/index.el:58](modules/culture/index.md#api-571b269e9e2d5d72c19e)<br>`export fn currentLocaleRegion(): Text \| nil_t` | 从当前配置的语言标签中提取明示地区。标签没有有效地区时返回 `nil`。 |
 | <span id="api-132c8eb0f1209a44889f"></span>`currentNativeCatalog` | [language/modules/session/current-catalog.el:31](https://github.com/steve02081504/el/blob/master/src/stdlib/language/modules/session/current-catalog.el#L31)<br>`export fn currentNativeCatalog(): NativeCatalog` | 未标注文档 |
 | <span id="api-e3a0de7a2193bc0bcf08"></span>`currentSchedulingContext` | [concurrency/scheduling/runtime.el:1456](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/scheduling/runtime.el#L1456)<br>`export fn currentSchedulingContext(): SchedulingContext` | 未标注文档 |
 | <span id="api-15c4b8ed33b139cd44f6"></span>`currentSelectionState` | [control/selection/state.el:187](https://github.com/steve02081504/el/blob/master/src/stdlib/control/selection/state.el#L187)<br>`export fn currentSelectionState(): SelectionState` | 未标注文档 |
@@ -2539,6 +2566,7 @@
 | <span id="api-fd6afc4a9a661fed39db"></span>`CyclicEvent` | [concurrency/events/cyclic-pattern.el:10](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/events/cyclic-pattern.el#L10)<br>`export fn CyclicEvent(element: type): type` | 未标注文档 |
 | <span id="api-059a8624f4875b92f15f"></span>`CyclicLR` | [neural-networks/schedulers/extended.el:87](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/schedulers/extended.el#L87)<br>`export @assign(mode: "copy") class CyclicLR` | 未标注文档 |
 | <span id="api-a46bccb6d519d028a3c8"></span>`CyclicPattern` | [concurrency/events/cyclic-pattern.el:69](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/events/cyclic-pattern.el#L69)<br>`export fn CyclicPattern(element: type): type` | 未标注文档 |
+
 ## D
 
 | 名字 | 声明 | 说明 |
@@ -2943,6 +2971,11 @@
 | <span id="api-76ebf3d8d449fc82902d"></span>`dit_add_mod` | [number/dit-operations.el:67](modules/number/dit-operations.md#api-d0505a59ece12ababdb0)<br>`export fn dit_add_mod(left: Number, right: Number): Number` | 每个目标数码独立进行模加，不把进位传给高位。 |
 | <span id="api-b132b547266a2eb17c16"></span>`dit_exp` | [platform/target-power.el:16](modules/platform/target-power.md#api-1d1dcfb1639cfcb94502)<br>`export fn dit_exp(exponent: Number): Number` | 返回目标数位基数的 exponent 次方，指数遵循 Number 幂运算的合同。 |
 | <span id="api-1f8143648e023d070e02"></span>`dit_max` | [number/dit-operations.el:109](modules/number/dit-operations.md#api-ef7ccd1de40f01781213)<br>`export fn dit_max(left: Number, right: Number): Number` | 逐位取两个整数目标数码的较大值。 |
+
+### 从 `dit_min` 起
+
+| 名字 | 声明 | 说明 |
+| --- | --- | --- |
 | <span id="api-e4a50c874c4f52302a57"></span>`dit_min` | [number/dit-operations.el:96](modules/number/dit-operations.md#api-adba7312cea79def5989)<br>`export fn dit_min(left: Number, right: Number): Number` | 逐位取两个整数目标数码的较小值。 |
 | <span id="api-dac32986c640032a8083"></span>`dit_radix` | [platform/target-units.el:20](modules/platform/target-units.md#api-92bbb4a4021817785b4e)<br>`export fn dit_radix(): Integer` | 编译目标的每个基本数位可表示的状态数。二进制目标返回 2，三进制目标返回 3。 |
 | <span id="api-f9e5b56b6b62cf28d1ff"></span>`dit_sub_mod` | [number/dit-operations.el:80](modules/number/dit-operations.md#api-463e78a922d32514490c)<br>`export fn dit_sub_mod(left: Number, right: Number): Number` | 每个目标数码独立进行模减，不向高位借位。 |
@@ -3070,6 +3103,7 @@
 | <span id="api-d50b3e9b9f5997f3f881"></span>`dynkinDifferenceOfSubset` | [mathematics/measure/pi-lambda.el:73](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/measure/pi-lambda.el#L73)<br>`export fn dynkinDifferenceOfSubset(A: Type(0), system: DynkinSystem(A), larger: A -> Prop, smaller: A -> Prop, 	largerMember: system.contains(larger), smallerMember: system.contains(smaller), subset: Subset(A, smaller, larger)):` | 未标注文档 |
 | <span id="api-8897a5fd5feec3f63758"></span>`dynkinOfMeasurableSpace` | [mathematics/measure/dynkin-system.el:65](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/measure/dynkin-system.el#L65)<br>`export fn dynkinOfMeasurableSpace(A: Type(0), space: MeasurableSpace(A)): DynkinSystem(A)` | 未标注文档 |
 | <span id="api-bcdfaede1dc1c1a2585a"></span>`DynkinSystem` | [mathematics/measure/dynkin-system.el:10](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/measure/dynkin-system.el#L10)<br>`export data DynkinSystem<A: Type(0)>: Type(0)` | 未标注文档 |
+
 ## E
 
 | 名字 | 声明 | 说明 |
@@ -3474,6 +3508,11 @@
 | <span id="api-061073b451fe13d6b485"></span>`exists_elim` | [mathematics/proof/existence.el:13](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/proof/existence.el#L13)<br>`export fn exists_elim( 	A: Type(0), predicate: fn(value: A): Prop, result: Prop, 	existence: Exists(A, predicate), branch: fn(witness: A, evidence: predicate(witness)): result ): result` | 未标注文档 |
 | <span id="api-7423b2f8fde5c69419fb"></span>`exists_intro` | [mathematics/proof/existence.el:10](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/proof/existence.el#L10)<br>`export fn exists_intro(A: Type(0), predicate: fn(value: A): Prop, witness: A, evidence: predicate(witness)): Exists(A, predicate)` | 未标注文档 |
 | <span id="api-f922c5a81ff4501a3b81"></span>`exists_map` | [mathematics/proof/existence.el:21](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/proof/existence.el#L21)<br>`export fn exists_map( 	A: Type(0), B: Type(0), source: fn(value: A): Prop, target: fn(value: B): Prop, 	function: fn(value: A): B, preserves: fn(value: A, evidence: source(value)): target(function(value)), 	existence: Exists(A, source) ): Exists(B, target)` | 未标注文档 |
+
+### 从 `exit` 起
+
+| 名字 | 声明 | 说明 |
+| --- | --- | --- |
 | <span id="api-e596899f114b51624023"></span>`exit` | [operating-system/processes/exit.el:39](modules/operating-system/processes/exit.md#api-1b420f1036b55b10cf6b)<br>`export fn exit(code: Number): Never` | 以目标平台范围内的有限整数状态码结束进程；退出前运行进程完成协调。状态码无效、协调失败或退出被拒绝时抛出异常。 |
 | <span id="api-dd7a946de80abf417970"></span>`exp` | [mathematics/functions/elementary.el:75](modules/mathematics/functions/elementary.md#api-0eb3fa03c258f8a9125a)<br>`@pure export fn exp(value)` | 计算自然指数函数的近似值。 |
 | <span id="api-fa6ea4b70aa969fd7d43"></span>`exp64` | [numerical-computing/real.el:111](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/real.el#L111)<br>`export fn exp64(value: WorkingFloat): WorkingFloat` | 未标注文档 |
@@ -3626,6 +3665,7 @@
 | <span id="api-3a296bce40d888d7064b"></span>`externalCommand` | [shell/session.el:1121](https://github.com/steve02081504/el/blob/master/src/stdlib/shell/session.el#L1121)<br>`export fn externalCommand(program: Text, arguments: Text[], control: ProcessPipelineControl \| nil_t = nil): ShellResult` | 未标注文档 |
 | <span id="api-77678e9c28ebc278adab"></span>`externalExpr` | [database/scalar.el:246](https://github.com/steve02081504/el/blob/master/src/stdlib/database/scalar.el#L246)<br>`export fn externalExpr(dependencies: RelationColumn[], resultType: ColumnType, effect: Text, evaluator, key: KeyCapability \| nil_t = nil): ScalarExpr` | 未标注文档 |
 | <span id="api-f0ea4dfd0d6d89726cdd"></span>`externalPipeline` | [shell/pipeline.el:129](https://github.com/steve02081504/el/blob/master/src/stdlib/shell/pipeline.el#L129)<br>`export fn externalPipeline(commands: ShellCommand[], input: ProcessPipelineInput \| nil_t = nil, control: ProcessPipelineControl \| nil_t = nil): ShellResult` | 未标注文档 |
+
 ## F
 
 | 名字 | 声明 | 说明 |
@@ -4030,6 +4070,11 @@
 | <span id="api-cd543ecc51fea4bae0e4"></span>`finsetPushforwardZero` | [mathematics/algebra/sums/finset-pushforward-add.el:35](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/algebra/sums/finset-pushforward-add.el#L35)<br>`export fn finsetPushforwardZero(A: Type(0), B: Type(0), M: Type(0), additive: AdditiveCommMonoid(M), equal: fn(x: B, y: B): Dec(Eq(B, x, y)), f: A -> B, source: Finset(A), y: B):` | 未标注文档 |
 | <span id="api-886d5b643c8360df5456"></span>`finsetPushforwardZeroOutsideImage` | [mathematics/algebra/sums/finset-pushforward-support.el:16](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/algebra/sums/finset-pushforward-support.el#L16)<br>`export fn finsetPushforwardZeroOutsideImage(A: Type(0), B: Type(0), M: Type(0), additive: AdditiveCommMonoid(M), equal: fn(x: B, y: B): Dec(Eq(B, x, y)), f: A -> B, source: Finset(A), weight: A -> M, y: B, 	absent: Not(FinsetMem(B, y, finsetImage(A, B, equal, f, source)))):` | 未标注文档 |
 | <span id="api-a9f70f8fa68d6d12629d"></span>`finsetSingleton` | [mathematics/set-theory/finset.el:49](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/set-theory/finset.el#L49)<br>`export fn finsetSingleton(A: Type(0), value: A): Finset(A)` | 未标注文档 |
+
+### 从 `finsetSum` 起
+
+| 名字 | 声明 | 说明 |
+| --- | --- | --- |
 | <span id="api-9683472193de54c8508f"></span>`finsetSum` | [mathematics/set-theory/finset.el:54](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/set-theory/finset.el#L54)<br>`export fn finsetSum(A: Type(0), additive: AdditiveCommMonoid(A), value: Finset(A)): A` | 未标注文档 |
 | <span id="api-aec8b251cb92b5a717b9"></span>`finsetSumBy` | [mathematics/set-theory/finset.el:58](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/set-theory/finset.el#L58)<br>`export fn finsetSumBy(A: Type(0), B: Type(0), additive: AdditiveCommMonoid(B), weight: fn(value: A): B, value: Finset(A)): B` | 未标注文档 |
 | <span id="api-2a1a5ea5e317569c00ea"></span>`finsetSumByAdd` | [mathematics/algebra/sums/finset-pushforward-add.el:22](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/algebra/sums/finset-pushforward-add.el#L22)<br>`export fn finsetSumByAdd(A: Type(0), M: Type(0), additive: AdditiveCommMonoid(M), first: A -> M, second: A -> M, source: Finset(A)):` | 未标注文档 |
@@ -4248,6 +4293,7 @@
 | <span id="api-0d6ec4efe7f87c060459"></span>`functorHom` | [mathematics/category-theory/category-type-helpers.el:12](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/category-theory/category-type-helpers.el#L12)<br>`export fn functorHom<O: Sort(u), H: fn(x: O, y: O): Sort(v), P: Sort(w), K: fn(x: P, y: P): Sort(t)>(C: Category(O, H), D: Category(P, K)): fn(F: Functor(O, H, P, K, C, D), G: Functor(O, H, P, K, C, D)): Sort(max(1, max(u, max(v, max(w, t)))))` | 未标注文档 |
 | <span id="api-bc748aee00286d65cf8f"></span>`functorId` | [mathematics/category-theory/functor.el:17](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/category-theory/functor.el#L17)<br>`export fn functorId<O: Sort(u), H: fn(x: O, y: O): Sort(v)>(C: Category(O, H)): Functor(O, H, O, H, C, C)` | 未标注文档 |
 | <span id="api-d9861184bb836b05923c"></span>`funext` | [mathematics/proof/foundations.el:28](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/proof/foundations.el#L28)<br>`export fn funext<A: Sort(u), family: fn(value: A): Sort(v)>( 	left: fn(value: A): family(value), right: fn(value: A): family(value), 	pointwise: fn(value: A): Eq(left(value), right(value)) ): Eq(left, right)` | 未标注文档 |
+
 ## G
 
 | 名字 | 声明 | 说明 |
@@ -4437,6 +4483,7 @@
 | <span id="api-0b5ff6e68f285d74f418"></span>`GuiWriteOutcome` | [user-interface/text-port.el:12](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/text-port.el#L12)<br>`export enum GuiWriteOutcome` | 未标注文档 |
 | <span id="api-76a2da42f49bb83c27e2"></span>`GuiWriteRejection` | [user-interface/text-port.el:41](modules/user-interface/text-port.md#api-567f05d28695f45e32a1)<br>`export @assign(mode: "copy") class GuiWriteRejection` | 记录后端拒绝文本写入的原因。 |
 | <span id="api-2d8dcd36fe8490b0031a"></span>`GuiWriteWait` | [user-interface/text-port.el:11](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/text-port.el#L11)<br>`export enum GuiWriteWait` | 未标注文档 |
+
 ## H
 
 | 名字 | 声明 | 说明 |
@@ -4573,6 +4620,7 @@
 | <span id="api-50dbd5737448b897fef9"></span>`hybrid_comb_sort` | [collections/sorting/hybrid-comb.el:5](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sorting/hybrid-comb.el#L5)<br>`export fn hybrid_comb_sort(values, less = (left, right) => left < right)` | 未标注文档 |
 | <span id="api-7d106cff7fa9c244e41c"></span>`hydrostaticAbsolutePressure` | [physics/fluids.el:58](modules/physics/fluids.md#api-64050a79534f3d1f4379)<br>`export fn hydrostaticAbsolutePressure(surfacePressure, density, gravityMagnitude, depth)` | 将表面压力与静水压力增量相加，计算绝对压力。 |
 | <span id="api-7bdfb833846819f88223"></span>`hydrostaticPressureIncrease` | [physics/fluids.el:36](modules/physics/fluids.md#api-742dc7781ae13bc8c667)<br>`export fn hydrostaticPressureIncrease(density, gravityMagnitude, depth)` | 计算均匀流体中深度造成的静水压力增量。 |
+
 ## I
 
 | 名字 | 声明 | 说明 |
@@ -4977,6 +5025,11 @@
 | <span id="api-b930c5cc8bdc125afa82"></span>`integerEqIffLeBoth` | [mathematics/arithmetic/integer-strict-order.el:98](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/arithmetic/integer-strict-order.el#L98)<br>`export fn integerEqIffLeBoth(left: Integer, right: Integer): Iff(Eq(Integer, left, right), And(integerLe(left, right), integerLe(right, left)))` | 未标注文档 |
 | <span id="api-5f6834d5fd19cfa2916f"></span>`integerEqNegOfNatAbsOfNonpositive` | [mathematics/arithmetic/integer-absolute-value.el:78](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/arithmetic/integer-absolute-value.el#L78)<br>`export fn integerEqNegOfNatAbsOfNonpositive(value: Integer, nonpositive: le(value, zero())):` | 未标注文档 |
 | <span id="api-d1cf3b29f182e94fb1bd"></span>`integerEqNegSwap` | [mathematics/arithmetic/integer-add-sub-laws.el:60](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/arithmetic/integer-add-sub-laws.el#L60)<br>`export fn integerEqNegSwap(left: Integer, right: Integer): Iff(Eq(Integer, left, neg(right)), Eq(Integer, right, neg(left)))` | 未标注文档 |
+
+### 从 `integerEqOfNatOrNegOfNatAbs` 起
+
+| 名字 | 声明 | 说明 |
+| --- | --- | --- |
 | <span id="api-72c9aa9cf104521fc8ad"></span>`integerEqOfNatOrNegOfNatAbs` | [mathematics/arithmetic/integer-absolute-value.el:95](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/arithmetic/integer-absolute-value.el#L95)<br>`export fn integerEqOfNatOrNegOfNatAbs(value: Integer): equalToSignedNatural(value, abs(value))` | 未标注文档 |
 | <span id="api-7be4b0a9676a2b5de412"></span>`integerEqOneOfMulEqSelfLeft` | [mathematics/arithmetic/integer-multiplicative-laws.el:132](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/arithmetic/integer-multiplicative-laws.el#L132)<br>`export fn integerEqOneOfMulEqSelfLeft(factor: Integer, value: Integer, nonzero: Not(Eq(Integer, value, zero())), equal: Eq(Integer, mul(factor, value), value)):` | 未标注文档 |
 | <span id="api-a6ef264555955c95b134"></span>`integerEqOneOfMulEqSelfRight` | [mathematics/arithmetic/integer-multiplicative-laws.el:140](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/arithmetic/integer-multiplicative-laws.el#L140)<br>`export fn integerEqOneOfMulEqSelfRight(value: Integer, factor: Integer, nonzero: Not(Eq(Integer, value, zero())), equal: Eq(Integer, mul(value, factor), value)):` | 未标注文档 |
@@ -5377,6 +5430,11 @@
 | <span id="api-8fe17b987f5268644200"></span>`integerMulLtRightPositiveIff` | [mathematics/arithmetic/integer-factor-order.el:18](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/arithmetic/integer-factor-order.el#L18)<br>`export fn integerMulLtRightPositiveIff(left: Integer, right: Integer, factor: Integer, positive: lt(zero(), factor)):` | 未标注文档 |
 | <span id="api-ab9ddbd28792aad641f5"></span>`integerMulNegativeNegativePositive` | [mathematics/arithmetic/integer-product-order.el:51](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/arithmetic/integer-product-order.el#L51)<br>`export fn integerMulNegativeNegativePositive(left: Integer, right: Integer, leftNegative: lt(left, zero()), rightNegative: lt(right, zero())):` | 未标注文档 |
 | <span id="api-44b03bc5fb39916e638a"></span>`integerMulNegativePositive` | [mathematics/arithmetic/integer-product-order.el:43](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/arithmetic/integer-product-order.el#L43)<br>`export fn integerMulNegativePositive(left: Integer, right: Integer, leftNegative: lt(left, zero()), rightPositive: lt(zero(), right)):` | 未标注文档 |
+
+### 从 `integerMulNonnegative` 起
+
+| 名字 | 声明 | 说明 |
+| --- | --- | --- |
 | <span id="api-a98299194cc3a7bbfdec"></span>`integerMulNonnegative` | [mathematics/arithmetic/integer-order-multiplication.el:30](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/arithmetic/integer-order-multiplication.el#L30)<br>`export fn integerMulNonnegative(left: Integer, right: Integer, leftNonnegative: integerLe(integerZero(), left), rightNonnegative: integerLe(integerZero(), right)): integerLe(integerZero(), integerMul(left, right))` | 未标注文档 |
 | <span id="api-40f5a804a9c0d73e5abf"></span>`integerMulNonnegativeNonpositive` | [mathematics/arithmetic/integer-order-signs.el:91](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/arithmetic/integer-order-signs.el#L91)<br>`export fn integerMulNonnegativeNonpositive(left: Integer, right: Integer, leftNonnegative: integerLe(integerZero(), left), rightNonpositive: integerLe(right, integerZero())): integerLe(integerMul(left, right), integerZero())` | 未标注文档 |
 | <span id="api-773dea7f7cc11b204888"></span>`integerMulNonpositiveNonnegative` | [mathematics/arithmetic/integer-product-order.el:38](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/arithmetic/integer-product-order.el#L38)<br>`export fn integerMulNonpositiveNonnegative(left: Integer, right: Integer, leftNonpositive: le(left, zero()), rightNonnegative: le(zero(), right)):` | 未标注文档 |
@@ -5777,6 +5835,11 @@
 | <span id="api-62dbcb7ddf6f72650f78"></span>`IsOpen` | [mathematics/topology/topology.el:27](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/topology/topology.el#L27)<br>`export fn IsOpen(A: Type(0), topology: TopologicalSpace(A), set: fn(value: A): Prop): Prop` | 未标注文档 |
 | <span id="api-131aa2132f5f5f3380be"></span>`IsPiSystem` | [mathematics/measure/pi-lambda.el:18](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/measure/pi-lambda.el#L18)<br>`export fn IsPiSystem(A: Type(0), generators: fn(set: fn(value: A): Prop): Prop): Prop` | 未标注文档 |
 | <span id="api-ac4b98a7f8d1bd56128a"></span>`IsProbabilityMeasure` | [mathematics/probability/probability-measure.el:21](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/probability/probability-measure.el#L21)<br>`export fn IsProbabilityMeasure(A: Type(0), space: MeasurableSpace(A), measure: Measure(A, space)): Prop` | 未标注文档 |
+
+### 从 `isSerializationFailure` 起
+
+| 名字 | 声明 | 说明 |
+| --- | --- | --- |
 | <span id="api-2df0196f322a16d541ca"></span>`isSerializationFailure` | [formats/serialization/file-formats.el:18](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/serialization/file-formats.el#L18)<br>`export fn isSerializationFailure(error: Error): Bool` | 未标注文档 |
 | <span id="api-5a481bcc29ae4707281f"></span>`IsSigmaFiniteMeasure` | [mathematics/measure/sigma-finite-measure.el:23](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/measure/sigma-finite-measure.el#L23)<br>`export fn IsSigmaFiniteMeasure(A: Type(0), space: MeasurableSpace(A), measure: Measure(A, space)): Prop` | 未标注文档 |
 | <span id="api-45447db2c8707b538955"></span>`isSubset` | [collections/sets/algebra.el:35](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/algebra.el#L35)<br>`export fn isSubset(first, second): Bool` | 未标注文档 |
@@ -5786,6 +5849,7 @@
 | <span id="api-2b2ce213d71cfd0ac229"></span>`IterationStep` | [collections/sequences/iteration-step.el:17](modules/collections/sequences/iteration-step.md#api-e4b3e3cc13c7cec14564)<br>`export fn IterationStep(element: type): type` | 单次迭代的结果。无参构造表示已结束，有参构造表示成功产生一个元素。结束状态与元素值是否为假或 nil 无关。 |
 | <span id="api-30c794b9c273795dd31a"></span>`iterative_top_down_merge_sort` | [collections/sorting/merge-iterative-top-down.el:7](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sorting/merge-iterative-top-down.el#L7)<br>`export fn iterative_top_down_merge_sort(values, less = (left, right) => left < right)` | 未标注文档 |
 | <span id="api-cf657ffbf5ed75401c37"></span>`IterativeSolveReport` | [numerical-computing/iterative.el:30](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/iterative.el#L30)<br>`export @assign(mode: "copy") class IterativeSolveReport` | 未标注文档 |
+
 ## J
 
 | 名字 | 声明 | 说明 |
@@ -5835,6 +5899,7 @@
 | <span id="api-6d4ebd86d6d9d4149e08"></span>`julianCentury` | [units/astronomy.el:45](modules/units/astronomy.md#api-31b2c7797d04945cfc8d)<br>`@quantityDimension(numerator: @[DurationDimension]) export let julianCentury` | 儒略世纪，精确等于 100 儒略年。 |
 | <span id="api-e02ef7a040db57f9cbbb"></span>`julianYear` | [units/astronomy.el:34](modules/units/astronomy.md#api-c7391f3d722372356bd8)<br>`@quantityDimension(numerator: @[DurationDimension]) export let julianYear` | 儒略年 a，精确等于 365.25 天，适用于天文历时。 |
 | <span id="api-4f575b10cca51bb12895"></span>`jvp` | [neural-networks/transforms/index.el:6](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/transforms/index.el#L6)<br>`export fn jvp(element: type, function, input, direction)` | 未标注文档 |
+
 ## K
 
 | 名字 | 声明 | 说明 |
@@ -5842,7 +5907,7 @@
 | <span id="api-9ea91e160be4ae225770"></span>`kahn_topological_sort` | [collections/graphs/traversal.el:145](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/traversal.el#L145)<br>`export fn kahn_topological_sort(edges, vertex_count: Number): Number[] \| nil_t` | 未标注文档 |
 | <span id="api-352402ab222640eaaa50"></span>`katal` | [units/si.el:207](modules/units/si.md#api-017cceea4c8bf790234f)<br>`@quantityDimension(numerator: @[AmountDimension], denominator: @[DurationDimension]) export let katal` | 催化活性单位开特，等于摩尔每秒。 |
 | <span id="api-f66025c51e65b02ffdaf"></span>`kd` | [units/dits.el:28](modules/units/dits.md#api-ff9201f88257e3dd5325)<br>`@quantityDimension(numerator: @[DigitStorageDimension]) export let kd` | 容量为编译目标基数的 10 次方个 dit。 |
-| <span id="api-6ca7ea2feefc88ecb5ed"></span>`keep` | [concurrency/promises.el:481](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/promises.el#L481)<br>`export fn keep(promise)` | 未标注文档 |
+| <span id="api-6ca7ea2feefc88ecb5ed"></span>`keep` | [concurrency/promises.el:488](modules/concurrency/promises.md#api-33a12d5b6575a3da02e9)<br>`export fn keep(promise)` | 把已有的 Promise 包装为组合输入。组合停止等待时保留原任务，调用者仍可通过原 Promise 取得结果。 |
 | <span id="api-03ce99524d6336a8e729"></span>`keepVoiceInChat` | [multiplayer/game-protocols.el:9](https://github.com/steve02081504/el/blob/master/src/stdlib/multiplayer/game-protocols.el#L9)<br>`export fn keepVoiceInChat(account: Text, room: Text, request: Text, gesture: Text): ProtocolIntent` | 未标注文档 |
 | <span id="api-53007a42381191403df7"></span>`kelvinDifference` | [units/builtins.el:248](modules/units/builtins.md#api-366de44f588e53ad7f13)<br>`@quantityDimension(numerator: @[TemperatureDifferenceDimension]) export let kelvinDifference` | 温差单位开尔文，不表示绝对温度坐标。 |
 | <span id="api-4b5a58d3ea8962ce1fac"></span>`KernelBuffer` | [execution/compute/ir.el:41](https://github.com/steve02081504/el/blob/master/src/stdlib/execution/compute/ir.el#L41)<br>`export @assign(mode: "shared") class KernelBuffer` | 未标注文档 |
@@ -5906,6 +5971,7 @@
 | <span id="api-006e713489518d41fc00"></span>`kota_sort` | [collections/sorting/hybrid-kota.el:49](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sorting/hybrid-kota.el#L49)<br>`export fn kota_sort(values, less = (left, right) => left < right)` | 未标注文档 |
 | <span id="api-4ed5e4642b8dfae06cb8"></span>`kruskal_forest` | [collections/graphs/spanning-forest.el:84](modules/collections/graphs/spanning-forest.md#api-d7efd917d85e7b248d00)<br>`@bounded(sizes: {v: vertex_count, e: edges.count}, time: O((v + e) * log(e)), memory: O(v + e)) export fn kruskal_forest(edges: WeightedEdge[], vertex_count: Number): SpanningForest` | 以稳定的权重排序配合并查集构造最小生成森林；不修改输入边表。 |
 | <span id="api-5e2f602969c8240d8c19"></span>`KVCache` | [neural-networks/modules/attention.el:33](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/modules/attention.el#L33)<br>`export fn KVCache(element: type, storage: type = Tensor<element: element>): type` | 未标注文档 |
+
 ## L
 
 | 名字 | 声明 | 说明 |
@@ -6216,7 +6282,7 @@
 | <span id="api-0078161489157d67b983"></span>`loadRemoteNativeImport` | [foreign-functions/remote-imports.el:44](https://github.com/steve02081504/el/blob/master/src/stdlib/foreign-functions/remote-imports.el#L44)<br>`export fn loadRemoteNativeImport(request: Text[][]): NativeImport export fn loadRemoteNativeImport(request: Text[][]): NativeImport` | 未标注文档 |
 | <span id="api-12e80a1201761318b3bc"></span>`loadSharedTheme` | [user-interface/theme/shared-settings.el:182](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/theme/shared-settings.el#L182)<br>`export fn loadSharedTheme(environment = nil): Theme` | 未标注文档 |
 | <span id="api-19c8b6e351f5c00bb57f"></span>`LocaleDirectory` | [i18n/source-syntax.el:5](https://github.com/steve02081504/el/blob/master/src/stdlib/i18n/source-syntax.el#L5)<br>`export syntax LocaleDirectory` | 未标注文档 |
-| <span id="api-56d401216365c4883398"></span>`localeRegion` | [culture/index.el:31](https://github.com/steve02081504/el/blob/master/src/stdlib/culture/index.el#L31)<br>`export fn localeRegion(locale: Text): Text \| nil_t` | 未标注文档 |
+| <span id="api-56d401216365c4883398"></span>`localeRegion` | [culture/index.el:43](modules/culture/index.md#api-a3bcee449997ddd8738a)<br>`export fn localeRegion(locale: Text): Text \| nil_t` | 提取语言标签中明示的有效两字母地区，返回小写代码。没有有效地区时返回 `nil`，不根据语言或书写系统推测地区。 |
 | <span id="api-238e682229261b814092"></span>`LocalizedContent` | [i18n/content.el:133](https://github.com/steve02081504/el/blob/master/src/stdlib/i18n/content.el#L133)<br>`export @assign(mode: "shared") class LocalizedContent` | 未标注文档 |
 | <span id="api-bd4f69b4dbdcab094db9"></span>`LocalizedContentSnapshot` | [i18n/content.el:105](https://github.com/steve02081504/el/blob/master/src/stdlib/i18n/content.el#L105)<br>`export @assign(mode: "shared") class LocalizedContentSnapshot` | 未标注文档 |
 | <span id="api-4f68fc7685c6ba38ca85"></span>`LocalizedContentSubscription` | [i18n/content.el:96](https://github.com/steve02081504/el/blob/master/src/stdlib/i18n/content.el#L96)<br>`export @assign(mode: "shared") class LocalizedContentSubscription` | 未标注文档 |
@@ -6263,6 +6329,7 @@
 | <span id="api-8610241c5e9bf53f83eb"></span>`luminousEfficacyConstant` | [units/constants.el:69](modules/units/constants.md#api-c0549c6afafeb0f304f2)<br>`export let luminousEfficacyConstant` | 540 THz 单色辐射的发光效能定义值。 |
 | <span id="api-a24d8ea35ff06faa82f1"></span>`LuminousFlux` | [units/photometry.el:22](modules/units/photometry.md#api-468c9e7b41f06632c0b5)<br>`@assign(mode: "copy") @quantityDimension(numerator: @[LuminosityDimension]) @quantityLiteral(suffixes: @["lm", "lumen"]) export class LuminousFlux` | 光通量，以流明为表示单位。坎德拉表示光强，不是光通量。 |
 | <span id="api-cdb983afc7d0d9a31218"></span>`lux` | [units/si.el:167](modules/units/si.md#api-ff78834e68949177ea57)<br>`@quantityDimension(numerator: @[LuminosityDimension], denominator: @[LengthDimension, LengthDimension]) export let lux` | 照度单位勒克斯，等于流明每平方米。 |
+
 ## M
 
 | 名字 | 声明 | 说明 |
@@ -6663,6 +6730,7 @@
 | <span id="api-728505e5da04bffa763e"></span>`MultiStepLR` | [neural-networks/schedulers/extended.el:27](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/schedulers/extended.el#L27)<br>`export @assign(mode: "copy") class MultiStepLR` | 未标注文档 |
 | <span id="api-5c8a06ba98fe047c4336"></span>`MusicPlayer` | [multimedia/audio/music.el:77](modules/multimedia/audio/music.md#api-dd93e8dfc04fdbadfcb9)<br>`export @assign(mode: "shared") class MusicPlayer` | 管理短提示音使用的非等待播放队列；队列饱和时拒绝新提示音。 |
 | <span id="api-fd87df02316e7c6f31ff"></span>`MutexCell` | [concurrency/synchronization/mutex-cell.el:75](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/synchronization/mutex-cell.el#L75)<br>`export fn MutexCell(element: type): type` | 未标注文档 |
+
 ## N
 
 | 名字 | 声明 | 说明 |
@@ -7067,6 +7135,11 @@
 | <span id="api-32d5c6c3aa999962d195"></span>`natGcdSubSelfLeft` | [mathematics/arithmetic/natural-gcd-subtraction.el:94](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/arithmetic/natural-gcd-subtraction.el#L94)<br>`export fn natGcdSubSelfLeft(m: Nat, n: Nat, h: (m ≤ n)): (nat_gcd(sub(n, m), m) = nat_gcd(n, m))` | 未标注文档 |
 | <span id="api-40f177e6e03f8b24a98a"></span>`natGcdSubSelfRight` | [mathematics/arithmetic/natural-gcd-subtraction.el:84](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/arithmetic/natural-gcd-subtraction.el#L84)<br>`export fn natGcdSubSelfRight(m: Nat, n: Nat, h: (m ≤ n)): (nat_gcd(m, sub(n, m)) = nat_gcd(m, n))` | 未标注文档 |
 | <span id="api-3f994b27ea9b96489216"></span>`natGcdSucc` | [mathematics/arithmetic/natural-gcd.el:41](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/arithmetic/natural-gcd.el#L41)<br>`export fn natGcdSucc(predecessor: Nat, right: Nat): Eq(Nat, nat_gcd(Nat.succ(predecessor), right), nat_gcd(nat_mod(right, Nat.succ(predecessor)), Nat.succ(predecessor)))` | 未标注文档 |
+
+### 从 `natGcdZeroLeft` 起
+
+| 名字 | 声明 | 说明 |
+| --- | --- | --- |
 | <span id="api-788ba24b063456b87e77"></span>`natGcdZeroLeft` | [mathematics/arithmetic/natural-gcd.el:39](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/arithmetic/natural-gcd.el#L39)<br>`export fn natGcdZeroLeft(right: Nat): Eq(Nat, nat_gcd(Nat.zero(), right), right)` | 未标注文档 |
 | <span id="api-61b842beaadfb1dcd5ec"></span>`natGcdZeroRight` | [mathematics/arithmetic/natural-gcd-identities.el:22](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/arithmetic/natural-gcd-identities.el#L22)<br>`export fn natGcdZeroRight(n: Nat): (nat_gcd(n, Nat.zero()) = n)` | 未标注文档 |
 | <span id="api-b93f209e4b7d8de0aeba"></span>`natIsoAt` | [mathematics/category-theory/natural-iso-components.el:12](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/category-theory/natural-iso-components.el#L12)<br>`export fn natIsoAt<O: Sort(u), H: fn(x: O, y: O): Sort(v), P: Sort(w), K: fn(x: P, y: P): Sort(t)>(C: Category(O, H), D: Category(P, K), F: FunctorBetween(C, D), G: FunctorBetween(C, D), value: Iso(FunctorBetween(C, D), functorHom(C, D), functorCategory(C, D), F, G), x: O): Iso(P, K, D, F.onObject(x), G.onObject(x))` | 未标注文档 |
@@ -7467,6 +7540,11 @@
 | <span id="api-20625ef28bbbe238ed73"></span>`natOneLtMulIff` | [mathematics/arithmetic/natural-product-order.el:213](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/arithmetic/natural-product-order.el#L213)<br>`export fn natOneLtMulIff(left: Nat, right: Nat): Iff(Lt(nat_one(), mul(left, right)), And(Lt(Nat.zero(), left), And(Lt(Nat.zero(), right), Or(Lt(nat_one(), left), Lt(nat_one(), right)))))` | 未标注文档 |
 | <span id="api-be6d7ecbb32b63e455bf"></span>`natOneLtPow` | [mathematics/arithmetic/natural-exponent-order.el:101](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/arithmetic/natural-exponent-order.el#L101)<br>`export fn natOneLtPow(base: Nat, exponent: Nat, nonzero: Not(Eq(Nat, exponent, Nat.zero())), large: Lt(nat_one(), base)): Lt(nat_one(), pow(base, exponent))` | 未标注文档 |
 | <span id="api-51e9601937b1043af05e"></span>`natOneLtPowIff` | [mathematics/arithmetic/natural-power-comparisons.el:54](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/arithmetic/natural-power-comparisons.el#L54)<br>`export fn natOneLtPowIff(base: Nat, exponent: Nat, nonzero: Not(Eq(Nat, exponent, Nat.zero()))): Iff(Lt(nat_one(), pow(base, exponent)), Lt(nat_one(), base))` | 未标注文档 |
+
+### 从 `natOneLtPowTwoMore` 起
+
+| 名字 | 声明 | 说明 |
+| --- | --- | --- |
 | <span id="api-a3439eae614af37f5264"></span>`natOneLtPowTwoMore` | [mathematics/arithmetic/natural-power-comparisons.el:62](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/arithmetic/natural-power-comparisons.el#L62)<br>`export fn natOneLtPowTwoMore(exponent: Nat, base: Nat): Lt(nat_one(), pow(add(base, Nat.succ(nat_one())), add(exponent, nat_one())))` | 未标注文档 |
 | <span id="api-c8e9ce3939f27c90e2f5"></span>`natOneLtSuccSucc` | [mathematics/arithmetic/natural-successor-order.el:15](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/arithmetic/natural-successor-order.el#L15)<br>`export fn natOneLtSuccSucc(value: Nat): Lt(nat_one(), Nat.succ(Nat.succ(value)))` | 未标注文档 |
 | <span id="api-7f365c1102d8fa19977a"></span>`natOneLtTwo` | [mathematics/arithmetic/natural-order-alternatives.el:91](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/arithmetic/natural-order-alternatives.el#L91)<br>`export fn natOneLtTwo(): Lt(nat_one(), Nat.succ(nat_one()))` | 未标注文档 |
@@ -7867,6 +7945,11 @@
 | <span id="api-49180f9c4997210703b2"></span>`NormedLinearMap` | [mathematics/analysis/functional-analysis/normed-linear-map.el:10](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/analysis/functional-analysis/normed-linear-map.el#L10)<br>`export fn NormedLinearMap(K: Type(0), M: Type(0), N: Type(0), scalar: NormedField(K), source: NormedSpace(K, M, scalar), target: NormedSpace(K, N, scalar)): Type(0)` | 未标注文档 |
 | <span id="api-13ec9869f6d8acd99dd0"></span>`normedLinearMapAdd` | [mathematics/analysis/functional-analysis/normed-linear-operations.el:13](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/analysis/functional-analysis/normed-linear-operations.el#L13)<br>`export fn normedLinearMapAdd(K: Type(0), M: Type(0), N: Type(0), scalar: NormedField(K), source: NormedSpace(K, M, scalar), target: NormedSpace(K, N, scalar), first: NormedLinearMap(K, M, N, scalar, source, target), second: NormedLinearMap(K, M, N, scalar, source, target)): NormedLinearMap(K, M, N, scalar, source, target)` | 未标注文档 |
 | <span id="api-bee34240deddd0daf81a"></span>`normedLinearMapContinuousIffBound` | [mathematics/analysis/functional-analysis/normed-linear-continuity.el:26](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/analysis/functional-analysis/normed-linear-continuity.el#L26)<br>`export fn normedLinearMapContinuousIffBound(K: Type(0), M: Type(0), N: Type(0), scalar: NormedField(K), source: NormedSpace(K, M, scalar), target: NormedSpace(K, N, scalar), nontrivial: NontriviallyNormedField(K, scalar), map: NormedLinearMap(K, M, N, scalar, source, target)): Iff(Continuous(M, N, metricTopology(M, source.normed.metric), metricTopology(N, target.normed.metric), map.apply), Exists(CauchyReal(), fn(bound: CauchyReal()): Prop => And(cauchyRealLe(cauchyRealZero(), bound), forall(value: M) => cauchyRealLe(groupNorm(N, target.normed, map.apply(value)), cauchyRealMul(bound, groupNorm(M, source.normed, value))))))` | 未标注文档 |
+
+### 从 `normedLinearMapContinuousIffUniformContinuous` 起
+
+| 名字 | 声明 | 说明 |
+| --- | --- | --- |
 | <span id="api-cf258fd03f4dc55a09de"></span>`normedLinearMapContinuousIffUniformContinuous` | [mathematics/analysis/functional-analysis/normed-linear-continuity.el:47](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/analysis/functional-analysis/normed-linear-continuity.el#L47)<br>`export fn normedLinearMapContinuousIffUniformContinuous(K: Type(0), M: Type(0), N: Type(0), scalar: NormedField(K), source: NormedSpace(K, M, scalar), target: NormedSpace(K, N, scalar), nontrivial: NontriviallyNormedField(K, scalar), map: NormedLinearMap(K, M, N, scalar, source, target)): Iff(Continuous(M, N, metricTopology(M, source.normed.metric), metricTopology(N, target.normed.metric), map.apply), UniformContinuous(M, N, source.normed.metric.uniform, target.normed.metric.uniform, map.apply))` | 未标注文档 |
 | <span id="api-676c76852db5a02a241d"></span>`normedLinearMapContinuousOfBound` | [mathematics/analysis/functional-analysis/normed-linear-continuity.el:23](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/analysis/functional-analysis/normed-linear-continuity.el#L23)<br>`export fn normedLinearMapContinuousOfBound(K: Type(0), M: Type(0), N: Type(0), scalar: NormedField(K), source: NormedSpace(K, M, scalar), target: NormedSpace(K, N, scalar), map: NormedLinearMap(K, M, N, scalar, source, target), bound: CauchyReal(), nonnegative: cauchyRealLe(cauchyRealZero(), bound), bounded: fn(value: M): cauchyRealLe(groupNorm(N, target.normed, map.apply(value)), cauchyRealMul(bound, groupNorm(M, source.normed, value)))): Continuous(M, N, metricTopology(M, source.normed.metric), metricTopology(N, target.normed.metric), map.apply)` | 未标注文档 |
 | <span id="api-40bf7f8c93a4dace5359"></span>`normedLinearMapDifference` | [mathematics/analysis/functional-analysis/normed-linear-map.el:23](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/analysis/functional-analysis/normed-linear-map.el#L23)<br>`export fn normedLinearMapDifference(K: Type(0), M: Type(0), N: Type(0), scalar: NormedField(K), source: NormedSpace(K, M, scalar), target: NormedSpace(K, N, scalar), map: NormedLinearMap(K, M, N, scalar, source, target), left: M, right: M): Eq(N, map.apply(source.normed.algebra.additive.add(left, source.normed.algebra.negative(right))), target.normed.algebra.additive.add(map.apply(left), target.normed.algebra.negative(map.apply(right))))` | 未标注文档 |
@@ -7934,6 +8017,7 @@
 | <span id="api-c5bc9e2d1b701c19aa1d"></span>`NumericsPolicy` | [numerical-computing/policy.el:7](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/policy.el#L7)<br>`export @assign(mode: "copy") class NumericsPolicy` | 未标注文档 |
 | <span id="api-385c33801f546d078b9c"></span>`NumericTextFormat` | [number/numeric-text-format.el:25](https://github.com/steve02081504/el/blob/master/src/stdlib/number/numeric-text-format.el#L25)<br>`export @assign(mode: "shared") class NumericTextFormat` | 未标注文档 |
 | <span id="api-7defea85626455d9b5c2"></span>`NumericTextValue` | [number/numeric-text-format.el:11](https://github.com/steve02081504/el/blob/master/src/stdlib/number/numeric-text-format.el#L11)<br>`export data NumericTextValue` | 未标注文档 |
+
 ## O
 
 | 名字 | 声明 | 说明 |
@@ -8092,9 +8176,10 @@
 | <span id="api-f2b19a069cd712c54eda"></span>`out_of_place_heap_sort` | [collections/sorting/select-heaps.el:84](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sorting/select-heaps.el#L84)<br>`export fn out_of_place_heap_sort(values, less = (left, right) => left < right)` | 未标注文档 |
 | <span id="api-d87f4910deb255b9fe8f"></span>`OutcomeLaw` | [tools/testing/laws.el:9](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/testing/laws.el#L9)<br>`export @assign(mode: "copy") class OutcomeLaw` | 未标注文档 |
 | <span id="api-5fb6a47e368e12e5d8b1"></span>`over` | [functions/composition.el:23](modules/functions/composition.md#api-e0ba7eca2990075a35ab)<br>`export fn over(merge, transform)` | 创建函数：先逐项变换输入，再以相同数量、相同顺序的结果调用 merge。  transform 按输入顺序执行，每个输入只变换一次，全部成功后才调用 merge。创建组合函数时不调用这两个函数。 |
-| <span id="api-c914fc450f8516fb7d3f"></span>`ownedWork` | [concurrency/promises.el:500](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/promises.el#L500)<br>`export fn ownedWork(policy: StopPolicy, work)` | 未标注文档 |
+| <span id="api-c914fc450f8516fb7d3f"></span>`ownedWork` | [concurrency/promises.el:507](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/promises.el#L507)<br>`export fn ownedWork(policy: StopPolicy, work)` | 未标注文档 |
 | <span id="api-c0c74b244edcd29651f2"></span>`ownKeyCount` | [language/objects.el:21](modules/language/objects.md#api-7f663edadbdc0b343c1b)<br>`export fn ownKeyCount(value): Number` | 返回自身字段数量，不先创建键数组，供有界枚举预留工作空间。 |
 | <span id="api-ca7249feab48f74a700f"></span>`ownKeys` | [language/objects.el:30](modules/language/objects.md#api-12024a4a58f585d748ad)<br>`export fn ownKeys(value): DynamicArray<element: Text>` | 返回对象自身字段名的数组。 |
+
 ## P
 
 | 名字 | 声明 | 说明 |
@@ -8499,6 +8584,11 @@
 | <span id="api-a571b8d227aa635fd321"></span>`preimage_complement_same` | [mathematics/set-theory/set-preimage-operations.el:20](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/set-theory/set-preimage-operations.el#L20)<br>`export fn preimage_complement_same( 	A: Type(0), B: Type(0), f: fn(value: A): B, S: fn(value: B): Prop ): SameElements(A, 	Preimage(A, B, f, Complement(B, S)), 	Complement(A, Preimage(A, B, f, S)))` | 未标注文档 |
 | <span id="api-973f7e33ef10279a2f8c"></span>`preimage_empty_same` | [mathematics/set-theory/set-preimage.el:53](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/set-theory/set-preimage.el#L53)<br>`export fn preimage_empty_same(A: Type(0), B: Type(0), f: fn(value: A): B):` | 未标注文档 |
 | <span id="api-983780549f2c17088831"></span>`preimage_id_same` | [mathematics/set-theory/set-preimage.el:18](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/set-theory/set-preimage.el#L18)<br>`export fn preimage_id_same(A: Type(0), S: fn(value: A): Prop):` | 未标注文档 |
+
+### 从 `preimage_indexed_union_same` 起
+
+| 名字 | 声明 | 说明 |
+| --- | --- | --- |
 | <span id="api-af03060a9e4344fb875f"></span>`preimage_indexed_union_same` | [mathematics/set-theory/set-preimage-operations.el:28](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/set-theory/set-preimage-operations.el#L28)<br>`export fn preimage_indexed_union_same( 	A: Type(0), B: Type(0), Index: Type(0), f: fn(value: A): B, 	family: fn(index: Index): fn(value: B): Prop ): SameElements(A, 	Preimage(A, B, f, IndexedUnion(B, Index, family)), 	IndexedUnion(A, Index, fn(index: Index): fn(value: A): Prop => Preimage(A, B, f, family(index))))` | 未标注文档 |
 | <span id="api-f559f2f4216c2ac9b7d3"></span>`preimage_inter_same` | [mathematics/set-theory/set-preimage.el:31](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/set-theory/set-preimage.el#L31)<br>`export fn preimage_inter_same( 	A: Type(0), B: Type(0), f: fn(value: A): B, 	S: fn(value: B): Prop, T: fn(value: B): Prop ): SameElements(A, 	Preimage(A, B, f, Intersection(B, S, T)), 	Intersection(A, Preimage(A, B, f, S), Preimage(A, B, f, T)))` | 未标注文档 |
 | <span id="api-a4d20c69b4c973fe6b24"></span>`preimage_mono` | [mathematics/set-theory/set-preimage.el:40](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/set-theory/set-preimage.el#L40)<br>`export fn preimage_mono( 	A: Type(0), B: Type(0), f: fn(value: A): B, 	S: fn(value: B): Prop, T: fn(value: B): Prop, subset: Subset(B, S, T) ): Subset(A, Preimage(A, B, f, S), Preimage(A, B, f, T))` | 未标注文档 |
@@ -8690,8 +8780,8 @@
 | <span id="api-043da5621121b04eefba"></span>`ProjectStore` | [projects/index.el:155](https://github.com/steve02081504/el/blob/master/src/stdlib/projects/index.el#L155)<br>`export @assign(mode: "shared") class ProjectStore` | 未标注文档 |
 | <span id="api-5fe095a5ad75422292b4"></span>`projectTerminalException` | [errors/diagnostic-transport.el:80](https://github.com/steve02081504/el/blob/master/src/stdlib/errors/diagnostic-transport.el#L80)<br>`export fn projectTerminalException(borrow value: any): nil_t` | 未标注文档 |
 | <span id="api-1eec97a07f6be56a4f79"></span>`Promise` | [concurrency/promises.el:302](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/promises.el#L302)<br>`export fn Promise(element: type): type` | 未标注文档 |
-| <span id="api-697c182391cb80988ed1"></span>`promiseAll` | [concurrency/promises.el:642](modules/concurrency/promises.md#api-e49ec99da7f01ad520e4)<br>`export fn all(inputs)` | 组合显式授权的输入，成功时按输入顺序返回结果数组。 |
-| <span id="api-fd53d40f73a7a8a44786"></span>`promiseAny` | [concurrency/promises.el:615](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/promises.el#L615)<br>`export fn any(inputs)` | 未标注文档 |
+| <span id="api-697c182391cb80988ed1"></span>`promiseAll` | [concurrency/promises.el:649](modules/concurrency/promises.md#api-e49ec99da7f01ad520e4)<br>`export fn all(inputs)` | 组合显式授权的输入，成功时按输入顺序返回结果数组。 |
+| <span id="api-fd53d40f73a7a8a44786"></span>`promiseAny` | [concurrency/promises.el:622](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/promises.el#L622)<br>`export fn any(inputs)` | 未标注文档 |
 | <span id="api-560dae90a28fef7c9c2e"></span>`PromiseErrors` | [concurrency/promises.el:426](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/promises.el#L426)<br>`export @assign(mode: "shared") class PromiseErrors extends Error` | 未标注文档 |
 | <span id="api-d9ddde57e6843f2d97aa"></span>`promptDesktopText` | [desktop-automation/dialog.el:111](https://github.com/steve02081504/el/blob/master/src/stdlib/desktop-automation/dialog.el#L111)<br>`export fn promptDesktopText(prompt: Text, title: Text = "EL", initial: Text = "", timeout: TimeDiff \| nil_t = nil, 	width: Number = 440, height: Number = 240, acceptLabel: Text = "OK", cancelLabel: Text = "Cancel", mask: Text \| nil_t = nil, owner = nil): DesktopTextResponse` | 未标注文档 |
 | <span id="api-ac12319c23989c6e9007"></span>`ProofLaw` | [tools/testing/laws.el:7](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/testing/laws.el#L7)<br>`export @assign(mode: "copy") class ProofLaw` | 未标注文档 |
@@ -8772,6 +8862,7 @@
 | <span id="api-08027b3abc6cecfae4ee"></span>`pushoutInl` | [mathematics/category-theory/limits/categorical-pushout.el:12](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/category-theory/limits/categorical-pushout.el#L12)<br>`export fn pushoutInl<O: Sort(u), H: fn(x: O, y: O): Sort(v)>( 	C: Category(O, H), a: O, b: O, z: O, f: H(z, a), g: H(z, b), pushout: PushoutCocone(C, a, b, z, f, g) ): H(a, pushout.apex)` | 未标注文档 |
 | <span id="api-8ac34f38474fea80b9f9"></span>`pushoutInr` | [mathematics/category-theory/limits/categorical-pushout.el:16](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/category-theory/limits/categorical-pushout.el#L16)<br>`export fn pushoutInr<O: Sort(u), H: fn(x: O, y: O): Sort(v)>( 	C: Category(O, H), a: O, b: O, z: O, f: H(z, a), g: H(z, b), pushout: PushoutCocone(C, a, b, z, f, g) ): H(b, pushout.apex)` | 未标注文档 |
 | <span id="api-373cb2c6d4fe2778441d"></span>`put` | [multimedia/capture/binary.el:40](modules/multimedia/capture/binary.md#api-63ad5caf77920fa2e7b1)<br>`export fn put(data: ptr, at: Number, value: Number, width: Number)` | 将数值按小端字节序写入原生缓冲区；调用者负责提供有效缓冲区及足够空间。 |
+
 ## Q
 
 | 名字 | 声明 | 说明 |
@@ -8879,11 +8970,12 @@
 | <span id="api-bd7a112d7c77ae808dd8"></span>`quotRepresentativePair` | [mathematics/proof/quotients/quotient-representative.el:18](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/proof/quotients/quotient-representative.el#L18)<br>`export fn quotRepresentativePair<A: Sort(u), relation: fn(left: A, right: A): Prop>(value: Quot(A, relation)): QuotRepresentative<A: A, relation: relation>(value)` | 未标注文档 |
 | <span id="api-f02ad83f14557f1ec360"></span>`quotRepresentativeSound` | [mathematics/proof/quotients/quotient-representative.el:24](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/proof/quotients/quotient-representative.el#L24)<br>`export fn quotRepresentativeSound<A: Sort(u), relation: fn(left: A, right: A): Prop>(value: Quot(A, relation)):` | 未标注文档 |
 | <span id="api-edbcfe3f7b32ee6edb36"></span>`quotSound` | [language/proofs.el:56](https://github.com/steve02081504/el/blob/master/src/stdlib/language/proofs.el#L56)<br>`export @builtin:qeth:proof:quot:sound fn quotSound(carrier: type, relation, left, right, evidence)` | 未标注文档 |
+
 ## R
 
 | 名字 | 声明 | 说明 |
 | --- | --- | --- |
-| <span id="api-129ce50dd90bf2448587"></span>`race` | [concurrency/promises.el:614](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/promises.el#L614)<br>`export fn race(inputs)` | 未标注文档 |
+| <span id="api-129ce50dd90bf2448587"></span>`race` | [concurrency/promises.el:621](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/promises.el#L621)<br>`export fn race(inputs)` | 未标注文档 |
 | <span id="api-dec754d0dd980bec6116"></span>`RAdam` | [neural-networks/optimizers/index.el:444](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/optimizers/index.el#L444)<br>`export fn RAdam(element: type, storage: type = Tensor<element: element>): type` | 未标注文档 |
 | <span id="api-1a925bdf8fc07238b147"></span>`radiansPerArcminute` | [mathematics/functions/constants.el:59](modules/mathematics/functions/constants.md#api-c9455ae5f1450d4258c9)<br>`export fn radiansPerArcminute(epsilon: Number): Number` | 每角分的弧度数 π/10800。epsilon 是以弧度计的最大绝对误差。 |
 | <span id="api-6328e6af03fe5fb95656"></span>`radiansPerArcsecond` | [mathematics/functions/constants.el:71](modules/mathematics/functions/constants.md#api-c6b39c850c54e460a941)<br>`export fn radiansPerArcsecond(epsilon: Number): Number` | 每角秒的弧度数 π/648000。epsilon 是以弧度计的最大绝对误差。 |
@@ -9283,6 +9375,11 @@
 | <span id="api-deafb141a07e21226e0f"></span>`rationalNegLeNegReflect` | [mathematics/arithmetic/rational-order-translation.el:36](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/arithmetic/rational-order-translation.el#L36)<br>`export fn rationalNegLeNegReflect(left: Rational(), right: Rational(), hypothesis: rationalLe(rationalNeg(right), rationalNeg(left))): rationalLe(left, right)` | 未标注文档 |
 | <span id="api-754e0a7cc456e3c17733"></span>`rationalNegLtNegIff` | [mathematics/arithmetic/rational-division-nonpositive.el:36](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/arithmetic/rational-division-nonpositive.el#L36)<br>`export fn rationalNegLtNegIff(left: Rational(), right: Rational()): Iff(lt(left, right), lt(neg(right), neg(left)))` | 未标注文档 |
 | <span id="api-0a2a3a474a8b7d8a8916"></span>`rationalNegMk` | [mathematics/arithmetic/rational-arithmetic.el:32](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/arithmetic/rational-arithmetic.el#L32)<br>`export fn rationalNegMk(value: IntegerFraction): Eq(Rational(), rationalNeg(rationalMk(value)), rationalMk(integerFractionNeg(value)))` | 未标注文档 |
+
+### 从 `rationalNegSub` 起
+
+| 名字 | 声明 | 说明 |
+| --- | --- | --- |
 | <span id="api-23d9d5a01365574c40ad"></span>`rationalNegSub` | [mathematics/arithmetic/rational-subtraction.el:42](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/arithmetic/rational-subtraction.el#L42)<br>`export fn rationalNegSub(left: Rational(), right: Rational()): Eq(Rational(), rationalNeg(rationalSub(left, right)), rationalSub(right, left))` | 未标注文档 |
 | <span id="api-ff2e6d88a65a5956a121"></span>`rationalNegZero` | [mathematics/arithmetic/rational-additive-laws.el:72](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/arithmetic/rational-additive-laws.el#L72)<br>`export fn rationalNegZero(): Eq(Rational(), rationalNeg(rationalZero()), rationalZero())` | 未标注文档 |
 | <span id="api-fe09ea7fba9ce57e9c91"></span>`rationalOne` | [mathematics/arithmetic/rational.el:34](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/arithmetic/rational.el#L34)<br>`export fn rationalOne(): Rational()` | 未标注文档 |
@@ -9683,6 +9780,11 @@
 | <span id="api-ea9d92cd9f27e3e7275f"></span>`realL2Module` | [mathematics/analysis/functional-analysis/real-l2-module.el:139](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/analysis/functional-analysis/real-l2-module.el#L139)<br>`export fn realL2Module(A: Type(0), space: MeasurableSpace(A), measure: Measure(A, space)): Module(CauchyReal(), RealL2(A, space, measure), cauchyRealSemiring(), realL2AdditiveCommGroup(A, space, measure).additive)` | 未标注文档 |
 | <span id="api-1512d133203ce145a2aa"></span>`realL2MulSmul` | [mathematics/analysis/functional-analysis/real-l2-module.el:116](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/analysis/functional-analysis/real-l2-module.el#L116)<br>`export fn realL2MulSmul(A: Type(0), space: MeasurableSpace(A), measure: Measure(A, space), r: CauchyReal(), s: CauchyReal(), x: RealL2(A, space, measure)): Eq(RealL2(A, space, measure), realL2Scale(A, space, measure, cauchyRealMul(r, s), x), realL2Scale(A, space, measure, r, realL2Scale(A, space, measure, s, x)))` | 未标注文档 |
 | <span id="api-35a1fd838a25749eebcc"></span>`realL2Neg` | [mathematics/analysis/functional-analysis/real-l2-module.el:63](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/analysis/functional-analysis/real-l2-module.el#L63)<br>`export fn realL2Neg(A: Type(0), space: MeasurableSpace(A), measure: Measure(A, space), x: RealL2(A, space, measure)): RealL2(A, space, measure)` | 未标注文档 |
+
+### 从 `realL2NegClass` 起
+
+| 名字 | 声明 | 说明 |
+| --- | --- | --- |
 | <span id="api-aa69f287f6db173f589b"></span>`realL2NegClass` | [mathematics/analysis/functional-analysis/real-l2-module.el:67](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/analysis/functional-analysis/real-l2-module.el#L67)<br>`export fn realL2NegClass(A: Type(0), space: MeasurableSpace(A), measure: Measure(A, space), x: RealL2Representative(A, space, measure)): Eq(RealL2(A, space, measure), realL2Neg(A, space, measure, realL2Class(A, space, measure, x)), realL2Class(A, space, measure, realL2NegRepresentative(A, space, measure, x)))` | 未标注文档 |
 | <span id="api-d4c85d5163e0ef13cc06"></span>`realL2NegRepresentative` | [mathematics/analysis/functional-analysis/real-l2-module.el:43](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/analysis/functional-analysis/real-l2-module.el#L43)<br>`export fn realL2NegRepresentative(A: Type(0), space: MeasurableSpace(A), measure: Measure(A, space), value: RealL2Representative(A, space, measure)): RealL2Representative(A, space, measure)` | 未标注文档 |
 | <span id="api-e8233f610ed589c20a1d"></span>`realL2NormedSpace` | [mathematics/analysis/functional-analysis/real-l2-inner-product.el:119](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/analysis/functional-analysis/real-l2-inner-product.el#L119)<br>`export fn realL2NormedSpace(A: Type(0), space: MeasurableSpace(A), measure: Measure(A, space)): NormedSpace(CauchyReal(), RealL2(A, space, measure), cauchyRealNormedField())` | 未标注文档 |
@@ -9910,7 +10012,7 @@
 | <span id="api-fc4923075e4d8dee4756"></span>`reflectTypeValue` | [language/reflection.el:197](https://github.com/steve02081504/el/blob/master/src/stdlib/language/reflection.el#L197)<br>`export fn reflectTypeValue(identity: Number)` | 未标注文档 |
 | <span id="api-4fb74f47748968126abf"></span>`refreshSharedThemeSettings` | [user-interface/theme/shared-settings.el:177](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/theme/shared-settings.el#L177)<br>`export fn refreshSharedThemeSettings(force: Bool = f): nil_t` | 未标注文档 |
 | <span id="api-9f4e241fe171e05f8480"></span>`refreshThemeEnvironment` | [user-interface/theme/appearance.el:144](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/theme/appearance.el#L144)<br>`export fn refreshThemeEnvironment(environment, force: Bool = f): nil_t` | 未标注文档 |
-| <span id="api-30e2a3a252a6094f9f20"></span>`regionCode` | [culture/index.el:24](https://github.com/steve02081504/el/blob/master/src/stdlib/culture/index.el#L24)<br>`export fn regionCode(code: Text): Text` | 未标注文档 |
+| <span id="api-30e2a3a252a6094f9f20"></span>`regionCode` | [culture/index.el:30](modules/culture/index.md#api-352f37986f69275a8bef)<br>`export fn regionCode(code: Text): Text` | 校验两字母地区代码并返回小写形式。无效代码或完整语言标签会触发 `RangeError`。 |
 | <span id="api-418a8f0f0e5db685637f"></span>`RegionOperation` | [neural-networks/graph/region.el:11](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/graph/region.el#L11)<br>`export enum RegionOperation` | 未标注文档 |
 | <span id="api-269b3a57dfd79e03a1bc"></span>`RegionPlacement` | [neural-networks/graph/region.el:12](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/graph/region.el#L12)<br>`export enum RegionPlacement` | 未标注文档 |
 | <span id="api-c64a7d3b6ef3316193df"></span>`RegionPolicy` | [neural-networks/graph/region.el:71](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/graph/region.el#L71)<br>`export @assign(mode: "copy") class RegionPolicy` | 未标注文档 |
@@ -10083,6 +10185,11 @@
 | <span id="api-c52a347dca6db24fa1a9"></span>`RigidTransform` | [units/coordinates.el:27](https://github.com/steve02081504/el/blob/master/src/stdlib/units/coordinates.el#L27)<br>`export fn RigidTransform(source: type, target: type, dimensions): type` | 未标注文档 |
 | <span id="api-b3f952e8b6787ce08c5b"></span>`Ring` | [mathematics/algebra/rings-and-fields/ring.el:8](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/algebra/rings-and-fields/ring.el#L8)<br>`export data Ring<A: Type(0)>: Type(0)` | 未标注文档 |
 | <span id="api-b9623041e4888943ea12"></span>`ring_hom_add` | [mathematics/algebra/rings-and-fields/ring-hom.el:21](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/algebra/rings-and-fields/ring-hom.el#L21)<br>`export fn ring_hom_add(A: Type(0), B: Type(0), source: Ring(A), target: Ring(B), value: RingHom(A, B, source, target)): fn(left: A, right: A): Eq(B, value.map(ring_add(A, source)(left, right)), ring_add(B, target)(value.map(left), value.map(right)))` | 未标注文档 |
+
+### 从 `ring_hom_comp` 起
+
+| 名字 | 声明 | 说明 |
+| --- | --- | --- |
 | <span id="api-bac9a4797fd1411d8a58"></span>`ring_hom_comp` | [mathematics/algebra/rings-and-fields/ring-hom.el:32](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/algebra/rings-and-fields/ring-hom.el#L32)<br>`export fn ring_hom_comp(A: Type(0), B: Type(0), C: Type(0), source: Ring(A), middle: Ring(B), target: Ring(C), 	outer: RingHom(B, C, middle, target), inner: RingHom(A, B, source, middle)): RingHom(A, C, source, target)` | 未标注文档 |
 | <span id="api-057411b43d74cafbbd76"></span>`ring_hom_comp_apply` | [mathematics/algebra/rings-and-fields/ring-hom.el:95](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/algebra/rings-and-fields/ring-hom.el#L95)<br>`export fn ring_hom_comp_apply(A: Type(0), B: Type(0), C: Type(0), source: Ring(A), middle: Ring(B), target: Ring(C), 	outer: RingHom(B, C, middle, target), inner: RingHom(A, B, source, middle), element: A):` | 未标注文档 |
 | <span id="api-3ccf704bf444cdede443"></span>`ring_hom_comp_id` | [mathematics/algebra/rings-and-fields/ring-hom.el:102](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/algebra/rings-and-fields/ring-hom.el#L102)<br>`export fn ring_hom_comp_id(A: Type(0), B: Type(0), source: Ring(A), target: Ring(B), value: RingHom(A, B, source, target), element: A):` | 未标注文档 |
@@ -10189,6 +10296,7 @@
 | <span id="api-74da0d307b24efcf28b0"></span>`rvalue` | [language/value-operations.el:11](https://github.com/steve02081504/el/blob/master/src/stdlib/language/value-operations.el#L11)<br>`export fn rvalue(take value)` | 未标注文档 |
 | <span id="api-d148f642d6e72bdc82e8"></span>`rydbergConstant` | [units/laboratory.el:140](modules/units/laboratory.md#api-8395f7b805f70a4109bb)<br>`export let rydbergConstant` | 里德伯常量的 中心参考值。 |
 | <span id="api-8269127680a6813dcdba"></span>`rydbergConstantStandardUncertainty` | [units/laboratory.el:149](modules/units/laboratory.md#api-5132990bb0667abf6b43)<br>`export let rydbergConstantStandardUncertainty` | 里德伯常量的 标准不确定度，以一个标准差表示。 |
+
 ## S
 
 | 名字 | 声明 | 说明 |
@@ -10593,6 +10701,11 @@
 | <span id="api-d10d39afeebbfc6f1414"></span>`simpleFunctionIntegralLeOfDyadicFiberBounds` | [mathematics/measure/nonnegative-lower-integral-monotone-convergence.el:85](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/measure/nonnegative-lower-integral-monotone-convergence.el#L85)<br>`export fn simpleFunctionIntegralLeOfDyadicFiberBounds(A: Type(0), space: MeasurableSpace(A), measure: Measure(A, space), simple: SimpleFunction(A, ExtendedNonnegativeReal, space), enumeration: RangeEnumeration(A, ExtendedNonnegativeReal, simple.value), bound: ExtendedNonnegativeReal, upper: forall(level: Nat) => extendedNonnegativeRealLe(simpleFunctionDyadicFiberSum(A, space, measure, simple, enumeration, level), bound)):` | 未标注文档 |
 | <span id="api-1cc751861784149ff137"></span>`simpleFunctionIntegralMeasureCongr` | [mathematics/measure/nonnegative-integral-measure-congr.el:21](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/measure/nonnegative-integral-measure-congr.el#L21)<br>`export fn simpleFunctionIntegralMeasureCongr(A: Type(0), space: MeasurableSpace(A), first: Measure(A, space), second: Measure(A, space), 	agree: forall(set: A -> Prop, measurable: IsMeasurable(A, space, set)) => Eq(ExtendedNonnegativeReal, first.value(set), second.value(set)), 	simple: SimpleFunction(A, ExtendedNonnegativeReal, space)):` | 未标注文档 |
 | <span id="api-18c3f9a7cf6dd87e0e10"></span>`simpleFunctionIntegralMono` | [mathematics/measure/simple-function-integral-order.el:124](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/measure/simple-function-integral-order.el#L124)<br>`export fn simpleFunctionIntegralMono(A: Type(0), space: MeasurableSpace(A), measure: Measure(A, space), 	f: SimpleFunction(A, ExtendedNonnegativeReal, space), g: SimpleFunction(A, ExtendedNonnegativeReal, space), 	ordered: forall(x: A) => extendedNonnegativeRealLe(f.value(x), g.value(x)), 	left: ExtendedNonnegativeReal, right: ExtendedNonnegativeReal, first: SimpleFunctionIntegral(A, space, measure, f, left), second: SimpleFunctionIntegral(A, space, measure, g, right)):` | 未标注文档 |
+
+### 从 `simpleFunctionIntegralPostcomp` 起
+
+| 名字 | 声明 | 说明 |
+| --- | --- | --- |
 | <span id="api-1a6ed93e63838ec756b7"></span>`simpleFunctionIntegralPostcomp` | [mathematics/measure/simple-function-integral-postcomp.el:73](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/measure/simple-function-integral-postcomp.el#L73)<br>`export fn simpleFunctionIntegralPostcomp(A: Type(0), B: Type(0), space: MeasurableSpace(A), measure: Measure(A, space), 	p: SimpleFunction(A, B, space), k: B -> ExtendedNonnegativeReal, 	equality: fn(left: ExtendedNonnegativeReal, right: ExtendedNonnegativeReal): Dec(Eq(ExtendedNonnegativeReal, left, right)), 	enumeration: RangeEnumeration(A, B, p.value)):` | 未标注文档 |
 | <span id="api-e412152a70df49426979"></span>`simpleFunctionIntegralPushforward` | [mathematics/measure/simple-function-integral-pushforward.el:71](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/measure/simple-function-integral-pushforward.el#L71)<br>`export fn simpleFunctionIntegralPushforward(A: Type(0), B: Type(0), source: MeasurableSpace(A), target: MeasurableSpace(B), 	measure: Measure(A, source), f: A -> B, measurable: Measurable(A, B, source, target, f), simple: SimpleFunction(B, ExtendedNonnegativeReal, target)):` | 未标注文档 |
 | <span id="api-aad931754ab18e624714"></span>`simpleFunctionIntegralPushforwardSum` | [mathematics/measure/simple-function-integral-pushforward.el:41](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/measure/simple-function-integral-pushforward.el#L41)<br>`export fn simpleFunctionIntegralPushforwardSum(A: Type(0), B: Type(0), source: MeasurableSpace(A), target: MeasurableSpace(B), 	measure: Measure(A, source), f: A -> B, measurable: Measurable(A, B, source, target, f), simple: SimpleFunction(B, ExtendedNonnegativeReal, target), 	original: RangeEnumeration(B, ExtendedNonnegativeReal, simple.value), 	composed: RangeEnumeration(A, ExtendedNonnegativeReal, fn(x: A): ExtendedNonnegativeReal => simple.value(f(x)))):` | 未标注文档 |
@@ -10979,6 +11092,7 @@
 | <span id="api-30ba64337e4df0bb737b"></span>`SystemAppearanceIssue` | [user-interface/theme/appearance-model.el:48](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/theme/appearance-model.el#L48)<br>`export @assign(mode: "shared") class SystemAppearanceIssue` | 未标注文档 |
 | <span id="api-c667e714e3fa96758cfd"></span>`SystemColor` | [user-interface/theme/appearance-model.el:34](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/theme/appearance-model.el#L34)<br>`export @assign(mode: "shared") class SystemColor` | 未标注文档 |
 | <span id="api-e83e7a4650293988f5a3"></span>`systemTheme` | [user-interface/theme/system.el:18](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/theme/system.el#L18)<br>`export fn systemTheme(): Theme` | 未标注文档 |
+
 ## T
 
 | 名字 | 声明 | 说明 |
@@ -11383,6 +11497,11 @@
 | <span id="api-95820f9840a1f11efe41"></span>`twoCoordinateSwapLinearEquiv` | [mathematics/algebra/linear-algebra/inner-products/two-coordinate-swap.el:47](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/algebra/linear-algebra/inner-products/two-coordinate-swap.el#L47)<br>`export fn twoCoordinateSwapLinearEquiv(): LinearEquiv(CauchyComplex(), CoordinateSpace(), CoordinateSpace(), cauchyComplexSemiring(), complexCoordinateAdditive(TwoPointOutcome), complexCoordinateAdditive(TwoPointOutcome), complexCoordinateModule(TwoPointOutcome), complexCoordinateModule(TwoPointOutcome))` | 未标注文档 |
 | <span id="api-a88ffc9d1a193558b6bb"></span>`twoCoordinateSwapLinearMap` | [mathematics/algebra/linear-algebra/inner-products/two-coordinate-swap.el:28](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/algebra/linear-algebra/inner-products/two-coordinate-swap.el#L28)<br>`export fn twoCoordinateSwapLinearMap(): LinearMap(CauchyComplex(), CoordinateSpace(), CoordinateSpace(), cauchyComplexSemiring(), complexCoordinateAdditive(TwoPointOutcome), complexCoordinateAdditive(TwoPointOutcome), complexCoordinateModule(TwoPointOutcome), complexCoordinateModule(TwoPointOutcome))` | 未标注文档 |
 | <span id="api-ea35b7566ae2aa33033a"></span>`twoCoordinateSwapPreservesInner` | [mathematics/algebra/linear-algebra/inner-products/two-coordinate-swap.el:41](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/algebra/linear-algebra/inner-products/two-coordinate-swap.el#L41)<br>`export fn twoCoordinateSwapPreservesInner(left: CoordinateSpace(), right: CoordinateSpace()): Eq(CauchyComplex(), finiteComplexDot(TwoPointOutcome, twoPointIndex(), twoCoordinateSwap(left), twoCoordinateSwap(right)), finiteComplexDot(TwoPointOutcome, twoPointIndex(), left, right))` | 未标注文档 |
+
+### 从 `twoCoordinateSwapProbability` 起
+
+| 名字 | 声明 | 说明 |
+| --- | --- | --- |
 | <span id="api-98b67940aed3cf3b3f12"></span>`twoCoordinateSwapProbability` | [mathematics/algebra/linear-algebra/inner-products/two-coordinate-probability.el:46](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/algebra/linear-algebra/inner-products/two-coordinate-probability.el#L46)<br>`export fn twoCoordinateSwapProbability(state: TwoPointOutcome -> CauchyComplex(), unitNorm: Eq(CauchyReal(), finiteComplexSquaredNorm(TwoPointOutcome, twoPointIndex(), state), cauchyRealOne())): FiniteProbability(TwoPointOutcome, CauchyReal(), cauchyRealLinearOrderedField(), twoPointIndex())` | 未标注文档 |
 | <span id="api-649bbfbef8bc30d798a7"></span>`twoCoordinateSwapProjectionFirstProbability` | [mathematics/algebra/linear-algebra/inner-products/two-coordinate-projection-probability.el:64](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/algebra/linear-algebra/inner-products/two-coordinate-projection-probability.el#L64)<br>`export fn twoCoordinateSwapProjectionFirstProbability(value: CoordinateSpace(), unitNorm: Eq(CauchyReal(), finiteComplexSquaredNorm(TwoPointOutcome, twoPointIndex(), value), cauchyRealOne())): Eq(CauchyReal(), twoCoordinateFirstProjectionProbability(twoCoordinateSwap(value), twoCoordinateSwapUnitNorm(value, unitNorm)).weight(TwoPointOutcome.first), twoCoordinateSecondProjectionProbability(value, unitNorm).weight(TwoPointOutcome.first))` | 未标注文档 |
 | <span id="api-653f5146913cb354bb31"></span>`twoCoordinateSwapQuadraticFormula` | [mathematics/algebra/linear-algebra/inner-products/two-coordinate-swap-quadratic.el:24](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/algebra/linear-algebra/inner-products/two-coordinate-swap-quadratic.el#L24)<br>`export fn twoCoordinateSwapQuadraticFormula(x: CoordinateSpace()): Eq(CauchyComplex(), complexOperatorQuadratic(CoordinateSpace(), complexCoordinateGroup(TwoPointOutcome), complexCoordinateModule(TwoPointOutcome), finiteComplexInnerProduct(TwoPointOutcome, twoPointIndex()), twoCoordinateSwapLinearMap(), x), cauchyComplexAdd(cauchyComplexMul(cauchyComplexConjugate(x(TwoPointOutcome.first)), x(TwoPointOutcome.second)), cauchyComplexMul(cauchyComplexConjugate(x(TwoPointOutcome.second)), x(TwoPointOutcome.first))))` | 未标注文档 |
@@ -11452,6 +11571,7 @@
 | <span id="api-dd02b8d4ed94758652de"></span>`typePushoutCocone` | [mathematics/category-theory/concrete-categories/type-pullback-pushout.el:30](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/category-theory/concrete-categories/type-pullback-pushout.el#L30)<br>`export fn typePushoutCocone(A: Sort(succ(l)), B: Sort(succ(l)), Z: Sort(succ(l)), f: Z -> A, g: Z -> B): PushoutCocone( 	sortFunctionCategory(Sort(succ(l))), A, B, Z, f, g )` | 未标注文档 |
 | <span id="api-d635b31f774443155d01"></span>`TypeRef` | [compiler/types/type-reference.el:30](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/types/type-reference.el#L30)<br>`export class TypeRef` | 未标注文档 |
 | <span id="api-761f5a3edb67ae85e943"></span>`typeTerminalObject` | [mathematics/category-theory/concrete-categories/type-initial-terminal.el:12](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/category-theory/concrete-categories/type-initial-terminal.el#L12)<br>`export fn typeTerminalObject(levelWitness: Sort(succ(succ(l)))): TerminalObject(Sort(succ(l)), fn(A: Sort(succ(l)), B: Sort(succ(l))): Sort(succ(l)) => Pi(A, fn(x: A): Sort(succ(l)) => B), sortFunctionCategory(levelWitness))` | 未标注文档 |
+
 ## U
 
 | 名字 | 声明 | 说明 |
@@ -11535,6 +11655,7 @@
 | <span id="api-15d5ad9589e50eeebe94"></span>`usFluidOunce` | [units/everyday.el:128](modules/units/everyday.md#api-fa2da697bd1a596ef3b6)<br>`@quantityDimension(numerator: @[LengthDimension, LengthDimension, LengthDimension]) export let usFluidOunce` | 美制液量盎司，精确等于 128 分之一美制液体加仑。 |
 | <span id="api-f47acdb73c1ac50f23c8"></span>`usLiquidGallon` | [units/everyday.el:118](modules/units/everyday.md#api-1f7108862329d38adf64)<br>`@quantityDimension(numerator: @[LengthDimension, LengthDimension, LengthDimension]) export let usLiquidGallon` | 美制液体加仑，精确等于 231 立方国际英寸。 |
 | <span id="api-98f7a214c64fac39f76c"></span>`utf8Input` | [shell/input.el:42](https://github.com/steve02081504/el/blob/master/src/stdlib/shell/input.el#L42)<br>`export fn utf8Input(value: Text): ProcessPipelineInput` | 未标注文档 |
+
 ## V
 
 | 名字 | 声明 | 说明 |
@@ -11618,6 +11739,7 @@
 | <span id="api-6aafbd2b3f430155014e"></span>`volt` | [units/si.el:77](modules/units/si.md#api-b1380e56034af98e8ee5)<br>`@quantityDimension(numerator: @[MassDimension, LengthDimension, LengthDimension], denominator: @[DurationDimension, DurationDimension, DurationDimension, CurrentDimension]) export let volt` | 电压的国际单位制导出单位伏特。 |
 | <span id="api-84e05f06a6916dcca2c0"></span>`vonKlitzingConstant` | [units/laboratory.el:212](modules/units/laboratory.md#api-15d26fb433a2e854eb6f)<br>`export let vonKlitzingConstant` | 冯克利青常量 h/e²，精确导出值。 |
 | <span id="api-a2c4d119772f3e9483ed"></span>`VulkanExecution` | [execution/graphics-processors/linux/gpu.el:166](https://github.com/steve02081504/el/blob/master/src/stdlib/execution/graphics-processors/linux/gpu.el#L166)<br>`export @assign(mode: "shared") class GpuExecution extends GpuTransferOwner` | 未标注文档 |
+
 ## W
 
 | 名字 | 声明 | 说明 |
@@ -11756,6 +11878,7 @@
 | <span id="api-fad16c26aa86e897fe0e"></span>`writeTypedMessages` | [i18n/typed-message-files.el:9](https://github.com/steve02081504/el/blob/master/src/stdlib/i18n/typed-message-files.el#L9)<br>`export fn writeTypedMessages(directory: Path, target: Path, baselineLocale: Text = "en-US"): Number` | 未标注文档 |
 | <span id="api-27f9707ad5bfafacf7df"></span>`writeUnaligned` | [memory/native/access.el:18](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/native/access.el#L18)<br>`export @discardable @unsafeCall fn writeUnaligned<element: type>(address, value): element` | 未标注文档 |
 | <span id="api-4ea3120f0b1241e44d60"></span>`writeWav` | [multimedia/audio/digit-wav.el:174](modules/multimedia/audio/digit-wav.md#api-f23313baccba366e8607)<br>`export fn writeWav(path: Path, audio: PcmAudio, radix: Number \| nil_t = nil)` | 按所选的基数配置写出数位 WAV 文件。 |
+
 ## X
 
 | 名字 | 声明 | 说明 |
@@ -11780,6 +11903,7 @@
 | <span id="api-500c9bf0ab64e36b9dd2"></span>`XmlNode` | [formats/xml/index.el:23](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/xml/index.el#L23)<br>`export data XmlNode` | 未标注文档 |
 | <span id="api-0aa7439b083d2ddbc6e4"></span>`xmlRecord` | [formats/xml/index.el:255](modules/formats/xml/index.md#api-2073e4d18418138e3e48)<br>`export fn xmlRecord(root: Text, members: XmlMember[], limits: JsonLimits = JsonLimits())` | 显式选择根元素、属性、直接文本、单个或重复子元素，再用 .of 绑定结果。 |
 | <span id="api-f93c0bab1f8812b6c7a2"></span>`XmlSource` | [formats/xml/binding.el:15](modules/formats/xml/binding.md#api-a15fcf6e047176def3ea)<br>`export enum XmlSource` | 指定成员取自属性、单个子元素、重复子元素或当前元素的直接文本。 |
+
 ## Y
 
 | 名字 | 声明 | 说明 |
@@ -11796,6 +11920,7 @@
 | <span id="api-61cda2a516713efb5253"></span>`yonedaEquiv` | [mathematics/category-theory/yoneda/yoneda.el:16](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/category-theory/yoneda/yoneda.el#L16)<br>`export fn yonedaEquiv<O: Sort(u), H: fn(x: O, y: O): Sort(v)>(C: Category(O, H), a: O, F: Functor(O, fn(x: O, y: O): Sort(v) => H(y, x), Sort(v), fn(A: Sort(v), B: Sort(v)): Sort(v) => Pi(A, fn(value: A): Sort(v) => B), oppositeCategory(C), sortFunctionCategory(Sort(v)))): Equiv(NatTrans(O, fn(x: O, y: O): Sort(v) => H(y, x), Sort(v), fn(A: Sort(v), B: Sort(v)): Sort(v) => Pi(A, fn(value: A): Sort(v) => B), oppositeCategory(C), sortFunctionCategory(Sort(v)), representablePresheaf(C, a), F), F.onObject(a))` | 未标注文档 |
 | <span id="api-e9489b52a80c8c99fca4"></span>`yonedaNaturalityPresheaf` | [mathematics/category-theory/yoneda/yoneda-naturality.el:15](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/category-theory/yoneda/yoneda-naturality.el#L15)<br>`export fn yonedaNaturalityPresheaf<O: Sort(u), H: fn(x: O, y: O): Sort(v)>(C: Category(O, H), a: O, F: FunctorBetween(oppositeCategory(C), sortFunctionCategory(Sort(v))), G: FunctorBetween(oppositeCategory(C), sortFunctionCategory(Sort(v))), alpha: functorHom(oppositeCategory(C), sortFunctionCategory(Sort(v)))(representablePresheaf(C, a), F), tau: functorHom(oppositeCategory(C), sortFunctionCategory(Sort(v)))(F, G)): Eq(G.onObject(a), yonedaEquiv(C, a, G).forward(functorCategory(oppositeCategory(C), sortFunctionCategory(Sort(v))).comp(representablePresheaf(C, a), F, G, tau, alpha)), tau.app(a)(yonedaEquiv(C, a, F).forward(alpha)))` | 未标注文档 |
 | <span id="api-4089dc5f398c8065433a"></span>`yonedaNaturalityRepresentable` | [mathematics/category-theory/yoneda/yoneda-naturality.el:18](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/category-theory/yoneda/yoneda-naturality.el#L18)<br>`export fn yonedaNaturalityRepresentable<O: Sort(u), H: fn(x: O, y: O): Sort(v)>(C: Category(O, H), a: O, b: O, F: FunctorBetween(oppositeCategory(C), sortFunctionCategory(Sort(v))), arrow: H(a, b), alpha: functorHom(oppositeCategory(C), sortFunctionCategory(Sort(v)))(representablePresheaf(C, b), F)): Eq(F.onObject(a), yonedaEquiv(C, a, F).forward(functorCategory(oppositeCategory(C), sortFunctionCategory(Sort(v))).comp(representablePresheaf(C, a), representablePresheaf(C, b), F, alpha, yonedaEmbedding(C).onHom(a, b, arrow))), F.onHom(b, a, arrow)(yonedaEquiv(C, b, F).forward(alpha)))` | 未标注文档 |
+
 ## Z
 
 | 名字 | 声明 | 说明 |

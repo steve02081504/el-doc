@@ -6,4 +6,4 @@
 
 | 模块 | 接口 |
 | --- | --- |
-| [culture/index.el](../modules/culture/index.md) | 模块说明 |
+| [culture/index.el](../modules/culture/index.md) | [regionCode](../modules/culture/index.md#api-352f37986f69275a8bef)、[localeRegion](../modules/culture/index.md#api-a3bcee449997ddd8738a)、[currentLocaleRegion](../modules/culture/index.md#api-571b269e9e2d5d72c19e) |

@@ -186,7 +186,7 @@ console.stdout.writeLine("after scope: ", hits)
 
 ## `@dynamic` 只改动态字段的存放
 
-`@dynamic` 只改运行期字段的存放：类自己声明的固定字段仍有固定槽和上面算出的布局，`new` 出来的字段放在独立键表里，不改变 `layoutByteCount`／`alignment`，也不参与布局规划器的区域集合。删字段只移除引用，不等于释放资源。
+`@dynamic` 只改运行期字段的存放：类自己声明的固定字段仍有固定槽和上面算出的布局，用 `let obj.key = value` 添加的动态字段放在独立键表里，不改变 `layoutByteCount`／`alignment`，也不参与布局规划器的区域集合。删字段只移除引用，不等于释放资源。
 
 !!! warning "常见坑：三处容易想当然的地方"
     - **把 `layoutByteCount` 当总分配大小。** 查到的只是载荷；生命周期头、引用计数、基类视图等管理字节另算，对外分配的大小会更大。

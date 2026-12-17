@@ -46,6 +46,8 @@ let increment = (value) => value + 1
 
 条件首值由写法决定。比如 `if (read() == it)` 的右侧可引用左侧那一次调用的结果，`if (check(it))` 的实参则在调用产生结果前按其他候选解析。依赖泛型实参的用法在具体特化中判定，高优先级候选若仍未决，须诊断。
 
+`del it` 优先删除显式同名绑定，否则按裸取值顺序选择绑定。例如 `fn pick(a, b) { del it; return it }` 移除形参 `a` 的本地绑定，返回 `b`。选中没有绑定身份的临时结果时会报错。详见[删除与重新查找](declarations.md#del-binding)。
+
 ## 并发函数
 
 EL 没有 `async`、`await` 关键字。异步属性由函数行为推断，普通调用在合同要求处自动等待。`spawn(() => expression)` 显式启动独立任务并返回 Promise；`.get()` 等待其结果。标准库的 `async { ... }` 和 `await(p)` 是宏。

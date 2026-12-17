@@ -200,6 +200,7 @@
 | [ClockedCircuitMemory](modules/game/chip-memory.md#api-0de08e61f7a705256047) | `game/chip-memory.el` |
 | [ClockedMemoryWrite](modules/game/chip-memory.md#api-d0f7e8001fe8577ef21a) | `game/chip-memory.el` |
 | [ClockedPagedMemory](modules/game/chip-memory.md#api-560698af58b41d1c8860) | `game/chip-memory.el` |
+| [CodedFailure](modules/errors/coded-failure.md#api-7c85575004a18219284e) | `errors/coded-failure.el` |
 | [collect_allocation_domains](modules/memory/allocation/gc-domain.md#api-c9ac6845374990d14fee) | `memory/allocation/gc-domain.el` |
 | [column](modules/user-interface/model.md#api-ad08bcc7e036e4e05885) | `user-interface/model.el` |
 | [ColumnBatch](modules/database/column-batch.md#api-1bd2ba0b9ff66d8822db) | `database/column-batch.el` |
@@ -275,6 +276,7 @@
 | [ContentGuidance.RealWorldMaps](modules/projects/content-guidance.md#api-2e5c2a4345efa3f73445) | `projects/content-guidance.el` |
 | [ContentGuidance.SexualActivity](modules/projects/content-guidance.md#api-196bf7d082261f51de76) | `projects/content-guidance.el` |
 | [ContentGuidance.SexualInnuendo](modules/projects/content-guidance.md#api-903c8bb28fc7757f4bdc) | `projects/content-guidance.el` |
+| [contentGuidanceFor](modules/projects/content-guidance.md#api-9ecaf267f6ee50d084ab) | `projects/content-guidance.el` |
 | [copy_sort](modules/collections/sorting/copy.md#api-9e69003749314c9d21ab) | `collections/sorting/copy.el` |
 | [copy_sort_input](modules/collections/sorting/copy.md#api-fde91638467437de3749) | `collections/sorting/copy.el` |
 | [copyFile](modules/filesystem/index.md#api-3600e50270be961b4bb9) | `filesystem/index.el` |
@@ -294,6 +296,7 @@
 | [currentDirectory](modules/filesystem/paths.md#api-797dae5478733488cda5) | `filesystem/paths.el` |
 | [currentForeignHost](modules/intermediate-representation/hosts/index.md#api-97c4ac3404a77f661584) | `intermediate-representation/hosts/index.el` |
 | [currentInputPolicy](modules/desktop-automation/pointer-policy.md#api-149df0acfd73c1c35b8c) | `desktop-automation/pointer-policy.el` |
+| [currentLocaleRegion](modules/culture/index.md#api-571b269e9e2d5d72c19e) | `culture/index.el` |
 | [cursorRemainingHint](modules/collections/sequences/cursor-hint.md#api-b6ea34edfe944e4c9981) | `collections/sequences/cursor-hint.el` |
 | [darkPaintTheme](modules/user-interface/drawing.md#api-507fa392da014efe2281) | `user-interface/drawing.el` |
 | [DataLoader](modules/neural-networks/data/index.md#api-e8831068236aaaf353d3) | `neural-networks/data/index.el` |
@@ -657,6 +660,7 @@
 | [julianYear](modules/units/astronomy.md#api-c7391f3d722372356bd8) | `units/astronomy.el` |
 | [katal](modules/units/si.md#api-017cceea4c8bf790234f) | `units/si.el` |
 | [kd](modules/units/dits.md#api-ff9201f88257e3dd5325) | `units/dits.el` |
+| [keep](modules/concurrency/promises.md#api-33a12d5b6575a3da02e9) | `concurrency/promises.el` |
 | [keepElement](modules/collections/batch/syntax.md#api-c5174b75e0d42f4f9356) | `collections/batch/syntax.el` |
 | [kelvinDifference](modules/units/builtins.md#api-366de44f588e53ad7f13) | `units/builtins.el` |
 | [KernelEnvironment](modules/compiler/proof/kernel.md#api-8e328cd33d4187104a5b) | `compiler/proof/kernel.el` |
@@ -697,6 +701,7 @@
 | [litre](modules/units/everyday.md#api-94b4de3d559c7f2226b9) | `units/everyday.el` |
 | [lnTen](modules/mathematics/functions/constants.md#api-6bc2664c89164e216bb6) | `mathematics/functions/constants.el` |
 | [lnTwo](modules/mathematics/functions/constants.md#api-2dfddc0dc586b3506f22) | `mathematics/functions/constants.el` |
+| [localeRegion](modules/culture/index.md#api-a3bcee449997ddd8738a) | `culture/index.el` |
 | [log](modules/mathematics/functions/elementary.md#api-1c0e614a110e84422686) | `mathematics/functions/elementary.el` |
 | [log2Ten](modules/mathematics/functions/constants.md#api-2da14af068a4d2729e4d) | `mathematics/functions/constants.el` |
 | [logicNotation](modules/mathematics/notation/logic.md#api-ff31d9bda8feca8e307d) | `mathematics/notation/logic.el` |
@@ -1025,6 +1030,7 @@
 | [reducedPlanckConstant](modules/units/constants.md#api-81bcf4845d0d99b9f976) | `units/constants.el` |
 | [reduceLoss](modules/neural-networks/losses/reduction.md#api-071d1875e8a548a9528d) | `neural-networks/losses/reduction.el` |
 | [refl](modules/language/proofs.md#api-216f2c238f4488e3dbb6) | `language/proofs.el` |
+| [regionCode](modules/culture/index.md#api-352f37986f69275a8bef) | `culture/index.el` |
 | [RelationSchema](modules/database/schema.md#api-57d01fae14e24a88809b) | `database/schema.el` |
 | [release_callback](modules/foreign-functions/callbacks.md#api-39ecd01aada00cdb72ee) | `foreign-functions/callbacks.el` |
 | [release_language_storage](modules/memory/allocation/index.md#api-6d666a4c8607cbf1aed6) | `memory/allocation/index.el` |
@@ -1036,6 +1042,7 @@
 | [replaceFile](modules/filesystem/index.md#api-801d5c08c7f9a46b97dd) | `filesystem/index.el` |
 | [request](modules/network/http/index.md#api-12cc1d63b1d2ff501929) | `network/http/index.el` |
 | [requestRanges](modules/network/http/index.md#api-f651311221161ad9952e) | `network/http/index.el` |
+| [requiresTelemetryConsent](modules/projects/telemetry.md#api-4baffc3d90574521a2d5) | `projects/telemetry.el` |
 | [ResizableArray](modules/collections/arrays/dynamic.md#api-14bf2452083fbf2cbefc) | `collections/arrays/dynamic.el` |
 | [ResizableArray.clear](modules/collections/arrays/dynamic.md#api-a614e36ac0d263686cf2) | `collections/arrays/dynamic.el` |
 | [ResizableArray.findOrAdd](modules/collections/arrays/dynamic.md#api-a54b44c3eea34dab6d75) | `collections/arrays/dynamic.el` |

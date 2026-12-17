@@ -5,6 +5,8 @@ import tempfile
 import unittest
 from unittest.mock import patch
 
+import markdown
+
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 from stdlib_docs import DocumentationError, collect, declares_instance, extract, render, write_pages
 
@@ -284,6 +286,19 @@ class GenerationTests(unittest.TestCase):
 		page = render(model)["environment.md"]
 		self.assertIn("[math.el:12](modules/math.md#api-", page)
 		self.assertIn("`count`", page)
+		html = markdown.markdown(page, extensions=["tables"])
+		self.assertIn("</table>\n<h2>M</h2>", html)
+
+	def test_long_environment_table_keeps_every_symbol_in_order(self):
+		model = collect(self.root)
+		names = [f"alpha{i:04}" for i in range(1000)]
+		model["environment"] = [dict(name=name, id=None, source=None, signature=None) for name in names]
+		page = render(model)["environment.md"]
+		html = markdown.markdown(page, extensions=["tables"])
+		self.assertGreater(html.count("<table>"), 1)
+		self.assertEqual(html.count("<table>"), html.count("<h3>") + 1)
+		self.assertEqual([line.split("</span><code>")[1].split("</code>")[0]
+			for line in html.splitlines() if "</span><code>" in line], names)
 
 	def test_environment_follows_declarations_with_qualified_attributes(self):
 		(self.stdlib / "index.el").write_text('export { Truth } from "file:./truth.el"\n')

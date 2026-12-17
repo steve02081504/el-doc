@@ -31,7 +31,7 @@
 export @assign(mode: "copy") class ContentGuidance
 ```
 
-### 示例：读取中国大陆方案中两个开关
+### 示例：读取中国大陆方案的现实地图开关
 
 ```el
 import { contentGuidanceFor } from "el:projects/content-guidance.el"
@@ -217,4 +217,24 @@ console.stdout.writeLine((contentGuidanceFor("KR") ? throw RangeError()).SexualA
 ```
 ```text
 f
+```
+
+## contentGuidanceFor {#api-9ecaf267f6ee50d084ab}
+
+源码：`src/stdlib/projects/content-guidance.el:123` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/projects/content-guidance.el#L123)
+
+按两字母地区代码查询发行内容预设。有效地区没有预设时返回 `nil`，由调用方选择后备方案。无效代码抛出 `RangeError`。
+
+```el-signature
+export fn contentGuidanceFor(target: Text): ContentGuidance | nil_t
+```
+
+**返回类型**：[`ContentGuidance`](content-guidance.md#api-c18c872e95b1b1b6bf16) | [`nil_t`](../language/values.md#api-86357ad50ef0535f6333)
+
+### 示例：用法
+
+```el
+import { contentGuidanceFor } from "el:projects/content-guidance.el"
+let release = contentGuidanceFor("CN") ? throw RangeError()
+console.stdout.writeLine(release.RealWorldMaps)
 ```

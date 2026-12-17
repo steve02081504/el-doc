@@ -1360,11 +1360,23 @@ def render(model, source_url=SOURCE_URL):
 	pages['symbols.md'] = '\n'.join(symbols) + '\n'
 	environment = ["# 默认环境", "", "由标准库入口显式重导出名字表生成；仅按词法解析 file: 路径，不执行模块。未解析或有歧义的来源留空。", "", "按名称首字母分组；声明签名和类型为词法提取结果，不代表编译器的语义分析。", ""]
 	current_initial = None
+	# Keep long tables in separate search fields without changing symbol anchors.
+	rows_per_section = 400
 	for item in model.get("environment", []):
 		initial = item["name"][0].upper() if item["name"][0].isalpha() else "#"
 		if initial != current_initial:
-			environment += [f"## {initial}", "", "| 名字 | 声明 | 说明 |", "| --- | --- | --- |"]
+			if current_initial is not None:
+				environment.append("")
+			environment += [f"## {initial}", ""]
 			current_initial = initial
+			rows = 0
+		elif rows == rows_per_section:
+			environment += ["", f"### 从 `{item['name']}` 起", ""]
+			rows = 0
+		if rows == 0:
+			environment += ["| 名字 | 声明 | 说明 |", "| --- | --- | --- |"]
+		rows += 1
+
 		entry = by_id.get(item["id"])
 		if entry:
 			declaration = f"[{item['source']}:{item['line']}]({page_path(item['source'])}#{anchor(item['id'])})"

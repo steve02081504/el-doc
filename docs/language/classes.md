@@ -182,34 +182,41 @@ console.log.value(Vec2(1, 2) == Vec2(1, 2))    // t
 
 - 类内运算符声明成成员，左侧接收者是 `this`，第一个参数是右侧操作数。
 - `operator +`、`operator -`、`operator *`、`operator /`、`operator ^`、`operator ==`、`operator <` 等都可以重载；`===`／`!==` 的对象身份比较与 `is`／`isnot` 的类型判断不被重载改变。
-- 运算符也可以在类外声明，第一个参数显式接收左操作数；候选按普通重载规则选择。`&`／`|` 的显式值重载会让源码短路变成普通 eager 调用，两侧都求值；分派细节按语言规范第 3 章核对。
+- 运算符也可以在类外声明，第一个参数显式接收左操作数；候选按普通重载规则选择。`&`／`|` 的显式值重载按参数模式求值。普通右参在调用前求值，`lazy` 右参在首次读取时求值。
 
 完整的声明形式、转换与候选规则见[运算符与表达式](operators.md#operator-overloading)。
 
-## `@dynamic`：只有标注的类能增删字段
+## 用 `let` 添加动态字段，用 `del` 移除 {#bag-label}
+
+包裹上原本写着“普通”。临时贴上一张同名标签，撕掉后还能看见原来的字。下面的 `Bag` 用 `@dynamic` 启用这种遮蔽规则。
 
 ```el
 @assign(mode: "shared")
 @dynamic
 class Bag {
-	let label: Text = ""
+	let label: Text = "普通"
 }
 
 let bag = Bag()
-new bag.weight = 3
-new bag.note: Text = "fragile"
-
-console.stdout.writeLine(bag.weight)   // 3
-let removed = delete bag.weight
-console.log.value(removed)             // t
-
-// bag.weight                          // 运行时错误：字段不存在
-// delete bag.label                    // 编译错误：声明字段不可删除
+let bag.label: Text | nil_t = "易碎"
+console.stdout.writeLine(bag.label)
+bag.label = nil
+console.stdout.writeLine(bag.label ? "未填写")
+del bag.label
+console.stdout.writeLine(bag.label)
 ```
 
-- 只有 `@dynamic` 类允许运行时增删字段；普通类新增或删除字段被拒绝。动态字段只能用 `new` 创建，给缺失字段直接赋值会报错；`new record.field: any = 1` 可以显式指定字段类型，省略时按首个赋值的值推断。
-- 默认动态存储中，给运行期字段赋 `nil` 会将它清除。若要知道字段原先是否存在，用 `delete`。删除成功得到 `t`，字段原先不存在时得到 `f`。
-- `@dynamic` 类自己声明的字段仍有固定布局，不能删除。
+按默认动态字段规则，预期输出为
+
+```text
+易碎
+未填写
+普通
+```
+
+第二行中临时标签还在，内容为 `nil`，所以 `?` 选取备用文字。第三行之前执行了 `del`，查找才会回到类里的 `label`。再执行一次 `del bag.label` 会得到 `f`，固定字段依然存在。
+
+要给包裹加重量，先写 `let bag.weight = 3`，以后用 `bag.weight = 4` 更新。普通赋值不能凭空增加字段。类型可以从初值推断，上例显式写出联合类型是为了以后能写入 `nil`。
 
 ## 类实例与对象字面量差在哪
 
@@ -267,13 +274,13 @@ class Session {
 ??? note "可选 · 深入：多继承与动态字段的边界"
     菱形继承默认保留独立的基类子对象，不会自动合并。基类构造用 `super<Base>(args)` 指定是哪一支；只有一个直接基类时可以省略尖括号，重复路径用 `super<Left, Root>(args)`。
 
-    `@dynamic` 类里声明字段的 `delete` 被拒绝，是因为这些字段仍有固定布局，动态键表只管 `new` 出来的字段。`delete` 返回 `f` 表示字段本来就不存在，和删除成功返回 `t` 不同——别用返回值区分“删掉了资源”和“删掉了字段引用”。
+    `del` 的返回值只说明动态表里是否移除了条目。其他地方仍可能持有字段原先引用的对象。详见[动态字段的查找顺序](../reference/language/classes.md#dynamic-fields)。
 
 ## 带走这三样
 
 - 每个具名类写 `@assign`：`copy` 赋值产生独立对象，`shared` 赋值共享同一个对象。
 - 方法默认静态分派，`virtual` 加 `override` 才按实际对象分派；运算符用 `operator` 声明。
-- 私有成员用 `#`；只有 `@dynamic` 类能用 `new`／`delete` 管理动态字段；构造器负责初始化，析构器负责清理资源。
+- 私有成员用 `#`；`@dynamic` 类用 `let`／`del` 管理动态字段；构造器负责初始化，析构器负责清理资源。
 
 ## 下一站：内存布局与 GC 钩子
 

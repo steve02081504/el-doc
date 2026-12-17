@@ -145,7 +145,7 @@ logLine("done")
 
 ## let、const 与类型注解
 
-`let` 声明可写绑定；`const` 声明只读绑定，必须带初值。同一作用域重复声明同名绑定是编译错误，内层可以遮蔽外层。
+`let` 声明可写绑定；`const` 声明只读绑定，必须带初值。内层可以遮蔽外层。同一作用域中，更新已有变量用赋值。只有到达新声明的每条路径都已[删除原绑定](../reference/language/declarations.md#del-binding)，才能重新声明同名变量。
 
 ```el
 let counter = 0

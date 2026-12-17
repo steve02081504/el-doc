@@ -54,7 +54,7 @@ _EL_CODE_RULES = [
     ),
     (
         r"\b(if|else|while|do|for|in|switch|case|default|break|continue|"
-        r"return|throw|try|catch|finally|new|delete|is|isnot|take|ref|"
+        r"return|throw|try|catch|finally|del|is|isnot|take|ref|"
         r"rvalue|virtual|override|implicit|super|constructor|destructor|"
         r"operator|static|public|data|match|prove|calc|use|extends|"
         r"implements|enum|typeof|unsafe|goto|init|borrow|forward)\b",
@@ -68,7 +68,7 @@ _EL_CODE_RULES = [
     ),
     (r"\b[A-Z][A-Za-z0-9_]*\b", Name.Class),
     (r"#?[A-Za-z_\u0080-\uffff][\w]*", Name),
-    (r"===|!==|<=>|\.\.\||\.\.|=>|:>|==|!=|<=|>=|<<|>>|&&|\|\||\+\+|--|"
+    (r"===|!==|<=>|\.\.\||\.\.|=>|:>|:=|==|!=|<=|>=|<<|>>|&&|\|\||\+\+|--|"
      r"\?=|\?\.|\+=|-=|\*=|/=|%=|&=|\|=|\^=|\*\.|\.\*|\./|\.\^|"
      r"[-+*/%^&|!<>=?.:]", Operator),
     (r"[(){}\[\],;]", Punctuation),

@@ -7,6 +7,13 @@ from hooks.el_lexer import ELLexer, ELReplLexer
 
 
 class ELLexerTests(unittest.TestCase):
+	def test_binding_operations(self):
+		tokens = list(lex("del item; new := delete", ELLexer()))
+		self.assertIn((Keyword, "del"), tokens)
+		self.assertIn((Operator, ":="), tokens)
+		for name in ("new", "delete"):
+			self.assertIn((Name, name), tokens)
+
 	def test_entry_marker_is_one_operator_in_source_and_repl(self):
 		code = 'resume :> return (amount + fee)'
 		for lexer, source in [(ELLexer(), code), (ELReplLexer(), '> ' + code)]:

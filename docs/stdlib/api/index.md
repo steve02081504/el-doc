@@ -4,7 +4,7 @@
 
 [结构化文档数据](api.json)
 
-已标注文档的文件：822 / 5747；API 条目：1388。此比例不是公开 API 覆盖率。
+已标注文档的文件：823 / 5747；API 条目：1395。此比例不是公开 API 覆盖率。
 
 [按模块查找](modules.md) · [按符号查找](symbols.md) · [默认环境](environment.md) · [类型定义](types.md)
 
@@ -20,16 +20,16 @@
 | [chat](categories/chat.md) | 4 | 0 |
 | [collections](categories/collections.md) | 63 | 177 |
 | [compiler](categories/compiler.md) | 7 | 5 |
-| [concurrency](categories/concurrency.md) | 12 | 15 |
+| [concurrency](categories/concurrency.md) | 12 | 16 |
 | [console](categories/console.md) | 7 | 46 |
 | [control](categories/control.md) | 2 | 2 |
 | [cryptography](categories/cryptography.md) | 35 | 18 |
-| [culture](categories/culture.md) | 1 | 0 |
+| [culture](categories/culture.md) | 1 | 3 |
 | [database](categories/database.md) | 15 | 25 |
 | [desktop-automation](categories/desktop-automation.md) | 26 | 22 |
 | [devices](categories/devices.md) | 12 | 5 |
 | [documents](categories/documents.md) | 6 | 9 |
-| [errors](categories/errors.md) | 4 | 7 |
+| [errors](categories/errors.md) | 5 | 8 |
 | [execution](categories/execution.md) | 7 | 4 |
 | [filesystem](categories/filesystem.md) | 15 | 39 |
 | [foreign-functions](categories/foreign-functions.md) | 3 | 6 |
@@ -55,7 +55,7 @@
 | [parsing](categories/parsing.md) | 2 | 1 |
 | [physics](categories/physics.md) | 4 | 6 |
 | [platform](categories/platform.md) | 18 | 11 |
-| [projects](categories/projects.md) | 5 | 9 |
+| [projects](categories/projects.md) | 5 | 11 |
 | [quantities](categories/quantities.md) | 3 | 2 |
 | [queries](categories/queries.md) | 5 | 5 |
 | [random](categories/random.md) | 4 | 31 |

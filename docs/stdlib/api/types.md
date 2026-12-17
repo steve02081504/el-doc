@@ -17210,7 +17210,7 @@ class CloseAction
 
 ## Combination · concurrency/promises.el {#api-f511252b0a525186fa65}
 
-[源码 concurrency/promises.el:506](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/promises.el#L506)
+[源码 concurrency/promises.el:513](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/promises.el#L513)
 
 ```el-signature
 fn Combination(element: type): type
@@ -17234,7 +17234,7 @@ class CombinationKey
 
 ## CombinationMode · concurrency/promises.el {#api-40d61a01e862251a16a2}
 
-[源码 concurrency/promises.el:504](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/promises.el#L504)
+[源码 concurrency/promises.el:511](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/promises.el#L511)
 
 ```el-signature
 enum CombinationMode
@@ -17266,7 +17266,7 @@ fn Listener(element: type): type
 
 ## OwnedWork · concurrency/promises.el {#api-e3c78efdac359a3ff93b}
 
-[源码 concurrency/promises.el:491](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/promises.el#L491)
+[源码 concurrency/promises.el:498](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/promises.el#L498)
 
 ```el-signature
 fn OwnedWork(callback: type): type
@@ -28178,11 +28178,13 @@ class CleanupError extends Error
 
 ## CodedFailure · errors/coded-failure.el {#api-7c85575004a18219284e}
 
-[源码 errors/coded-failure.el:5](https://github.com/steve02081504/el/blob/master/src/stdlib/errors/coded-failure.el#L5)
+[源码 errors/coded-failure.el:12](https://github.com/steve02081504/el/blob/master/src/stdlib/errors/coded-failure.el#L12)
 
 ```el-signature
 class CodedFailure extends Error
 ```
+
+[API 文档](modules/errors/coded-failure.md#api-7c85575004a18219284e)
 
 ## ErrorDiagnostic · errors/diagnostic-transport.el {#api-f3bc4719fe34d72da9ef}
 

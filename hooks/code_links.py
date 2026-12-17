@@ -33,7 +33,7 @@ LANGUAGE = {
 	"fn": "functions", "return": "functions", "class": "classes",
 	"constructor": "classes", "destructor": "lifetimes", "extends": "classes",
 	"implements": "classes", "interface": "types", "let": "declarations",
-	"const": "declarations", "import": "modules", "export": "modules",
+	"const": "declarations", "del": "declarations", "import": "modules", "export": "modules",
 	"from": "modules", "as": "modules", "lazy": "modules", "extern": "foreign",
 	"if": "control-flow", "else": "control-flow", "for": "control-flow",
 	"while": "control-flow", "do": "control-flow", "switch": "control-flow",
@@ -414,6 +414,8 @@ def local_declarations(code, tokens, ignored, pairs):
 		if kind in Name and following == ":" and index + 2 < len(tokens) and tokens[index + 2][2] == ";":
 			yield index, None
 		if value in ("let", "const", "fn", "class", "interface", "enum", "data", "get", "set", "syntax", "extern") and tokens[index + 1][1] in Name:
+			if value == "let" and index + 2 < len(tokens) and tokens[index + 2][2] in (".", "?.", "[", "?"):
+				continue
 			type_name = None
 			if value in ("let", "const") and index + 4 < len(tokens) and tokens[index + 2][2] == ":" and tokens[index + 4][2] == "=":
 				type_name = tokens[index + 3][2]

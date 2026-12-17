@@ -373,6 +373,12 @@ spec.loader.exec_module(module)
 		self.assertNotIn("console", self.names('@module(prelude: f)\nconsole.stdout.writeLine("hello")'))
 		self.assertIn("Number", self.names("let count: Number = 3"))
 
+	def test_slot_declarations_keep_receiver_links(self):
+		for target in ('console.extra', 'console["extra"]'):
+			links = self.names(f"let {target} = 1")
+			self.assertIn("console", links)
+		self.assertEqual(self.names("del item")["del"].path, "reference/language/declarations.md")
+
 	def test_keywords_link_to_reference_pages(self):
 		self.assertEqual(self.names("if condition { return value }")["if"].path, "reference/language/control-flow.md")
 		self.assertEqual(self.names('@assign(mode: "copy")')["@assign"].path, "reference/language/assignment-semantics.md")

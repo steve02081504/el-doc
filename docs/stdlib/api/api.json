@@ -1908,7 +1908,7 @@
 			"name": "allOwned",
 			"id": null,
 			"source": "concurrency/promises.el",
-			"line": 644,
+			"line": 651,
 			"signature": "export fn allOwned(work)",
 			"value_type": null
 		},
@@ -13818,9 +13818,9 @@
 		},
 		{
 			"name": "CodedFailure",
-			"id": null,
+			"id": "errors/coded-failure::CodedFailure",
 			"source": "errors/coded-failure.el",
-			"line": 5,
+			"line": 12,
 			"signature": "export @assign(mode: \"copy\") class CodedFailure extends Error",
 			"value_type": null
 		},
@@ -20067,9 +20067,9 @@
 		},
 		{
 			"name": "currentLocaleRegion",
-			"id": null,
+			"id": "culture/index::currentLocaleRegion",
 			"source": "culture/index.el",
-			"line": 39,
+			"line": 58,
 			"signature": "export fn currentLocaleRegion(): Text | nil_t",
 			"value_type": null
 		},
@@ -46355,9 +46355,9 @@
 		},
 		{
 			"name": "keep",
-			"id": null,
+			"id": "concurrency/promises::keep",
 			"source": "concurrency/promises.el",
-			"line": 481,
+			"line": 488,
 			"signature": "export fn keep(promise)",
 			"value_type": null
 		},
@@ -49315,9 +49315,9 @@
 		},
 		{
 			"name": "localeRegion",
-			"id": null,
+			"id": "culture/index::localeRegion",
 			"source": "culture/index.el",
-			"line": 31,
+			"line": 43,
 			"signature": "export fn localeRegion(locale: Text): Text | nil_t",
 			"value_type": null
 		},
@@ -64229,7 +64229,7 @@
 			"name": "ownedWork",
 			"id": null,
 			"source": "concurrency/promises.el",
-			"line": 500,
+			"line": 507,
 			"signature": "export fn ownedWork(policy: StopPolicy, work)",
 			"value_type": null
 		},
@@ -68982,7 +68982,7 @@
 			"name": "promiseAll",
 			"id": "concurrency/promises::all",
 			"source": "concurrency/promises.el",
-			"line": 642,
+			"line": 649,
 			"signature": "export fn all(inputs)",
 			"value_type": null
 		},
@@ -68990,7 +68990,7 @@
 			"name": "promiseAny",
 			"id": null,
 			"source": "concurrency/promises.el",
-			"line": 615,
+			"line": 622,
 			"signature": "export fn any(inputs)",
 			"value_type": null
 		},
@@ -70462,7 +70462,7 @@
 			"name": "race",
 			"id": null,
 			"source": "concurrency/promises.el",
-			"line": 614,
+			"line": 621,
 			"signature": "export fn race(inputs)",
 			"value_type": null
 		},
@@ -78676,9 +78676,9 @@
 		},
 		{
 			"name": "regionCode",
-			"id": null,
+			"id": "culture/index::regionCode",
 			"source": "culture/index.el",
-			"line": 24,
+			"line": 30,
 			"signature": "export fn regionCode(code: Text): Text",
 			"value_type": null
 		},
@@ -146910,19 +146910,19 @@
 			"all": {
 				"id": "concurrency/promises::all",
 				"source": "concurrency/promises.el",
-				"line": 642,
+				"line": 649,
 				"value_type": null
 			},
 			"allOwned": {
 				"id": null,
 				"source": "concurrency/promises.el",
-				"line": 644,
+				"line": 651,
 				"value_type": null
 			},
 			"any": {
 				"id": null,
 				"source": "concurrency/promises.el",
-				"line": 615,
+				"line": 622,
 				"value_type": null
 			},
 			"async": {
@@ -146956,9 +146956,9 @@
 				"value_type": null
 			},
 			"keep": {
-				"id": null,
+				"id": "concurrency/promises::keep",
 				"source": "concurrency/promises.el",
-				"line": 481,
+				"line": 488,
 				"value_type": null
 			},
 			"observeWithTimeout": {
@@ -146970,7 +146970,7 @@
 			"ownedWork": {
 				"id": null,
 				"source": "concurrency/promises.el",
-				"line": 500,
+				"line": 507,
 				"value_type": null
 			},
 			"parallel_divide": {
@@ -146988,7 +146988,7 @@
 			"race": {
 				"id": null,
 				"source": "concurrency/promises.el",
-				"line": 614,
+				"line": 621,
 				"value_type": null
 			},
 			"retry": {
@@ -147502,37 +147502,37 @@
 			"all": {
 				"id": "concurrency/promises::all",
 				"source": "concurrency/promises.el",
-				"line": 642,
+				"line": 649,
 				"value_type": null
 			},
 			"allOwned": {
 				"id": null,
 				"source": "concurrency/promises.el",
-				"line": 644,
+				"line": 651,
 				"value_type": null
 			},
 			"any": {
 				"id": null,
 				"source": "concurrency/promises.el",
-				"line": 615,
+				"line": 622,
 				"value_type": null
 			},
 			"keep": {
-				"id": null,
+				"id": "concurrency/promises::keep",
 				"source": "concurrency/promises.el",
-				"line": 481,
+				"line": 488,
 				"value_type": null
 			},
 			"ownedWork": {
 				"id": null,
 				"source": "concurrency/promises.el",
-				"line": 500,
+				"line": 507,
 				"value_type": null
 			},
 			"race": {
 				"id": null,
 				"source": "concurrency/promises.el",
-				"line": 614,
+				"line": 621,
 				"value_type": null
 			},
 			"sleepAsync": {
@@ -147562,7 +147562,7 @@
 			"spawnWithPolicy": {
 				"id": null,
 				"source": "concurrency/promises.el",
-				"line": 485,
+				"line": 492,
 				"value_type": null
 			}
 		},
@@ -152731,21 +152731,21 @@
 		},
 		"culture/index": {
 			"currentLocaleRegion": {
-				"id": null,
+				"id": "culture/index::currentLocaleRegion",
 				"source": "culture/index.el",
-				"line": 39,
+				"line": 58,
 				"value_type": null
 			},
 			"localeRegion": {
-				"id": null,
+				"id": "culture/index::localeRegion",
 				"source": "culture/index.el",
-				"line": 31,
+				"line": 43,
 				"value_type": null
 			},
 			"regionCode": {
-				"id": null,
+				"id": "culture/index::regionCode",
 				"source": "culture/index.el",
-				"line": 24,
+				"line": 30,
 				"value_type": null
 			}
 		},
@@ -170017,9 +170017,9 @@
 		},
 		"errors/coded-failure": {
 			"CodedFailure": {
-				"id": null,
+				"id": "errors/coded-failure::CodedFailure",
 				"source": "errors/coded-failure.el",
-				"line": 5,
+				"line": 12,
 				"value_type": null
 			}
 		},
@@ -170117,9 +170117,9 @@
 				"value_type": null
 			},
 			"CodedFailure": {
-				"id": null,
+				"id": "errors/coded-failure::CodedFailure",
 				"source": "errors/coded-failure.el",
-				"line": 5,
+				"line": 12,
 				"value_type": null
 			},
 			"CompileError": {
@@ -187265,9 +187265,9 @@
 				"value_type": null
 			},
 			"CodedFailure": {
-				"id": null,
+				"id": "errors/coded-failure::CodedFailure",
 				"source": "errors/coded-failure.el",
-				"line": 5,
+				"line": 12,
 				"value_type": null
 			},
 			"CoequalizerCocone": {
@@ -201668,7 +201668,7 @@
 			"allOwned": {
 				"id": null,
 				"source": "concurrency/promises.el",
-				"line": 644,
+				"line": 651,
 				"value_type": null
 			},
 			"allocate_language_storage": {
@@ -212773,9 +212773,9 @@
 				"value_type": null
 			},
 			"currentLocaleRegion": {
-				"id": null,
+				"id": "culture/index::currentLocaleRegion",
 				"source": "culture/index.el",
-				"line": 39,
+				"line": 58,
 				"value_type": null
 			},
 			"currentNativeCatalog": {
@@ -227995,9 +227995,9 @@
 				"value_type": "defineUnit"
 			},
 			"keep": {
-				"id": null,
+				"id": "concurrency/promises::keep",
 				"source": "concurrency/promises.el",
-				"line": 481,
+				"line": 488,
 				"value_type": null
 			},
 			"keepVoiceInChat": {
@@ -229693,9 +229693,9 @@
 				"value_type": null
 			},
 			"localeRegion": {
-				"id": null,
+				"id": "culture/index::localeRegion",
 				"source": "culture/index.el",
-				"line": 31,
+				"line": 43,
 				"value_type": null
 			},
 			"lockDesktopSession": {
@@ -239313,7 +239313,7 @@
 			"ownedWork": {
 				"id": null,
 				"source": "concurrency/promises.el",
-				"line": 500,
+				"line": 507,
 				"value_type": null
 			},
 			"packDeviceRandoms": {
@@ -242007,13 +242007,13 @@
 			"promiseAll": {
 				"id": "concurrency/promises::all",
 				"source": "concurrency/promises.el",
-				"line": 642,
+				"line": 649,
 				"value_type": null
 			},
 			"promiseAny": {
 				"id": null,
 				"source": "concurrency/promises.el",
-				"line": 615,
+				"line": 622,
 				"value_type": null
 			},
 			"promptDesktopText": {
@@ -242781,7 +242781,7 @@
 			"race": {
 				"id": null,
 				"source": "concurrency/promises.el",
-				"line": 614,
+				"line": 621,
 				"value_type": null
 			},
 			"radiansPerArcminute": {
@@ -248491,9 +248491,9 @@
 				"value_type": null
 			},
 			"regionCode": {
-				"id": null,
+				"id": "culture/index::regionCode",
 				"source": "culture/index.el",
-				"line": 24,
+				"line": 30,
 				"value_type": null
 			},
 			"registerAgent": {
@@ -439364,9 +439364,9 @@
 				"value_type": null
 			},
 			"contentGuidanceFor": {
-				"id": null,
+				"id": "projects/content-guidance::contentGuidanceFor",
 				"source": "projects/content-guidance.el",
-				"line": 116,
+				"line": 123,
 				"value_type": null
 			}
 		},
@@ -439448,9 +439448,9 @@
 		},
 		"projects/telemetry": {
 			"requiresTelemetryConsent": {
-				"id": null,
+				"id": "projects/telemetry::requiresTelemetryConsent",
 				"source": "projects/telemetry.el",
-				"line": 5,
+				"line": 11,
 				"value_type": null
 			}
 		},
@@ -485935,7 +485935,7 @@
 		{
 			"name": "OwnedWork",
 			"source": "concurrency/promises.el",
-			"line": 491,
+			"line": 498,
 			"signature": "fn OwnedWork(callback: type): type",
 			"id": null,
 			"initializer": null
@@ -485943,7 +485943,7 @@
 		{
 			"name": "CombinationMode",
 			"source": "concurrency/promises.el",
-			"line": 504,
+			"line": 511,
 			"signature": "enum CombinationMode",
 			"id": null,
 			"initializer": null
@@ -485951,7 +485951,7 @@
 		{
 			"name": "Combination",
 			"source": "concurrency/promises.el",
-			"line": 506,
+			"line": 513,
 			"signature": "fn Combination(element: type): type",
 			"id": null,
 			"initializer": null
@@ -496735,9 +496735,9 @@
 		{
 			"name": "CodedFailure",
 			"source": "errors/coded-failure.el",
-			"line": 5,
+			"line": 12,
 			"signature": "class CodedFailure extends Error",
-			"id": null,
+			"id": "errors/coded-failure::CodedFailure",
 			"initializer": null
 		},
 		{
@@ -536590,7 +536590,7 @@
 			"anchor": "api-0c6fd2bf319fb614d8bf"
 		}
 	],
-	"source_digest": "4a8451d80f304460da38b98b84cb241855a8deb48b86cd2b5e527fcfe8792283",
+	"source_digest": "e753f7fec94f30355e61f99cde8f2cfceadb51b19bcee083ef5527e6ce6beaa6",
 	"files": [
 		{
 			"path": "agent/shell.el",
@@ -537038,7 +537038,7 @@
 		},
 		{
 			"path": "concurrency/promises.el",
-			"sha256": "34a31853fc6d542b6e23ee5c1752eb3ddb25055f8c7a759c65429a7c62961931"
+			"sha256": "bf94c5e8abb876e9bc8db7b4368da77d4ca49041f0eab26f91cdd6a780e16ceb"
 		},
 		{
 			"path": "concurrency/scheduling/plans.el",
@@ -537254,7 +537254,7 @@
 		},
 		{
 			"path": "culture/index.el",
-			"sha256": "57a2acbc4a18bc9979613527075fcf42092ddb72678c24c11a8406c9da5d9ce6"
+			"sha256": "6b4b0668ef2f252e7df479ac6185743bd1125477aa23f3ee46bf0573fdfd8a94"
 		},
 		{
 			"path": "database/admin/client-write-intent.el",
@@ -537495,6 +537495,10 @@
 		{
 			"path": "errors/assertions.el",
 			"sha256": "917fad56746dab967f307ba7e8e3fc2df7cc624e0568d41f8d322b37b3e18532"
+		},
+		{
+			"path": "errors/coded-failure.el",
+			"sha256": "8942293f47781a52950a2af4f1c5295d530ea3cf7fa3f92fa40437657699538b"
 		},
 		{
 			"path": "errors/error.el",
@@ -539274,7 +539278,7 @@
 		},
 		{
 			"path": "projects/content-guidance.el",
-			"sha256": "7f247e8a857b5791223fe29f0194f7a568737f8ef94b4e78d60d2eb3bea81804"
+			"sha256": "99b62e404b62ecb2ab1f38aeb3bb574a9da1b80d2cfa4fd000ad7025f1150cb8"
 		},
 		{
 			"path": "projects/directory.el",
@@ -539286,7 +539290,7 @@
 		},
 		{
 			"path": "projects/telemetry.el",
-			"sha256": "8573357fe73ab9fef1930b27d1b5e3ebe24338fdc56017f97f9b305793cc46b0"
+			"sha256": "903d994a57cae6c4f0f998edc2d472c57ea9ae90da979cb37cdc269e65cf099b"
 		},
 		{
 			"path": "projects/wire.el",
@@ -552519,6 +552523,38 @@
 		},
 		{
 			"kind": "api",
+			"name": "keep",
+			"sections": [
+				{
+					"tag": "description",
+					"value": "",
+					"markdown": "把已有的 Promise 包装为组合输入。组合停止等待时保留原任务，调用者仍可通过原 Promise 取得结果。"
+				},
+				{
+					"tag": "example",
+					"value": "用法",
+					"markdown": "```el\nlet job = spawn(fn() { return 42 })\nlet values = all(@[keep(job)]).get()\n```",
+					"code": "let job = spawn(fn() { return 42 })\nlet values = all(@[keep(job)]).get()\n",
+					"expected_stdout": null,
+					"source_line": 485,
+					"external": [],
+					"verification": "not-run",
+					"id": "concurrency/promises::keep#example-1"
+				}
+			],
+			"source": "concurrency/promises.el",
+			"line": 481,
+			"signature": "export fn keep(promise)",
+			"declaration_line": 488,
+			"id": "concurrency/promises::keep",
+			"value_type": null,
+			"owner": null,
+			"return_type": "CombinationInput",
+			"initializer": null,
+			"type_references": {}
+		},
+		{
+			"kind": "api",
 			"name": "all",
 			"sections": [
 				{
@@ -552532,16 +552568,16 @@
 					"markdown": "```el\nlet first = spawn(fn() { return 1 })\nlet second = spawn(fn() { return 2 })\nlet values = all(@[keep(first), keep(second)]).get()\n```",
 					"code": "let first = spawn(fn() { return 1 })\nlet second = spawn(fn() { return 2 })\nlet values = all(@[keep(first), keep(second)]).get()\n",
 					"expected_stdout": null,
-					"source_line": 638,
+					"source_line": 645,
 					"external": [],
 					"verification": "not-run",
 					"id": "concurrency/promises::all#example-1"
 				}
 			],
 			"source": "concurrency/promises.el",
-			"line": 634,
+			"line": 641,
 			"signature": "export fn all(inputs)",
-			"declaration_line": 642,
+			"declaration_line": 649,
 			"id": "concurrency/promises::all",
 			"value_type": null,
 			"owner": null,
@@ -557156,6 +557192,176 @@
 			"id": "culture/index"
 		},
 		{
+			"kind": "api",
+			"name": "regionCode",
+			"sections": [
+				{
+					"tag": "description",
+					"value": "",
+					"markdown": "校验两字母地区代码并返回小写形式。无效代码或完整语言标签会触发 `RangeError`。"
+				},
+				{
+					"tag": "example",
+					"value": "用法",
+					"markdown": "```el\nimport { regionCode } from \"el:culture/\"\nconsole.stdout.writeLine(regionCode(\"CN\"))\n```",
+					"code": "import { regionCode } from \"el:culture/\"\nconsole.stdout.writeLine(regionCode(\"CN\"))\n",
+					"expected_stdout": null,
+					"source_line": 27,
+					"external": [],
+					"verification": "not-run",
+					"id": "culture/index::regionCode#example-1"
+				}
+			],
+			"source": "culture/index.el",
+			"line": 23,
+			"signature": "export fn regionCode(code: Text): Text",
+			"declaration_line": 30,
+			"id": "culture/index::regionCode",
+			"value_type": null,
+			"owner": null,
+			"return_type": "Text",
+			"initializer": null,
+			"type_references": {
+				"return_type": [
+					{
+						"name": "Text",
+						"start": 0,
+						"end": 4,
+						"target": {
+							"type": "definition",
+							"source": "text/text.el",
+							"name": "Text",
+							"id": "text/text::Text~type",
+							"path": "modules/text/text.md",
+							"fragment": "api-6116e54b075df026a90a"
+						}
+					}
+				]
+			}
+		},
+		{
+			"kind": "api",
+			"name": "localeRegion",
+			"sections": [
+				{
+					"tag": "description",
+					"value": "",
+					"markdown": "提取语言标签中明示的有效两字母地区，返回小写代码。没有有效地区时返回 `nil`，不根据语言或书写系统推测地区。"
+				},
+				{
+					"tag": "example",
+					"value": "用法",
+					"markdown": "```el\nimport { localeRegion } from \"el:culture/\"\nconsole.stdout.writeLine(localeRegion(\"zh-Hant-TW\"))\n```",
+					"code": "import { localeRegion } from \"el:culture/\"\nconsole.stdout.writeLine(localeRegion(\"zh-Hant-TW\"))\n",
+					"expected_stdout": null,
+					"source_line": 40,
+					"external": [],
+					"verification": "not-run",
+					"id": "culture/index::localeRegion#example-1"
+				}
+			],
+			"source": "culture/index.el",
+			"line": 36,
+			"signature": "export fn localeRegion(locale: Text): Text | nil_t",
+			"declaration_line": 43,
+			"id": "culture/index::localeRegion",
+			"value_type": null,
+			"owner": null,
+			"return_type": "Text | nil_t",
+			"initializer": null,
+			"type_references": {
+				"return_type": [
+					{
+						"name": "Text",
+						"start": 0,
+						"end": 4,
+						"target": {
+							"type": "definition",
+							"source": "text/text.el",
+							"name": "Text",
+							"id": "text/text::Text~type",
+							"path": "modules/text/text.md",
+							"fragment": "api-6116e54b075df026a90a"
+						}
+					},
+					{
+						"name": "nil_t",
+						"start": 7,
+						"end": 12,
+						"target": {
+							"type": "definition",
+							"source": "language/values.el",
+							"name": "nil_t",
+							"id": "language/values::nil_t",
+							"path": "modules/language/values.md",
+							"fragment": "api-86357ad50ef0535f6333"
+						}
+					}
+				]
+			}
+		},
+		{
+			"kind": "api",
+			"name": "currentLocaleRegion",
+			"sections": [
+				{
+					"tag": "description",
+					"value": "",
+					"markdown": "从当前配置的语言标签中提取明示地区。标签没有有效地区时返回 `nil`。"
+				},
+				{
+					"tag": "example",
+					"value": "用法",
+					"markdown": "```el\nimport { currentLocaleRegion } from \"el:culture/\"\nconsole.stdout.writeLine(currentLocaleRegion() ? \"未指定地区\")\n```",
+					"code": "import { currentLocaleRegion } from \"el:culture/\"\nconsole.stdout.writeLine(currentLocaleRegion() ? \"未指定地区\")\n",
+					"expected_stdout": null,
+					"source_line": 55,
+					"external": [],
+					"verification": "not-run",
+					"id": "culture/index::currentLocaleRegion#example-1"
+				}
+			],
+			"source": "culture/index.el",
+			"line": 51,
+			"signature": "export fn currentLocaleRegion(): Text | nil_t",
+			"declaration_line": 58,
+			"id": "culture/index::currentLocaleRegion",
+			"value_type": null,
+			"owner": null,
+			"return_type": "Text | nil_t",
+			"initializer": null,
+			"type_references": {
+				"return_type": [
+					{
+						"name": "Text",
+						"start": 0,
+						"end": 4,
+						"target": {
+							"type": "definition",
+							"source": "text/text.el",
+							"name": "Text",
+							"id": "text/text::Text~type",
+							"path": "modules/text/text.md",
+							"fragment": "api-6116e54b075df026a90a"
+						}
+					},
+					{
+						"name": "nil_t",
+						"start": 7,
+						"end": 12,
+						"target": {
+							"type": "definition",
+							"source": "language/values.el",
+							"name": "nil_t",
+							"id": "language/values::nil_t",
+							"path": "modules/language/values.md",
+							"fragment": "api-86357ad50ef0535f6333"
+						}
+					}
+				]
+			}
+		},
+		{
 			"kind": "module",
 			"name": "首次发送前持久化的服务写入意图",
 			"sections": [
@@ -560837,6 +561043,52 @@
 					}
 				]
 			}
+		},
+		{
+			"kind": "module",
+			"name": "带错误码的诊断",
+			"sections": [
+				{
+					"tag": "description",
+					"value": "",
+					"markdown": ""
+				}
+			],
+			"source": "errors/coded-failure.el",
+			"line": 1,
+			"id": "errors/coded-failure"
+		},
+		{
+			"kind": "api",
+			"name": "CodedFailure",
+			"sections": [
+				{
+					"tag": "description",
+					"value": "",
+					"markdown": "保存错误码和详情。未指定诊断键时，文本转换默认拼接错误码与详情。传入 `displayCode: f` 只显示详情。指定诊断键后，读取消息时按当前语言渲染。"
+				},
+				{
+					"tag": "example",
+					"value": "用法",
+					"markdown": "```el\nlet failure = CodedFailure(\"InvalidOption\", \": --size\")\nconsole.stdout.writeLine(failure.code)\n```",
+					"code": "let failure = CodedFailure(\"InvalidOption\", \": --size\")\nconsole.stdout.writeLine(failure.code)\n",
+					"expected_stdout": null,
+					"source_line": 9,
+					"external": [],
+					"verification": "not-run",
+					"id": "errors/coded-failure::CodedFailure#example-1"
+				}
+			],
+			"source": "errors/coded-failure.el",
+			"line": 5,
+			"signature": "export @assign(mode: \"copy\") class CodedFailure extends Error",
+			"declaration_line": 12,
+			"id": "errors/coded-failure::CodedFailure",
+			"value_type": null,
+			"owner": null,
+			"return_type": null,
+			"initializer": null,
+			"type_references": {}
 		},
 		{
 			"kind": "module",
@@ -598800,7 +599052,7 @@
 				},
 				{
 					"tag": "example",
-					"value": "读取中国大陆方案中两个开关",
+					"value": "读取中国大陆方案的现实地图开关",
 					"markdown": "```el\nimport { contentGuidanceFor } from \"el:projects/content-guidance.el\"\n\nlet release = contentGuidanceFor(\"CN\") ? throw RangeError()\nconsole.stdout.writeLine(release.RealWorldMaps)\n```\n```text\nf\n```",
 					"code": "import { contentGuidanceFor } from \"el:projects/content-guidance.el\"\n\nlet release = contentGuidanceFor(\"CN\") ? throw RangeError()\nconsole.stdout.writeLine(release.RealWorldMaps)\n",
 					"expected_stdout": "f\n",
@@ -599206,6 +599458,67 @@
 			}
 		},
 		{
+			"kind": "api",
+			"name": "contentGuidanceFor",
+			"sections": [
+				{
+					"tag": "description",
+					"value": "",
+					"markdown": "按两字母地区代码查询发行内容预设。有效地区没有预设时返回 `nil`，由调用方选择后备方案。无效代码抛出 `RangeError`。"
+				},
+				{
+					"tag": "example",
+					"value": "用法",
+					"markdown": "```el\nimport { contentGuidanceFor } from \"el:projects/content-guidance.el\"\nlet release = contentGuidanceFor(\"CN\") ? throw RangeError()\nconsole.stdout.writeLine(release.RealWorldMaps)\n```",
+					"code": "import { contentGuidanceFor } from \"el:projects/content-guidance.el\"\nlet release = contentGuidanceFor(\"CN\") ? throw RangeError()\nconsole.stdout.writeLine(release.RealWorldMaps)\n",
+					"expected_stdout": null,
+					"source_line": 119,
+					"external": [],
+					"verification": "not-run",
+					"id": "projects/content-guidance::contentGuidanceFor#example-1"
+				}
+			],
+			"source": "projects/content-guidance.el",
+			"line": 115,
+			"signature": "export fn contentGuidanceFor(target: Text): ContentGuidance | nil_t",
+			"declaration_line": 123,
+			"id": "projects/content-guidance::contentGuidanceFor",
+			"value_type": null,
+			"owner": null,
+			"return_type": "ContentGuidance | nil_t",
+			"initializer": null,
+			"type_references": {
+				"return_type": [
+					{
+						"name": "ContentGuidance",
+						"start": 0,
+						"end": 15,
+						"target": {
+							"type": "definition",
+							"source": "projects/content-guidance.el",
+							"name": "ContentGuidance",
+							"id": "projects/content-guidance::ContentGuidance",
+							"path": "modules/projects/content-guidance.md",
+							"fragment": "api-c18c872e95b1b1b6bf16"
+						}
+					},
+					{
+						"name": "nil_t",
+						"start": 18,
+						"end": 23,
+						"target": {
+							"type": "definition",
+							"source": "language/values.el",
+							"name": "nil_t",
+							"id": "language/values::nil_t",
+							"path": "modules/language/values.md",
+							"fragment": "api-86357ad50ef0535f6333"
+						}
+					}
+				]
+			}
+		},
+		{
 			"kind": "module",
 			"name": "账户内项目目录的观察删除及并发草稿",
 			"sections": [
@@ -599246,6 +599559,54 @@
 			"source": "projects/telemetry.el",
 			"line": 1,
 			"id": "projects/telemetry"
+		},
+		{
+			"kind": "api",
+			"name": "requiresTelemetryConsent",
+			"sections": [
+				{
+					"tag": "description",
+					"value": "",
+					"markdown": "查询产品预设是否要求为可选遥测取得同意。无效地区代码抛出 `RangeError`。返回值不表示用户已同意，拒绝和撤回状态由调用方检查。"
+				},
+				{
+					"tag": "example",
+					"value": "用法",
+					"markdown": "```el\nimport { requiresTelemetryConsent } from \"el:projects/telemetry.el\"\nconsole.stdout.writeLine(requiresTelemetryConsent(\"DE\"))\n```",
+					"code": "import { requiresTelemetryConsent } from \"el:projects/telemetry.el\"\nconsole.stdout.writeLine(requiresTelemetryConsent(\"DE\"))\n",
+					"expected_stdout": null,
+					"source_line": 8,
+					"external": [],
+					"verification": "not-run",
+					"id": "projects/telemetry::requiresTelemetryConsent#example-1"
+				}
+			],
+			"source": "projects/telemetry.el",
+			"line": 4,
+			"signature": "export fn requiresTelemetryConsent(target: Text): Bool",
+			"declaration_line": 11,
+			"id": "projects/telemetry::requiresTelemetryConsent",
+			"value_type": null,
+			"owner": null,
+			"return_type": "Bool",
+			"initializer": null,
+			"type_references": {
+				"return_type": [
+					{
+						"name": "Bool",
+						"start": 0,
+						"end": 4,
+						"target": {
+							"type": "definition",
+							"source": "language/values.el",
+							"name": "Bool",
+							"id": "language/values::Bool~type",
+							"path": "modules/language/values.md",
+							"fragment": "api-3f0af31783849ef30c6e"
+						}
+					}
+				]
+			}
 		},
 		{
 			"kind": "module",
@@ -617659,7 +618020,7 @@
 	],
 	"coverage": {
 		"source_files": 5747,
-		"documented_files": 822,
-		"documented_apis": 1388
+		"documented_files": 823,
+		"documented_apis": 1395
 	}
 }

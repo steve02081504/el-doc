@@ -97,15 +97,15 @@ let scores = Map<key: Text, value: Number>()
 scores.set("ada", 98)
 scores.set("grace", 96)
 
-let ada = scores.getOr("ada", 0)
+let ada = scores.get("ada") ? 0
 let count = scores.count
 console.stdout.writeLine("ada: ", ada, " entries: ", count)
 console.stdout.writeLine("has grace: ", scores.has("grace"))
 ```
 
-- `set(key, value)` 写入并返回是否新增了键；
+- `set(key, value)` 新增键时返回 `MapChange.Inserted`，替换已有值时返回 `MapChange.Replaced`；
 - `get(key)` 返回 `value | nil_t`，键不存在时得到 `nil`；
-- `getOr(key, fallback)` 在缺失时返回默认值；
+- `find(key)` 返回只读条目或 `nil`，可以区分缺键与存入空值；
 - `has(key)` 判断键是否存在；
 - `count` 是条目数，`remove(key)` 删除，`clear()` 清空；
 - `keys()`、`values()`、`entries()` 分别创建独立的键、值和条目数组。用 `for in` 可以直接遍历条目。
@@ -132,7 +132,18 @@ for (let {key: name, value: score} in scores) {
 
 快照保留条目的只读键值槽。若值是共享对象，修改对象字段仍可能被其他引用看到。要替换原表里的值，调用 `scores.set(key, newValue)`。
 
-下标写法 `scores["ada"]` 也能读，但键不存在时抛 `MissingKeyError`，而不是返回 `nil`。需要“缺失可接受”时用 `get` 或 `getOr`。
+下标写法 `scores["ada"]` 也能读，但键不存在时抛 `MissingKeyError`，而不是返回 `nil`。如果缺考按零分计算，写 `scores.get("lee") ? 0`。查询不会插入新键。
+
+若允许把成绩登记为 `nil`，就要区分“尚未登记”和“已登记但没有分数”。下面的片段只查一次表，`entry` 存在时才读取它的值。
+
+```el
+let grades = Map<key: Text, value: Number | nil_t>()
+grades.set("ada", nil)
+let entry = grades.find("ada")
+let grade = if (entry is nil_t) 0 else entry.value
+```
+
+此时 `grade` 为 `nil`。把查询的名字改成 `"lee"`，结果才是 `0`。
 
 ## Set 去重，DitSet 保存目标数位
 
@@ -212,7 +223,7 @@ let head = path.slice(0..7)          // "reports"
 fn wordCounts(words: Text[]): Map<key: Text, value: Number> {
 	let counts = Map<key: Text, value: Number>()
 	for (let word in words) {
-		counts.set(word, counts.getOr(word, 0) + 1)
+		counts.set(word, (counts.get(word) ? 0) + 1)
 	}
 	return counts
 }
@@ -232,7 +243,7 @@ for (let entry in counts) {
 console.stdout.writeLine("unique: ", uniqueWords(words).join(", "))
 ```
 
-`wordCounts` 用 `getOr(word, 0) + 1` 完成“没有就按 0 起算”，避免了先判断再取值的分支；`uniqueWords` 用 `Set` 去重，`values()` 把集合还原成数组。==先想清楚“缺了怎么办”，大多数集合代码就不需要 if。==
+`wordCounts` 用 `(counts.get(word) ? 0) + 1` 完成“没有就按 0 起算”，避免了先判断再取值的分支；`uniqueWords` 用 `Set` 去重，`values()` 把集合还原成数组。==先想清楚“缺了怎么办”，大多数集合代码就不需要 if。==
 
 ## 可选 · 深入：惰性序列与矩阵
 
@@ -249,14 +260,14 @@ console.stdout.writeLine(result.join(", "))   // 6, 8, 10
 `@[1, 2, 3]` 是长度可变的一维数组；`@(1, 2; 3, 4)` 是矩阵字面量，构造的是固定形状的数值表，两者不是同一种类型。矩阵的索引、运算与广播规则属于数值计算库的内容，不在这一页展开。
 
 !!! warning "常见坑：映射缺键、数组越界和排序结果"
-    - `Map["缺失键"]` 抛 `MissingKeyError`，不是返回 `nil`；不确定有没有时用 `get` 或 `getOr`。
+    - `Map["缺失键"]` 抛 `MissingKeyError`，不是返回 `nil`；不确定有没有时用 `get` 或 `find`。
     - 排序结果来自 `sorted()` 的返回值。需要后续使用排序后的数组时，把返回值存入变量。
     - 数组下标越界时，按合同会得到静态诊断或运行时的 `RangeError`。访问前先确认下标满足 `0 <= i` 且 `i < values.count`。
 
 ## 带走这三样
 
 - 要下标用 `Array`，要键用 `Map`，只要“在不在”用 `Set`；选择发生在写第一行代码之前。
-- 缺失用 `getOr` 接住，遍历用 `for in` 拿键和值，链式操作能省掉大部分临时变量。
+- 缺键与空值共用默认值时用 `get(key) ? fallback`，需要区分时用 `find`，遍历用 `for in` 拿键和值，链式操作能省掉大部分临时变量。
 - `Text` 按 Unicode 标量计数；字符数与字节数不是一回事，切中文前先确认用的是哪一种。
 
 ## 下一站：文件与网络

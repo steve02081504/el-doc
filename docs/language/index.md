@@ -43,7 +43,7 @@
 <div class="el-card" markdown>
 <span class="el-card__num">04</span>
 ### [运算符与表达式](operators.md)
-`&`/`|`、`^` 是乘方、`??` 是空值合并。运算符是 EL 和别的语言差别最集中的地方。
+`&`/`|`、`^` 是乘方、`?` 是空值合并。运算符是 EL 和别的语言差别最集中的地方。
 <span class="el-card__meta">12 分钟 · 前置：02</span>
 </div>
 <div class="el-card" markdown>

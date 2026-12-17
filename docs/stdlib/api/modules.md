@@ -139,7 +139,7 @@
 
 - [concurrency/async.el](modules/concurrency/async.md)（2 个 API）
 - [concurrency/events/tasks.el](modules/concurrency/events/tasks.md)（1 个 API）
-- [concurrency/promises.el](modules/concurrency/promises.md)（3 个 API）
+- [concurrency/promises.el](modules/concurrency/promises.md)（4 个 API）
 - [concurrency/scheduling/plans.el](modules/concurrency/scheduling/plans.md)（3 个 API）
 - [concurrency/scheduling/runtime.el](modules/concurrency/scheduling/runtime.md)（2 个 API）
 - [concurrency/scheduling/sleep.el](modules/concurrency/scheduling/sleep.md)（1 个 API）
@@ -205,7 +205,7 @@
 
 ## culture
 
-- [culture/index.el](modules/culture/index.md)（0 个 API）
+- [culture/index.el](modules/culture/index.md)（3 个 API）
 
 ## database
 
@@ -281,6 +281,7 @@
 ## errors
 
 - [errors/assertions.el](modules/errors/assertions.md)（3 个 API）
+- [errors/coded-failure.el](modules/errors/coded-failure.md)（1 个 API）
 - [errors/error.el](modules/errors/error.md)（2 个 API）
 - [errors/index.el](modules/errors/index.md)（1 个 API）
 - [errors/shape.el](modules/errors/shape.md)（1 个 API）
@@ -803,10 +804,10 @@
 
 ## projects
 
-- [projects/content-guidance.el](modules/projects/content-guidance.md)（9 个 API）
+- [projects/content-guidance.el](modules/projects/content-guidance.md)（10 个 API）
 - [projects/directory.el](modules/projects/directory.md)（0 个 API）
 - [projects/index.el](modules/projects/index.md)（0 个 API）
-- [projects/telemetry.el](modules/projects/telemetry.md)（0 个 API）
+- [projects/telemetry.el](modules/projects/telemetry.md)（1 个 API）
 - [projects/wire.el](modules/projects/wire.md)（0 个 API）
 
 ## quantities
