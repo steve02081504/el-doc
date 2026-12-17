@@ -37,8 +37,8 @@ let ballY = 4
 let velocityX = -1
 let velocityY = 1
 
-let root = element("column")
-let status = element("label", "上下方向键移动球拍 · 漏接后重新发球")
+let root = element(.Column)
+let status = element(.Label, "上下方向键移动球拍 · 漏接后重新发球")
 appendChild(root, "status", status)
 appendChild(root, "board", dataView(board))
 let window = showWindow(root, "弹球练习", 600, 500)

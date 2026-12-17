@@ -62,7 +62,7 @@ writer.close()
 
 ## openCSVWriter {#api-6bc989c7af5ed7660d74}
 
-源码：`src/stdlib/formats/delimited-text/index.el:151` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/delimited-text/index.el#L151)
+源码：`src/stdlib/formats/delimited-text/index.el:152` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/delimited-text/index.el#L152)
 
 创建或截断目标文件并打开 UTF-8 CSV 写入器。调用方应在完成后关闭。
 
@@ -86,7 +86,7 @@ writer.close()
 
 ## DelimitedColumn {#api-7f8dd1bedcfc61bb3457}
 
-源码：`src/stdlib/formats/delimited-text/index.el:166` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/delimited-text/index.el#L166)
+源码：`src/stdlib/formats/delimited-text/index.el:167` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/delimited-text/index.el#L167)
 
 为选中的列指定文本转换函数。转换须纯且可重复调用。未转换的列保留原文，空字符串也算出现。
 
@@ -102,7 +102,7 @@ let idColumn = DelimitedColumn("id", text => Number(text))
 
 ## csvRecords {#api-ed2ce9e22ec00a0ed975}
 
-源码：`src/stdlib/formats/delimited-text/index.el:257` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/delimited-text/index.el#L257)
+源码：`src/stdlib/formats/delimited-text/index.el:258` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/delimited-text/index.el#L258)
 
 创建 CSV 记录格式。header 为 nil 时以第一条记录命名列，显式传入列名时从第一条记录读取数据。
 
@@ -119,7 +119,7 @@ let rows = validateAndParseAs(csv, "name\r\nAda\r\n")
 
 ## tsvRecords {#api-1f437363b18bcf8ee1bf}
 
-源码：`src/stdlib/formats/delimited-text/index.el:268` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/delimited-text/index.el#L268)
+源码：`src/stdlib/formats/delimited-text/index.el:269` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/delimited-text/index.el#L269)
 
 按 csvRecords 的表头与列转换规则读取制表符分隔的记录。
 

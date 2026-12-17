@@ -4,7 +4,7 @@
 
 [结构化文档数据](api.json)
 
-已标注文档的文件：823 / 5747；API 条目：1395。此比例不是公开 API 覆盖率。
+已标注文档的文件：828 / 6017；API 条目：1395。此比例不是公开 API 覆盖率。
 
 [按模块查找](modules.md) · [按符号查找](symbols.md) · [默认环境](environment.md) · [类型定义](types.md)
 
@@ -18,6 +18,7 @@
 | [cabinet](categories/cabinet.md) | 2 | 0 |
 | [causal-data](categories/causal-data.md) | 2 | 4 |
 | [chat](categories/chat.md) | 4 | 0 |
+| [chemistry](categories/chemistry.md) | 1 | 0 |
 | [collections](categories/collections.md) | 63 | 177 |
 | [compiler](categories/compiler.md) | 7 | 5 |
 | [concurrency](categories/concurrency.md) | 12 | 16 |
@@ -43,7 +44,7 @@
 | [language](categories/language.md) | 9 | 27 |
 | [logic](categories/logic.md) | 9 | 26 |
 | [mathematics](categories/mathematics.md) | 21 | 42 |
-| [memory](categories/memory.md) | 15 | 70 |
+| [memory](categories/memory.md) | 15 | 69 |
 | [multimedia](categories/multimedia.md) | 16 | 62 |
 | [multiplayer](categories/multiplayer.md) | 2 | 0 |
 | [network](categories/network.md) | 124 | 59 |
@@ -70,5 +71,5 @@
 | [text](categories/text.md) | 16 | 57 |
 | [time](categories/time.md) | 6 | 18 |
 | [tools](categories/tools.md) | 24 | 19 |
-| [units](categories/units.md) | 12 | 169 |
-| [user-interface](categories/user-interface.md) | 31 | 68 |
+| [units](categories/units.md) | 13 | 169 |
+| [user-interface](categories/user-interface.md) | 34 | 69 |

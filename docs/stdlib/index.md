@@ -25,6 +25,7 @@
 | 播放声音、生成音调 | [声音与音频](audio.md) | `SoundPlayer`、`MusicPlayer` |
 | 换算单位、计算物理量 | [带单位算距离和速度](../practice/units.md) · [物理计算](../practice/physics.md) | `2metre`、`valueIn(...)` |
 | 按学科查单位、定义常量和误差 | [在不同领域选用常量](../practice/constants.md) · [标准库 API](api/index.md) | `standardGravity`、`eulerNumber(epsilon)` |
+| 使用化学、物理等领域定义与公式子语法 | [chemistry](api/categories/chemistry.md) · [physics](api/categories/physics.md) · [units](api/categories/units.md) | 领域模块按类型导入 |
 | 训练一个小神经网络 | [神经网络](neural-networks.md) | 网络与层的构造 |
 | 跟踪分配、复用 arena slab | [分配器与内存跟踪](allocators.md) | `allocation_tracker()`、`allocation_arena()` |
 | 给代码补测试 | [测试](testing.md) | `el test` 与测试声明 |

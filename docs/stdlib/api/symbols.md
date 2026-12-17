@@ -664,6 +664,7 @@
 | [keepElement](modules/collections/batch/syntax.md#api-c5174b75e0d42f4f9356) | `collections/batch/syntax.el` |
 | [kelvinDifference](modules/units/builtins.md#api-366de44f588e53ad7f13) | `units/builtins.el` |
 | [KernelEnvironment](modules/compiler/proof/kernel.md#api-8e328cd33d4187104a5b) | `compiler/proof/kernel.el` |
+| [keyed](modules/user-interface/grid-view.md#api-9fe309de58f9430f1798) | `user-interface/grid-view.el` |
 | [keyed](modules/user-interface/model.md#api-970a70f44fb6846edccc) | `user-interface/model.el` |
 | [kibibyte](modules/units/builtins.md#api-3b63c493276fc8f4fabd) | `units/builtins.el` |
 | [kilogram](modules/units/builtins.md#api-f2ac2d0de5ca0ce0dc2d) | `units/builtins.el` |
@@ -1025,7 +1026,6 @@
 | [readWorkbook](modules/documents/workbook-model.md#api-e8cb9c9807cc460e703f) | `documents/workbook-model.el` |
 | [reclaimEvilEvfsGarbage](modules/network/evil/evfs-gc.md#api-e12af37302643c4d5cfa) | `network/evil/evfs-gc.el` |
 | [ReclaimRegistration](modules/memory/allocation/pressure.md#api-66b03d8c0b1ef268ec44) | `memory/allocation/pressure.el` |
-| [ReclaimRegistration.close](modules/memory/allocation/pressure.md#api-d88d4fd3c0806624a27d) | `memory/allocation/pressure.el` |
 | [recoverInitialDeformableOverlap](modules/game/deformable-contact.md#api-fb66fa3ccbc1571dc4de) | `game/deformable-contact.el` |
 | [reducedPlanckConstant](modules/units/constants.md#api-81bcf4845d0d99b9f976) | `units/constants.el` |
 | [reduceLoss](modules/neural-networks/losses/reduction.md#api-071d1875e8a548a9528d) | `neural-networks/losses/reduction.el` |

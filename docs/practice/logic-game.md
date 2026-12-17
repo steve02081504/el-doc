@@ -447,10 +447,10 @@ fn cellText(mark: Number): Text {
 
 export @assign(mode: "shared") class GameView {
 	let game: Game
-	let root = element("column")
-	let status = element("label", "你执 X，请落子", "status")
-	let restart = element("button", "重新开始", "restart")
-	let retry = element("button", "重试机器人", "retry")
+	let root = element(.Column)
+	let status = element(.Label, "你执 X，请落子", "status")
+	let restart = element(.Button, "重新开始", "restart")
+	let retry = element(.Button, "重试机器人", "retry")
 	let cells: Definition[][] = @[]
 	let #closed: Bool = f
 
@@ -460,24 +460,24 @@ export @assign(mode: "shared") class GameView {
 		try {
 			this.root.style.padding = 16
 			this.root.style.gap = 10
-			let boardView = element("column")
+			let boardView = element(.Column)
 			boardView.style.gap = 8
-			let controls = element("row")
+			let controls = element(.Row)
 			controls.style.gap = 8
 			appendChild(this.root, "status", this.status)
 			appendChild(this.root, "board", boardView)
 			appendChild(this.root, "controls", controls)
 			appendChild(controls, "restart", this.restart)
 			appendChild(controls, "retry", this.retry)
-			appendChild(this.root, "strategy", element("label", "先赢，再堵，再选空位；不保证永不输。"))
+			appendChild(this.root, "strategy", element(.Label, "先赢，再堵，再选空位；不保证永不输。"))
 			let weak = WeakShared<element: GameView>(this)
 			for let row in ..3 {
-				let strip = element("row")
+				let strip = element(.Row)
 				strip.style.gap = 8
 				let rowCells: Definition[] = @[]
 				appendChild(boardView, Text(row), strip)
 				for let column in ..3 {
-					let cell = element("button", "·", "cell-" + Text(row) + "-" + Text(column))
+					let cell = element(.Button, "·", "cell-" + Text(row) + "-" + Text(column))
 					cell.style.width = 90
 					cell.style.height = 90
 					rowCells.push(cell)
@@ -502,12 +502,12 @@ export @assign(mode: "shared") class GameView {
 
 	fn render() {
 		if (this.#closed) return
-		this.status.text = this.game.summary()
+		this.status.setText(this.game.summary())
 		let board = this.game.board
 		for let row in ..3 {
 			for let column in ..3 {
 				let cell = this.cells[row][column]
-				cell.text = cellText(board[row, column])
+				cell.setText(cellText(board[row, column]))
 				cell.enabled = this.game.canPlay(row, column)
 			}
 		}

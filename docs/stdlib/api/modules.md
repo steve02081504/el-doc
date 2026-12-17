@@ -59,6 +59,10 @@
 - [chat/index.el](modules/chat/index.md)（0 个 API）
 - [chat/state.el](modules/chat/state.md)（0 个 API）
 
+## chemistry
+
+- [chemistry/syntax.el](modules/chemistry/syntax.md)（0 个 API）
+
 ## collections
 
 - [collections/arrays/dynamic.el](modules/collections/arrays/dynamic.md)（35 个 API）
@@ -517,7 +521,7 @@
 - [memory/allocation/index.el](modules/memory/allocation/index.md)（4 个 API）
 - [memory/allocation/native.el](modules/memory/allocation/native.md)（0 个 API）
 - [memory/allocation/observation.el](modules/memory/allocation/observation.md)（2 个 API）
-- [memory/allocation/pressure.el](modules/memory/allocation/pressure.md)（10 个 API）
+- [memory/allocation/pressure.el](modules/memory/allocation/pressure.md)（9 个 API）
 - [memory/allocation/resources.el](modules/memory/allocation/resources.md)（21 个 API）
 - [memory/allocation/types.el](modules/memory/allocation/types.md)（1 个 API）
 - [memory/garbage-collection/control.el](modules/memory/garbage-collection/control.md)（2 个 API）
@@ -962,6 +966,7 @@
 - [units/builtins.el](modules/units/builtins.md)（27 个 API）
 - [units/constants.el](modules/units/constants.md)（20 个 API）
 - [units/core.el](modules/units/core.md)（5 个 API）
+- [units/derived-quantities.el](modules/units/derived-quantities.md)（0 个 API）
 - [units/dits.el](modules/units/dits.md)（7 个 API）
 - [units/everyday.el](modules/units/everyday.md)（32 个 API）
 - [units/laboratory.el](modules/units/laboratory.md)（27 个 API）
@@ -974,12 +979,13 @@
 ## user-interface
 
 - [user-interface/committed-frame.el](modules/user-interface/committed-frame.md)（0 个 API）
+- [user-interface/delivery.el](modules/user-interface/delivery.md)（0 个 API）
 - [user-interface/drawing.el](modules/user-interface/drawing.md)（2 个 API）
 - [user-interface/frame-export.el](modules/user-interface/frame-export.md)（0 个 API）
 - [user-interface/frame-inspection.el](modules/user-interface/frame-inspection.md)（0 个 API）
 - [user-interface/frame-motion.el](modules/user-interface/frame-motion.md)（0 个 API）
 - [user-interface/frame-replay.el](modules/user-interface/frame-replay.md)（0 个 API）
-- [user-interface/grid-view.el](modules/user-interface/grid-view.md)（1 个 API）
+- [user-interface/grid-view.el](modules/user-interface/grid-view.md)（2 个 API）
 - [user-interface/gui-surface.el](modules/user-interface/gui-surface.md)（0 个 API）
 - [user-interface/input-source.el](modules/user-interface/input-source.md)（0 个 API）
 - [user-interface/model.el](modules/user-interface/model.md)（19 个 API）
@@ -988,12 +994,14 @@
 - [user-interface/platform/macos/window.el](modules/user-interface/platform/macos/window.md)（1 个 API）
 - [user-interface/platform/wasm/canvas.el](modules/user-interface/platform/wasm/canvas.md)（0 个 API）
 - [user-interface/platform/wasm/window.el](modules/user-interface/platform/wasm/window.md)（0 个 API）
+- [user-interface/platform/windows/drag.el](modules/user-interface/platform/windows/drag.md)（0 个 API）
 - [user-interface/platform/windows/window.el](modules/user-interface/platform/windows/window.md)（9 个 API）
 - [user-interface/presentation.el](modules/user-interface/presentation.md)（0 个 API）
 - [user-interface/preview.el](modules/user-interface/preview.md)（0 个 API）
 - [user-interface/remote-graph.el](modules/user-interface/remote-graph.md)（0 个 API）
 - [user-interface/remote-port.el](modules/user-interface/remote-port.md)（0 个 API）
 - [user-interface/sound.el](modules/user-interface/sound.md)（7 个 API）
+- [user-interface/surface-pipeline.el](modules/user-interface/surface-pipeline.md)（0 个 API）
 - [user-interface/surface-window.el](modules/user-interface/surface-window.md)（0 个 API）
 - [user-interface/text-port.el](modules/user-interface/text-port.md)（7 个 API）
 - [user-interface/text-style-span.el](modules/user-interface/text-style-span.md)（1 个 API）

@@ -12,7 +12,7 @@
 
 ## enumerate {#api-b0470098b0916d891bc1}
 
-源码：`src/stdlib/collections/sequences/enumerate.el:76` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sequences/enumerate.el#L76)
+源码：`src/stdlib/collections/sequences/enumerate.el:77` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sequences/enumerate.el#L77)
 
 惰性包装迭代源，为每个产出元素配上从零开始的下标。
 

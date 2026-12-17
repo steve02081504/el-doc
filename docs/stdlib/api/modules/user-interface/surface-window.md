@@ -6,6 +6,6 @@
 
 ## 交互图面的原生窗口 {#api-9415651f18bb6bb0c68d}
 
-源码：`src/stdlib/user-interface/surface-window.el:1` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/surface-window.el#L1)
+源码：`src/stdlib/user-interface/surface-window.el:2` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/surface-window.el#L2)
 
 同一逻辑画布按比例适配窗口。仅窗口已提交的图面接收输入。

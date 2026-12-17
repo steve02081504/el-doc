@@ -6,4 +6,4 @@
 
 ## 独立 GUI 图面 {#api-11a7be47ba0a42f589ee}
 
-源码：`src/stdlib/user-interface/gui-surface.el:1` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/gui-surface.el#L1)
+源码：`src/stdlib/user-interface/gui-surface.el:2` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/gui-surface.el#L2)

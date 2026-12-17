@@ -135,7 +135,7 @@ try {
 }
 ```
 
-清理期间抛出的错误不会淹没原始错误：原始错误保留在 `cause`，后续清理错误按启动顺序收进 `errors`（`CleanupError` 就是这种聚合）。资源类型提供幂等的 `close()` 和只读的 `closed`，作用域式管理用普通函数 `withResource(resource, body)`，它在 finally 里调 `close`；异常离开作用域时的完整顺序见[生命周期与析构](lifetimes.md)。
+清理期间抛出的错误不会淹没原始错误：原始错误保留在 `cause`，后续清理错误按启动顺序收进 `errors`（`CleanupError` 就是这种聚合）。按现行规范，资源类型通过 `destructor()` 自动完成清理，不再要求通用资源类型提供 `close()`、`closed` 或 `withResource()` 样板；需要提前释放时直接结束使用（默认 `aggressive` 末次使用后析构）、结束词法作用域，或用 `del`/覆写结束拥有绑定。仅当关闭本身属于协议或领域操作时按需提供显式方法，且与 `destructor()` 共用幂等关闭状态；仅靠词法作用域保活的守卫、锁、租约或被动订阅标注 `@destruct(mode: "scope")`。异常离开作用域时的完整顺序见[生命周期与析构](lifetimes.md)。
 
 `die_with(text)` 是普通标准库函数，用于报告致命诊断并终止进程；它不是可恢复的 `throw`，调用者不应该指望它进入普通 catch。
 

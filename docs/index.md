@@ -1,7 +1,7 @@
 <div class="el-hero" markdown>
 <p class="el-hero__eyebrow">EviL LANGUAGE · EL 语言参考</p>
 <h1>一份源码，<br>既开窗口，也开网页。</h1>
-<p class="el-hero__lead">EL 是一门面向整个应用的通用语言：脚本、原生程序、服务、标签式 GUI 与数据库查询共用一套语法、类型和运行时。同一套界面代码既能打开系统窗口，也能编译成单文件网页，双击就在浏览器里跑起来。</p>
+<p class="el-hero__lead">EL 是一门面向整个应用的通用语言：脚本、原生程序、服务、声明式 GUI 与数据库查询共用一套语法、类型和运行时。同一套界面代码既能打开系统窗口，也能编译成单文件网页，双击就在浏览器里跑起来。</p>
 <div class="el-hero__actions">
 <a class="md-button md-button--primary" href="reference/language/">查语言参考</a>
 <a class="md-button" href="tutorials/">选一本速成手册</a>
@@ -55,6 +55,7 @@ runWindow(greeting, title: "第一个窗口")
 | 时间与密码学 | [time](stdlib/api/categories/time.md) · [cryptography](stdlib/api/categories/cryptography.md) |
 | 并发与错误 | [concurrency](stdlib/api/categories/concurrency.md) · [errors](stdlib/api/categories/errors.md) |
 | 图形、界面与媒体 | [graphics](stdlib/api/categories/graphics.md) · [user-interface](stdlib/api/categories/user-interface.md) · [multimedia](stdlib/api/categories/multimedia.md) · [theme](stdlib/api/modules/user-interface/theme/model.md) |
+| 科学与单位 | [chemistry](stdlib/api/categories/chemistry.md) · [physics](stdlib/api/categories/physics.md) · [units](stdlib/api/categories/units.md) · [quantities](stdlib/api/categories/quantities.md) |
 | 神经网络 | [neural-networks](stdlib/api/categories/neural-networks.md) |
 | 语言扩展与工具 | [language](stdlib/api/categories/language.md) · [logic](stdlib/api/categories/logic.md) · [tools](stdlib/api/categories/tools.md) |
 

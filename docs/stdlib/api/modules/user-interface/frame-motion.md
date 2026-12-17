@@ -6,4 +6,4 @@
 
 ## 每个挂载独立的默认过渡。仅裁剪呈现，逻辑状态在更新时立即生效。 {#api-67e525eeaafd8ff09c32}
 
-源码：`src/stdlib/user-interface/frame-motion.el:1` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/frame-motion.el#L1)
+源码：`src/stdlib/user-interface/frame-motion.el:2` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/frame-motion.el#L2)

@@ -16,7 +16,7 @@
 
 ## CsvRowReader {#api-d1a32b0db6f02835cc7e}
 
-源码：`src/stdlib/formats/delimited-text/stream.el:194` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/delimited-text/stream.el#L194)
+源码：`src/stdlib/formats/delimited-text/stream.el:196` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/delimited-text/stream.el#L196)
 
 用一个已打开的文件读取器按 CSV 记录逐项读取。此对象拥有输入源，关闭时也清理该输入源。
 
@@ -36,7 +36,7 @@ finally { rows.close() }
 
 ## CsvRowReader.remainingHint {#api-6f03d2fb84370efa99ad}
 
-源码：`src/stdlib/formats/delimited-text/stream.el:277` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/delimited-text/stream.el#L277)
+源码：`src/stdlib/formats/delimited-text/stream.el:279` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/delimited-text/stream.el#L279)
 
 以 CSV 记录（非物理行或字节）计。若已知输入单元上界，则以它给出保守上界；未知返回 nil。
 不预读输入；另一读取操作正在推进时返回 nil。
@@ -61,7 +61,7 @@ try {
 
 ## openCSVRows {#api-6f7101cca85917c43295}
 
-源码：`src/stdlib/formats/delimited-text/stream.el:311` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/delimited-text/stream.el#L311)
+源码：`src/stdlib/formats/delimited-text/stream.el:312` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/delimited-text/stream.el#L312)
 
 打开 CSV 文件并返回顺序读取器，每行是 `Text[]`。
 

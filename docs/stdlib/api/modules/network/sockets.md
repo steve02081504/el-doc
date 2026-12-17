@@ -12,7 +12,7 @@
 
 ## connectTcp {#api-9e19203d508cfc9d0fcd}
 
-源码：`src/stdlib/network/sockets.el:518` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/sockets.el#L518)
+源码：`src/stdlib/network/sockets.el:510` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/sockets.el#L510)
 
 连接到指定主机和 TCP 端口，并返回连接对象。
 
@@ -47,7 +47,7 @@ try {
 
 ## listenTcp {#api-6bb0a5a15cfb7ecef1a9}
 
-源码：`src/stdlib/network/sockets.el:655` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/sockets.el#L655)
+源码：`src/stdlib/network/sockets.el:647` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/sockets.el#L647)
 
 在指定地址创建 TCP 监听器；端口 0 由系统选择可用端口。
 
@@ -75,7 +75,7 @@ let listener = listenTcp()
 
 ## bindUdpMulticastIPv4 {#api-9321d58269d91be78ab5}
 
-源码：`src/stdlib/network/sockets.el:764` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/sockets.el#L764)
+源码：`src/stdlib/network/sockets.el:756` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/sockets.el#L756)
 
 在 Linux 或 Windows 上绑定 UDP 套接字并加入 IPv4 组播组。关闭套接字时离开组播组。
 

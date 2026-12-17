@@ -32,12 +32,12 @@ import { element, appendChild, on, GuiEvent } from "el:user-interface/model.el"
 import { showWindow, runWindows } from "el:user-interface/window.el"
 import { Theme } from "el:theme/"
 
-let root = element("column")
+let root = element(.Column)
 root.style.padding = 20
 root.style.gap = 12
-let display = element("label", "脉冲 · 0", "count")
-let meter = element("label", "等待输入", "meter")
-let increment = element("button", "加一", "increment")
+let display = element(.Label, "脉冲 · 0", "count")
+let meter = element(.Label, "等待输入", "meter")
+let increment = element(.Button, "加一", "increment")
 appendChild(root, "count", display)
 appendChild(root, "meter", meter)
 appendChild(root, "increment", increment)
@@ -48,8 +48,8 @@ root.theme = cool
 let count: Number = 0
 on(increment, "click", (event: GuiEvent) => {
 	count++
-	display.text = "脉冲 · " + Text(count)
-	meter.text = if (count % 2 == 0) "冷色信号" else "暖色信号"
+	display.setText("脉冲 · " + Text(count))
+	meter.setText(if (count % 2 == 0) "冷色信号" else "暖色信号")
 	root.theme = if (count % 2 == 0) cool else warm
 })
 
@@ -78,7 +78,7 @@ try {
 
 ## 第二步：分清共享字段和单窗口覆盖
 
-`display.text` 是共享定义上的字段，改它两个窗口都会重绘；`readOnly.getById("increment").enabled` 拿到的是这个窗口的呈现句柄，只改一边。这条分工想清楚，后面的浏览器版本就不用复制业务逻辑。
+`display.setText(...)` 改的是共享定义，两个窗口都会重绘；`readOnly.getById("increment").enabled` 拿到的是这个窗口的呈现句柄，只改一边。这条分工想清楚，后面的浏览器版本就不用复制业务逻辑。
 
 ??? question "先猜：禁用一边的按钮，两边会一起灰掉吗？"
     不会。这里只通过 `readOnly.getById` 改一个窗口的呈现句柄。计数更新则写到共享定义 `display`，所以两边都能看到。
@@ -90,12 +90,12 @@ try {
 
 | 你改的位置 | 另一个窗口会变吗 | 例子 |
 | --- | --- | --- |
-| 共享定义的字段 | 会 | `display.text = "脉冲 · 2"` |
+| 共享定义的字段／文案 | 会 | `display.setText("脉冲 · 2")` |
 | 某个窗口的句柄 | 不会 | `readOnly.getById("increment").enabled = f` |
 | `showWindow` 的尺寸参数 | 不会 | 展示窗口 360 × 210，控制窗口 460 × 280 |
 
 ??? question "合上程序，先别翻：要让两个窗口的数字一起变，`display` 该放在哪里？提示：它不能是某个窗口的句柄。"
-    放在共享定义树上，作为 `root` 的子节点。`display.text = ...` 写的是共享字段，两个窗口下一帧都会重绘；写成 `readOnly.getById("count").text = ...` 就只改一个窗口。
+    放在共享定义树上，作为 `root` 的子节点。`display.setText(...)` 更新的是共享定义，两个窗口下一帧都会重绘；写成 `readOnly.getById("count").setText(...)` 就只改一个窗口。
 
 ## 从原生窗口走到网页
 
@@ -120,7 +120,7 @@ try {
 
 ## 卡住了？
 
-- **现象：两个窗口的数字不同步。** 改的是某个窗口的句柄而不是共享定义。检查：赋值左边是 `display.text`，还是 `readOnly.getById(...).text`。
+- **现象：两个窗口的数字不同步。** 改的是某个窗口的句柄而不是共享定义。检查：调用的是 `display.setText(...)`，还是 `readOnly.getById(...).setText(...)`。
 - **现象：禁用“展示窗口”的按钮，控制窗口的按钮也灰了。** 设置的是共享定义节点 `increment.enabled`，两个窗口都看得到。检查：禁用动作是否经过 `getById`。
 - **现象：窗口关闭后再操作句柄报 `gui: element is no longer mounted`。** 句柄只在这个窗口的呈现存活期间有效。检查：把句柄的使用限制在 `runWindows` 返回之前。
 

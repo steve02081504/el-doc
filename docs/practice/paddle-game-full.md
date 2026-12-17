@@ -41,9 +41,9 @@ import { FileSize } from "el:quantities/file-size.el"
 import { parse_integer } from "el:number/"
 
 let board = Grid<element: any>(16, 10, @{color: "black"})
-let root = element("column")
-let menu = element("row")
-let status = element("label")
+let root = element(.Column)
+let menu = element(.Row)
+let status = element(.Label)
 appendChild(root, "menu", menu)
 appendChild(root, "status", status)
 appendChild(root, "board", dataView(board))
@@ -103,7 +103,7 @@ fn phaseLabel(): Text {
 }
 
 fn paint() {
-	status.text = phaseLabel() + " · " + Text(leftScore) + ":" + Text(rightScore) + " · 金币 " + Text(coins)
+	status.setText(phaseLabel() + " · " + Text(leftScore) + ":" + Text(rightScore) + " · 金币 " + Text(coins))
 	for let x in ..16 {
 		for let y in ..10 board[x, y] = @{color: if (rainbow) "midnightblue" else "black"}
 	}
@@ -140,7 +140,7 @@ fn move(top: Number, change: Number): Number {
 let window = showWindow(root, "乒乓球", 840, 520)
 
 fn action(key: Text, label: Text, handler: fn(): nil_t) {
-	let button = element("button", label)
+	let button = element(.Button, label)
 	appendChild(menu, key, button)
 	on(button, "click", (event: GuiEvent) => {
 		handler()

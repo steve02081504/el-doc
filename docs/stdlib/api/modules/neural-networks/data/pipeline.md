@@ -49,7 +49,7 @@ console.stdout.writeLine(data.at(2))
 
 ## ParallelDataLoader {#api-1b577d4c92db601e8bbc}
 
-源码：`src/stdlib/neural-networks/data/pipeline.el:276` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/data/pipeline.el#L276)
+源码：`src/stdlib/neural-networks/data/pipeline.el:271` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/data/pipeline.el#L271)
 
 按序提交并行预取的批次。游标的 remainingHint 只看已提交位置，已预取但尚未交付的样本仍计入批数。
 

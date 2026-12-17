@@ -85,7 +85,7 @@ try {
 
 ## FileReader.read {#api-de5485f845b68f2bcf8a}
 
-源码：`src/stdlib/filesystem/reader.el:204` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/reader.el#L204)
+源码：`src/stdlib/filesystem/reader.el:202` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/reader.el#L202)
 
 从当前位置读取至多指定数量的原始字节。
 
@@ -111,7 +111,7 @@ reader.close()
 
 ## FileReader.close {#api-226f1d4ed93e75e92625}
 
-源码：`src/stdlib/filesystem/reader.el:282` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/reader.el#L282)
+源码：`src/stdlib/filesystem/reader.el:280` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/reader.el#L280)
 
 关闭读取器并结束其底层资源使用。
 

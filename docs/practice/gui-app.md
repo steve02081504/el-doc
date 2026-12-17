@@ -154,15 +154,15 @@ el run src/main.el
 
 ```el
 // @external root: Definition, display: Definition, counter: Counter
-let controls = element("row")
+let controls = element(.Row)
 controls.style.gap = 8
-let increase = element("button", "+1", "increase")
-let decrease = element("button", "-1", "decrease")
+let increase = element(.Button, "+1", "increase")
+let decrease = element(.Button, "-1", "decrease")
 appendChild(root, "controls", controls)
 appendChild(controls, "increase", increase)
 appendChild(controls, "decrease", decrease)
 let update = fn() {
-	display.text = counter.summary()
+	display.setText(counter.summary())
 }
 on(increase, "click", (event: GuiEvent) => { counter.increase(); update() })
 on(decrease, "click", (event: GuiEvent) => { counter.decrease(); update() })
@@ -174,7 +174,7 @@ update()
 !!! tip "给有别的语言经验的读者"
     这里没有事件循环回调注册表，也没有 `addEventListener` 的选项对象：`on` 接收元素、事件名和处理器，捕获阶段通过第四个参数 `t` 选择。事件对象是 `GuiEvent`，`event.target` 是呈现身份编号，不是 DOM 节点引用。
 
-两个点击处理器都做同一件事：改状态，再调用 `update` 刷新文字。`display.text = ...` 是定义字段赋值，会发布变更，窗口把这一帧的修改合并到下一次绘制；不需要手动调用刷新，也不要在事件里自己画。
+两个点击处理器都做同一件事：改状态，再调用 `update` 刷新文字。`display.setText(...)` 会发布变更，窗口把这一帧的修改合并到下一次绘制；不需要手动调用刷新，也不要在事件里自己画。
 
 !!! success "检查点"
     - [ ] 点 `+1` 一次，文字变成 `值 1，已操作 1 次`
@@ -187,10 +187,10 @@ update()
 
 ```el
 // @external controls: Definition, display: Definition, counter: Counter
-let reset = element("button", "清零", "reset")
+let reset = element(.Button, "清零", "reset")
 appendChild(controls, "reset", reset)
 let update = fn() {
-	display.text = counter.summary()
+	display.setText(counter.summary())
 	reset.enabled = counter.value != 0
 }
 on(reset, "click", (event: GuiEvent) => { counter.reset(); update() })
@@ -216,7 +216,7 @@ on(reset, "click", (event: GuiEvent) => { counter.reset(); update() })
 
 ```el
 // @external root: Definition
-let clock = element("label", "运行 0 秒", "clock")
+let clock = element(.Label, "运行 0 秒", "clock")
 appendChild(root, "clock", clock)
 ```
 
@@ -231,14 +231,14 @@ let clock = window.getById("clock")
 let seconds = 0
 discard(window.every(1s, (tick) => {
 	seconds++
-	clock.text = "运行 " + Text(seconds) + " 秒"
+	clock.setText("运行 " + Text(seconds) + " 秒")
 }))
 runWindow(window)
 ```
 
 `window.getById("clock")` 按 id 取出这次呈现的句柄，句柄只属于这个窗口，窗口关闭后失效。
 
-`window.every(1s, action)` 的间隔是固定时长 `TimeDiff`，范围为 `10ms` 到 `2147483647ms`，返回值可以 `cancel()`；这里不需要保存定时器，窗口关闭时会自动取消，`discard(...)` 表示明确丢弃返回值。它和第四步的 `display.text` 走同一条发布路径：定时器只负责按节奏改字段，下一帧合并重绘。
+`window.every(1s, action)` 的间隔是固定时长 `TimeDiff`，范围为 `10ms` 到 `2147483647ms`，返回值可以 `cancel()`；这里不需要保存定时器，窗口关闭时会自动取消，`discard(...)` 表示明确丢弃返回值。它和第四步的 `display.setText(...)` 走同一条发布路径：定时器只负责按节奏更新文本，下一帧合并重绘。
 
 !!! success "检查点"
     - [ ] 窗口打开后秒数每秒加一
@@ -306,17 +306,17 @@ export fn buildCounterView(counter: Counter): Definition {
 	let title = label("计数器")
 	let display = label(counter.summary(), id: "display")
 	let clock = label("运行 0 秒", id: "clock")
-	let controls = element("row")
+	let controls = element(.Row)
 	controls.style.gap = 8
-	let increase = element("button", "+1", "increase")
-	let decrease = element("button", "-1", "decrease")
-	let reset = element("button", "清零", "reset")
+	let increase = element(.Button, "+1", "increase")
+	let decrease = element(.Button, "-1", "decrease")
+	let reset = element(.Button, "清零", "reset")
 	let root = column(@[keyed("title", title), keyed("display", display), keyed("controls", controls), keyed("clock", clock)], gap: 12, padding: 20)
 	appendChild(controls, "increase", increase)
 	appendChild(controls, "decrease", decrease)
 	appendChild(controls, "reset", reset)
 	let update = fn() {
-		display.text = counter.summary()
+		display.setText(counter.summary())
 		reset.enabled = counter.value != 0
 	}
 	on(increase, "click", (event: GuiEvent) => { counter.increase(); update() })
@@ -341,7 +341,7 @@ let clock = window.getById("clock")
 let seconds = 0
 discard(window.every(1s, (tick) => {
 	seconds++
-	clock.text = "运行 " + Text(seconds) + " 秒"
+	clock.setText("运行 " + Text(seconds) + " 秒")
 }))
 runWindow(window)
 ```

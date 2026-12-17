@@ -6,13 +6,13 @@
 
 ## 界面绘制主题 {#api-5c268392242b9719f437}
 
-源码：`src/stdlib/user-interface/drawing.el:24` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/drawing.el#L24)
+源码：`src/stdlib/user-interface/drawing.el:26` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/drawing.el#L26)
 
 定义窗口绘制阶段使用的颜色与度量，并把解析后的语义主题角色映射到绘制值。
 
 ## PaintTheme {#api-4be1353cf98b66267dcf}
 
-源码：`src/stdlib/user-interface/drawing.el:44` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/drawing.el#L44)
+源码：`src/stdlib/user-interface/drawing.el:46` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/drawing.el#L46)
 
 提供窗口绘制所需的背景、文字、按钮、选区和字体等颜色与度量；与 Definition.theme 的 Theme 类型不同。
 
@@ -31,7 +31,7 @@ window.theme = paint
 
 ## darkPaintTheme {#api-507fa392da014efe2281}
 
-源码：`src/stdlib/user-interface/drawing.el:125` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/drawing.el#L125)
+源码：`src/stdlib/user-interface/drawing.el:127` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/drawing.el#L127)
 
 创建一份深色窗口绘制主题。
 

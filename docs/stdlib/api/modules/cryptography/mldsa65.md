@@ -56,7 +56,7 @@ finally { key.close() }
 
 ## mldsa65_verify {#api-b07a6c454bf3d1ac777e}
 
-源码：`src/stdlib/cryptography/mldsa65.el:70` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/cryptography/mldsa65.el#L70)
+源码：`src/stdlib/cryptography/mldsa65.el:71` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/cryptography/mldsa65.el#L71)
 
 以纯 ML-DSA-65 核对原始消息，长度不合法或签名不匹配返回假；本机不支持时抛出 CryptoError。
 
