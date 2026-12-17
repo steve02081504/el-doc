@@ -691,8 +691,9 @@ pre {
   text-underline-offset: 0.2em;
 }
 
-.highlight code > span[id^="__codeline-"]:has([data-el-preprocessing]) {
+.highlight .el-macro-match {
   background-color: var(--el-accent-soft);
+  border-radius: 0.15em;
 }
 
 .el-show-code-links .highlight .el-code-link,

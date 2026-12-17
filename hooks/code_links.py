@@ -1,6 +1,6 @@
 """Check and link highlighted EL names using the source-generated API catalog."""
 
-from bisect import bisect_right
+from bisect import bisect_left, bisect_right
 from collections import defaultdict
 from dataclasses import dataclass
 from functools import cache
@@ -62,6 +62,9 @@ class Target:
 	value_type: str | None = None
 
 
+MODULE_INDEX = "stdlib/api/modules.md"
+
+
 def example_key(code):
 	return "\n".join(line.strip() for line in code.strip().splitlines())
 
@@ -71,6 +74,7 @@ class Catalog:
 		self.entries = {entry["id"]: entry for entry in model["entries"] if entry["kind"] == "api"}
 		self.names = defaultdict(list)
 		self.modules = model.get("exports", {})
+		self.documented_sources = {entry["source"] for entry in model["entries"]}
 		self.library_exports = {}
 		for module in self.modules.values():
 			for name, binding in module.items():
@@ -162,11 +166,11 @@ class Catalog:
 	def module(self, uri):
 		path = uri.removeprefix("el:")
 		if not path or path in ("/", "index.el"):
-			return self.environment
+			return "index", self.environment
 		directory = path.endswith("/") or not path.endswith(".el")
 		path = posixpath.normpath(path)
 		module = posixpath.join(path, "index") if directory else path.removesuffix(".el")
-		return self.modules.get(module)
+		return module, self.modules.get(module)
 
 	def example_setup(self, source, code):
 		setups = self.example_setups.get((source, example_key(code)), ())
@@ -288,7 +292,10 @@ def code_imports(stream):
 		if value not in ("import", "export") or index + 1 >= len(code):
 			continue
 		position = index + 1
-		kind, prefix, start, _ = code[position]
+		kind, prefix, start, end = code[position]
+		if value == "import" and kind == "literal" and prefix.startswith(('"', "'")):
+			yield Import(start, end, prefix[1:-1])
+			continue
 		names = []
 		pattern = namespace = None
 		if prefix == "{":
@@ -670,6 +677,12 @@ def typed_catch_receivers(code, tokens, pairs, declarations, ignored):
 	return receivers
 
 
+def mask_directive_comments(stream):
+	# Mask comments like the preprocessor, keeping physical lines and source offsets.
+	return "".join(re.sub(r"[^\r\n]", " ", value) if kind in ("comment", "doc") else value
+		for kind, value, _, _ in stream)
+
+
 def code_targets(code, catalog, source=None, *, report=None, setup="", check_margin=True):
 	"""Return source offsets for names whose documentation target is known.
 
@@ -739,12 +752,23 @@ def code_targets(code, catalog, source=None, *, report=None, setup="", check_mar
 				ignored.add(offset)
 		uri = specification.uri
 		standard_module = uri and uri.startswith("el:")
-		module = catalog.module(uri) if standard_module else None
+		path, module = catalog.module(uri) if standard_module else (None, None)
+		if module is not None:
+			filename = path + ".el"
+			if path == "index":
+				target = Target("stdlib/api/environment.md", label=filename)
+			elif filename in catalog.documented_sources:
+				target = Target("stdlib/api/" + _source_docs.page_path(filename), label=filename)
+			else:
+				target = Target(MODULE_INDEX, anchor(filename), filename)
+			result[specification.end - len(uri) - 1] = (len(uri), target)
 		if report and standard_module and module is None:
 			report(specification.start, f"standard library module {uri!r} does not exist in the API catalog")
 		for name, alias, offset in specification.names:
 			binding = module.get(name) if module is not None else None
 			bindings[alias] = catalog.binding_target(binding) if binding else None
+			if bindings[alias]:
+				result[offset] = (len(name), bindings[alias])
 			if report and module is not None:
 				problem = export_problem(binding, name, uri)
 				if problem:
@@ -770,9 +794,7 @@ def code_targets(code, catalog, source=None, *, report=None, setup="", check_mar
 		else:
 			external_patterns.append(selector)
 	ignored.update(offset for offset, _, _ in tokens if is_opaque(offset))
-	# Mask comments like the preprocessor, keeping physical lines and source offsets.
-	directive_source = "".join(re.sub(r"[^\r\n]", " ", value) if kind in ("comment", "doc") else value
-		for kind, value, _, _ in stream)
+	directive_source = mask_directive_comments(stream)
 	for directive in re.finditer(r"(?m)(?:^|(?<=\r))[ \t]*(#[^\r\n]*)", directive_source):
 		offset = directive.start(1)
 		if is_opaque(offset):
@@ -915,6 +937,43 @@ def code_targets(code, catalog, source=None, *, report=None, setup="", check_mar
 	return result
 
 
+def macro_matches(code, targets):
+	"""Match block-local macro uses in original text, including strings and comments."""
+	if "#define" not in code:
+		return
+	directives = {offset: target.label for offset, (_, target) in targets.items()
+		if target.path == PREPROCESSING_REFERENCE}
+	if not directives:
+		return
+	masked = mask_directive_comments(source_tokens(code))
+	names = set()
+	for line in re.finditer(r"[^\r\n]+", code):
+		start, end = line.span()
+		text = masked[start:end].lstrip(" \t")
+		command = directives.get(end - len(text))
+		if command in ("#define", "#undefine"):
+			name = re.match(r"#[a-z]+[ \t]+(\w+)", text)
+			if name:
+				if command == "#define":
+					names.add(name[1])
+				else:
+					names.discard(name[1])
+			continue
+		if not names:
+			continue
+		if command:
+			start = end - len(text) + len(command)
+			text = masked[start:end]
+			if command in ("#if", "#else_if"):
+				# These operands are read literally, before mechanical expansion.
+				text = re.sub(r"\b(?:defined|time)\s*\([^)]*\)", lambda match: " " * len(match[0]), text)
+		else:
+			text = line[0]
+		for match in re.finditer(r"\w+", text):
+			if match[0] in names:
+				yield start + match.start(), len(match[0])
+
+
 class CodeLinker(HTMLParser):
 	def __init__(self, html, catalog, url_for, source=None, report=None):
 		super().__init__(convert_charrefs=False)
@@ -945,7 +1004,7 @@ class CodeLinker(HTMLParser):
 	def handle_starttag(self, tag, attrs):
 		classes = dict(attrs).get("class", "").split()
 		language = next((value for value in classes if value in
-			("language-el", "language-els", "language-evil", "language-el-signature")), None)
+			("language-el", "language-els", "language-esh", "language-evil", "language-el-signature")), None)
 		active = language or (self.stack[-1][1] if self.stack else None)
 		if tag not in ("br", "hr", "img", "input", "meta", "link", "wbr", "source"):
 			self.stack.append((tag, active))
@@ -996,22 +1055,34 @@ class CodeLinker(HTMLParser):
 
 		code = self.code["text"]
 		setup = self.catalog.example_setup(self.source, code) if self.source else ""
+		# Explicit external command lines contain argv words, not EL references.
+		shell = self.code["language"] == "language-esh"
+		if shell:
+			code = re.sub(r"(?m)^[ \t]*&[ \t]+.*", lambda match: " " * len(match[0]), code)
 		targets = code_targets(code, self.catalog, self.source, setup=setup,
-			report=report if self.report and self.code["language"] != "language-el-signature" else None)
+			report=report if self.report and not shell and self.code["language"] != "language-el-signature" else None)
 		if self.code["linked"]:
 			return
+		for offset, length in macro_matches(code, targets):
+			targets[offset] = (length, None)
+		offsets = sorted(targets)
 		for start, raw_start, raw, decoded in self.code["parts"]:
 			pieces = []
 			cursor = 0
-			for offset, (length, target) in sorted(targets.items()):
-				if start <= offset and offset + length <= start + len(decoded):
+			for offset in offsets[bisect_left(offsets, start):bisect_left(offsets, start + len(decoded))]:
+				length, target = targets[offset]
+				if offset + length <= start + len(decoded):
 					local = offset - start
 					pieces.append(escape(decoded[cursor:local], quote=False))
+					cursor = local + length
+					content = escape(decoded[local:cursor])
+					if target is None:
+						pieces.append(f'<span class="el-macro-match">{content}</span>')
+						continue
 					url = escape(self.url_for(target), quote=True)
 					label = escape("查看 " + target.label + " 的参考文档", quote=True)
 					directive = ' data-el-preprocessing' if target.path == PREPROCESSING_REFERENCE else ''
-					pieces.append(f'<a class="el-code-link" href="{url}" aria-label="{label}"{directive}>{escape(decoded[local:local + length])}</a>')
-					cursor = local + length
+					pieces.append(f'<a class="el-code-link" href="{url}" aria-label="{label}"{directive}>{content}</a>')
 			if pieces:
 				pieces.append(escape(decoded[cursor:], quote=False))
 				self.replacements.append((raw_start, raw_start + len(raw), "".join(pieces)))
@@ -1049,15 +1120,35 @@ def on_files(files, config):
 	return files
 
 
+def reference_url(page_url, target):
+	_used_targets.add(target)
+	target_url = _files[target.path]
+	parent = page_url if page_url.endswith("/") else posixpath.dirname(page_url)
+	url = posixpath.relpath(target_url or ".", parent or ".")
+	if (not target_url or target_url.endswith("/")) and not url.endswith("/"):
+		url += "/"
+	return url + ("#" + target.fragment if target.fragment else "")
+
+
+def append_imported_modules(html, catalog, targets, url_for):
+	"""Give imported files without a dedicated API page a stable, previewable section."""
+	sections = []
+	for target in sorted(targets, key=lambda item: item.label):
+		bindings = catalog.modules[target.label.removesuffix(".el")]
+		exports = []
+		for name, binding in bindings.items():
+			label = f"<code>{escape(name)}</code>"
+			if api := catalog.binding_target(binding):
+				label = f'<a href="{escape(url_for(api))}">{label}</a>'
+			exports.append(label)
+		sections.append(f'<h2 id="{target.fragment}">{escape(target.label)}</h2>\n'
+			f'<p>标准库模块 · {len(exports)} 个导出　{"、".join(exports)}</p>')
+	return html.replace("</article>", "\n".join(sections) + "</article>", 1)
+
+
 def on_page_content(html, page, config, files, *, diagnostics=None):
 	def url_for(target):
-		_used_targets.add(target)
-		target_url = _files[target.path]
-		parent = page.url if page.url.endswith("/") else posixpath.dirname(page.url)
-		url = posixpath.relpath(target_url or ".", parent or ".")
-		if (not target_url or target_url.endswith("/")) and not url.endswith("/"):
-			url += "/"
-		return url + ("#" + target.fragment if target.fragment else "")
+		return reference_url(page.url, target)
 	uri = getattr(getattr(page, "file", None), "src_uri", "")
 	source = uri.removeprefix("stdlib/api/modules/").removesuffix(".md") + ".el" if uri.startswith("stdlib/api/modules/") else None
 	problems = [] if diagnostics is None else diagnostics
@@ -1176,6 +1267,12 @@ def link_site(site_dir, docs_dir, *, use_directory_urls=True, page_cache=None):
 		if linked != original:
 			_source_docs.atomic_write(path, linked)
 			changed += 1
+	imports = [target for target in _used_targets if target.path == MODULE_INDEX]
+	if imports:
+		path = Path(_destinations[MODULE_INDEX])
+		index = append_imported_modules(path.read_text(encoding="utf-8"), _catalog, imports,
+			lambda target: reference_url(_files[MODULE_INDEX], target))
+		_source_docs.atomic_write(path, index)
 	if diagnostics:
 		raise DocumentationError("\n".join(diagnostics))
 	return {"linked_pages": changed, "validated_links": validate_site(site_dir, page_cache=page_cache, check_targets=True)}

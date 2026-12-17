@@ -10,7 +10,7 @@ import markdown
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import hooks.el_lexer
-from hooks.code_links import Catalog, CodeLinker, anchor, code_targets, validate_site
+from hooks.code_links import Catalog, CodeLinker, anchor, append_imported_modules, code_targets, validate_site
 
 
 def entry(name, value_type=None, return_type=None, source="console/facade.el"):
@@ -404,6 +404,29 @@ let text = "#warning"'''
 		plain = lambda content: unescape(re.sub(r"<[^>]+>", "", content))
 		self.assertEqual(plain(html), plain(linked))
 
+	def test_macro_background_marks_only_subsequent_matching_words(self):
+		code = '''let before = "COLOR"
+#define COLOR blue
+let description = "COLOR"
+let COLORFUL = 1
+let other = "color 2COLOR COLOR2 COLOR_name"
+#if defined('COLOR') & COLOR
+// COLOR
+#end_if
+#define OTHER COLOR
+#undefine COLOR
+let after = "COLOR"'''
+		html = markdown.markdown(f"```el\n{code}\n```", extensions=["pymdownx.superfences", "pymdownx.highlight"],
+			extension_configs={"pymdownx.highlight": {"pygments_lang_class": True, "line_spans": "__codeline"}})
+		linked = CodeLinker(html, self.catalog, lambda target: target.path).render()
+		mark = '<span class="el-macro-match">COLOR</span>'
+		self.assertEqual(linked.count(mark), 3)
+		self.assertIn('"' + mark + '"', linked)
+		self.assertIn("// " + mark, linked)
+		self.assertRegex(linked, r"defined.*&amp;.*" + mark)
+		self.assertEqual(unescape(re.sub(r"<[^>]+>", "", linked)).strip(), code)
+		self.assertEqual(CodeLinker(linked, self.catalog, lambda _: "wrong").render(), linked)
+
 	def test_directive_spellings_outside_directive_positions_stay_plain(self):
 		code = '''/*
 \t#define COMMENT 1
@@ -511,6 +534,34 @@ consume(fn() { for let row in rows consume(row) })
 
 	def test_getter_declarations_do_not_link_to_same_named_defaults(self):
 		self.assertNotIn("console", self.names("get console(): Text"))
+
+	def test_shell_highlighting_links_import_path_and_api_without_linking_arguments(self):
+		code = ('#!/usr/bin/env esh\nimport { console } from "el:console/index.el"\n'
+			'& git log console\nconsole.stdout.writeLine("el:console/index.el")')
+		html = markdown.markdown("```esh\n" + code + "\n" + "```",
+			extensions=["pymdownx.superfences", "pymdownx.highlight"],
+			extension_configs={"pymdownx.highlight": {"pygments_lang_class": True, "anchor_linenums": True}})
+		problems = []
+		linked = CodeLinker(html, self.catalog, lambda target: "#" + target.fragment, report=problems.append).render()
+		self.assertEqual(problems, [])
+		self.assertEqual(linked.count(">console</a>"), 2)
+		self.assertIn(">writeLine</a>", linked)
+		self.assertEqual(linked.count(">el:console/index.el</a>"), 1)
+		self.assertIn(f'href="#{anchor("console/index.el")}"', linked)
+		target = self.names(code)["el:console/index.el"]
+		index = append_imported_modules("<article></article>", self.catalog, [target], lambda api: "#" + api.fragment)
+		self.assertIn(f'<h2 id="{target.fragment}">console/index.el</h2>', index)
+		self.assertIn("3 个导出", index)
+		self.assertIn(f'href="#{anchor("console/facade::console")}"', index)
+		self.assertEqual(unescape(re.sub(r"<[^>]+>", "", linked)).strip(), code)
+
+	def test_only_known_standard_import_paths_link_to_modules(self):
+		for statement in ('import "el:console/"', 'export console from "el:console/"'):
+			self.assertEqual(self.names(statement)["el:console/"].fragment, anchor("console/index.el"))
+		self.assertEqual(self.names('import "el:console/facade.el"')["el:console/facade.el"].path,
+			"stdlib/api/modules/console/facade.md")
+		for uri in ("file:./mine.el", "el:missing.el"):
+			self.assertNotIn(uri, self.names(f'import {{ console }} from "{uri}"'))
 
 	def test_highlighted_html_links_preserve_text_and_escaping(self):
 		html = markdown.markdown('```el\nconsole.stdout.writeLine("<hello> & world")\n```',
