@@ -14,7 +14,7 @@
 
 源码：`src/stdlib/formats/value-io.el:11` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/value-io.el#L11)
 
-使用所选格式读取内存里的文本或字节。
+校验输入并取值。需要同时完成这两件事时直接调用，避免先 validateAs 再 parseAs。
 
 ```el-signature
 export fn validateAndParseAs(format, source: Text)
@@ -49,7 +49,7 @@ let valid = validateAs(formats.JSON, "[1, 2]")
 
 源码：`src/stdlib/formats/value-io.el:29` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/value-io.el#L29)
 
-调用者保证输入符合所选格式、编码及配置。格式错误时值无保证，不能据此判断合法性。
+只按约定取值。调用者保证输入符合所选格式、编码及配置。解析成功不能证明输入合法。
 
 ```el-signature
 export fn parseAs(format, source: Text)

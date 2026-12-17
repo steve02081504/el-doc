@@ -10,21 +10,20 @@
 
 在共享 DFS 事件骨架上为稳定整数键的树建立子树区间。
 
-## subtree_intervals {#api-37e0a96d3351f37024a3}
+## SubtreeIntervalIndex {#api-1eb0061b759a5fb3e533}
 
-源码：`src/stdlib/collections/trees/subtree-intervals.el:52` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/trees/subtree-intervals.el#L52)
+源码：`src/stdlib/collections/trees/subtree-intervals.el:25` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/trees/subtree-intervals.el#L25)
 
 从根键和直接子键遍历构建子树区间索引。
 
 ```el-signature
-export fn subtree_intervals(count: Number, root: Number, childrenOf: fn(key: Number): Number[]): SubtreeIntervalIndex
+@assign(mode: "shared")
+export class SubtreeIntervalIndex
 ```
 
-**返回类型**：[`SubtreeIntervalIndex`](../../../types.md#api-1eb0061b759a5fb3e533)
+**参数**：nodeCount 节点键上界；有效键是 [0, nodeCount) 内的整数。
 
-**参数**：count 节点键上界；有效键是 [0, count) 内的整数。
-
-**参数**：root 根键；count 为零时忽略。
+**参数**：root 根键；nodeCount 为零时忽略。
 
 **参数**：childrenOf 返回给定键的直接子节点键数组；不保留返回的数组。子节点顺序只影响区间编号，不影响祖先关系。
 
@@ -36,18 +35,18 @@ export fn subtree_intervals(count: Number, root: Number, childrenOf: fn(key: Num
 
 ```el
 let children: Number[][] = @[@[1, 2], @[], @[]]
-let index = subtree_intervals(3, 0, (key: Number): Number[] => children[key])
+let index = SubtreeIntervalIndex(3, 0, (key: Number): Number[] => children[key])
 console.stdout.writeLine(index.contains(0, 2))
 ```
 
-## subtree_interval_bounds {#api-58102f2d42f76134f8dc}
+## subtreeIntervalBounds {#api-0bf33e80c12d2d598be0}
 
-源码：`src/stdlib/collections/trees/subtree-intervals.el:70` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/trees/subtree-intervals.el#L70)
+源码：`src/stdlib/collections/trees/subtree-intervals.el:68` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/trees/subtree-intervals.el#L68)
 
 直接构建调用方拥有的稠密子树区间表，不经索引包装和数组复制。
 
 ```el-signature
-export fn subtree_interval_bounds(count: Number, root: Number, childrenOf: fn(key: Number): Number[]): Number[]
+export fn subtreeIntervalBounds(count: Number, root: Number, childrenOf: fn(key: Number): Number[]): Number[]
 ```
 
 **返回类型**：[`Number`](../../number/number.md#api-3cc24d3ef702e8652fb4)[]
@@ -66,7 +65,7 @@ export fn subtree_interval_bounds(count: Number, root: Number, childrenOf: fn(ke
 
 ```el
 let children: Number[][] = @[@[1], @[]]
-let bounds = subtree_interval_bounds(2, 0, (key: Number): Number[] => children[key])
+let bounds = subtreeIntervalBounds(2, 0, (key: Number): Number[] => children[key])
 console.stdout.writeLine(bounds[0], ", ", bounds[1])
 ```
 ```text

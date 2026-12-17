@@ -12,7 +12,7 @@
 
 ## grammar {#api-c66aeec62768f05c8f42}
 
-源码：`src/stdlib/text/patterns/syntax.el:304` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/syntax.el#L304)
+源码：`src/stdlib/text/patterns/syntax.el:262` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/syntax.el#L262)
 
 声明可组合的解析语法，支持空白跳过、token、递归 rule 与起始规则。
 

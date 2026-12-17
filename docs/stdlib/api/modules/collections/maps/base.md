@@ -14,7 +14,6 @@
 - [Map.snapshot](#api-f624a3761d1ccf217d5c)
 - [Map.has](#api-d0a46e913af4f7a66ee6)
 - [Map.get](#api-52852aadc467c16e4d8a)
-- [Map.getOr](#api-9b5fac9ee67f5fe57436)
 - [Map.keys](#api-bc2703a8337e9d87c267)
 - [Map.values](#api-10056afaf272a33d1f68)
 
@@ -220,35 +219,9 @@ let scores = Map<key: Text, value: Number>()
 let score = scores.get("ada")
 ```
 
-## Map.getOr {#api-9b5fac9ee67f5fe57436}
-
-源码：`src/stdlib/collections/maps/base.el:187` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/base.el#L187)
-
-查询映射中的键；键不存在时返回调用方提供的默认值。
-
-```el-signature
-fn getOr(lookupKey: key, lazy fallback: value): value
-```
-
-**返回类型**：[`value`](../../../types.md#api-8c6e134b81a82296ca26)
-
-**参数**：lookupKey 要查询的键。
-
-**参数**：fallback 仅在键缺失时求值一次的备用表达式。
-
-**返回值**：已存储的值或默认值。
-
-### 示例：使用默认值统计
-
-```el
-let counts = Map<key: Text, value: Number>()
-counts.set("red", counts.getOr("red", 0) + 1)
-console.stdout.writeLine(counts.getOr("red", 0))
-```
-
 ## Map.keys {#api-bc2703a8337e9d87c267}
 
-源码：`src/stdlib/collections/maps/base.el:222` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/base.el#L222)
+源码：`src/stdlib/collections/maps/base.el:212` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/base.el#L212)
 
 返回当前键组成的数组快照。
 
@@ -270,7 +243,7 @@ console.stdout.writeLine(scores.keys().join(", "))
 
 ## Map.values {#api-10056afaf272a33d1f68}
 
-源码：`src/stdlib/collections/maps/base.el:236` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/base.el#L236)
+源码：`src/stdlib/collections/maps/base.el:226` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/base.el#L226)
 
 返回当前值组成的数组快照。
 

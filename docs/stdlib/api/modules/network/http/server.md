@@ -16,7 +16,7 @@
 
 ## HttpService {#api-173ed670d310df6b3933}
 
-源码：`src/stdlib/network/http/server.el:604` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/server.el#L604)
+源码：`src/stdlib/network/http/server.el:577` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/server.el#L577)
 
 可在手动接入的连接、HTTP 和 HTTPS 监听器间共享的请求处理配置。
 
@@ -33,7 +33,7 @@ let service = HttpService(routes, maximumBodyBytes: 8md)
 
 ## HttpService.serve {#api-629f5e882fe3ddb5bb7c}
 
-源码：`src/stdlib/network/http/server.el:631` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/server.el#L631)
+源码：`src/stdlib/network/http/server.el:604` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/server.el#L604)
 
 接管当前连接，包含协商和失败时的关闭。来源和协商回调只对当前连接有效。
 

@@ -6,13 +6,13 @@
 
 ## 异步结果 {#api-28d69e701d620c851328}
 
-源码：`src/stdlib/concurrency/promises.el:1` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/promises.el#L1)
+源码：`src/stdlib/concurrency/promises.el:2` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/promises.el#L2)
 
 提供异步结果、任务启动和结果组合。
 
 ## spawn {#api-54380b40af09da4dcbfe}
 
-源码：`src/stdlib/concurrency/promises.el:247` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/promises.el#L247)
+源码：`src/stdlib/concurrency/promises.el:382` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/promises.el#L382)
 
 提交无参数工作函数，返回代表其结果或异常的 Promise；可选参数指定调度上下文。
 
@@ -27,11 +27,29 @@ let result = spawn(fn() { return 72 })
 let value = result.get()
 ```
 
+## sleepAsync {#api-f1dcc9f5677e57bf0fa3}
+
+源码：`src/stdlib/concurrency/promises.el:420` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/promises.el#L420)
+
+返回单次私有等待的 Promise。最后一个句柄和订阅释放后，若无完成通知或清理义务，可撤回尚未到期的等待。
+
+```el-signature
+export fn sleepAsync(duration: TimeDiff)
+```
+
+### 示例：创建一秒后完成的等待
+
+```el
+import { sleepAsync } from "el:concurrency/promises.el"
+import { TimeDiff } from "el:time/diff.el"
+let pending = sleepAsync(1s)
+```
+
 ## all {#api-e49ec99da7f01ad520e4}
 
-源码：`src/stdlib/concurrency/promises.el:374` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/promises.el#L374)
+源码：`src/stdlib/concurrency/promises.el:642` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/promises.el#L642)
 
-组合 Promise；全部成功时按输入顺序返回结果数组，任一失败时传播失败，空输入产生空数组。
+组合显式授权的输入，成功时按输入顺序返回结果数组。
 
 ```el-signature
 export fn all(inputs)
@@ -42,5 +60,5 @@ export fn all(inputs)
 ```el
 let first = spawn(fn() { return 1 })
 let second = spawn(fn() { return 2 })
-let values = all(@[first, second]).get()
+let values = all(@[keep(first), keep(second)]).get()
 ```

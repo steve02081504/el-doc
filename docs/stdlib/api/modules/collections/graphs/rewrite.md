@@ -57,10 +57,15 @@ console.stdout.writeLine(rule.kept_vertices.count)
 匹配数组分别按左图顶点和边的编号索引。无效对应、越界及非单射匹配抛出 RangeError。
 
 ```el-signature
+@bounded(sizes: {v: host_count, e: host_edges.count, l: rule.left_count, r: rule.right_count, a: rule.left_edges.count, b: rule.right_edges.count}, time: O(v + e + l + r + a + b), memory: O(v + e + l + r + a + b))
 export fn graph_rewrite_dpo(host_edges: GraphEdge[], host_count: Number, rule: GraphRewriteRule, vertex_match: Number[], edge_match: Number[]): GraphRewriteResult | nil_t
 ```
 
 **返回类型**：[`GraphRewriteResult`](../../../types.md#api-13d8e1bcc6fbf228524c) | [`nil_t`](../../language/values.md#api-86357ad50ef0535f6333)
+
+**复杂度预算（声明值，未验证）**：时间 `O(v + e + l + r + a + b)`；空间 `O(v + e + l + r + a + b)`
+
+规模：`v = host_count`、`e = host_edges.count`、`l = rule.left_count`、`r = rule.right_count`、`a = rule.left_edges.count`、`b = rule.right_edges.count`
 
 ### 示例：拒绝删除仍有未匹配入边的顶点
 
@@ -76,16 +81,21 @@ console.stdout.writeLine(rewritten is nil_t)
 
 ## graph_rewrite_spo {#api-030402eb01923335d1b0}
 
-源码：`src/stdlib/collections/graphs/rewrite.el:215` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/rewrite.el#L215)
+源码：`src/stdlib/collections/graphs/rewrite.el:216` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/rewrite.el#L216)
 
 对指定单射匹配应用单推出规则；自动删除原图中连接到被删顶点的悬挂边。
 结果给出宿主和右图的重编号，宿主中已删除的项映射到 nil。
 
 ```el-signature
+@bounded(sizes: {v: host_count, e: host_edges.count, l: rule.left_count, r: rule.right_count, a: rule.left_edges.count, b: rule.right_edges.count}, time: O(v + e + l + r + a + b), memory: O(v + e + l + r + a + b))
 export fn graph_rewrite_spo(host_edges: GraphEdge[], host_count: Number, rule: GraphRewriteRule, vertex_match: Number[], edge_match: Number[]): GraphRewriteResult
 ```
 
 **返回类型**：[`GraphRewriteResult`](../../../types.md#api-13d8e1bcc6fbf228524c)
+
+**复杂度预算（声明值，未验证）**：时间 `O(v + e + l + r + a + b)`；空间 `O(v + e + l + r + a + b)`
+
+规模：`v = host_count`、`e = host_edges.count`、`l = rule.left_count`、`r = rule.right_count`、`a = rule.left_edges.count`、`b = rule.right_edges.count`
 
 ### 示例：删除顶点时同时去掉附着边
 

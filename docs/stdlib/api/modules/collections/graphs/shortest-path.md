@@ -12,15 +12,20 @@
 
 ## dijkstra {#api-2754942da5c66f3eae9b}
 
-源码：`src/stdlib/collections/graphs/shortest-path.el:83` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/shortest-path.el#L83)
+源码：`src/stdlib/collections/graphs/shortest-path.el:96` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/shortest-path.el#L96)
 
 返回从 start 到各个顶点的最短距离及前驱边。不可达用 nil；拒绝任何非有限或负权边。
 
 ```el-signature
+@bounded(sizes: {v: vertex_count, e: edges.count}, time: O((v + e) * log(e)), memory: O(v + e))
 export fn dijkstra(edges: WeightedEdge[], vertex_count: Number, start: Number): ShortestPaths
 ```
 
 **返回类型**：[`ShortestPaths`](../../../types.md#api-e7ae90fc16173c3ff8c2)
+
+**复杂度预算（声明值，未验证）**：时间 `O((v + e) * log(e))`；空间 `O(v + e)`
+
+规模：`v = vertex_count`、`e = edges.count`
 
 ### 示例：找出比直达边更便宜的两跳路径
 
@@ -33,15 +38,20 @@ console.stdout.writeLine(paths.distances[1])
 
 ## zero_one_bfs {#api-f5270a2c8000194adacd}
 
-源码：`src/stdlib/collections/graphs/shortest-path.el:99` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/shortest-path.el#L99)
+源码：`src/stdlib/collections/graphs/shortest-path.el:113` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/shortest-path.el#L113)
 
 只接受边权恰为 0 或 1 的图。零权改进压到队首，一权压到队尾。
 
 ```el-signature
+@bounded(sizes: {v: vertex_count, e: edges.count}, time: O(v + e), memory: O(v + e))
 export fn zero_one_bfs(edges: WeightedEdge[], vertex_count: Number, start: Number): ShortestPaths
 ```
 
 **返回类型**：[`ShortestPaths`](../../../types.md#api-e7ae90fc16173c3ff8c2)
+
+**复杂度预算（声明值，未验证）**：时间 `O(v + e)`；空间 `O(v + e)`
+
+规模：`v = vertex_count`、`e = edges.count`
 
 ### 示例：求从起点出发最少经过多少条收费边
 
@@ -54,11 +64,11 @@ console.stdout.writeLine(paths.distances[3])
 
 ## a_star {#api-fef35e0b72ee4454f13f}
 
-源码：`src/stdlib/collections/graphs/shortest-path.el:144` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/shortest-path.el#L144)
+源码：`src/stdlib/collections/graphs/shortest-path.el:159` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/shortest-path.el#L159)
 
 返回从 start 到 goal 的路径，不可达返回 nil。与 Dijkstra 同样拒绝负权边。
 heuristic(vertex) 必须稳定、不改输入且不高估到目标的距离；有限非负，且目标处为零。
-不高估由调用方保证；不要求相邻顶点的估计一致。
+不高估由调用方保证；不要求相邻顶点的估计一致。此时顶点可反复重开，不能沿用 Dijkstra 的堆大小与工作量预算。
 
 ```el-signature
 export fn a_star(edges: WeightedEdge[], vertex_count: Number, start: Number, goal: Number, heuristic): GraphPath | nil_t

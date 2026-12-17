@@ -6,22 +6,22 @@
 
 ## 成员总览
 
-- [SearchInterrupted.reason](#api-a5e27f42e41e0a798bf0)
+- [SearchInterrupted.status](#api-98221e74d6e460844769)
 
 ## 逻辑搜索控制 {#api-c8725f29939f290a5c97}
 
-源码：`src/stdlib/logic/control.el:5` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/control.el#L5)
+源码：`src/stdlib/logic/control.el:6` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/control.el#L6)
 
 定义逻辑搜索的答案语义、搜索策略、预算和中断信息。
 
 ## SearchInterrupted {#api-f2eed514e7ad72951f31}
 
-源码：`src/stdlib/logic/control.el:69` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/control.el#L69)
+源码：`src/stdlib/logic/control.el:74` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/control.el#L74)
 
 搜索因预算耗尽或主动取消而中断时抛出的信息对象。
 
 ```el-signature
-export @assign(mode: "shared") class SearchInterrupted
+export @assign(mode: "shared") class SearchInterrupted extends Error
 ```
 
 ### 示例：捕获受限搜索中断
@@ -30,25 +30,25 @@ export @assign(mode: "shared") class SearchInterrupted
 // @external cursor: SearchCursor
 try { discard(cursor.next()) }
 catch (error: SearchInterrupted) {
-	console.stdout.writeLine(error.reason)
+	console.stdout.writeLine(error.message)
 }
 ```
 
-## SearchInterrupted.reason {#api-a5e27f42e41e0a798bf0}
+## SearchInterrupted.status {#api-98221e74d6e460844769}
 
-源码：`src/stdlib/logic/control.el:79` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/control.el#L79)
+源码：`src/stdlib/logic/control.el:88` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/control.el#L88)
 
-返回搜索中断的原因。搜索预算耗尽时为 `"limited"`，主动取消时为 `"cancelled"`。
+预算耗尽时为 .Limited，主动取消时为 .Cancelled。
 
 ```el-signature
-get reason(): Text
+get status(): SearchStatus
 ```
 
-**返回类型**：[`Text`](../text/text.md#api-6116e54b075df026a90a)
+**返回类型**：[`SearchStatus`](../../types.md#api-1ecfd32e74cf5d1efd73)
 
 ### 示例：读取中断原因
 
 ```el
-let interruption = SearchInterrupted("limited")
-let reason = interruption.reason
+let interruption = SearchInterrupted(.Limited)
+let reason = interruption.status
 ```

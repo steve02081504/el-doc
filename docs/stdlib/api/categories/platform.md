@@ -7,6 +7,12 @@
 | 模块 | 接口 |
 | --- | --- |
 | [platform/build.el](../modules/platform/build.md) | [debug_mode](../modules/platform/build.md#api-6627dfa1f08b2c8d69e4) |
+| [platform/dbus/dbus-address.el](../modules/platform/dbus/dbus-address.md) | 模块说明 |
+| [platform/dbus/dbus-auth.el](../modules/platform/dbus/dbus-auth.md) | 模块说明 |
+| [platform/dbus/dbus-body.el](../modules/platform/dbus/dbus-body.md) | 模块说明 |
+| [platform/dbus/dbus-header.el](../modules/platform/dbus/dbus-header.md) | 模块说明 |
+| [platform/dbus/dbus-session-linux.el](../modules/platform/dbus/dbus-session-linux.md) | 模块说明 |
+| [platform/dbus/dbus-wire.el](../modules/platform/dbus/dbus-wire.md) | 模块说明 |
 | [platform/embedded/register.el](../modules/platform/embedded/register.md) | [U8](../modules/platform/embedded/register.md#api-86e8d3e236ed444e4ebc)、[U32](../modules/platform/embedded/register.md#api-7426cc317fee3bd30c57) |
 | [platform/linux/allocation.el](../modules/platform/linux/allocation.md) | [native_allocate](../modules/platform/linux/allocation.md#api-722954afa51ff8e2ee59)、[native_release](../modules/platform/linux/allocation.md#api-8e0e19c5a2fad7e5e438) |
 | [platform/linux/libc.el](../modules/platform/linux/libc.md) | [NativeInt](../modules/platform/linux/libc.md#api-5fc2beb1be963b400238) |

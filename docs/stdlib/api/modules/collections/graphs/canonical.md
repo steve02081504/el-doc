@@ -18,10 +18,15 @@
 同颜色保持、同方向约定的两图同构，当且仅当键逐项相等。高度对称的输入仍可能需要指数搜索。
 
 ```el-signature
+@bounded(sizes: {v: vertex_count, e: edges.count}, memory: O(v^2 + e))
 export fn canonical_graph_labeling(edges: GraphEdge[], vertex_count: Number, directed: Bool = t, colors: Number[] | nil_t = nil): CanonicalGraph
 ```
 
 **返回类型**：[`CanonicalGraph`](../../../types.md#api-9fc8873b796b9a51e338)
+
+**复杂度预算（声明值，未验证）**：空间 `O(v^2 + e)`
+
+规模：`v = vertex_count`、`e = edges.count`
 
 ### 示例：把改过编号的有向图归到同一表示
 

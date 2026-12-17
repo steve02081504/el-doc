@@ -10,17 +10,16 @@
 
 在相邻差严格为 ±1 的数值序列上做 O(1) 区间最小值原下标查询。
 
-## plus_minus_rmq {#api-a9b09a48c1e38238e73b}
+## PlusMinusRmq {#api-46e6fe6afedea524a4b7}
 
-源码：`src/stdlib/collections/arrays/plus-minus-rmq.el:171` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/plus-minus-rmq.el#L171)
+源码：`src/stdlib/collections/arrays/plus-minus-rmq.el:40` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/plus-minus-rmq.el#L40)
 
 从相邻差严格为 ±1 的数值数组建立区间 argmin 索引。
 
 ```el-signature
-export fn plus_minus_rmq(values: Number[]): PlusMinusRmq
+@assign(mode: "shared")
+export class PlusMinusRmq
 ```
-
-**返回类型**：[`PlusMinusRmq`](../../../types.md#api-46e6fe6afedea524a4b7)
 
 **参数**：values 数值数组；构造时复制并检验相邻差。
 
@@ -31,7 +30,7 @@ export fn plus_minus_rmq(values: Number[]): PlusMinusRmq
 ### 示例：找区间内最左的最低点
 
 ```el
-let index = plus_minus_rmq(@[2, 1, 0, 1, 0])
+let index = PlusMinusRmq(@[2, 1, 0, 1, 0])
 console.stdout.writeLine(index.argmin(0, 5))
 ```
 ```text

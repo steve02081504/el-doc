@@ -12,7 +12,7 @@
 
 ## ColumnView {#api-1736e7fb6d2bc73dc0fc}
 
-源码：`src/stdlib/database/column-batch.el:52` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/column-batch.el#L52)
+源码：`src/stdlib/database/column-batch.el:53` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/column-batch.el#L53)
 
 访问列批中的一列及其缺失状态。所属批次关闭后，已有视图失效。
 
@@ -31,7 +31,7 @@ let top = view.lookup(0)
 
 ## ColumnBatch {#api-1bd2ba0b9ff66d8822db}
 
-源码：`src/stdlib/database/column-batch.el:74` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/column-batch.el#L74)
+源码：`src/stdlib/database/column-batch.el:75` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/column-batch.el#L75)
 
 拥有从普通行复制的列，或持有原生来源的列片段。
 

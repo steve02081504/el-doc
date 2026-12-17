@@ -12,7 +12,7 @@
 
 ## part {#api-fae160acc3595c76e137}
 
-源码：`src/stdlib/archives/binary.el:77` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/archives/binary.el#L77)
+源码：`src/stdlib/archives/binary.el:74` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/archives/binary.el#L74)
 
 复制归档输入中的一段八位字节。偏移从零开始，指定范围必须在输入内。
 

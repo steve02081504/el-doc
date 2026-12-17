@@ -12,17 +12,22 @@
 
 ## hopcroft_karp {#api-fe924954eb09207a4bd0}
 
-源码：`src/stdlib/collections/graphs/bipartite-matching.el:147` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/bipartite-matching.el#L147)
+源码：`src/stdlib/collections/graphs/bipartite-matching.el:153` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/bipartite-matching.el#L153)
 
 求二分图最大基数匹配。每一项为对侧顶点编号，未匹配时为 nil。
 顶点编号分别落在 [0, left_count) 和 [0, right_count)；越界时抛出 RangeError。
 平行边允许存在；最优匹配不唯一时，不保证具体配对顺序。
 
 ```el-signature
+@bounded(sizes: {l: left_count, r: right_count, e: edges.count}, time: O((l + r) * (l + r + e)), memory: O(l + r + e))
 export fn hopcroft_karp(edges: GraphEdge[], left_count: Number, right_count: Number): BipartiteMatching
 ```
 
 **返回类型**：[`BipartiteMatching`](../../../types.md#api-24556882adf540539f34)
+
+**复杂度预算（声明值，未验证）**：时间 `O((l + r) * (l + r + e))`；空间 `O(l + r + e)`
+
+规模：`l = left_count`、`r = right_count`、`e = edges.count`
 
 ### 示例：从三条候选边找到两对不冲突的匹配
 

@@ -168,7 +168,7 @@ const digit = Random(72).nextDits(1)
 ### 示例：从六个下标中选一个
 
 ```el
-let random = Random(42)
+let random = Random(72)
 let index = random.integer(6)
 ```
 
@@ -206,7 +206,7 @@ fn real(limit: Number = 1, ditCount: Number = default_unit_dits()): Number
 ### 示例：抽取小于一的非负数
 
 ```el
-let random = Random(42)
+let random = Random(72)
 let fraction = random.real()
 ```
 

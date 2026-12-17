@@ -18,7 +18,7 @@
 
 ```el-signature
 @infer(type: f_t | t_t)
-export @builtin:jahu:condition:truth class t_t
+export @builtin:jahu:condition:truth @assign(mode: "copy") class t_t
 ```
 
 ### 示例：声明真值类型
@@ -35,7 +35,7 @@ let confirmed: t_t = t
 
 ```el-signature
 @infer(type: f_t | t_t)
-export @builtin:jahu:condition:falsehood class f_t
+export @builtin:jahu:condition:falsehood @assign(mode: "copy") class f_t
 ```
 
 ### 示例：声明假值类型
@@ -52,7 +52,7 @@ let rejected: f_t = f
 
 ```el-signature
 @discardable
-export @builtin:jahu:condition:absence class nil_t
+export @builtin:jahu:condition:absence @assign(mode: "copy") class nil_t
 ```
 
 ### 示例：声明缺失结果

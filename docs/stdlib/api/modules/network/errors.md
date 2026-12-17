@@ -18,7 +18,7 @@
 
 ## NetworkError {#api-31d4ba2d25e2222391e9}
 
-源码：`src/stdlib/network/errors.el:16` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/errors.el#L16)
+源码：`src/stdlib/network/errors.el:17` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/errors.el#L17)
 
 表示网络连接、协议或平台网络操作失败。
 
@@ -35,7 +35,7 @@ catch (error: NetworkError) { console.stderr.writeLine(error.operation, ": ", er
 
 ## NetworkError.operation {#api-53e0c3fc1ec8e63196e5}
 
-源码：`src/stdlib/network/errors.el:24` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/errors.el#L24)
+源码：`src/stdlib/network/errors.el:25` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/errors.el#L25)
 
 发生失败的网络操作名称。
 
@@ -54,7 +54,7 @@ console.stderr.writeLine(error.operation)
 
 ## NetworkError.detail {#api-bba6955c6787070c5b63}
 
-源码：`src/stdlib/network/errors.el:32` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/errors.el#L32)
+源码：`src/stdlib/network/errors.el:33` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/errors.el#L33)
 
 描述失败原因的文本。
 
@@ -71,7 +71,7 @@ console.stderr.writeLine(error.detail)
 
 ## NetworkError.code {#api-0daf359682bcfc8d6e85}
 
-源码：`src/stdlib/network/errors.el:42` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/errors.el#L42)
+源码：`src/stdlib/network/errors.el:43` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/errors.el#L43)
 
 平台提供的可选错误代码；无特定代码时为 0。
 

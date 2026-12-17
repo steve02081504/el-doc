@@ -11,13 +11,13 @@
 
 ## 神经网络模型 {#api-36f84d954a69a30a4783}
 
-源码：`src/stdlib/neural-networks/model.el:10` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/model.el#L10)
+源码：`src/stdlib/neural-networks/model.el:11` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/model.el#L11)
 
 定义可组合的网络层、顺序模型、参数梯度计算与基础优化器接口。
 
 ## Linear {#api-f9616a28e08030b55cfb}
 
-源码：`src/stdlib/neural-networks/model.el:76` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/model.el#L76)
+源码：`src/stdlib/neural-networks/model.el:90` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/model.el#L90)
 
 创建全连接层，前向计算输入与转置权重的矩阵积并加上偏置。
 
@@ -45,7 +45,7 @@ console.stdout.writeLine(layer.input, " -> ", layer.output)
 
 ## ReLU {#api-f46f2b7a970cd6420534}
 
-源码：`src/stdlib/neural-networks/model.el:87` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/model.el#L87)
+源码：`src/stdlib/neural-networks/model.el:101` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/model.el#L101)
 
 创建逐元素整流线性单元层，将负值变为零。
 
@@ -65,7 +65,7 @@ let layer = ReLU()
 
 ## Sequential {#api-3de3a8b723127e06dd74}
 
-源码：`src/stdlib/neural-networks/model.el:148` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/model.el#L148)
+源码：`src/stdlib/neural-networks/model.el:162` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/model.el#L162)
 
 创建按顺序应用层列表的模型类型，可选择元素类型和参数存储类型。
 
@@ -92,7 +92,7 @@ let model = Network(@[Linear(2, 4), ReLU(), Linear(4, 1)], seed: 1)
 
 ## Sequential.forward {#api-daa36f8828e242c94dc1}
 
-源码：`src/stdlib/neural-networks/model.el:458` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/model.el#L458)
+源码：`src/stdlib/neural-networks/model.el:472` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/model.el#L472)
 
 依次执行模型中的各层并返回前向结果；Linear 使用权重转置与偏置，ReLU 对负值置零。
 
@@ -100,7 +100,7 @@ let model = Network(@[Linear(2, 4), ReLU(), Linear(4, 1)], seed: 1)
 fn forward(input: Values, syncBatchNorm: any = nil): Values
 ```
 
-**返回类型**：[`Values`](../../types.md#api-9e63fa98172bded718e6)
+**返回类型**：[`Values`](../../types.md#api-616bc7322a31d25cb96c)
 
 **参数**：input 形状符合首层输入特征数的张量。
 
@@ -119,7 +119,7 @@ let prediction = model.forward(sampleBatch)
 
 ## Sequential.valueAndGrad {#api-b110e0a242d250ad6166}
 
-源码：`src/stdlib/neural-networks/model.el:556` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/model.el#L556)
+源码：`src/stdlib/neural-networks/model.el:570` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/model.el#L570)
 
 对模型闭包返回的标量损失求值并计算模型参数梯度。
 

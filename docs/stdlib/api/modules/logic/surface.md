@@ -12,7 +12,7 @@
 
 ## rules {#api-bc0f4317802278bb03e0}
 
-源码：`src/stdlib/logic/surface.el:1385` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/surface.el#L1385)
+源码：`src/stdlib/logic/surface.el:1399` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/surface.el#L1399)
 
 声明关系与规则的逻辑程序语法；关系体支持事实、规则、入口及逻辑目标。
 
@@ -28,7 +28,7 @@ let people = rules { relation person(name) from @[@["Ada"]] }
 
 ## search {#api-ee82dd39cb36e9d1e6cc}
 
-源码：`src/stdlib/logic/surface.el:1403` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/surface.el#L1403)
+源码：`src/stdlib/logic/surface.el:1417` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/surface.el#L1417)
 
 在逻辑程序中声明查询目标，并生成可枚举答案的搜索值。
 

@@ -12,14 +12,19 @@
 
 ## heap_sort {#api-e67876bf6dfecec00dc5}
 
-源码：`src/stdlib/collections/sorting/comparison.el:47` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sorting/comparison.el#L47)
+源码：`src/stdlib/collections/sorting/comparison.el:51` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sorting/comparison.el#L51)
 
 使用堆排序重排输入；不保证相等元素的原有顺序。
 
 ```el-signature
 @discardable
+@bounded(sizes: {m: values.count}, time: O(m * log(m)), memory: O(1))
 export fn heap_sort(values, less = (left, right) => left < right)
 ```
+
+**复杂度预算（声明值，未验证）**：时间 `O(m * log(m))`；空间 `O(1)`
+
+规模：`m = values.count`
 
 **参数**：values 可按下标读取和写入的序列；排序会改写它。
 
@@ -40,14 +45,19 @@ heap_sort(values)
 
 ## merge_sort {#api-e461cf7a9724a50ce3a7}
 
-源码：`src/stdlib/collections/sorting/comparison.el:88` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sorting/comparison.el#L88)
+源码：`src/stdlib/collections/sorting/comparison.el:95` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sorting/comparison.el#L95)
 
 使用缓冲区执行稳定归并排序。
 
 ```el-signature
 @discardable
+@bounded(sizes: {m: values.count}, time: O(m * log(m)), memory: O(m))
 export fn merge_sort(values, less = (left, right) => left < right)
 ```
+
+**复杂度预算（声明值，未验证）**：时间 `O(m * log(m))`；空间 `O(m)`
+
+规模：`m = values.count`
 
 **参数**：values 可按下标读取和写入的序列；排序会改写它。
 
@@ -68,14 +78,19 @@ merge_sort(values)
 
 ## in_place_merge_sort {#api-2def1356afd383db0a39}
 
-源码：`src/stdlib/collections/sorting/comparison.el:156` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sorting/comparison.el#L156)
+源码：`src/stdlib/collections/sorting/comparison.el:167` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sorting/comparison.el#L167)
 
 使用旋转归并执行稳定排序。
 
 ```el-signature
 @discardable
+@bounded(sizes: {m: values.count}, time: O(m^2), memory: O(log(m)))
 export fn in_place_merge_sort(values, less = (left, right) => left < right)
 ```
+
+**复杂度预算（声明值，未验证）**：时间 `O(m^2)`；空间 `O(log(m))`
+
+规模：`m = values.count`
 
 **参数**：values 可按下标读取和写入的序列；排序会改写它。
 
@@ -96,14 +111,19 @@ in_place_merge_sort(values)
 
 ## quick_sort {#api-d585d22a1fa3c4fed027}
 
-源码：`src/stdlib/collections/sorting/comparison.el:190` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sorting/comparison.el#L190)
+源码：`src/stdlib/collections/sorting/comparison.el:204` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sorting/comparison.el#L204)
 
 使用末元素作为枢轴的快速排序；不保证相等元素的原有顺序。
 
 ```el-signature
 @discardable
+@bounded(sizes: {m: values.count}, time: O(m^2), memory: O(m))
 export fn quick_sort(values, less = (left, right) => left < right)
 ```
+
+**复杂度预算（声明值，未验证）**：时间 `O(m^2)`；空间 `O(m)`
+
+规模：`m = values.count`
 
 **参数**：values 可按下标读取和写入的序列；排序会改写它。
 
@@ -124,14 +144,19 @@ quick_sort(values)
 
 ## intro_sort {#api-25406c1973ccd1e25d1e}
 
-源码：`src/stdlib/collections/sorting/comparison.el:228` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sorting/comparison.el#L228)
+源码：`src/stdlib/collections/sorting/comparison.el:244` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sorting/comparison.el#L244)
 
 结合快速排序、插入排序和堆排序重排输入；不保证相等元素的原有顺序。
 
 ```el-signature
 @discardable
+@bounded(sizes: {m: values.count}, time: O(m * log(m)), memory: O(log(m)))
 export fn intro_sort(values, less = (left, right) => left < right)
 ```
+
+**复杂度预算（声明值，未验证）**：时间 `O(m * log(m))`；空间 `O(log(m))`
+
+规模：`m = values.count`
 
 **参数**：values 可按下标读取和写入的序列；排序会改写它。
 

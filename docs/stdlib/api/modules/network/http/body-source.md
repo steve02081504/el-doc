@@ -16,7 +16,7 @@
 
 ## HttpBodySource {#api-109e53e24f045ef65a0b}
 
-源码：`src/stdlib/network/http/body-source.el:95` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/body-source.el#L95)
+源码：`src/stdlib/network/http/body-source.el:97` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/body-source.el#L97)
 
 内部的 HTTP 正文运输基类。复制响应头元数据，具体读取与关闭由子类实现；调用方须串行访问。
 
@@ -38,7 +38,7 @@ console.stdout.writeLine(source.status)
 
 ## HttpBodySource.remainingBytesHint {#api-2f00435080e9cded2b3e}
 
-源码：`src/stdlib/network/http/body-source.el:120` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/body-source.el#L120)
+源码：`src/stdlib/network/http/body-source.el:122` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/body-source.el#L122)
 
 无需读取运输层即可取得尚未交付的 HTTP 正文字节提示。失败后的来源返回 nil。
 

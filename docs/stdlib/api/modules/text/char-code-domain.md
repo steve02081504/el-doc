@@ -12,11 +12,12 @@
 
 ## charCodes {#api-9c6be49dfdc7902f40c7}
 
-源码：`src/stdlib/text/char-code-domain.el:80` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/char-code-domain.el#L80)
+源码：`src/stdlib/text/char-code-domain.el:85` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/char-code-domain.el#L85)
 
 返回接受文本中已出现的字符值的不可变域。字符的存储位宽不影响成员资格。
 
 ```el-signature
+@valueDomain(role: "characters")
 export fn charCodes(text: Text): CharCodeDomain
 ```
 

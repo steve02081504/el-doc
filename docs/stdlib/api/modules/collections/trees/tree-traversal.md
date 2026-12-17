@@ -28,14 +28,14 @@ let error = SubtreeIntervalError("dataDiagnostics.subtreeNodeKey")
 throw error
 ```
 
-## tree_node_count {#api-a1b0b41129f878566799}
+## checkedTreeCount {#api-f9f0fde10644da117043}
 
-源码：`src/stdlib/collections/trees/tree-traversal.el:39` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/trees/tree-traversal.el#L39)
+源码：`src/stdlib/collections/trees/tree-traversal.el:30` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/trees/tree-traversal.el#L30)
 
 校验并返回树索引的节点键上界。
 
 ```el-signature
-export fn tree_node_count(count: Number): Number
+export fn checkedTreeCount(count: Number): Number
 ```
 
 **返回类型**：[`Number`](../../number/number.md#api-3cc24d3ef702e8652fb4)
@@ -45,20 +45,20 @@ export fn tree_node_count(count: Number): Number
 ### 示例：校验三个节点
 
 ```el
-console.stdout.writeLine(tree_node_count(3))
+console.stdout.writeLine(checkedTreeCount(3))
 ```
 ```text
 3
 ```
 
-## tree_node_key {#api-448ba0c99e25940c7132}
+## checkedTreeKey {#api-e1f781156365115a0c42}
 
-源码：`src/stdlib/collections/trees/tree-traversal.el:51` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/trees/tree-traversal.el#L51)
+源码：`src/stdlib/collections/trees/tree-traversal.el:45` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/trees/tree-traversal.el#L45)
 
 校验并返回 [0, count) 内的稳定整数节点键。
 
 ```el-signature
-export fn tree_node_key(key: Number, count: Number): Number
+export fn checkedTreeKey(key: Number, count: Number): Number
 ```
 
 **返回类型**：[`Number`](../../number/number.md#api-3cc24d3ef702e8652fb4)
@@ -68,21 +68,21 @@ export fn tree_node_key(key: Number, count: Number): Number
 ### 示例：校验最后一个有效键
 
 ```el
-console.stdout.writeLine(tree_node_key(2, 3))
+console.stdout.writeLine(checkedTreeKey(2, 3))
 ```
 ```text
 2
 ```
 
-## tree_dfs_events {#api-1e880ea408abc13e01b7}
+## visitTreeDepthFirst {#api-61523f44c56a70f3c150}
 
-源码：`src/stdlib/collections/trees/tree-traversal.el:76` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/trees/tree-traversal.el#L76)
+源码：`src/stdlib/collections/trees/tree-traversal.el:73` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/trees/tree-traversal.el#L73)
 
 用迭代事件栈遍历根可达的稳定整数键树；进入和退出各报告一次。
 事件顺序保证先报告父节点的进入、再报告其子节点事件，最后报告父节点的退出。
 
 ```el-signature
-export fn tree_dfs_events(count: Number, root: Number, childrenOf: fn(key: Number): Number[], visit: fn(key: Number, parent: Number, entering: Bool): nil_t): Number
+export fn visitTreeDepthFirst(count: Number, root: Number, childrenOf: fn(key: Number): Number[], visit: fn(key: Number, parent: Number, entering: Bool): nil_t): Number
 ```
 
 **返回类型**：[`Number`](../../number/number.md#api-3cc24d3ef702e8652fb4)
@@ -103,7 +103,7 @@ export fn tree_dfs_events(count: Number, root: Number, childrenOf: fn(key: Numbe
 
 ```el
 let children: Number[][] = @[@[1], @[]]
-let count = tree_dfs_events(2, 0, (key: Number): Number[] => children[key], (key: Number, parent: Number, entering: Bool): nil_t => {
+let count = visitTreeDepthFirst(2, 0, (key: Number): Number[] => children[key], (key: Number, parent: Number, entering: Bool): nil_t => {
 	if (entering) console.stdout.writeLine(key)
 	return nil
 })

@@ -64,7 +64,7 @@ result.close()
 
 ## finiteQuery {#api-586cef9f047eb9613e32}
 
-源码：`src/stdlib/queries/index.el:390` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/queries/index.el#L390)
+源码：`src/stdlib/queries/index.el:380` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/queries/index.el#L380)
 
 把有限输入复制成查询快照，并在查询执行时再次用 copyRow 交付独立结果。可变行需要提供适当的复制函数。
 

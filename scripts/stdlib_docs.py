@@ -24,23 +24,34 @@ class DocumentationError(ValueError):
 	pass
 
 
-def tokens(source):
+COMMENT_START = re.compile(r"(?<![^ \t\r\n])(?://[/!]?|/\*\*?)(?=[ \t\r\n]|\Z)")
+LINE_END = re.compile(r"[^\r\n]*")
+
+
+def tokens(source, position=0):
 	"""Yield (kind, text, start, end); keep literals opaque and comments distinct."""
-	pattern = re.compile(r'\s+|//[^\n]*|/\*[\s\S]*?\*/|(?P<raw>#+)"|[\w]+|.', re.UNICODE)
-	position = 0
+	pattern = re.compile(r'\s+|(?P<raw>#+)"|[\w]+|.', re.UNICODE)
+	if position == 0 and source.startswith("#!"):
+		position = LINE_END.match(source).end()
+		yield "comment", source[:position], 0, position
 	previous = ""
 	while position < len(source):
 		match = pattern.match(source, position)
 		text = match.group()
 		end = match.end()
 		kind = "code"
-		if source.startswith("/*", position) and not text.startswith("/*"):
-			raise DocumentationError("unterminated block comment")
+		marker = COMMENT_START.match(source, position) if text == "/" else None
 		if text.isspace():
 			kind = "space"
-		elif text.startswith("//"):
-			kind = "doc" if text.startswith(("///", "//!")) and not source[source.rfind("\n", 0, position) + 1:position].strip() else "comment"
-		elif text.startswith("/*"):
+		elif marker and marker.group().startswith("//"):
+			end = LINE_END.match(source, marker.end()).end()
+			line_start = max(source.rfind("\n", 0, position), source.rfind("\r", 0, position)) + 1
+			kind = "doc" if marker.group() in ("///", "//!") and not source[line_start:position].strip() else "comment"
+		elif marker:
+			close = source.find("*/", marker.end())
+			if close < 0:
+				raise DocumentationError("unterminated block comment")
+			end = close + 2
 			kind = "comment"
 		elif match.group("raw"):
 			closing = '"' + match.group("raw")
@@ -120,11 +131,11 @@ def quoted_end(source, start):
 		if quote == "`" and source.startswith("${", position):
 			# Tokenize interpolation so nested strings/templates cannot close the outer one.
 			depth = 1
-			for kind, text, _, end in tokens(source[position + 2:]):
+			for kind, text, _, end in tokens(source, position + 2):
 				if kind == "code" and text in ("{", "}"):
 					depth += 1 if text == "{" else -1
 					if depth == 0:
-						position += 2 + end
+						position = end
 						break
 			else:
 				raise DocumentationError("unterminated template interpolation")
@@ -183,7 +194,7 @@ def initializer_expression(sig, source, line, name):
 	stack = []
 	last = None
 	pairs = {")": "(", "]": "[", "}": "{"}
-	for kind, text, offset, end in tokens(source[begin:]):
+	for kind, text, offset, end in tokens(source, begin):
 		if kind == "space" and "\n" in text and not stack:
 			break
 		if kind in ("comment", "doc") and not stack:
@@ -199,10 +210,10 @@ def initializer_expression(sig, source, line, name):
 			last = (text, end)
 	if stack or not last or last[0] in ("+", "-", "*", "/", ".", "=", "&", "|", "^", ":", "?", "<", ">", "!"):
 		return None
-	result = source[begin:begin + last[1]].strip()
+	result = source[begin:last[1]].strip()
 	# A following operator can continue an expression across a newline.
-	rest = source[begin + last[1]:].lstrip()
-	if not rest.startswith(("//", "/*")) and rest.startswith((".", "+", "-", "*", "/", "&", "|", "^")):
+	rest = source[last[1]:].lstrip()
+	if not COMMENT_START.match(source, len(source) - len(rest)) and rest.startswith((".", "+", "-", "*", "/", "&", "|", "^")):
 		return None
 	return result or None
 
@@ -231,13 +242,13 @@ def declaration_metadata(sig, source, declaration_line, name):
 			start = tail.find("(")
 			if start >= 0:
 				depth = 0
-				for kind, text, _, end in tokens(tail[start:]):
+				for kind, text, _, end in tokens(tail, start):
 					if kind != "code": continue
 					if text == "(": depth += 1
 					elif text == ")":
 						depth -= 1
 						if depth == 0:
-							match = re.fullmatch(r"\s*:\s*(.+)", tail[start + end:], re.S)
+							match = re.fullmatch(r"\s*:\s*(.+)", tail[end:], re.S)
 							break
 		if match:
 			return_type = match.group(1).strip()
@@ -839,6 +850,10 @@ def extract(source, path):
 				raise DocumentationError(f"{path}:{line + len(lines)}: {marker} indentation must match the documentation block")
 			lines.append(stream[index + 1][1][3:].removeprefix(" "))
 			index += 2
+		# Only explicitly tagged groups publish API entries. Plain declaration
+		# documentation still belongs to EL, even without a website entry.
+		if not any(line_text.lstrip().startswith("@") for line_text in lines):
+			continue
 		try:
 			entry = parse_comment(lines, line)
 			if (entry["kind"] == "module") != (marker == "//!"):

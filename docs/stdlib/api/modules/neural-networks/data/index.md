@@ -16,13 +16,13 @@
 
 ## 神经网络数据加载 {#api-5723adb17123dbcbdba2}
 
-源码：`src/stdlib/neural-networks/data/index.el:8` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/data/index.el#L8)
+源码：`src/stdlib/neural-networks/data/index.el:9` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/data/index.el#L9)
 
 提供数据集快照、采样器、批次整理与可保存游标的数据加载器。
 
 ## Dataset {#api-3357d451b8096d9150b6}
 
-源码：`src/stdlib/neural-networks/data/index.el:38` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/data/index.el#L38)
+源码：`src/stdlib/neural-networks/data/index.el:39` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/data/index.el#L39)
 
 创建拥有样本快照的数据集类型；map 在被请求时执行变换。
 
@@ -47,7 +47,7 @@ let first = dataset.at(0)
 
 ## Sampler {#api-4b5c3036774cf3474e52}
 
-源码：`src/stdlib/neural-networks/data/index.el:82` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/data/index.el#L82)
+源码：`src/stdlib/neural-networks/data/index.el:83` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/data/index.el#L83)
 
 创建可复现的样本索引采样器，支持打乱、分布式分片和游标快照。
 
@@ -79,7 +79,7 @@ let first = sampler.peek()
 
 ## Sampler.remainingHint {#api-dcd92b87b2eed0591ae0}
 
-源码：`src/stdlib/neural-networks/data/index.el:113` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/data/index.el#L113)
+源码：`src/stdlib/neural-networks/data/index.el:114` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/data/index.el#L114)
 
 返回剩余样本索引数，不遍历或重建采样顺序。
 
@@ -100,7 +100,7 @@ console.stdout.writeLine(sampler.remainingHint().exact)
 
 ## DataLoader {#api-e8831068236aaaf353d3}
 
-源码：`src/stdlib/neural-networks/data/index.el:152` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/data/index.el#L152)
+源码：`src/stdlib/neural-networks/data/index.el:153` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/data/index.el#L153)
 
 创建按 Sampler 索引批次读取 Dataset 的数据加载器类型。
 
@@ -128,7 +128,7 @@ let firstBatch = loader.next()
 
 ## DataLoader.hasNext {#api-58e98b45921aef94fd81}
 
-源码：`src/stdlib/neural-networks/data/index.el:171` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/data/index.el#L171)
+源码：`src/stdlib/neural-networks/data/index.el:172` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/data/index.el#L172)
 
 指示是否还有满足 dropLast 设置的数据可组成下一批。
 
@@ -149,7 +149,7 @@ while (loader.hasNext) consumeBatch(loader.next())
 
 ## DataLoader.remainingHint {#api-dc9875766697337a8ce3}
 
-源码：`src/stdlib/neural-networks/data/index.el:182` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/data/index.el#L182)
+源码：`src/stdlib/neural-networks/data/index.el:183` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/data/index.el#L183)
 
 返回按 dropLast 设置可提交的剩余批数，不读取样本或调用整理器。
 
@@ -171,7 +171,7 @@ console.stdout.writeLine(loader.remainingHint().exact)
 
 ## DataLoader.save {#api-e9c87836c8629fb1669a}
 
-源码：`src/stdlib/neural-networks/data/index.el:190` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/data/index.el#L190)
+源码：`src/stdlib/neural-networks/data/index.el:191` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/data/index.el#L191)
 
 返回可用于恢复当前采样进度的状态快照。
 
@@ -191,7 +191,7 @@ let state = loader.save()
 
 ## DataLoader.restore {#api-45d2fb6c47561221639f}
 
-源码：`src/stdlib/neural-networks/data/index.el:200` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/data/index.el#L200)
+源码：`src/stdlib/neural-networks/data/index.el:201` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/data/index.el#L201)
 
 将加载器游标恢复到兼容的采样状态。
 
@@ -214,7 +214,7 @@ loader.restore(state)
 
 ## DataLoader.next~collate {#api-d4dc9ac658fe6e9c968a}
 
-源码：`src/stdlib/neural-networks/data/index.el:211` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/data/index.el#L211)
+源码：`src/stdlib/neural-networks/data/index.el:212` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/data/index.el#L212)
 
 读取下一批样本，先交给 collate 整理；整理成功后才前进采样游标。
 
@@ -236,7 +236,7 @@ let batch = loader.next(samples => samples)
 
 ## DataLoader.next~samples {#api-4232412f3e2beb1e4a64}
 
-源码：`src/stdlib/neural-networks/data/index.el:227` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/data/index.el#L227)
+源码：`src/stdlib/neural-networks/data/index.el:228` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/data/index.el#L228)
 
 读取下一批样本并直接返回样本数组，不执行自定义整理。
 
@@ -244,7 +244,7 @@ let batch = loader.next(samples => samples)
 fn next(): sample[]
 ```
 
-**返回类型**：[`sample`](../../../types.md#api-c35d992647c13a7abf9a)[]
+**返回类型**：[`sample`](../../../types.md#api-b1bbf8baf77a74214891)[]
 
 **返回值**：下一批原始样本数组。
 

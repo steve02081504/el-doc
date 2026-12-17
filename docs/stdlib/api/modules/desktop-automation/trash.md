@@ -12,7 +12,7 @@
 
 ## listDesktopTrash {#api-f5ac7ac6316e8fab64d6}
 
-源码：`src/stdlib/desktop-automation/trash.el:53` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/desktop-automation/trash.el#L53)
+源码：`src/stdlib/desktop-automation/trash.el:57` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/desktop-automation/trash.el#L57)
 
 返回 Linux 桌面回收站当前直接条目的 URI。后端可能复用 URI。
 

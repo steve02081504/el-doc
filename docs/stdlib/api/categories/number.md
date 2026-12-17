@@ -16,4 +16,5 @@
 | [number/integer.el](../modules/number/integer.md) | [Integer](../modules/number/integer.md#api-5576cb3365ff716689cd)、[UnsignedInteger](../modules/number/integer.md#api-18d50d7b9b00bc84279f) |
 | [number/native-float.el](../modules/number/native-float.md) | [canRepresentExactly](../modules/number/native-float.md#api-4ba6311e8edff7e59788) |
 | [number/number.el](../modules/number/number.md) | [unbounded](../modules/number/number.md#api-db75efcb59f6dbd40ec8)、[Number~type](../modules/number/number.md#api-3cc24d3ef702e8652fb4)、[Number~constraints](../modules/number/number.md#api-ad6f905ba12a9a7c223e) |
+| [number/rational-value-domain.el](../modules/number/rational-value-domain.md) | 模块说明 |
 | [number/working-float.el](../modules/number/working-float.md) | [WorkingFloat](../modules/number/working-float.md#api-c2c00a6f77d95afbdb5e) |

@@ -7,7 +7,7 @@
 | 模块 | 接口 |
 | --- | --- |
 | [logic/cells.el](../modules/logic/cells.md) | [cells](../modules/logic/cells.md#api-ee38b3806841246b092d)、[indexed](../modules/logic/cells.md#api-9579fa3a10ddeaf51a8a) |
-| [logic/control.el](../modules/logic/control.md) | [SearchInterrupted](../modules/logic/control.md#api-f2eed514e7ad72951f31)、[SearchInterrupted.reason](../modules/logic/control.md#api-a5e27f42e41e0a798bf0) |
+| [logic/control.el](../modules/logic/control.md) | [SearchInterrupted](../modules/logic/control.md#api-f2eed514e7ad72951f31)、[SearchInterrupted.status](../modules/logic/control.md#api-98221e74d6e460844769) |
 | [logic/goal.el](../modules/logic/goal.md) | [unify](../modules/logic/goal.md#api-dcdf93cd11ed18b33734)、[dif](../modules/logic/goal.md#api-c04632f30e82c884636e)、[call](../modules/logic/goal.md#api-ba744e200119324d52ac)、[all](../modules/logic/goal.md#api-064c6979924b05a1874a)、[choice](../modules/logic/goal.md#api-6e9cf1260ffb06318a44)、[scope](../modules/logic/goal.md#api-7172aaca103c45ba56a1) |
 | [logic/proof-conflict.el](../modules/logic/proof-conflict.md) | [checkProofConflict](../modules/logic/proof-conflict.md#api-ec7f2befb75a09d9dd76) |
 | [logic/search.el](../modules/logic/search.md) | [PreparedSearch](../modules/logic/search.md#api-903be40199787b3f4b1f)、[GroundSearch](../modules/logic/search.md#api-7a238a9cc648b83300d3)、[GroundCursor](../modules/logic/search.md#api-5942ab836ae0713bf70d)、[GroundCursor.next](../modules/logic/search.md#api-9a2563bdfb8e857f0b0f)、[SearchCursor](../modules/logic/search.md#api-09b5771e54c5c1923052)、[SearchCursor.next](../modules/logic/search.md#api-d6a4b9be8fcbef392bec) |

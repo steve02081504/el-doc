@@ -12,7 +12,7 @@
 
 ## hex_of {#api-975da127782d4897dfeb}
 
-源码：`src/stdlib/text/encoding/hex.el:17` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/encoding/hex.el#L17)
+源码：`src/stdlib/text/encoding/hex.el:18` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/encoding/hex.el#L18)
 
 将字节数组编码为小写十六进制文本。
 
@@ -33,7 +33,7 @@ let encoded = hex_of(@[0, 255])
 
 ## hex_bytes {#api-56dd94f4a57641f15696}
 
-源码：`src/stdlib/text/encoding/hex.el:38` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/encoding/hex.el#L38)
+源码：`src/stdlib/text/encoding/hex.el:42` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/encoding/hex.el#L42)
 
 将偶数长度的十六进制文本解码为字节数组。
 

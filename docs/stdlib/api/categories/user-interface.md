@@ -10,6 +10,7 @@
 | [user-interface/drawing.el](../modules/user-interface/drawing.md) | [PaintTheme](../modules/user-interface/drawing.md#api-4be1353cf98b66267dcf)、[darkPaintTheme](../modules/user-interface/drawing.md#api-507fa392da014efe2281) |
 | [user-interface/frame-export.el](../modules/user-interface/frame-export.md) | 模块说明 |
 | [user-interface/frame-inspection.el](../modules/user-interface/frame-inspection.md) | 模块说明 |
+| [user-interface/frame-motion.el](../modules/user-interface/frame-motion.md) | 模块说明 |
 | [user-interface/frame-replay.el](../modules/user-interface/frame-replay.md) | 模块说明 |
 | [user-interface/grid-view.el](../modules/user-interface/grid-view.md) | [dataView](../modules/user-interface/grid-view.md#api-f2ebc0934aca73231ec0) |
 | [user-interface/gui-surface.el](../modules/user-interface/gui-surface.md) | 模块说明 |

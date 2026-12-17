@@ -17,7 +17,9 @@
 | [game/circuit-buses.el](../modules/game/circuit-buses.md) | [CircuitBus](../modules/game/circuit-buses.md#api-a45d1ec52d36f1691546)、[ClockedBusCircuit](../modules/game/circuit-buses.md#api-cffd5138cae62313fccc) |
 | [game/circuit-jit.el](../modules/game/circuit-jit.md) | 模块说明 |
 | [game/circuits.el](../modules/game/circuits.md) | [CircuitOperation](../modules/game/circuits.md#api-82ad24a1ad74d47e72ab)、[CircuitGate](../modules/game/circuits.md#api-8a0a465d4962cf4e8aac)、[CombinationalCircuitInstance](../modules/game/circuits.md#api-155e927f67b2a53e1a0f)、[CombinationalCircuit](../modules/game/circuits.md#api-29e0452944cef243dc55)、[CircuitRegister](../modules/game/circuits.md#api-b48486952d990ac17762)、[ClockedCircuitInstance](../modules/game/circuits.md#api-7681f724532e71d256bb)、[ClockedCircuit](../modules/game/circuits.md#api-c542a927ee91ad7e4e2d) |
+| [game/continuous-world.el](../modules/game/continuous-world.md) | 模块说明 |
 | [game/convex-sweep.el](../modules/game/convex-sweep.md) | 模块说明 |
+| [game/crowd.el](../modules/game/crowd.md) | 模块说明 |
 | [game/deformable-bounds.el](../modules/game/deformable-bounds.md) | [SurfaceBounds](../modules/game/deformable-bounds.md#api-3a3ab55fba6dd056be26)、[deformableFaceBounds](../modules/game/deformable-bounds.md#api-f53d51330592d4309cbf)、[deformablePointBounds](../modules/game/deformable-bounds.md#api-b3ccdaa400b5c14d4d4e)、[DeformableBoundsHierarchy](../modules/game/deformable-bounds.md#api-f64dd1950884bec9d1df)、[DeformableBoundsHierarchy.candidates](../modules/game/deformable-bounds.md#api-071d22bebef06187258c) |
 | [game/deformable-contact.el](../modules/game/deformable-contact.md) | [recoverInitialDeformableOverlap](../modules/game/deformable-contact.md#api-fb66fa3ccbc1571dc4de)、[solveDeformableMaterial](../modules/game/deformable-contact.md#api-ea25f739302f387e9b64)、[DeformableImpact](../modules/game/deformable-contact.md#api-4e959c6d229ee586b649)、[DeformableImpact.apply](../modules/game/deformable-contact.md#api-00515eba52fadb604898)、[findDeformableImpact](../modules/game/deformable-contact.md#api-e1645b9b2888419a68c9)、[DeformableContactState](../modules/game/deformable-contact.md#api-4c7966c659195c31dc9b)、[solveDeformableContact](../modules/game/deformable-contact.md#api-7362a0c0ee49d777979d) |
 | [game/deformable-edge-sweep.el](../modules/game/deformable-edge-sweep.md) | 模块说明 |
@@ -35,7 +37,7 @@
 | [game/gate-http.el](../modules/game/gate-http.md) | 模块说明 |
 | [game/gate-network.el](../modules/game/gate-network.md) | 模块说明 |
 | [game/geometry-2d.el](../modules/game/geometry-2d.md) | 模块说明 |
-| [game/geometry-3d.el](../modules/game/geometry-3d.md) | [Vec3](../modules/game/geometry-3d.md#api-c2b766897515d547b014)、[Rotation](../modules/game/geometry-3d.md#api-1aec5f9ef54dd1da4110)、[RotationPath](../modules/game/geometry-3d.md#api-4b6360e8321ff5f3f885)、[RotationPath.sample](../modules/game/geometry-3d.md#api-5620dbc0333c14593393)、[RotationPath.angularVelocity](../modules/game/geometry-3d.md#api-2004bf43dc97c05006e7)、[RotationPath.chordDeviation](../modules/game/geometry-3d.md#api-8e5c7d4ad8721a43c5a6)、[Pose](../modules/game/geometry-3d.md#api-eb5bcee154da09e0a13a)、[Ray](../modules/game/geometry-3d.md#api-e4b1fff82bc09b6b9e5d) |
+| [game/geometry-3d.el](../modules/game/geometry-3d.md) | [Rotation](../modules/game/geometry-3d.md#api-1aec5f9ef54dd1da4110)、[RotationPath](../modules/game/geometry-3d.md#api-4b6360e8321ff5f3f885)、[RotationPath.sample](../modules/game/geometry-3d.md#api-5620dbc0333c14593393)、[RotationPath.angularVelocity](../modules/game/geometry-3d.md#api-2004bf43dc97c05006e7)、[RotationPath.chordDeviation](../modules/game/geometry-3d.md#api-8e5c7d4ad8721a43c5a6)、[Pose](../modules/game/geometry-3d.md#api-eb5bcee154da09e0a13a)、[Ray](../modules/game/geometry-3d.md#api-e4b1fff82bc09b6b9e5d) |
 | [game/haptics.el](../modules/game/haptics.md) | 模块说明 |
 | [game/input-browser.el](../modules/game/input-browser.md) | 模块说明 |
 | [game/input-linux.el](../modules/game/input-linux.md) | 模块说明 |
@@ -47,10 +49,13 @@
 | [game/planetary-history.el](../modules/game/planetary-history.md) | 模块说明 |
 | [game/planetary-material.el](../modules/game/planetary-material.md) | 模块说明 |
 | [game/planetary-motion.el](../modules/game/planetary-motion.md) | 模块说明 |
+| [game/portal-view.el](../modules/game/portal-view.md) | 模块说明 |
+| [game/portal.el](../modules/game/portal.md) | 模块说明 |
 | [game/preview-build.el](../modules/game/preview-build.md) | 模块说明 |
 | [game/preview.el](../modules/game/preview.md) | 模块说明 |
 | [game/reference-frame.el](../modules/game/reference-frame.md) | [FrameMotion](../modules/game/reference-frame.md#api-04a43fbb8dbf1abc0171) |
 | [game/reference-raster-3d.el](../modules/game/reference-raster-3d.md) | [Camera3D](../modules/game/reference-raster-3d.md#api-1639f5b40c14f3432cab) |
+| [game/region-islands.el](../modules/game/region-islands.md) | 模块说明 |
 | [game/rigid-3d.el](../modules/game/rigid-3d.md) | 模块说明 |
 | [game/session.el](../modules/game/session.md) | 模块说明 |
 | [game/static-glb.el](../modules/game/static-glb.md) | 模块说明 |
@@ -61,6 +66,8 @@
 | [game/training-sensors.el](../modules/game/training-sensors.md) | 模块说明 |
 | [game/training.el](../modules/game/training.md) | 模块说明 |
 | [game/two-dimensional.el](../modules/game/two-dimensional.md) | 模块说明 |
+| [game/view.el](../modules/game/view.md) | 模块说明 |
 | [game/wired-memory.el](../modules/game/wired-memory.md) | 模块说明 |
 | [game/world-3d.el](../modules/game/world-3d.md) | [SceneConnection](../modules/game/world-3d.md#api-8889b5751b67a093ff79)、[SceneTemplate](../modules/game/world-3d.md#api-4cacd23b71bdf5390e6e)、[SceneInstance](../modules/game/world-3d.md#api-65e323cd4b86954427ab)、[QueryFilter](../modules/game/world-3d.md#api-aad94b3fa3f176d817ab)、[WorldSnapshot](../modules/game/world-3d.md#api-db90523e1d6796eafb2e)、[WorldSnapshot.raycast](../modules/game/world-3d.md#api-64304298c3f07f72a68f)、[WorldSnapshot.overlapSphere](../modules/game/world-3d.md#api-09c8f7b524c23ea242a8)、[WorldSnapshot.overlapBox](../modules/game/world-3d.md#api-23d3c6dbec6e33777c13)、[World](../modules/game/world-3d.md#api-6a7e17b88f2d29115073)、[World.restore](../modules/game/world-3d.md#api-7e050334fbff28e97bf4)、[instantiate](../modules/game/world-3d.md#api-5330ef3d847b99c90c40) |
+| [game/world-stream.el](../modules/game/world-stream.md) | 模块说明 |
 | [game/world-work.el](../modules/game/world-work.md) | 模块说明 |

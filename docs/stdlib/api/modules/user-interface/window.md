@@ -12,7 +12,7 @@
 
 ## installWindowThemes {#api-9b300e6c002e44fe8077}
 
-源码：`src/stdlib/user-interface/window.el:97` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/window.el#L97)
+源码：`src/stdlib/user-interface/window.el:99` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/window.el#L99)
 
 将主题加载与刷新生命周期绑定到窗口；窗口关闭时刷新控制器随 View 释放。
 
@@ -37,13 +37,13 @@ export fn installWindowThemes(window, root: Definition, environment = nil, loade
 ### 示例：用默认主题打开定义
 
 ```el
-let window = showWindow(element("label", "欢迎"))
+let window = showWindow(element(.Label, "欢迎"))
 runWindow(window)
 ```
 
 ## showWindow {#api-3906d489e4796caf3b0c}
 
-源码：`src/stdlib/user-interface/window.el:176` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/window.el#L176)
+源码：`src/stdlib/user-interface/window.el:178` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/window.el#L178)
 
 直接显示文本、界面定义或表格数据。只有 layout 会作为界面描述解析。
 
@@ -82,7 +82,7 @@ runWindow(window)
 
 ## runWindow~definition {#api-95c50f058a1ef0f4b539}
 
-源码：`src/stdlib/user-interface/window.el:194` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/window.el#L194)
+源码：`src/stdlib/user-interface/window.el:229` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/window.el#L229)
 
 打开根定义，安装主题并运行事件循环，退出时关闭窗口。
 

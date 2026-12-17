@@ -10,17 +10,16 @@
 
 在共享的迭代 DFS 事件骨架上记录首次到达和每次沿边回父。
 
-## euler_tour {#api-347b8c5b0509471819bd}
+## EulerTour {#api-cd53273398ddc932fa34}
 
-源码：`src/stdlib/collections/trees/euler-tour.el:108` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/trees/euler-tour.el#L108)
+源码：`src/stdlib/collections/trees/euler-tour.el:26` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/trees/euler-tour.el#L26)
 
 从根键和直接子键遍历构建 Euler 游走。
 
 ```el-signature
-export fn euler_tour(nodeCount: Number, root: Number, childrenOf: fn(key: Number): Number[]): EulerTour
+@assign(mode: "shared")
+export class EulerTour
 ```
-
-**返回类型**：[`EulerTour`](../../../types.md#api-cd53273398ddc932fa34)
 
 **参数**：nodeCount 节点键上界；有效键是 [0, nodeCount) 内的整数。
 
@@ -36,7 +35,7 @@ export fn euler_tour(nodeCount: Number, root: Number, childrenOf: fn(key: Number
 
 ```el
 let children: Number[][] = @[@[1, 2], @[], @[]]
-let tour = euler_tour(3, 0, (key: Number): Number[] => children[key])
+let tour = EulerTour(3, 0, (key: Number): Number[] => children[key])
 let position = tour.first(2)
 if (position is Number) console.stdout.writeLine(position)
 ```

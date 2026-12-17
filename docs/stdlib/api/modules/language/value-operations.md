@@ -8,13 +8,13 @@
 
 源码：`src/stdlib/language/value-operations.el:3` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/language/value-operations.el#L3)
 
-提供移动值、丢弃结果和交换值的操作。
+提供移动值、丢弃结果、交换与替换值的操作。
 
 ## discard {#api-b9bad8e4863ef390b4f6}
 
 源码：`src/stdlib/language/value-operations.el:20` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/language/value-operations.el#L20)
 
-显式消费实参并返回 nil。实参按通常规则求值、传播异常并清理。
+按普通值参数规则接收实参，丢弃参数并返回内置无结果值。丢弃运算符的异常按普通调用传播。
 
 ```el-signature
 export fn discard(value)

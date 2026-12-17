@@ -57,7 +57,7 @@ console.stdout.writeLine(rules.neighborRadius)
 export fn flockPlane(origin: Vec3, normal: Vec3): fn(Number, Vec3, Vec3): FlockSurfacePoint
 ```
 
-**返回类型**：`fn`([`Number`](../number/number.md#api-3cc24d3ef702e8652fb4), [`Vec3`](geometry-3d.md#api-c2b766897515d547b014), [`Vec3`](geometry-3d.md#api-c2b766897515d547b014)): [`FlockSurfacePoint`](../../types.md#api-ad8cec7a5e898931741a)
+**返回类型**：`fn`([`Number`](../number/number.md#api-3cc24d3ef702e8652fb4), [`Vec3`](../geometry/vector-3d.md#api-eeac39eabda6a59469ff), [`Vec3`](../geometry/vector-3d.md#api-eeac39eabda6a59469ff)): [`FlockSurfacePoint`](../../types.md#api-ad8cec7a5e898931741a)
 
 未解析：`fn`
 

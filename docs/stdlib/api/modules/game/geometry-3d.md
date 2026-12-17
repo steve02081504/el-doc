@@ -16,29 +16,9 @@
 
 三维几何相关接口。
 
-## Vec3 {#api-c2b766897515d547b014}
-
-源码：`src/stdlib/game/geometry-3d.el:24` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/geometry-3d.el#L24)
-
-三维有限坐标向量，支持向量运算。
-
-```el-signature
-export @assign(mode: "copy") class Vec3
-```
-
-**失败与异常**：坐标不是有限值时抛出错误。
-
-### 示例：使用示例
-
-```el
-import { Vec3 } from "el:game/geometry-3d.el"
-let vector = Vec3(1, 2, 3)
-let squaredLength = vector.dot(vector)
-```
-
 ## Rotation {#api-1aec5f9ef54dd1da4110}
 
-源码：`src/stdlib/game/geometry-3d.el:69` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/geometry-3d.el#L69)
+源码：`src/stdlib/game/geometry-3d.el:26` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/geometry-3d.el#L26)
 
 用非零四元数表示三维旋转。
 
@@ -58,7 +38,7 @@ let point = rotation.rotate(Vec3(1, 2, 3))
 
 ## RotationPath {#api-4b6360e8321ff5f3f885}
 
-源码：`src/stdlib/game/geometry-3d.el:118` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/geometry-3d.el#L118)
+源码：`src/stdlib/game/geometry-3d.el:75` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/geometry-3d.el#L75)
 
 由 Rotation.pathTo 创建。对同向半球的四元数代表作线性插值，采样时将其作为旋转解释。
 旋转沿最短弧推进，参数不表示恒定角速度。半周旋转按四元数的首个非零分量确定方向。
@@ -76,7 +56,7 @@ let arc = Rotation(0, 0, 0, 1).pathTo(Rotation(0, 0, 1, 1))
 
 ## RotationPath.sample {#api-5620dbc0333c14593393}
 
-源码：`src/stdlib/game/geometry-3d.el:156` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/geometry-3d.el#L156)
+源码：`src/stdlib/game/geometry-3d.el:113` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/geometry-3d.el#L113)
 
 返回 t∈[0,1] 处的旋转，含两个精确端点。
 
@@ -96,7 +76,7 @@ let middle = arc.sample(1 / 2)
 
 ## RotationPath.angularVelocity {#api-2004bf43dc97c05006e7}
 
-源码：`src/stdlib/game/geometry-3d.el:170` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/geometry-3d.el#L170)
+源码：`src/stdlib/game/geometry-3d.el:127` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/geometry-3d.el#L127)
 
 返回 t∈[0,1] 处的世界空间角速度，以归一化时间计。
 
@@ -104,7 +84,7 @@ let middle = arc.sample(1 / 2)
 fn angularVelocity(t: Number): Vec3
 ```
 
-**返回类型**：[`Vec3`](geometry-3d.md#api-c2b766897515d547b014)
+**返回类型**：[`Vec3`](../geometry/vector-3d.md#api-eeac39eabda6a59469ff)
 
 ### 示例：求中点的世界空间角速度
 
@@ -116,7 +96,7 @@ let angular = arc.angularVelocity(1 / 2)
 
 ## RotationPath.chordDeviation {#api-8e5c7d4ad8721a43c5a6}
 
-源码：`src/stdlib/game/geometry-3d.el:191` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/geometry-3d.el#L191)
+源码：`src/stdlib/game/geometry-3d.el:148` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/geometry-3d.el#L148)
 
 对任意长度为 horizon 的子区间，返回半径不超过 radiusBound 的局部点与其端点弦线性插值的最大距离上界。
 
@@ -136,7 +116,7 @@ let deviation = arc.chordDeviation(1 / 2, 2)
 
 ## Pose {#api-eb5bcee154da09e0a13a}
 
-源码：`src/stdlib/game/geometry-3d.el:206` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/geometry-3d.el#L206)
+源码：`src/stdlib/game/geometry-3d.el:163` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/geometry-3d.el#L163)
 
 表示位置和方向，可变换局部点。
 
@@ -154,7 +134,7 @@ let worldPoint = pose.transform(Vec3(2, 0, 0))
 
 ## Ray {#api-e4b1fff82bc09b6b9e5d}
 
-源码：`src/stdlib/game/geometry-3d.el:229` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/geometry-3d.el#L229)
+源码：`src/stdlib/game/geometry-3d.el:186` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/geometry-3d.el#L186)
 
 保存射线的原点和非零方向；方向不自动归一化。
 

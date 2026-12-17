@@ -8,4 +8,4 @@
 
 源码：`src/stdlib/service-contracts/operation.el:1` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/service-contracts/operation.el#L1)
 
-描述服务操作的输入、输出和业务错误，提供协议头、响应信封及调用入口。
+描述服务操作的输入、输出和业务错误，维护合同身份和响应信封。

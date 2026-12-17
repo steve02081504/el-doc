@@ -32,7 +32,7 @@ console.stdout.writeLine(sum)
 
 ## add~integer {#api-2722253a063082140483}
 
-源码：`src/stdlib/number/arithmetic.el:350` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/number/arithmetic.el#L350)
+源码：`src/stdlib/number/arithmetic.el:359` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/number/arithmetic.el#L359)
 
 计算两个精确整数的和。
 
@@ -53,15 +53,18 @@ let sum = add(NumericInt(2), NumericInt(3))
 
 ## pow {#api-0b03a198b48f8e46a3fc}
 
-源码：`src/stdlib/number/arithmetic.el:793` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/number/arithmetic.el#L793)
+源码：`src/stdlib/number/arithmetic.el:818` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/number/arithmetic.el#L818)
 
 对精确整数或有理数执行整数指数幂；负指数只适用于非零有理数。
 
 ```el-signature
+@bounded(time: O((n * exponent)^3 * log(exponent)), memory: O(n * exponent))
 export fn pow(base: NumericInt, exponent: Integer): NumericInt
 ```
 
 **返回类型**：[`NumericInt`](arithmetic.md#api-185a41c160696f925b31)
+
+**复杂度预算（声明值，未验证）**：时间 `O((n * exponent)^3 * log(exponent))`；空间 `O(n * exponent)`
 
 **参数**：base 整数或有理数底数。
 
@@ -77,15 +80,20 @@ let cube = pow(NumericInt(2), 3)
 
 ## compare_magnitude_to_power {#api-f075b3427bfa19d31840}
 
-源码：`src/stdlib/number/arithmetic.el:825` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/number/arithmetic.el#L825)
+源码：`src/stdlib/number/arithmetic.el:852` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/number/arithmetic.el#L852)
 
 比较 |value| 与 |base|^exponent；超过 |value| 后停止，不物化更大的幂。
 
 ```el-signature
+@bounded(sizes: {p: exponent.limbs.count}, time: O(p * n^3), memory: O(n))
 export fn compare_magnitude_to_power(value: NumericInt, base: NumericInt, exponent: NumericInt): Integer
 ```
 
 **返回类型**：[`Integer`](../platform/machine/integer.md#api-45690472287900730a5f)
+
+**复杂度预算（声明值，未验证）**：时间 `O(p * n^3)`；空间 `O(n)`
+
+规模：`p = exponent.limbs.count`
 
 **返回值**：小于、等于或大于时分别返回 -1、0 或 1。
 
@@ -99,7 +107,7 @@ console.stdout.writeLine(order)
 
 ## NumericRatio {#api-5d824c7b2238be4ee74d}
 
-源码：`src/stdlib/number/arithmetic.el:997` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/number/arithmetic.el#L997)
+源码：`src/stdlib/number/arithmetic.el:1030` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/number/arithmetic.el#L1030)
 
 表示规范化的任意精度有理数，分母不得为零。
 
@@ -119,15 +127,18 @@ console.stdout.writeLine(sum)
 
 ## add~ratio {#api-4e965155c389d4df4882}
 
-源码：`src/stdlib/number/arithmetic.el:1083` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/number/arithmetic.el#L1083)
+源码：`src/stdlib/number/arithmetic.el:1123` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/number/arithmetic.el#L1123)
 
 计算两个精确有理数的和。
 
 ```el-signature
+@bounded(time: O(n^4), memory: O(n))
 export fn add(left: NumericRatio, right: NumericRatio): NumericRatio
 ```
 
 **返回类型**：[`NumericRatio`](arithmetic.md#api-5d824c7b2238be4ee74d)
+
+**复杂度预算（声明值，未验证）**：时间 `O(n^4)`；空间 `O(n)`
 
 ### 示例：用法
 

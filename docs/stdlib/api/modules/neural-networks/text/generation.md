@@ -6,13 +6,13 @@
 
 ## 令牌生成 {#api-de47978321759e4fea1e}
 
-源码：`src/stdlib/neural-networks/text/generation.el:8` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/text/generation.el#L8)
+源码：`src/stdlib/neural-networks/text/generation.el:9` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/text/generation.el#L9)
 
 定义生成选项、结果及带采样和缓存隔离合同的令牌解码循环。
 
 ## GenerationOptions {#api-2303e0907642e9bc866e}
 
-源码：`src/stdlib/neural-networks/text/generation.el:38` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/text/generation.el#L38)
+源码：`src/stdlib/neural-networks/text/generation.el:39` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/text/generation.el#L39)
 
 配置令牌生成长度、采样、重复惩罚和令牌过滤。温度为零使用贪心选择且不推进随机状态；`topK: 0` 关闭 top-k 截断，`topP: 1` 保留全部候选概率质量。令牌列表在构造时复制。
 

@@ -12,7 +12,7 @@
 
 ## ExecutionFailureLocation {#api-9ced9c81c874536dbb50}
 
-源码：`src/stdlib/intermediate-representation/abi/execution/session-driver.el:114` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/intermediate-representation/abi/execution/session-driver.el#L114)
+源码：`src/stdlib/intermediate-representation/abi/execution/session-driver.el:113` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/intermediate-representation/abi/execution/session-driver.el#L113)
 
 解释器会话失败或调用回执中的 `diagnosticLocation`。存有文件名、从 1 开始的行列和单行区间长度。行列未知时为 0，执行点的长度为 0。
 

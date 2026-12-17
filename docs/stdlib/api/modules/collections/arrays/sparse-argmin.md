@@ -10,17 +10,16 @@
 
 对固定数值快照建立 [lo, hi) 区间最小值的原下标查询。
 
-## range_argmin_sparse_table {#api-56cb02464b2fc4b3f421}
+## RangeArgminSparseTable {#api-c71fa8fe2f844daa33ce}
 
-源码：`src/stdlib/collections/arrays/sparse-argmin.el:98` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/sparse-argmin.el#L98)
+源码：`src/stdlib/collections/arrays/sparse-argmin.el:18` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/sparse-argmin.el#L18)
 
 从固定数值数组建立区间 argmin 稀疏表。
 
 ```el-signature
-export fn range_argmin_sparse_table(values: Number[]): RangeArgminSparseTable
+@assign(mode: "shared")
+export class RangeArgminSparseTable
 ```
-
-**返回类型**：[`RangeArgminSparseTable`](../../../types.md#api-c71fa8fe2f844daa33ce)
 
 **参数**：values 有限数值数组；构造时复制。
 
@@ -31,6 +30,6 @@ export fn range_argmin_sparse_table(values: Number[]): RangeArgminSparseTable
 ### 示例：查询区间最小值的下标
 
 ```el
-let table = range_argmin_sparse_table(@[3, 1, 2])
+let table = RangeArgminSparseTable(@[3, 1, 2])
 console.stdout.writeLine(table.argmin(0, 3))
 ```

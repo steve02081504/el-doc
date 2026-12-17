@@ -12,7 +12,7 @@
 
 ## parallel_map {#api-ff4dc52370410fcff59a}
 
-源码：`src/stdlib/concurrency/tasks/parallel.el:73` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/tasks/parallel.el#L73)
+源码：`src/stdlib/concurrency/tasks/parallel.el:74` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/tasks/parallel.el#L74)
 
 对可计数序列的元素应用变换，并按输入顺序收集结果。
 
@@ -43,7 +43,7 @@ let squares = parallel_map(@[1, 2, 3], value => value * value, 2, 1)
 
 ## parallel_divide {#api-dac72591c8ac45297242}
 
-源码：`src/stdlib/concurrency/tasks/parallel.el:124` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/tasks/parallel.el#L124)
+源码：`src/stdlib/concurrency/tasks/parallel.el:125` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/tasks/parallel.el#L125)
 
 递归拆分问题，求解叶节点，并按子问题顺序合并两个结果。
 

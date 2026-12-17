@@ -50,12 +50,12 @@ let notes = readFileAs(formats.Text, "file:./notes.txt", maximumSize: 32kd)
 
 ## readOptionalFileAs {#api-1e9c0261ade2b51546c3}
 
-源码：`src/stdlib/filesystem/index.el:58` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/index.el#L58)
+源码：`src/stdlib/filesystem/index.el:59` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/index.el#L59)
 
-读取文件并使用指定格式解码。目标缺失时跳过解码并返回 nil，空文件照常解码。
+读取文件并使用指定格式解码。目标缺失时跳过解码并执行 onMissing，空文件照常解码。
 
 ```el-signature
-export fn readOptionalFileAs(format, reference, protection: ReadProtection = ReadProtection.Default, maximumSize: FileSize | nil_t = nil)
+export fn readOptionalFileAs(format, reference, protection: ReadProtection = ReadProtection.Default, maximumSize: FileSize | nil_t = nil, onMissing = () => nil)
 ```
 
 **参数**：format 提供 inputSizeLimit 和 decode 方法的格式对象。
@@ -66,7 +66,9 @@ export fn readOptionalFileAs(format, reference, protection: ReadProtection = Rea
 
 **参数**：maximumSize 可选的最大读取字节数，与格式自身的限制同时生效。
 
-**返回值**：解码结果，或 provider 在取得目标时确认缺失后的 nil。
+**参数**：onMissing 仅在取得目标时确认缺失才调用一次，默认返回 nil。
+
+**返回值**：解码结果或缺失回调的结果，成功解码的 nil 不会触发回调。
 
 **失败与异常**：位置解析、能力、访问、读取、格式、取消和关闭失败均会传播。
 
@@ -80,7 +82,7 @@ let config = readOptionalFileAs(formats.JSON, "file:./config.json")
 
 ## writeFileAs {#api-5ea2e001353e67ba555f}
 
-源码：`src/stdlib/filesystem/index.el:75` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/index.el#L75)
+源码：`src/stdlib/filesystem/index.el:76` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/index.el#L76)
 
 使用指定格式编码完整内容。provider 能安全比较时，只写变化的区间，必要时调整文件长度。
 
@@ -110,7 +112,7 @@ writeFileAs(formats.Text, "file:./copy.txt", "already text")
 
 ## exists {#api-d5557a390b8cdcda4bc0}
 
-源码：`src/stdlib/filesystem/index.el:93` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/index.el#L93)
+源码：`src/stdlib/filesystem/index.el:94` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/index.el#L94)
 
 查询逻辑位置当前是否存在。与同一路径的单条 writeFileAs 搭配时，条件由只打开已有文件的结果决定。
 
@@ -138,7 +140,7 @@ if (exists(path)) { discard(writeFileAs(formats.Text, path, "updated")) }
 
 ## removeFile {#api-9fe2fe3278290a7205a1}
 
-源码：`src/stdlib/filesystem/index.el:106` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/index.el#L106)
+源码：`src/stdlib/filesystem/index.el:107` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/index.el#L107)
 
 删除指定文件。
 
@@ -163,7 +165,7 @@ removeFile("file:./temporary.txt")
 
 ## replaceFile {#api-801d5c08c7f9a46b97dd}
 
-源码：`src/stdlib/filesystem/index.el:117` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/index.el#L117)
+源码：`src/stdlib/filesystem/index.el:118` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/index.el#L118)
 
 将源文件原子替换到目标位置。
 
@@ -188,7 +190,7 @@ replaceFile("file:./report.tmp", "file:./report.txt")
 
 ## copyFile {#api-3600e50270be961b4bb9}
 
-源码：`src/stdlib/filesystem/index.el:134` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/index.el#L134)
+源码：`src/stdlib/filesystem/index.el:135` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/index.el#L135)
 
 将源文件内容复制到目标位置。同一 provider 支持 `copy-file` 时可分块复制。
 
@@ -216,7 +218,7 @@ console.stdout.writeLine(copied)
 
 ## publishFileAs {#api-9ade59f34a4d7ffcf8cd}
 
-源码：`src/stdlib/filesystem/index.el:181` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/index.el#L181)
+源码：`src/stdlib/filesystem/index.el:182` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/index.el#L182)
 
 编码并完整写入暂存文件，关闭成功后原子替换目标。
 

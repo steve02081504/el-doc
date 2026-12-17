@@ -12,7 +12,7 @@
 
 ## async {#api-5f7a8df0d58d965b59ba}
 
-源码：`src/stdlib/concurrency/async.el:18` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/async.el#L18)
+源码：`src/stdlib/concurrency/async.el:19` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/async.el#L19)
 
 将代码块作为异步回调交给 spawn 执行，并立即返回 Promise。
 
@@ -32,7 +32,7 @@ let count = await(second)
 
 ## await {#api-ece413859fcabbb6a22f}
 
-源码：`src/stdlib/concurrency/async.el:40` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/async.el#L40)
+源码：`src/stdlib/concurrency/async.el:54` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/async.el#L54)
 
 读取 Promise 的结果；宏只完成 Promise.get() 调用，不自动把普通函数变成异步函数。
 

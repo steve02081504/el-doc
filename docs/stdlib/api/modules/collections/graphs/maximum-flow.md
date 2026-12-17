@@ -31,15 +31,20 @@ console.stdout.writeLine(edge.capacity)
 
 ## ford_fulkerson {#api-eb760617722fdc7bcf82}
 
-源码：`src/stdlib/collections/graphs/maximum-flow.el:213` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/maximum-flow.el#L213)
+源码：`src/stdlib/collections/graphs/maximum-flow.el:230` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/maximum-flow.el#L230)
 
 用深度优先搜索选择增广路径。只接收非负整数容量；每次增广至少增加一单位流量。
 
 ```el-signature
+@bounded(sizes: {v: vertex_count, e: edges.count}, memory: O(v + e * n))
 export fn ford_fulkerson(edges: FlowEdge[], vertex_count: Number, source: Number, sink: Number): MaxFlowResult
 ```
 
 **返回类型**：[`MaxFlowResult`](../../../types.md#api-243693da04fa51a234c6)
+
+**复杂度预算（声明值，未验证）**：空间 `O(v + e * n)`
+
+规模：`v = vertex_count`、`e = edges.count`
 
 ### 示例：计算经过单一中转站的瓶颈流量
 
@@ -52,15 +57,20 @@ console.stdout.writeLine(flow.value)
 
 ## edmonds_karp {#api-f5f066396c293c9afc7b}
 
-源码：`src/stdlib/collections/graphs/maximum-flow.el:226` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/maximum-flow.el#L226)
+源码：`src/stdlib/collections/graphs/maximum-flow.el:244` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/maximum-flow.el#L244)
 
 用广度优先搜索选择弧数最少的增广路径。支持有限非负有理容量。
 
 ```el-signature
+@bounded(sizes: {v: vertex_count, e: edges.count}, time: O(v * e * (v + e)), memory: O(v + e * n))
 export fn edmonds_karp(edges: FlowEdge[], vertex_count: Number, source: Number, sink: Number): MaxFlowResult
 ```
 
 **返回类型**：[`MaxFlowResult`](../../../types.md#api-243693da04fa51a234c6)
+
+**复杂度预算（声明值，未验证）**：时间 `O(v * e * (v + e))`；空间 `O(v + e * n)`
+
+规模：`v = vertex_count`、`e = edges.count`
 
 ### 示例：合并两条平行边的容量
 
@@ -73,15 +83,20 @@ console.stdout.writeLine(flow.value)
 
 ## dinic {#api-7e41cbb5ca2ecee5cc01}
 
-源码：`src/stdlib/collections/graphs/maximum-flow.el:239` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/maximum-flow.el#L239)
+源码：`src/stdlib/collections/graphs/maximum-flow.el:258` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/maximum-flow.el#L258)
 
 在分层残量网络上迭代构造阻塞流。支持有限非负有理容量。
 
 ```el-signature
+@bounded(sizes: {v: vertex_count, e: edges.count}, time: O(v^2 * (v + e)), memory: O(v + e * n))
 export fn dinic(edges: FlowEdge[], vertex_count: Number, source: Number, sink: Number): MaxFlowResult
 ```
 
 **返回类型**：[`MaxFlowResult`](../../../types.md#api-243693da04fa51a234c6)
+
+**复杂度预算（声明值，未验证）**：时间 `O(v^2 * (v + e))`；空间 `O(v + e * n)`
+
+规模：`v = vertex_count`、`e = edges.count`
 
 ### 示例：计算两条分支合流的吞吐量
 

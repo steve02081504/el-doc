@@ -12,7 +12,7 @@ Shell 会话相关接口。
 
 ## ShellSession {#api-ea8f0bd23e365543937b}
 
-源码：`src/stdlib/shell/session.el:236` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/shell/session.el#L236)
+源码：`src/stdlib/shell/session.el:243` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/shell/session.el#L243)
 
 保存 shell 的逻辑文件系统位置、环境和启动策略。
 

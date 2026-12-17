@@ -6,13 +6,13 @@
 
 ## Linux 原生窗口 {#api-0b5f4f168a213adc6c39}
 
-源码：`src/stdlib/user-interface/platform/linux/window.el:10` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/platform/linux/window.el#L10)
+源码：`src/stdlib/user-interface/platform/linux/window.el:21` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/platform/linux/window.el#L21)
 
 提供 Linux 原生窗口和事件循环。
 
 ## runWindow {#api-fb6617debeb1a88a85d9}
 
-源码：`src/stdlib/user-interface/platform/linux/window.el:1208` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/platform/linux/window.el#L1208)
+源码：`src/stdlib/user-interface/platform/linux/window.el:1488` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/platform/linux/window.el#L1488)
 
 运行单个窗口的事件循环，并在退出时关闭窗口。
 

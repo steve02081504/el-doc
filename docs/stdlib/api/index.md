@@ -4,7 +4,7 @@
 
 [结构化文档数据](api.json)
 
-已标注文档的文件：755 / 5453；API 条目：1388。此比例不是公开 API 覆盖率。
+已标注文档的文件：822 / 5747；API 条目：1388。此比例不是公开 API 覆盖率。
 
 [按模块查找](modules.md) · [按符号查找](symbols.md) · [默认环境](environment.md) · [类型定义](types.md)
 
@@ -12,55 +12,63 @@
 
 | 库 | 已标注模块 | API 条目 |
 | --- | ---: | ---: |
+| [agent](categories/agent.md) | 1 | 0 |
 | [archives](categories/archives.md) | 10 | 21 |
 | [browser](categories/browser.md) | 20 | 0 |
+| [cabinet](categories/cabinet.md) | 2 | 0 |
 | [causal-data](categories/causal-data.md) | 2 | 4 |
-| [collections](categories/collections.md) | 60 | 176 |
-| [compiler](categories/compiler.md) | 6 | 5 |
-| [concurrency](categories/concurrency.md) | 12 | 14 |
-| [console](categories/console.md) | 6 | 46 |
+| [chat](categories/chat.md) | 4 | 0 |
+| [collections](categories/collections.md) | 63 | 177 |
+| [compiler](categories/compiler.md) | 7 | 5 |
+| [concurrency](categories/concurrency.md) | 12 | 15 |
+| [console](categories/console.md) | 7 | 46 |
 | [control](categories/control.md) | 2 | 2 |
 | [cryptography](categories/cryptography.md) | 35 | 18 |
-| [culture](categories/culture.md) | 1 | 12 |
+| [culture](categories/culture.md) | 1 | 0 |
 | [database](categories/database.md) | 15 | 25 |
-| [desktop-automation](categories/desktop-automation.md) | 21 | 22 |
+| [desktop-automation](categories/desktop-automation.md) | 26 | 22 |
 | [devices](categories/devices.md) | 12 | 5 |
 | [documents](categories/documents.md) | 6 | 9 |
-| [errors](categories/errors.md) | 3 | 6 |
+| [errors](categories/errors.md) | 4 | 7 |
 | [execution](categories/execution.md) | 7 | 4 |
 | [filesystem](categories/filesystem.md) | 15 | 39 |
 | [foreign-functions](categories/foreign-functions.md) | 3 | 6 |
-| [formats](categories/formats.md) | 34 | 56 |
+| [formats](categories/formats.md) | 35 | 56 |
 | [functions](categories/functions.md) | 2 | 7 |
-| [game](categories/game.md) | 58 | 63 |
+| [game](categories/game.md) | 65 | 62 |
+| [geometry](categories/geometry.md) | 1 | 1 |
 | [graphics](categories/graphics.md) | 11 | 19 |
 | [i18n](categories/i18n.md) | 2 | 5 |
 | [intermediate-representation](categories/intermediate-representation.md) | 2 | 5 |
-| [language](categories/language.md) | 7 | 26 |
+| [language](categories/language.md) | 9 | 27 |
 | [logic](categories/logic.md) | 9 | 26 |
 | [mathematics](categories/mathematics.md) | 21 | 42 |
-| [memory](categories/memory.md) | 14 | 69 |
+| [memory](categories/memory.md) | 15 | 70 |
 | [multimedia](categories/multimedia.md) | 16 | 62 |
-| [network](categories/network.md) | 120 | 59 |
+| [multiplayer](categories/multiplayer.md) | 2 | 0 |
+| [network](categories/network.md) | 124 | 59 |
 | [neural-networks](categories/neural-networks.md) | 35 | 50 |
-| [number](categories/number.md) | 11 | 22 |
-| [numerical-computing](categories/numerical-computing.md) | 17 | 52 |
+| [number](categories/number.md) | 12 | 22 |
+| [numerical-computing](categories/numerical-computing.md) | 17 | 51 |
 | [operating-system](categories/operating-system.md) | 8 | 9 |
 | [optimization](categories/optimization.md) | 6 | 3 |
 | [parsing](categories/parsing.md) | 2 | 1 |
 | [physics](categories/physics.md) | 4 | 6 |
-| [platform](categories/platform.md) | 12 | 11 |
+| [platform](categories/platform.md) | 18 | 11 |
+| [projects](categories/projects.md) | 5 | 9 |
 | [quantities](categories/quantities.md) | 3 | 2 |
 | [queries](categories/queries.md) | 5 | 5 |
 | [random](categories/random.md) | 4 | 31 |
-| [runtime](categories/runtime.md) | 5 | 2 |
+| [remote-run](categories/remote-run.md) | 4 | 0 |
+| [runtime](categories/runtime.md) | 15 | 2 |
 | [service-contracts](categories/service-contracts.md) | 10 | 0 |
 | [services](categories/services.md) | 6 | 0 |
 | [settings](categories/settings.md) | 1 | 2 |
 | [shell](categories/shell.md) | 4 | 4 |
+| [social](categories/social.md) | 4 | 0 |
 | [streams](categories/streams.md) | 2 | 3 |
 | [text](categories/text.md) | 16 | 57 |
 | [time](categories/time.md) | 6 | 18 |
-| [tools](categories/tools.md) | 24 | 20 |
+| [tools](categories/tools.md) | 24 | 19 |
 | [units](categories/units.md) | 12 | 169 |
-| [user-interface](categories/user-interface.md) | 30 | 68 |
+| [user-interface](categories/user-interface.md) | 31 | 68 |

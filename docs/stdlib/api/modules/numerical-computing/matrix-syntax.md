@@ -6,13 +6,13 @@
 
 ## 矩阵字面量宏 {#api-48b7562a1a347b3658c3}
 
-源码：`src/stdlib/numerical-computing/matrix-syntax.el:6` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/matrix-syntax.el#L6)
+源码：`src/stdlib/numerical-computing/matrix-syntax.el:7` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/matrix-syntax.el#L7)
 
 提供按显式元素类型、逗号分列和分号分行的矩阵构造语法。
 
 ## matrix {#api-68271cb36d88cd6a7f40}
 
-源码：`src/stdlib/numerical-computing/matrix-syntax.el:21` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/matrix-syntax.el#L21)
+源码：`src/stdlib/numerical-computing/matrix-syntax.el:22` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/matrix-syntax.el#L22)
 
 以类型名和花括号行列表构造指定元素类型的二维张量。
 

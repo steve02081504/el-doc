@@ -13,9 +13,9 @@
 
 保存为 `squares.esh`，用 `esh squares.esh` 或 `el shell squares.esh` 运行：
 
-```sh
+```esh
 #!/usr/bin/env esh
-# 计算一组数字的平方和，并通过一个值管道打印结果。
+// 计算一组数字的平方和，并通过一个值管道打印结果。
 
 import { console } from "el:console/index.el"
 
@@ -37,7 +37,7 @@ console.stdout.writeLine(message)
 sum of squares: 30
 ```
 
-脚本里 shebang 与 `#` 行是注释，`import`、`fn` 体是普通 EL，`total | describe` 是值管道。==`.esh` 不是另一门语言，只是把顶层内容放进 shell 语法域。==
+第一行的 `#!` 指定脚本解释器，叹号后可以紧接路径。esh 读取脚本时跳过这一行，第二行的 `//` 才是普通行注释。`import` 和 `fn` 体使用普通 EL 语法，`total | describe` 是值管道。==`.esh` 不是另一门语言，只是把顶层内容放进 shell 语法域。==
 
 - `import` 必须写在 shell 语句之前；脚本参数用 `command_arguments()` 读取（导入 `el:operating-system/arguments/index.el`），参数原样传入，不会被拼进脚本文本。
 - 脚本结束统一展示一次捕获输出，并以汇总退出码作为进程退出码。
@@ -79,7 +79,7 @@ console.stdout.writeLine(Text(recent))
 
 `&` 是命令头的显式外部调用前缀，`&(expr)` 先求值得到一个路径或程序引用：
 
-```sh
+```esh
 git status --short
 & git status --short
 & "./tool with spaces" --help
@@ -89,7 +89,7 @@ git status --short
 
 同名绑定存在时，普通写法用绑定，`&` 强制找外部程序：
 
-```sh
+```esh
 let git = @{ name: "bound" }
 
 git.name
@@ -112,7 +112,13 @@ shell 域和普通 EL 都把 `f a b` 解释为一次 `f(a, b)`；复杂算式用
 
 外部程序的参数是另一套规则：不做分词、通配符展开、反引号执行或插值后的二次解析，未引用的词逐字作为 argv 项。
 
-引号就是 EL 字符串字面量，单双引号等价，转义与普通 EL 相同；`#` 在行首或空白之后起注释。
+单双引号和转义遵循 EL 字符串规则。`#` 可以作为参数的一部分。交互输入、批处理和 `shell { ... }` 共用[注释边界](../reference/language/lexical.md)。`//` 和 `/*` 两侧都要有空白或文件边界才会开始注释。
+
+```esh
+& echo #123 //server/share /*.txt /* 说明 */ // 到行尾
+```
+
+这里传给 `echo` 的三个参数依次是 `#123`、`//server/share` 和 `/*.txt`。要传递独立的注释标记，可以写 `"//"` 或 `"/*"`。
 
 - 未引用的词是字面 argv 项，不是变量引用。
 - `"..."` 或 `'...'` 包住整个词时，按 EL 字符串求值，一个字符串是一整项。
@@ -121,13 +127,13 @@ shell 域和普通 EL 都把 `f a b` 解释为一次 `f(a, b)`；复杂算式用
 - 洞和引号不能与字面文本拼成一项：写 `& git log "--grep=fix"`，不要写 `--grep="fix"`。
 - argv 项必须是 `Text`；数字等值先显式转换，例如 `${Text(limit)}`。
 
-```sh
+```esh
 let author = "Ada Lovelace"
 
 & git log ${"--author=" + author} --oneline -n 3
 ```
 
-```sh
+```esh
 let flags: Text[] = @["--oneline", "-n", "3"]
 
 & git log ...${flags}

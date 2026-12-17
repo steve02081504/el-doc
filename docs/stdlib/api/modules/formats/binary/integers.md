@@ -12,7 +12,7 @@
 
 ## append_u32le {#api-adf221603112d0b72673}
 
-源码：`src/stdlib/formats/binary/integers.el:18` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/binary/integers.el#L18)
+源码：`src/stdlib/formats/binary/integers.el:22` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/binary/integers.el#L22)
 
 将无符号 32 位整数按小端顺序追加到目标数组。
 
@@ -32,7 +32,7 @@ append_u32le(bytes, 258)
 
 ## read_u32le {#api-b2174b551adaf7dc2ee2}
 
-源码：`src/stdlib/formats/binary/integers.el:70` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/binary/integers.el#L70)
+源码：`src/stdlib/formats/binary/integers.el:71` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/binary/integers.el#L71)
 
 从给定偏移读取四个小端字节，返回无符号整数。
 

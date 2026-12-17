@@ -58,7 +58,7 @@ get JSON()
 import { formats } from "el:formats/"
 import { readFileAs } from "el:filesystem/"
 let config = readFileAs(formats.JSON, "file:./config.json")
-let port = config.server?.port ?? 8080
+let port = config.server?.port ? 8080
 ```
 
 ## Formats.YAML {#api-fbf92ae2683761a0bdfd}

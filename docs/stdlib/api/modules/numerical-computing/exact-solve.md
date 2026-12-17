@@ -12,15 +12,20 @@
 
 ## solve {#api-6f0056070dbd04cf6e3a}
 
-源码：`src/stdlib/numerical-computing/exact-solve.el:74` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/exact-solve.el#L74)
+源码：`src/stdlib/numerical-computing/exact-solve.el:76` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/exact-solve.el#L76)
 
 用精确 Number 消元求解方阵系统 A X = B；不使用浮点主元阈值。
 
 ```el-signature
+@bounded(sizes: {m: input.matrixShape.rows, k: input.matrixShape.columns, b: right.matrixShape.columns}, time: O(m * k * (k + b) * n^4), memory: O(m * (k + b) * n))
 export fn solve(borrow input: Matrix, borrow right: Matrix): Matrix
 ```
 
 **返回类型**：[`Matrix`](../../types.md#api-621bba5091173b4178ef)
+
+**复杂度预算（声明值，未验证）**：时间 `O(m * k * (k + b) * n^4)`；空间 `O(m * (k + b) * n)`
+
+规模：`m = input.matrixShape.rows`、`k = input.matrixShape.columns`、`b = right.matrixShape.columns`
 
 **参数**：input 方阵 A，按借用读取。
 

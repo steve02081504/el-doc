@@ -19,7 +19,7 @@
 
 ## SceneConnection {#api-8889b5751b67a093ff79}
 
-源码：`src/stdlib/game/world-3d.el:184` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/world-3d.el#L184)
+源码：`src/stdlib/game/world-3d.el:185` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/world-3d.el#L185)
 
 命名帧，其位姿相对于由 node 标识的场景节点。
 
@@ -37,7 +37,7 @@ let connection = SceneConnection("mount", "base", Pose(Vec3(0, 1, 0)))
 
 ## SceneTemplate {#api-4cacd23b71bdf5390e6e}
 
-源码：`src/stdlib/game/world-3d.el:209` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/world-3d.el#L209)
+源码：`src/stdlib/game/world-3d.el:210` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/world-3d.el#L210)
 
 从场景描述、资产目录及嵌套实例编译可复用的场景模板，解析节点层级、网格资产和连接点。
 
@@ -55,7 +55,7 @@ let levelTemplate = SceneTemplate(levelDescription, levelAssets)
 
 ## SceneInstance {#api-65e323cd4b86954427ab}
 
-源码：`src/stdlib/game/world-3d.el:339` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/world-3d.el#L339)
+源码：`src/stdlib/game/world-3d.el:340` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/world-3d.el#L340)
 
 把编译后的模板放到一个名为 key 的新节点下，该节点只承载变换。
 每个内部键都以 key 后接“/”为前缀。parent 引用结果场景中的一个键。
@@ -76,7 +76,7 @@ let placed = SceneInstance("vehicle", vehicleTemplate, Pose(Vec3(1, 0, 0)))
 
 ## QueryFilter {#api-aad94b3fa3f176d817ab}
 
-源码：`src/stdlib/game/world-3d.el:394` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/world-3d.el#L394)
+源码：`src/stdlib/game/world-3d.el:395` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/world-3d.el#L395)
 
 限定查询距离、碰撞层及对触发器、背面和初始重叠的处理。空层列表表示查询所有层。
 
@@ -93,7 +93,7 @@ let hitFilter = QueryFilter(5, layers: @[2, 4], includeTriggers: t)
 
 ## WorldSnapshot {#api-db90523e1d6796eafb2e}
 
-源码：`src/stdlib/game/world-3d.el:1726` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/world-3d.el#L1726)
+源码：`src/stdlib/game/world-3d.el:1730` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/world-3d.el#L1730)
 
 保留一次世界修订，可用于读取该修订中的实体与姿态或执行碰撞查询。关闭后不能再读取该快照。
 
@@ -111,7 +111,7 @@ let savedTick = saved.tick
 
 ## WorldSnapshot.raycast {#api-64304298c3f07f72a68f}
 
-源码：`src/stdlib/game/world-3d.el:1778` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/world-3d.el#L1778)
+源码：`src/stdlib/game/world-3d.el:1782` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/world-3d.el#L1782)
 
 查询快照固定的生成网格。返回的法线遵循网格绕序。
 
@@ -132,7 +132,7 @@ let hit = sceneSnapshot.raycast(pickRay, hitFilter)
 
 ## WorldSnapshot.overlapSphere {#api-09c8f7b524c23ea242a8}
 
-源码：`src/stdlib/game/world-3d.el:1792` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/world-3d.el#L1792)
+源码：`src/stdlib/game/world-3d.el:1796` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/world-3d.el#L1796)
 
 返回闭合世界空间球内最近的生成三角形表面。
 默认情况下，实体网格碰撞体的两侧都参与。
@@ -157,7 +157,7 @@ let hit = sceneSnapshot.overlapSphere(Vec3(0, 0, 0), 1)
 
 ## WorldSnapshot.overlapBox {#api-23d3c6dbec6e33777c13}
 
-源码：`src/stdlib/game/world-3d.el:1803` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/world-3d.el#L1803)
+源码：`src/stdlib/game/world-3d.el:1807` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/world-3d.el#L1807)
 
 返回生成三角形在闭合的世界轴对齐盒内的最近点。
 半轴长为 0 表示沿该轴退化为闭合的点、线或平面。
@@ -179,7 +179,7 @@ let hit = sceneSnapshot.overlapBox(Vec3(0, 0, 0), Vec3(1, 1, 1))
 
 ## World {#api-6a7e17b88f2d29115073}
 
-源码：`src/stdlib/game/world-3d.el:1885` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/world-3d.el#L1885)
+源码：`src/stdlib/game/world-3d.el:1889` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/world-3d.el#L1889)
 
 持有可推进的模拟状态，可保存当前快照或恢复同一世界的旧快照。
 
@@ -198,7 +198,7 @@ let initial = worldInstance.snapshot()
 
 ## World.restore {#api-7e050334fbff28e97bf4}
 
-源码：`src/stdlib/game/world-3d.el:1932` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/world-3d.el#L1932)
+源码：`src/stdlib/game/world-3d.el:1936` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/world-3d.el#L1936)
 
 从该世界发布一个保留快照，并为其活动实体签发新句柄。
 
@@ -223,7 +223,7 @@ try {
 
 ## instantiate {#api-5330ef3d847b99c90c40}
 
-源码：`src/stdlib/game/world-3d.el:2092` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/world-3d.el#L2092)
+源码：`src/stdlib/game/world-3d.el:2096` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/world-3d.el#L2096)
 
 从场景模板创建独立的世界实例。省略配置时使用默认模拟配置。
 

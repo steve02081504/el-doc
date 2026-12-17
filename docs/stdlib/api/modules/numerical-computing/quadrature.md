@@ -24,10 +24,15 @@ breakpoints 为互异的内部点，可以任意排序。正反向使用相同�
 经验误差源自嵌入规则差和舍入尺度，可能漏报采样点之间的尖峰。
 
 ```el-signature
+@bounded(sizes: {k: maxEvaluations, b: breakpoints.count}, time: O((k + b)^2), memory: O(k + b))
 export fn integrateAdaptive(evaluate: fn(WorkingFloat): WorkingFloat, start: WorkingFloat, end: WorkingFloat, maxEvaluations: Number, absoluteTolerance: Number, relativeTolerance: Number, breakpoints: WorkingFloat[] = @[], cancel: fn(Number): Bool = fn(evaluations: Number): Bool { return f }): QuadratureReport
 ```
 
 **返回类型**：[`QuadratureReport`](../../types.md#api-1d855034757e4d380b64)
+
+**复杂度预算（声明值，未验证）**：时间 `O((k + b)^2)`；空间 `O(k + b)`
+
+规模：`k = maxEvaluations`、`b = breakpoints.count`
 
 ### 示例：积分常函数并读取收敛报告
 

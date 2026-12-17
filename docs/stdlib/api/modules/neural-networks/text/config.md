@@ -6,18 +6,18 @@
 
 ## 因果语言模型配置 {#api-5d1f7793206913bb8deb}
 
-源码：`src/stdlib/neural-networks/text/config.el:4` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/text/config.el#L4)
+源码：`src/stdlib/neural-networks/text/config.el:5` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/text/config.el#L5)
 
 定义解码器结构、参数布局与配置编码校验。
 
 ## DecoderConfig {#api-421a6ec1d0a5c1f04046}
 
-源码：`src/stdlib/neural-networks/text/config.el:25` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/text/config.el#L25)
+源码：`src/stdlib/neural-networks/text/config.el:34` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/text/config.el#L34)
 
 描述因果解码器的词表、层宽、注意力、前馈网络、位置编码和参数布局选项。构造时检查尺寸、头数关系、支持的枚举值及数值参数；`keyValueHeads: 0` 表示使用与 `heads` 相同的头数。
 
 ```el-signature
-export @assign(mode: "copy") class DecoderConfig
+export @assign(mode: "copy") @readonly(fields: t) class DecoderConfig
 ```
 
 **参数**：vocabulary 词表大小，默认 259（特殊令牌与字节令牌所需的最小词表）。

@@ -14,13 +14,13 @@
 
 ## 绘图坐标场景 {#api-14c028464fad264c9025}
 
-源码：`src/stdlib/graphics/plots/scene.el:8` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/plots/scene.el#L8)
+源码：`src/stdlib/graphics/plots/scene.el:7` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/plots/scene.el#L7)
 
 保存数据快照、坐标轴与视图范围，为显示、导出和点选生成同一绘制帧。
 
 ## Axis {#api-cb6510f18b0f5b284d67}
 
-源码：`src/stdlib/graphics/plots/scene.el:207` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/plots/scene.el#L207)
+源码：`src/stdlib/graphics/plots/scene.el:206` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/plots/scene.el#L206)
 
 可配置图表线条、标题、坐标标签及图例，并维护当前缩放范围。
 
@@ -38,7 +38,7 @@ axis.legend = @["估计值"]
 
 ## Axis.title {#api-a4d4797ed3404ce71849}
 
-源码：`src/stdlib/graphics/plots/scene.el:218` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/plots/scene.el#L218)
+源码：`src/stdlib/graphics/plots/scene.el:217` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/plots/scene.el#L217)
 
 绘图标题。
 
@@ -56,7 +56,7 @@ axis.title = "趋势"
 
 ## Axis.xLabel {#api-f10c0642fe5d004d0498}
 
-源码：`src/stdlib/graphics/plots/scene.el:225` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/plots/scene.el#L225)
+源码：`src/stdlib/graphics/plots/scene.el:224` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/plots/scene.el#L224)
 
 横坐标轴标签。
 
@@ -74,7 +74,7 @@ axis.xLabel = "时间"
 
 ## Axis.legend {#api-f02143990b2a187771a6}
 
-源码：`src/stdlib/graphics/plots/scene.el:232` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/plots/scene.el#L232)
+源码：`src/stdlib/graphics/plots/scene.el:231` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/plots/scene.el#L231)
 
 每条线对应的图例文本；若非空，数量必须与线条数一致。
 
@@ -92,7 +92,7 @@ axis.legend = @["预测"]
 
 ## Axis.zoom {#api-18baa6ba4368d91ece80}
 
-源码：`src/stdlib/graphics/plots/scene.el:274` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/plots/scene.el#L274)
+源码：`src/stdlib/graphics/plots/scene.el:273` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/plots/scene.el#L273)
 
 以当前视图中心缩放横纵坐标范围。
 
@@ -112,7 +112,7 @@ axis.zoom(2)
 
 ## Axis.reset {#api-ff466b801a4f53e1e402}
 
-源码：`src/stdlib/graphics/plots/scene.el:286` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/plots/scene.el#L286)
+源码：`src/stdlib/graphics/plots/scene.el:285` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/plots/scene.el#L285)
 
 清除显式缩放范围，使范围重新按数据自动计算。
 

@@ -12,7 +12,7 @@
 
 ## retry {#api-3a230fdd9a1aa6bd5254}
 
-源码：`src/stdlib/concurrency/wait.el:129` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/wait.el#L129)
+源码：`src/stdlib/concurrency/wait.el:135` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/wait.el#L135)
 
 仅对可安全重放的操作使用。maxAttempts 包含首次执行，默认失败后立即重试。
 timeout 限制等待和后续启动，不中断已经开始的操作。

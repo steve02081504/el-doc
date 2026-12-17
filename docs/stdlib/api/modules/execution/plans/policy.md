@@ -39,7 +39,7 @@ let policy = ordered(@[native, normal])
 选择普通 EL 执行候选。
 
 ```el-signature
-export const normal = ExecutionPolicy(@[ExecutionCandidate("normal")])
+export const normal = ExecutionPolicy(@[ExecutionCandidate(.Normal)])
 ```
 
 ### 示例：使用普通执行策略
@@ -55,7 +55,7 @@ let policy = normal
 选择原生执行候选。
 
 ```el-signature
-export const native = ExecutionPolicy(@[ExecutionCandidate("native")])
+export const native = ExecutionPolicy(@[ExecutionCandidate(.Native)])
 ```
 
 ### 示例：使用原生执行策略
@@ -71,7 +71,7 @@ let policy = native
 选择 SIMD 执行候选。
 
 ```el-signature
-export const simd = ExecutionPolicy(@[ExecutionCandidate("simd")])
+export const simd = ExecutionPolicy(@[ExecutionCandidate(.Simd)])
 ```
 
 ### 示例：使用 SIMD 执行策略

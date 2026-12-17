@@ -17,10 +17,15 @@
 按列主序展平张量，用固定的中点二叉树求和。被排除的元素保留在树中的原位置。
 
 ```el-signature
+@bounded(sizes: {m: input.count}, time: O(m), memory: O(m))
 export fn fixedTensorSum(borrow input: WorkingTensor, profile: FixedReductionProfile = FixedReductionProfile(), borrow present: Bool[] | nil_t = nil): FixedReductionResult
 ```
 
 **返回类型**：[`FixedReductionResult`](../../types.md#api-246bc1d7d6dbf3c1ea13)
+
+**复杂度预算（声明值，未验证）**：时间 `O(m)`；空间 `O(m)`
+
+规模：`m = input.count`
 
 ### 示例：对四个工作浮点数求和
 

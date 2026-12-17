@@ -12,7 +12,7 @@
 
 ## shellCommandHelp {#api-7d16cc1e2d5ec5db9ace}
 
-源码：`src/stdlib/shell/command-help.el:158` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/shell/command-help.el#L158)
+源码：`src/stdlib/shell/command-help.el:159` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/shell/command-help.el#L159)
 
 渲染公开的 argv 合同，而不调用所描述的命令。
 
@@ -28,6 +28,6 @@ export fn shellCommandHelp(definition: CommandDefinition, program: Text, locale:
 import { shellCommandHeader } from "el:shell/command-header.el"
 import { shellCommandHelp } from "el:shell/command-help.el"
 let source = "/* @command @{ \"name\":\"report\" } */"
-let definition = shellCommandHeader(source) ?? throw "missing command definition"
+let definition = shellCommandHeader(source) ? throw CodedFailure("MissingCommandDefinition", key: "toolDiagnostics.codedMissingCommandDefinition")
 console.stdout.writeLine(shellCommandHelp(definition, "report", "zh-CN"))
 ```

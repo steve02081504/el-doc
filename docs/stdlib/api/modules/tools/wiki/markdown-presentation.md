@@ -12,7 +12,7 @@
 
 ## styledMarkdownParts {#api-fd59299fcd02ceb0b305}
 
-源码：`src/stdlib/tools/wiki/markdown-presentation.el:63` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/markdown-presentation.el#L63)
+源码：`src/stdlib/tools/wiki/markdown-presentation.el:67` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/markdown-presentation.el#L67)
 
 在把显示文本划分为散文与链接控件之前，先为源码区间设置样式。
 
@@ -32,7 +32,7 @@ let parts = styledMarkdownParts(markdown, 0, Number(markdown.count), nil)
 
 ## styledMarkdownText {#api-57d6f1ee13088c13e79c}
 
-源码：`src/stdlib/tools/wiki/markdown-presentation.el:111` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/markdown-presentation.el#L111)
+源码：`src/stdlib/tools/wiki/markdown-presentation.el:117` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/markdown-presentation.el#L117)
 
 把源码标记转换为显示文本上互不重叠的样式段。
 

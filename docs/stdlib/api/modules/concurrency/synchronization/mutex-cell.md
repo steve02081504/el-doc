@@ -6,4 +6,4 @@
 
 ## 原生锁保护的作用域访问 {#api-3cae8df19cd936dc353c}
 
-源码：`src/stdlib/concurrency/synchronization/mutex-cell.el:1` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/synchronization/mutex-cell.el#L1)
+源码：`src/stdlib/concurrency/synchronization/mutex-cell.el:2` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/synchronization/mutex-cell.el#L2)

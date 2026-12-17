@@ -30,7 +30,7 @@ class Point { let x: Number = 0 }
 
 ## sync {#api-dedb92c7de9674b67da2}
 
-源码：`src/stdlib/language/contracts.el:31` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/language/contracts.el#L31)
+源码：`src/stdlib/language/contracts.el:33` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/language/contracts.el#L33)
 
 声明可调用值的同步合同；这是编译器识别的属性声明。
 

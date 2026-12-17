@@ -12,7 +12,7 @@
 
 ## for {#api-cc9ca1586767db3090d8}
 
-源码：`src/stdlib/collections/sequences/comprehension.el:66` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sequences/comprehension.el#L66)
+源码：`src/stdlib/collections/sequences/comprehension.el:68` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sequences/comprehension.el#L68)
 
 以 for let 子句枚举来源，用 if 子句筛选，并产出最前面的投影表达式。
 后续来源和条件可以引用前序绑定，投影可以引用全部绑定；绑定只在本推导式内可见。

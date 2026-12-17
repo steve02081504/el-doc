@@ -27,9 +27,9 @@
 - [Tensor.operator+~scalar](#api-011941fe7f27cae1385a)
 - [Tensor.operator*~matmul](#api-86ecd494e284cf6ea6d2)
 - [Tensor.operator*~scalar](#api-f516ec5297f69640fe7b)
-- [Tensor.operator.*~broadcast](#api-7c07d1978993329814a0)
-- [Tensor.operator.*~scalar](#api-b9b6c6c9e508dff7f537)
-- [Tensor.operator.^~scalar](#api-14a097654827e65155e7)
+- [Tensor.multiplyElements~broadcast](#api-3ff10e5be3e04a78646b)
+- [Tensor.multiplyElements~scalar](#api-3b173930095c0a4ba4a3)
+- [Tensor.powerElements~scalar](#api-4d8c9bdd5efdefda11aa)
 
 ## 数值张量 {#api-0c5b8f6b01bf3f9f281e}
 
@@ -529,16 +529,16 @@ operator *(other)
 let doubled = matrix * 2
 ```
 
-<span id="api-86fce1b196c9509646b9"></span>
+<span id="api-09d3a0ec5d1b5de1e4f6"></span>
 
-## Tensor.operator.*~broadcast {#api-7c07d1978993329814a0}
+## Tensor.multiplyElements~broadcast {#api-3ff10e5be3e04a78646b}
 
-源码：`src/stdlib/numerical-computing/tensor.el:834` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/tensor.el#L834)
+源码：`src/stdlib/numerical-computing/tensor.el:835` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/tensor.el#L835)
 
 按广播规则逐元素相乘；与矩阵乘法运算符 * 区分。
 
 ```el-signature
-operator .*(other: Value)
+fn multiplyElements(other: Value)
 ```
 
 **参数**：other 形状可广播的右操作数。
@@ -551,17 +551,17 @@ operator .*(other: Value)
 
 ```el
 // @external values: Tensor<element: Number>
-let squares = values .* values
+let squares = values.multiplyElements(values)
 ```
 
-## Tensor.operator.*~scalar {#api-b9b6c6c9e508dff7f537}
+## Tensor.multiplyElements~scalar {#api-3b173930095c0a4ba4a3}
 
-源码：`src/stdlib/numerical-computing/tensor.el:843` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/tensor.el#L843)
+源码：`src/stdlib/numerical-computing/tensor.el:844` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/tensor.el#L844)
 
 将标量乘到张量每个元素上，保持逐元素运算写法。
 
 ```el-signature
-operator .*(other)
+fn multiplyElements(other)
 ```
 
 **参数**：other 标量操作数。
@@ -571,19 +571,19 @@ operator .*(other)
 ### 示例：逐元素缩放矩阵
 
 ```el
-let scaled = matrix .* 2
+let scaled = matrix.multiplyElements(2)
 ```
 
-<span id="api-952510de7575c1f05d8c"></span>
+<span id="api-eb47499cd065a3ba0cb2"></span>
 
-## Tensor.operator.^~scalar {#api-14a097654827e65155e7}
+## Tensor.powerElements~scalar {#api-4d8c9bdd5efdefda11aa}
 
 源码：`src/stdlib/numerical-computing/tensor.el:855` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/tensor.el#L855)
 
 对张量每个元素分别计算指定标量指数的幂。
 
 ```el-signature
-operator .^(other)
+fn powerElements(other)
 ```
 
 **参数**：other 标量指数。
@@ -593,5 +593,5 @@ operator .^(other)
 ### 示例：对矩阵元素分别平方
 
 ```el
-let squares = matrix .^ 2
+let squares = matrix.powerElements(2)
 ```

@@ -6,6 +6,6 @@
 
 ## Canvas 逻辑窗口 {#api-abc7f7a82acbbd972361}
 
-源码：`src/stdlib/user-interface/platform/wasm/window.el:1` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/platform/wasm/window.el#L1)
+源码：`src/stdlib/user-interface/platform/wasm/window.el:2` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/platform/wasm/window.el#L2)
 
 页面只有一个帧时钟。按提交顺序命中，拖动期间保留按下时的窗口。

@@ -17,7 +17,7 @@
 标准库错误基类，保存诊断键、参数、原因和栈；复制与重抛保留构造时捕获的栈。
 
 ```el-signature
-export @assign(mode: "copy") class Error
+export @throwable @assign(mode: "copy") class Error
 ```
 
 ### 示例：用法

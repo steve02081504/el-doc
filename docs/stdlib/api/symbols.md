@@ -141,7 +141,6 @@
 | [BoundFormat.into](modules/formats/typed/format.md#api-3a79192ed4507a8e5b78) | `formats/typed/format.el` |
 | [bridges_and_articulation_points](modules/collections/graphs/connectivity.md#api-5092cf2d9a097422ce8f) | `collections/graphs/connectivity.el` |
 | [bufferFromBytes](modules/streams/buffer.md#api-fb6f09fd21ddefe91f98) | `streams/buffer.el` |
-| [build](modules/collections/trees/lca.md#api-d7bd504f7ed5fa93a3f8) | `collections/trees/lca.el` |
 | [button](modules/user-interface/model.md#api-cde9db4de9290eaf80ac) | `user-interface/model.el` |
 | [byte](modules/units/builtins.md#api-dac96bd726aa5b725ea0) | `units/builtins.el` |
 | [byte_load](modules/memory/storage/raw.md#api-d255f2a912ce7e585dc1) | `memory/storage/raw.el` |
@@ -175,6 +174,8 @@
 | [Char~type](modules/text/character.md#api-f77d02dfef333b10f57f) | `text/character.el` |
 | [Char~width](modules/text/character.md#api-5b7e35c8d6bfa741ca9d) | `text/character.el` |
 | [check](modules/tools/testing/check.md#api-b55c78812b9aee65b8c4) | `tools/testing/check.el` |
+| [checkedTreeCount](modules/collections/trees/tree-traversal.md#api-f9f0fde10644da117043) | `collections/trees/tree-traversal.el` |
+| [checkedTreeKey](modules/collections/trees/tree-traversal.md#api-e1f781156365115a0c42) | `collections/trees/tree-traversal.el` |
 | [checkProofConflict](modules/logic/proof-conflict.md#api-ec7f2befb75a09d9dd76) | `logic/proof-conflict.el` |
 | [Checks.collect](modules/tools/testing/check.md#api-80bbd1f2ffdd433e943e) | `tools/testing/check.el` |
 | [Checks.compiles](modules/tools/testing/check.md#api-2e049b79fd2a4c6c9dcb) | `tools/testing/check.el` |
@@ -265,17 +266,15 @@
 | [constant_time_equal](modules/cryptography/bytes.md#api-8d93c2aef9939ebe4a96) | `cryptography/bytes.el` |
 | [constantForceImpulse~quantity](modules/physics/mechanics.md#api-d5b5a225382b9ba19b7a) | `physics/mechanics.el` |
 | [constantForceImpulse~timeDiff](modules/physics/mechanics.md#api-89e259cacb466ab822f4) | `physics/mechanics.el` |
-| [ContentGuidance](modules/culture/index.md#api-30020c5d63e9b7d2b7bb) | `culture/index.el` |
-| [ContentGuidance.AttractiveWomen](modules/culture/index.md#api-b158b70dea9bf72acea3) | `culture/index.el` |
-| [ContentGuidance.ChildCharacters](modules/culture/index.md#api-3883092a40ccb8436e2c) | `culture/index.el` |
-| [ContentGuidance.FictionalMaps](modules/culture/index.md#api-9faabc28ba149368ad60) | `culture/index.el` |
-| [ContentGuidance.OptionalTelemetryWithoutConsent](modules/culture/index.md#api-e3563af869ff9c6bb64b) | `culture/index.el` |
-| [ContentGuidance.PoliticalContent](modules/culture/index.md#api-2bc6bb92eff7c79b3932) | `culture/index.el` |
-| [ContentGuidance.Pornography](modules/culture/index.md#api-9fa1b97b3b88e9bfba5d) | `culture/index.el` |
-| [ContentGuidance.RealWorldMaps](modules/culture/index.md#api-ab447fe4c323b99b2abe) | `culture/index.el` |
-| [ContentGuidance.SexualActivity](modules/culture/index.md#api-b0ecb5d2b93dc7519462) | `culture/index.el` |
-| [ContentGuidance.SexualInnuendo](modules/culture/index.md#api-bfd7c3a9c8970f6d44c7) | `culture/index.el` |
-| [contentGuidanceFor](modules/culture/index.md#api-77739587a5b94e02f8a0) | `culture/index.el` |
+| [ContentGuidance](modules/projects/content-guidance.md#api-c18c872e95b1b1b6bf16) | `projects/content-guidance.el` |
+| [ContentGuidance.AttractiveWomen](modules/projects/content-guidance.md#api-1916a31580e356808aa2) | `projects/content-guidance.el` |
+| [ContentGuidance.ChildCharacters](modules/projects/content-guidance.md#api-7e00f1ee72093fdc5a0f) | `projects/content-guidance.el` |
+| [ContentGuidance.FictionalMaps](modules/projects/content-guidance.md#api-7d3d5f985860e6ee9972) | `projects/content-guidance.el` |
+| [ContentGuidance.PoliticalContent](modules/projects/content-guidance.md#api-e75856bb6d71bf4d6274) | `projects/content-guidance.el` |
+| [ContentGuidance.Pornography](modules/projects/content-guidance.md#api-70e52653e60bcec44641) | `projects/content-guidance.el` |
+| [ContentGuidance.RealWorldMaps](modules/projects/content-guidance.md#api-2e5c2a4345efa3f73445) | `projects/content-guidance.el` |
+| [ContentGuidance.SexualActivity](modules/projects/content-guidance.md#api-196bf7d082261f51de76) | `projects/content-guidance.el` |
+| [ContentGuidance.SexualInnuendo](modules/projects/content-guidance.md#api-903c8bb28fc7757f4bdc) | `projects/content-guidance.el` |
 | [copy_sort](modules/collections/sorting/copy.md#api-9e69003749314c9d21ab) | `collections/sorting/copy.el` |
 | [copy_sort_input](modules/collections/sorting/copy.md#api-fde91638467437de3749) | `collections/sorting/copy.el` |
 | [copyFile](modules/filesystem/index.md#api-3600e50270be961b4bb9) | `filesystem/index.el` |
@@ -292,7 +291,6 @@
 | [CsvSource](modules/database/csv-import.md#api-92d7e6e6edac6abbcc46) | `database/csv-import.el` |
 | [current_directory](modules/operating-system/paths/index.md#api-91aafe868dc802e27c69) | `operating-system/paths/index.el` |
 | [currentConsoleTarget](modules/console/target.md#api-789610037c54b1d74f7b) | `console/target.el` |
-| [currentContentGuidance](modules/culture/index.md#api-ca363d0876734e2aef0e) | `culture/index.el` |
 | [currentDirectory](modules/filesystem/paths.md#api-797dae5478733488cda5) | `filesystem/paths.el` |
 | [currentForeignHost](modules/intermediate-representation/hosts/index.md#api-97c4ac3404a77f661584) | `intermediate-representation/hosts/index.el` |
 | [currentInputPolicy](modules/desktop-automation/pointer-policy.md#api-149df0acfd73c1c35b8c) | `desktop-automation/pointer-policy.el` |
@@ -433,8 +431,8 @@
 | [equalityNotation](modules/mathematics/notation/equality.md#api-c0502b469cf6048b4813) | `mathematics/notation/equality.el` |
 | [equalTemperedSemitoneRatio](modules/mathematics/functions/constants.md#api-6b5cc334dcaae6038d13) | `mathematics/functions/constants.el` |
 | [Error](modules/errors/error.md#api-f8d67201610919a9342d) | `errors/error.el` |
-| [euler_tour](modules/collections/trees/euler-tour.md#api-347b8c5b0509471819bd) | `collections/trees/euler-tour.el` |
 | [eulerNumber](modules/mathematics/functions/constants.md#api-393326230920c68244b1) | `mathematics/functions/constants.el` |
+| [EulerTour](modules/collections/trees/euler-tour.md#api-cd53273398ddc932fa34) | `collections/trees/euler-tour.el` |
 | [EventTasks](modules/concurrency/events/tasks.md#api-9436b9b08b10a02b7fce) | `concurrency/events/tasks.el` |
 | [every](modules/concurrency/scheduling/plans.md#api-ac666f916b8a89c6533b) | `concurrency/scheduling/plans.el` |
 | [exactly](modules/text/patterns/combinators.md#api-7007858c46655109f135) | `text/patterns/combinators.el` |
@@ -453,6 +451,7 @@
 | [fetchAndValidateAs](modules/network/http/index.md#api-f56d2c006d743dd3f4df) | `network/http/index.el` |
 | [fetchAs](modules/network/http/index.md#api-fe57871ae4aba18485ea) | `network/http/index.el` |
 | [fetchResponse](modules/network/http/index.md#api-ca8da462853c61d0dde8) | `network/http/index.el` |
+| [FibonacciHeap](modules/collections/trees/fibonacci-heap.md#api-aa6dbe628137e8d81918) | `collections/trees/fibonacci-heap.el` |
 | [field](modules/formats/typed/format.md#api-0d0d8821a80007064cbc) | `formats/typed/format.el` |
 | [FieldError](modules/formats/typed/bind.md#api-ac447c9c026961cdc410) | `formats/typed/bind.el` |
 | [fields](modules/formats/typed/fields.md#api-12d05f7b066d4b2d55ce) | `formats/typed/fields.el` |
@@ -488,7 +487,6 @@
 | [FixedArray](modules/collections/arrays/fixed.md#api-8e0808f859fa2f98651f) | `collections/arrays/fixed.el` |
 | [FixedArray.sorted](modules/collections/arrays/fixed.md#api-c3723dd3ddc27529de0d) | `collections/arrays/fixed.el` |
 | [fixedTensorSum](modules/numerical-computing/fixed-reduction.md#api-c44aa2e1678437693a7d) | `numerical-computing/fixed-reduction.el` |
-| [FixtureOptions](modules/tools/testing/compiler.md#api-2c4c4f04dba5902ef37e) | `tools/testing/compiler.el` |
 | [flatMap](modules/collections/sequences/comprehension-iteration.md#api-c361b1582755a3fc1e51) | `collections/sequences/comprehension-iteration.el` |
 | [FlockAgent](modules/game/flocking.md#api-66495ecca6268787d28e) | `game/flocking.el` |
 | [flockPlane](modules/game/flocking.md#api-3d42906b88a9d69b8b76) | `game/flocking.el` |
@@ -720,7 +718,6 @@
 | [Map.count](modules/collections/maps/base.md#api-0c7a0f184281a95f6821) | `collections/maps/base.el` |
 | [Map.entries](modules/collections/maps/base.md#api-37209e2cfdae04240843) | `collections/maps/base.el` |
 | [Map.get](modules/collections/maps/base.md#api-52852aadc467c16e4d8a) | `collections/maps/base.el` |
-| [Map.getOr](modules/collections/maps/base.md#api-9b5fac9ee67f5fe57436) | `collections/maps/base.el` |
 | [Map.getOrInsert](modules/collections/maps/hash-map.md#api-dbfec9db9a187199f071) | `collections/maps/hash-map.el` |
 | [Map.has](modules/collections/maps/base.md#api-d0a46e913af4f7a66ee6) | `collections/maps/base.el` |
 | [Map.keys](modules/collections/maps/base.md#api-bc2703a8337e9d87c267) | `collections/maps/base.el` |
@@ -937,7 +934,7 @@
 | [playPitch](modules/multimedia/audio/music.md#api-14ec176406410644f42a) | `multimedia/audio/music.el` |
 | [plot](modules/graphics/plots/index.md#api-99a112e21dc6a727ab6d) | `graphics/plots/index.el` |
 | [PlotHost](modules/graphics/plots/index.md#api-5f295492cd4341ff9541) | `graphics/plots/index.el` |
-| [plus_minus_rmq](modules/collections/arrays/plus-minus-rmq.md#api-a9b09a48c1e38238e73b) | `collections/arrays/plus-minus-rmq.el` |
+| [PlusMinusRmq](modules/collections/arrays/plus-minus-rmq.md#api-46e6fe6afedea524a4b7) | `collections/arrays/plus-minus-rmq.el` |
 | [PointerAction](modules/desktop-automation/pointer-policy.md#api-a61d955537e86b5f40ae) | `desktop-automation/pointer-policy.el` |
 | [pointerPolicies](modules/desktop-automation/pointer-policy.md#api-84826ca8eb03ad68a47a) | `desktop-automation/pointer-policy.el` |
 | [PointerPolicy](modules/desktop-automation/pointer-policy.md#api-f4b54965ade23fdf2071) | `desktop-automation/pointer-policy.el` |
@@ -995,7 +992,7 @@
 | [Random.seed](modules/random/index.md#api-f67e41d7ecf4e4cd8c79) | `random/index.el` |
 | [Random.shuffle](modules/random/index.md#api-2622caa6ab97ff7091e9) | `random/index.el` |
 | [range](modules/text/patterns/combinators.md#api-34c63714beff83abf769) | `text/patterns/combinators.el` |
-| [range_argmin_sparse_table](modules/collections/arrays/sparse-argmin.md#api-56cb02464b2fc4b3f421) | `collections/arrays/sparse-argmin.el` |
+| [RangeArgminSparseTable](modules/collections/arrays/sparse-argmin.md#api-c71fa8fe2f844daa33ce) | `collections/arrays/sparse-argmin.el` |
 | [RangeError](modules/errors/index.md#api-390eebbefb11a3fdc270) | `errors/index.el` |
 | [rangeFrom](modules/collections/ranges.md#api-4bb17c34efec59b88f0c) | `collections/ranges.el` |
 | [rawStdout](modules/console/raw-target.md#api-ca81568025084c9c0796) | `console/raw-target.el` |
@@ -1035,6 +1032,7 @@
 | [RemainingCountHint](modules/collections/sequences/remaining-count.md#api-c44d294d4afb4c41d7c7) | `collections/sequences/remaining-count.el` |
 | [removeChild](modules/user-interface/model.md#api-89c99015e38050658540) | `user-interface/model.el` |
 | [removeFile](modules/filesystem/index.md#api-9fe2fe3278290a7205a1) | `filesystem/index.el` |
+| [replace](modules/language/replace.md#api-b59b156d840575f80ec8) | `language/replace.el` |
 | [replaceFile](modules/filesystem/index.md#api-801d5c08c7f9a46b97dd) | `filesystem/index.el` |
 | [request](modules/network/http/index.md#api-12cc1d63b1d2ff501929) | `network/http/index.el` |
 | [requestRanges](modules/network/http/index.md#api-f651311221161ad9952e) | `network/http/index.el` |
@@ -1068,6 +1066,7 @@
 | [row~construct](modules/numerical-computing/arrays.md#api-5c1c5315cba24f3b9d0c) | `numerical-computing/arrays.el` |
 | [row~reshape](modules/numerical-computing/arrays.md#api-9eb863b8b4a108974ea1) | `numerical-computing/arrays.el` |
 | [rules](modules/logic/surface.md#api-bc0f4317802278bb03e0) | `logic/surface.el` |
+| [RunArray](modules/collections/arrays/run-array.md#api-cdad23305a79ac2e1a50) | `collections/arrays/run-array.el` |
 | [runWindow](modules/user-interface/platform/linux/window.md#api-fb6617debeb1a88a85d9) | `user-interface/platform/linux/window.el` |
 | [runWindow](modules/user-interface/platform/macos/window.md#api-53fcc931b59bf0bc7698) | `user-interface/platform/macos/window.el` |
 | [runWindow](modules/user-interface/platform/windows/window.md#api-5a35178b26a593b8361d) | `user-interface/platform/windows/window.el` |
@@ -1097,7 +1096,7 @@
 | [SearchCursor](modules/logic/search.md#api-09b5771e54c5c1923052) | `logic/search.el` |
 | [SearchCursor.next](modules/logic/search.md#api-d6a4b9be8fcbef392bec) | `logic/search.el` |
 | [SearchInterrupted](modules/logic/control.md#api-f2eed514e7ad72951f31) | `logic/control.el` |
-| [SearchInterrupted.reason](modules/logic/control.md#api-a5e27f42e41e0a798bf0) | `logic/control.el` |
+| [SearchInterrupted.status](modules/logic/control.md#api-98221e74d6e460844769) | `logic/control.el` |
 | [second](modules/units/builtins.md#api-230fcff883b7bd288a08) | `units/builtins.el` |
 | [secondRadiationConstant](modules/units/laboratory.md#api-959e015dfecfa7e7f86e) | `units/laboratory.el` |
 | [secondsText](modules/time/units.md#api-53debbf5972f3bb0cee0) | `time/units.el` |
@@ -1142,7 +1141,7 @@
 | [SGD.update](modules/neural-networks/optimizer.md#api-fda9885666e0c1fb1e9b) | `neural-networks/optimizer.el` |
 | [sha256_digest](modules/cryptography/sha256.md#api-8e0b6ba8fd37e211e167) | `cryptography/sha256.el` |
 | [sha256_hex](modules/cryptography/sha256.md#api-784b322e57111fb35e2a) | `cryptography/sha256.el` |
-| [ShapeError](modules/numerical-computing/errors.md#api-bd68270a10229244e32a) | `numerical-computing/errors.el` |
+| [ShapeError](modules/errors/shape.md#api-534d6fc8f9645f123ace) | `errors/shape.el` |
 | [shell](modules/shell/syntax.md#api-6cfa26a5700765b0f4d6) | `shell/syntax.el` |
 | [shellCommandHeader](modules/shell/command-header.md#api-da2d539d89e33a4e4868) | `shell/command-header.el` |
 | [shellCommandHelp](modules/shell/command-help.md#api-7d16cc1e2d5ec5db9ace) | `shell/command-help.el` |
@@ -1159,6 +1158,7 @@
 | [sin](modules/mathematics/functions/elementary.md#api-b86d1300e2b18347e166) | `mathematics/functions/elementary.el` |
 | [singleton](modules/collections/sequences/comprehension-iteration.md#api-e9c1a017b7d3372054d3) | `collections/sequences/comprehension-iteration.el` |
 | [sleep](modules/concurrency/scheduling/sleep.md#api-12b07b6e7e15e3ac71c1) | `concurrency/scheduling/sleep.el` |
+| [sleepAsync](modules/concurrency/promises.md#api-f1dcc9f5677e57bf0fa3) | `concurrency/promises.el` |
 | [sliding_max](modules/collections/sequences/sliding-extrema.md#api-f8a5e9f93796db99f2cd) | `collections/sequences/sliding-extrema.el` |
 | [sliding_min](modules/collections/sequences/sliding-extrema.md#api-e9e619b3b6624bd8ecdb) | `collections/sequences/sliding-extrema.el` |
 | [solve](modules/numerical-computing/exact-solve.md#api-6f0056070dbd04cf6e3a) | `numerical-computing/exact-solve.el` |
@@ -1200,9 +1200,9 @@
 | [StreamDataset](modules/neural-networks/data/pipeline.md#api-d6f5a5c59147d2b04190) | `neural-networks/data/pipeline.el` |
 | [styledMarkdownParts](modules/tools/wiki/markdown-presentation.md#api-fd59299fcd02ceb0b305) | `tools/wiki/markdown-presentation.el` |
 | [styledMarkdownText](modules/tools/wiki/markdown-presentation.md#api-57d6f1ee13088c13e79c) | `tools/wiki/markdown-presentation.el` |
-| [subtree_interval_bounds](modules/collections/trees/subtree-intervals.md#api-58102f2d42f76134f8dc) | `collections/trees/subtree-intervals.el` |
-| [subtree_intervals](modules/collections/trees/subtree-intervals.md#api-37e0a96d3351f37024a3) | `collections/trees/subtree-intervals.el` |
+| [subtreeIntervalBounds](modules/collections/trees/subtree-intervals.md#api-0bf33e80c12d2d598be0) | `collections/trees/subtree-intervals.el` |
 | [SubtreeIntervalError](modules/collections/trees/tree-traversal.md#api-cb7126c5c995ac3f2f87) | `collections/trees/tree-traversal.el` |
+| [SubtreeIntervalIndex](modules/collections/trees/subtree-intervals.md#api-1eb0061b759a5fb3e533) | `collections/trees/subtree-intervals.el` |
 | [sum](modules/mathematics/functions/aggregation.md#api-6e9b4c8195eebb551a52) | `mathematics/functions/aggregation.el` |
 | [sum~all](modules/numerical-computing/reductions.md#api-d58fd8966d5de0726a4a) | `numerical-computing/reductions.el` |
 | [sum~axis](modules/numerical-computing/reductions.md#api-da20ccaa7740d44e7fec) | `numerical-computing/reductions.el` |
@@ -1233,14 +1233,14 @@
 | [Tensor.logSoftmax](modules/numerical-computing/tensor.md#api-ec3bc66be4d4c444a81d) | `numerical-computing/tensor.el` |
 | [Tensor.map](modules/numerical-computing/tensor.md#api-4c846c62ea411cb388c1) | `numerical-computing/tensor.el` |
 | [Tensor.matmul](modules/numerical-computing/tensor.md#api-0cc7fa30cddda72138c2) | `numerical-computing/tensor.el` |
+| [Tensor.multiplyElements~broadcast](modules/numerical-computing/tensor.md#api-3ff10e5be3e04a78646b) | `numerical-computing/tensor.el` |
+| [Tensor.multiplyElements~scalar](modules/numerical-computing/tensor.md#api-3b173930095c0a4ba4a3) | `numerical-computing/tensor.el` |
 | [Tensor.operator*~matmul](modules/numerical-computing/tensor.md#api-86ecd494e284cf6ea6d2) | `numerical-computing/tensor.el` |
 | [Tensor.operator*~scalar](modules/numerical-computing/tensor.md#api-f516ec5297f69640fe7b) | `numerical-computing/tensor.el` |
 | [Tensor.operator+~scalar](modules/numerical-computing/tensor.md#api-011941fe7f27cae1385a) | `numerical-computing/tensor.el` |
 | [Tensor.operator+~tensor](modules/numerical-computing/tensor.md#api-51f9006e889164679433) | `numerical-computing/tensor.el` |
-| [Tensor.operator.*~broadcast](modules/numerical-computing/tensor.md#api-7c07d1978993329814a0) | `numerical-computing/tensor.el` |
-| [Tensor.operator.*~scalar](modules/numerical-computing/tensor.md#api-b9b6c6c9e508dff7f537) | `numerical-computing/tensor.el` |
-| [Tensor.operator.^~scalar](modules/numerical-computing/tensor.md#api-14a097654827e65155e7) | `numerical-computing/tensor.el` |
 | [Tensor.operator[]](modules/numerical-computing/tensor.md#api-5fecdaf1aca28b5f3863) | `numerical-computing/tensor.el` |
+| [Tensor.powerElements~scalar](modules/numerical-computing/tensor.md#api-4d8c9bdd5efdefda11aa) | `numerical-computing/tensor.el` |
 | [Tensor.rank](modules/numerical-computing/tensor.md#api-8989b012c5ff4897d155) | `numerical-computing/tensor.el` |
 | [Tensor.scalar](modules/numerical-computing/tensor.md#api-b1378abafa0ef3b02d23) | `numerical-computing/tensor.el` |
 | [Tensor.select](modules/numerical-computing/tensor.md#api-d8dd2e62324729c9b49e) | `numerical-computing/tensor.el` |
@@ -1296,9 +1296,7 @@
 | [tonne](modules/units/everyday.md#api-395a16a1d435905a2e50) | `units/everyday.el` |
 | [torr](modules/units/everyday.md#api-2fba6013b239d6909632) | `units/everyday.el` |
 | [trainBytePairTokenizer](modules/neural-networks/text/tokenizer.md#api-408a7f0e6aa9d7ecfdf8) | `neural-networks/text/tokenizer.el` |
-| [tree_dfs_events](modules/collections/trees/tree-traversal.md#api-1e880ea408abc13e01b7) | `collections/trees/tree-traversal.el` |
-| [tree_node_count](modules/collections/trees/tree-traversal.md#api-a1b0b41129f878566799) | `collections/trees/tree-traversal.el` |
-| [tree_node_key](modules/collections/trees/tree-traversal.md#api-448ba0c99e25940c7132) | `collections/trees/tree-traversal.el` |
+| [TreeLca](modules/collections/trees/lca.md#api-e28f9d138e7f53b2d548) | `collections/trees/lca.el` |
 | [TrueTypeFace](modules/graphics/vector/true-type.md#api-66d13e32cb7f458d1867) | `graphics/vector/true-type.el` |
 | [try_heap_alloc](modules/memory/allocation/heap.md#api-ed06bd17d4112704658d) | `memory/allocation/heap.el` |
 | [tsvRecords](modules/formats/delimited-text/index.md#api-1f437363b18bcf8ee1bf) | `formats/delimited-text/index.el` |
@@ -1322,7 +1320,7 @@
 | [validateAs](modules/formats/value-io.md#api-9b06b3ecbf0055c47ef0) | `formats/value-io.el` |
 | [variable](modules/logic/term.md#api-c456fe7ff5956d254aa2) | `logic/term.el` |
 | [variable_scope](modules/logic/term.md#api-eca5da0b5d022e6d8dc0) | `logic/term.el` |
-| [Vec3](modules/game/geometry-3d.md#api-c2b766897515d547b014) | `game/geometry-3d.el` |
+| [Vec3](modules/geometry/vector-3d.md#api-eeac39eabda6a59469ff) | `geometry/vector-3d.el` |
 | [VectorImage](modules/user-interface/vector-image.md#api-c39caff1431c05e625fa) | `user-interface/vector-image.el` |
 | [VectorImage.shapeHit](modules/user-interface/vector-image.md#api-a4ca29b2523db529ab7f) | `user-interface/vector-image.el` |
 | [VerifiedBloomFilter](modules/collections/sets/bloom-filter.md#api-0b916af442e8a1895f7c) | `collections/sets/bloom-filter.el` |
@@ -1331,6 +1329,7 @@
 | [vf2pp_subgraph](modules/collections/graphs/subgraph.md#api-9c17dbc9e270ee640faa) | `collections/graphs/subgraph.el` |
 | [VirtualTableView](modules/user-interface/virtual-table-view.md#api-ea6b42054fe4ffa351d7) | `user-interface/virtual-table-view.el` |
 | [VirtualTableViewport](modules/user-interface/virtual-table-viewport.md#api-41e85ea490239e223299) | `user-interface/virtual-table-viewport.el` |
+| [visitTreeDepthFirst](modules/collections/trees/tree-traversal.md#api-61523f44c56a70f3c150) | `collections/trees/tree-traversal.el` |
 | [volt](modules/units/si.md#api-b1380e56034af98e8ee5) | `units/si.el` |
 | [vonKlitzingConstant](modules/units/laboratory.md#api-15d26fb433a2e854eb6f) | `units/laboratory.el` |
 | [watch](modules/filesystem/watch.md#api-1a7757ee88a542ed7229) | `filesystem/watch.el` |
@@ -1358,6 +1357,7 @@
 | [WindowSelector](modules/desktop-automation/window-selector.md#api-6647b3c427285c6b8da9) | `desktop-automation/window-selector.el` |
 | [WindowTimer](modules/user-interface/platform/windows/window.md#api-9b651467460e89936d5f) | `user-interface/platform/windows/window.el` |
 | [WindowTimer.cancel](modules/user-interface/platform/windows/window.md#api-8629377d5cfbe5cd888b) | `user-interface/platform/windows/window.el` |
+| [with_allocation_failure_reserve](modules/memory/allocation/failure-reserve.md#api-42722b3aa9c742cd1510) | `memory/allocation/failure-reserve.el` |
 | [with_allocation_owner](modules/memory/allocation/context.md#api-8c691c298879362345cc) | `memory/allocation/context.el` |
 | [with_allocation_tracking](modules/memory/allocation/resources.md#api-3ab81e903cbcfb4211ca) | `memory/allocation/resources.el` |
 | [withFileReaderAsync](modules/filesystem/resource-operations.md#api-67b575c1322a5696b4ca) | `filesystem/resource-operations.el` |

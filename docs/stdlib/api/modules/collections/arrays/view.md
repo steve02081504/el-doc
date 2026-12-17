@@ -12,7 +12,7 @@
 
 ## ArrayView {#api-f042f31fd4dfb657ab46}
 
-源码：`src/stdlib/collections/arrays/view.el:41` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/view.el#L41)
+源码：`src/stdlib/collections/arrays/view.el:42` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/view.el#L42)
 
 数组区间的只读视图。可直接用 for 遍历，查找与 enumerate 返回的下标从视图起点算起。
 

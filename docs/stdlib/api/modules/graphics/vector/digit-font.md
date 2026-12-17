@@ -52,7 +52,7 @@ finally { face.close() }
 
 ## DigitFontFormat {#api-ce8530d88bb1d311b969}
 
-源码：`src/stdlib/graphics/vector/digit-font.el:95` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/vector/digit-font.el#L95)
+源码：`src/stdlib/graphics/vector/digit-font.el:97` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/vector/digit-font.el#L97)
 
 用目标或指定的较小基数保存字体轮廓。可通过 readFileAs 和 writeFileAs 读写。
 

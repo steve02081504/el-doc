@@ -54,7 +54,7 @@ fn fromSeconds(seconds: Number): TimeDiff
 ```el
 import { TimeDiff } from "el:time/diff.el"
 let delay: TimeDiff = TimeDiff.fromSeconds(Number(3) / 2)
-console.stdout.writeLine(delay.fixedNanoseconds)
+console.stdout.writeLine(delay.nanosecondPart)
 ```
 
 ## TimeDiff.fromMilliseconds {#api-3a85823603d7183d752e}
@@ -74,5 +74,5 @@ fn fromMilliseconds(milliseconds: Number): TimeDiff
 ```el
 import { TimeDiff } from "el:time/diff.el"
 let sample: TimeDiff = TimeDiff.fromMilliseconds(Number(250) + 1 / 2)
-console.stdout.writeLine(sample.fixedNanoseconds)
+console.stdout.writeLine(sample.nanosecondPart)
 ```

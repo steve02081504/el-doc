@@ -10,17 +10,16 @@
 
 用 Euler 游走和可替换的区间 argmin 后端回答最近公共祖先。
 
-## build {#api-d7bd504f7ed5fa93a3f8}
+## TreeLca {#api-e28f9d138e7f53b2d548}
 
-源码：`src/stdlib/collections/trees/lca.el:68` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/trees/lca.el#L68)
+源码：`src/stdlib/collections/trees/lca.el:25` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/trees/lca.el#L25)
 
 从稳定整数键树建立 LCA 索引；默认使用 ±1 RMQ。
 
 ```el-signature
-export fn build(nodeCount: Number, root: Number, childrenOf: fn(key: Number): Number[], rmq: (fn(values: Number[]): fn(lo: Number, hi: Number): Number | nil_t) | nil_t = nil): TreeLca
+@assign(mode: "shared")
+export class TreeLca
 ```
-
-**返回类型**：[`TreeLca`](../../../types.md#api-e28f9d138e7f53b2d548)
 
 **参数**：nodeCount 节点键上界；有效键是 [0, nodeCount) 内的整数。
 
@@ -38,6 +37,6 @@ export fn build(nodeCount: Number, root: Number, childrenOf: fn(key: Number): Nu
 
 ```el
 let children: Number[][] = @[@[1, 2], @[], @[]]
-let tree = build(3, 0, (key: Number): Number[] => children[key])
+let tree = TreeLca(3, 0, (key: Number): Number[] => children[key])
 console.stdout.writeLine(tree.lca(1, 2))
 ```

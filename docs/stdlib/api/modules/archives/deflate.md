@@ -16,7 +16,7 @@
 
 ## DeflateReader {#api-32798aa64241a88061c1}
 
-源码：`src/stdlib/archives/deflate.el:134` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/archives/deflate.el#L134)
+源码：`src/stdlib/archives/deflate.el:90` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/archives/deflate.el#L90)
 
 按需解压原始 DEFLATE，在多次读取之间保留解压窗口。输入回调以偏移和数量取得压缩字节。
 
@@ -37,7 +37,7 @@ let rest = reader.read(2)
 
 ## DeflateReader.remainingBytesHint {#api-fc51c8d140570e95eb57}
 
-源码：`src/stdlib/archives/deflate.el:257` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/archives/deflate.el#L257)
+源码：`src/stdlib/archives/deflate.el:211` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/archives/deflate.el#L211)
 
 剩余解压八位字节。声明大小只提供上界，结束后才确认精确为零。
 
@@ -60,7 +60,7 @@ if (hint isnot nil_t) console.stdout.writeLine(hint.upper)
 
 ## deflate {#api-732966a388928fea5590}
 
-源码：`src/stdlib/archives/deflate.el:346` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/archives/deflate.el#L346)
+源码：`src/stdlib/archives/deflate.el:300` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/archives/deflate.el#L300)
 
 将八位字节数组压缩为原始 DEFLATE 流。不写入 zlib 或 gzip 封装。
 

@@ -64,7 +64,7 @@ export fn openRandomFileReader(reference, lock: Bool | nil_t = nil): FileReader
 ```el
 import { openRandomFileReader } from "el:filesystem/low-level.el"
 let reader = openRandomFileReader("file:./archive.bin")
-let prefix = reader.readAt(0dit, FileSize.fromAddressUnits(8))
+let prefix = reader.readAt(0dit, 8au)
 reader.close()
 ```
 

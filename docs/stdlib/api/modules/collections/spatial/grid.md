@@ -101,10 +101,15 @@ grid.visitPairs(1, (pair: SpatialNeighbor): nil_t => {
 临时邻居列表；多个查询可改用同一 SpatialGrid3D，避免重复构建。
 
 ```el-signature
+@bounded(sizes: {m: positions.count}, time: O(m^2), memory: O(m^2))
 export fn neighborList3D(borrow positions: Vec3[], radius: Number): SpatialNeighbor[]
 ```
 
 **返回类型**：[`SpatialNeighbor`](grid.md#api-f74cd22e9a555e7775c9)[]
+
+**复杂度预算（声明值，未验证）**：时间 `O(m^2)`；空间 `O(m^2)`
+
+规模：`m = positions.count`
 
 ### 示例：用零半径找重合位置
 

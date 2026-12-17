@@ -47,7 +47,7 @@ let corrected = recoverInitialDeformableOverlap(clothSpec, clothNext, clothWeigh
 export fn solveDeformableMaterial(spec: DeformableSpec, prediction: Vec3[], inverseMasses: Number[], timeStep: Number, iterations: Number): Vec3[]
 ```
 
-**返回类型**：[`Vec3`](geometry-3d.md#api-c2b766897515d547b014)[]
+**返回类型**：[`Vec3`](../geometry/vector-3d.md#api-eeac39eabda6a59469ff)[]
 
 ### 示例：校正调用方预测的布料位置
 

@@ -12,16 +12,21 @@
 
 ## bellman_ford {#api-94a3543770c4f9791348}
 
-源码：`src/stdlib/collections/graphs/signed-paths.el:50` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/signed-paths.el#L50)
+源码：`src/stdlib/collections/graphs/signed-paths.el:51` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/signed-paths.el#L51)
 
 单源最短路，接受有限负权。起点可达的负环使整个结果为 nil。
 不可达点的距离和前驱为 nil；前驱记录原边下标。
 
 ```el-signature
+@bounded(sizes: {v: vertex_count, e: edges.count}, time: O(v * (v + e)), memory: O(v + e))
 export fn bellman_ford(edges: WeightedEdge[], vertex_count: Number, start: Number): ShortestPaths | nil_t
 ```
 
 **返回类型**：[`ShortestPaths`](../../../types.md#api-e7ae90fc16173c3ff8c2) | [`nil_t`](../../language/values.md#api-86357ad50ef0535f6333)
+
+**复杂度预算（声明值，未验证）**：时间 `O(v * (v + e))`；空间 `O(v + e)`
+
+规模：`v = vertex_count`、`e = edges.count`
 
 ### 示例：允许负边，并计算单源最短距离
 
@@ -34,15 +39,20 @@ if (paths isnot nil_t) console.stdout.writeLine(paths.distances[2])
 
 ## floyd_warshall {#api-dd4ffc7a1c40c12aa4ca}
 
-源码：`src/stdlib/collections/graphs/signed-paths.el:67` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/signed-paths.el#L67)
+源码：`src/stdlib/collections/graphs/signed-paths.el:69` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/signed-paths.el#L69)
 
 稠密图的全源最短路。结果按 [源点][终点] 访问；图中任意负环使结果为 nil。
 
 ```el-signature
+@bounded(sizes: {v: vertex_count, e: edges.count}, time: O(v^3 + e), memory: O(v^2 + e))
 export fn floyd_warshall(edges: WeightedEdge[], vertex_count: Number): (Number | nil_t)[][] | nil_t
 ```
 
 **返回类型**：([`Number`](../../number/number.md#api-3cc24d3ef702e8652fb4) | [`nil_t`](../../language/values.md#api-86357ad50ef0535f6333))[][] | [`nil_t`](../../language/values.md#api-86357ad50ef0535f6333)
+
+**复杂度预算（声明值，未验证）**：时间 `O(v^3 + e)`；空间 `O(v^2 + e)`
+
+规模：`v = vertex_count`、`e = edges.count`
 
 ### 示例：查看两两距离矩阵中的一条可达路线
 
@@ -55,16 +65,21 @@ if (distances isnot nil_t) console.stdout.writeLine(distances[0][2])
 
 ## johnson {#api-ccb571ff3ce2ef00fb15}
 
-源码：`src/stdlib/collections/graphs/signed-paths.el:111` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/signed-paths.el#L111)
+源码：`src/stdlib/collections/graphs/signed-paths.el:114` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/signed-paths.el#L114)
 
 稀疏图的全源最短路。只建一次邻接表，重赋权后复用 Dijkstra。
 图中任意负环使结果为 nil，矩阵中的 nil 表示不可达。
 
 ```el-signature
+@bounded(sizes: {v: vertex_count, e: edges.count}, time: O(v * (v + e) * log(e)), memory: O(v^2 + e))
 export fn johnson(edges: WeightedEdge[], vertex_count: Number): (Number | nil_t)[][] | nil_t
 ```
 
 **返回类型**：([`Number`](../../number/number.md#api-3cc24d3ef702e8652fb4) | [`nil_t`](../../language/values.md#api-86357ad50ef0535f6333))[][] | [`nil_t`](../../language/values.md#api-86357ad50ef0535f6333)
+
+**复杂度预算（声明值，未验证）**：时间 `O(v * (v + e) * log(e))`；空间 `O(v^2 + e)`
+
+规模：`v = vertex_count`、`e = edges.count`
 
 ### 示例：在稀疏图的矩阵中检查不可达顶点
 

@@ -12,15 +12,20 @@
 
 ## sliding_min {#api-e9e619b3b6624bd8ecdb}
 
-源码：`src/stdlib/collections/sequences/sliding-extrema.el:77` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sequences/sliding-extrema.el#L77)
+源码：`src/stdlib/collections/sequences/sliding-extrema.el:78` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sequences/sliding-extrema.el#L78)
 
 按顺序返回每个完整窗口的最小值。
 
 ```el-signature
+@bounded(sizes: {m: values.count}, time: O(m), memory: O(m))
 export fn sliding_min(values: Number[], width: Number): Number[]
 ```
 
 **返回类型**：[`Number`](../../number/number.md#api-3cc24d3ef702e8652fb4)[]
+
+**复杂度预算（声明值，未验证）**：时间 `O(m)`；空间 `O(m)`
+
+规模：`m = values.count`
 
 **参数**：values 有限数值数组，不修改。
 
@@ -39,15 +44,20 @@ console.stdout.writeLine(sliding_min(@[7, 4, 9, 2], 3).join(", "))
 
 ## sliding_max {#api-f8a5e9f93796db99f2cd}
 
-源码：`src/stdlib/collections/sequences/sliding-extrema.el:90` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sequences/sliding-extrema.el#L90)
+源码：`src/stdlib/collections/sequences/sliding-extrema.el:92` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sequences/sliding-extrema.el#L92)
 
 按顺序返回每个完整窗口的最大值。
 
 ```el-signature
+@bounded(sizes: {m: values.count}, time: O(m), memory: O(m))
 export fn sliding_max(values: Number[], width: Number): Number[]
 ```
 
 **返回类型**：[`Number`](../../number/number.md#api-3cc24d3ef702e8652fb4)[]
+
+**复杂度预算（声明值，未验证）**：时间 `O(m)`；空间 `O(m)`
+
+规模：`m = values.count`
 
 **参数**：values 有限数值数组，不修改。
 

@@ -18,8 +18,13 @@
 
 ```el-signature
 @discardable
+@bounded(sizes: {m: values.count}, time: O(m^2), memory: O(1))
 export fn insertion_sort(values, less = (left, right) => left < right)
 ```
+
+**复杂度预算（声明值，未验证）**：时间 `O(m^2)`；空间 `O(1)`
+
+规模：`m = values.count`
 
 **参数**：values 可按下标读取和写入的序列；排序会改写它。
 

@@ -20,7 +20,7 @@
 
 ## Map {#api-4f70fe0b29e63a840346}
 
-源码：`src/stdlib/collections/maps/hash-map.el:78` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/hash-map.el#L78)
+源码：`src/stdlib/collections/maps/hash-map.el:79` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/hash-map.el#L79)
 
 创建以键和值类型参数化的哈希映射类型。
 
@@ -42,12 +42,12 @@ export fn Map(key: type, value: type): type
 ```el
 let scores = Map<key: Text, value: Number>()
 scores.set("ada", 98)
-console.stdout.writeLine(scores.getOr("ada", 0))
+console.stdout.writeLine((scores.get("ada") ? 0))
 ```
 
 ## Map.reserve {#api-f7d59581f3f1cbc587a2}
 
-源码：`src/stdlib/collections/maps/hash-map.el:205` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/hash-map.el#L205)
+源码：`src/stdlib/collections/maps/hash-map.el:211` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/hash-map.el#L211)
 
 为至少指定数量的条目预留容量，不改变已有键值。
 
@@ -73,21 +73,21 @@ console.stdout.writeLine(scores.count)
 
 ## Map.set {#api-2237aab881f7dd69a3e3}
 
-源码：`src/stdlib/collections/maps/hash-map.el:264` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/hash-map.el#L264)
+源码：`src/stdlib/collections/maps/hash-map.el:270` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/hash-map.el#L270)
 
 写入键值；若键已存在则保留原键并替换原值。
 
 ```el-signature
-@discardable override fn set(lookupKey: key, newValue: value | nil_t): MapChange
+@discardable override fn set(lookupKey: key, newValue: value): MapChange
 ```
 
 **返回类型**：[`MapChange`](../../../types.md#api-f5401a94f1b88df288ca)
 
 **参数**：lookupKey 要写入的键。
 
-**参数**：newValue 要关联的值；nil 删除键。
+**参数**：newValue 要关联的值，包括值类型允许的 nil。
 
-**返回值**：新增 .Inserted、覆盖 .Replaced、删除 .Removed，删除缺失键时为 .Absent。
+**返回值**：新增 .Inserted、覆盖 .Replaced。
 
 ### 示例：保存分数
 
@@ -98,19 +98,19 @@ scores.set("ada", 98)
 
 ## Map.tryAdd {#api-e277e1770ee904b688d8}
 
-源码：`src/stdlib/collections/maps/hash-map.el:291` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/hash-map.el#L291)
+源码：`src/stdlib/collections/maps/hash-map.el:296` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/hash-map.el#L296)
 
 仅当键不存在时插入键值，已有值保持不变。
 
 ```el-signature
-@discardable override fn tryAdd(lookupKey: key, newValue: value | nil_t): Bool
+@discardable override fn tryAdd(lookupKey: key, newValue: value): Bool
 ```
 
 **返回类型**：[`Bool`](../../language/values.md#api-3f0af31783849ef30c6e)
 
 **参数**：lookupKey 要插入的键。
 
-**参数**：newValue 要关联的值；nil 不插入。
+**参数**：newValue 要关联的值，包括值类型允许的 nil。
 
 **返回值**：插入时为真，其他情况为假。
 
@@ -120,7 +120,7 @@ scores.set("ada", 98)
 let scores = Map<key: Text, value: Number>()
 scores.tryAdd("ada", 98)
 scores.tryAdd("ada", 10)
-console.stdout.writeLine(scores.getOr("ada", 0))
+console.stdout.writeLine((scores.get("ada") ? 0))
 ```
 预期标准输出：
 ```text
@@ -131,21 +131,21 @@ console.stdout.writeLine(scores.getOr("ada", 0))
 
 ## Map.getOrInsert {#api-dbfec9db9a187199f071}
 
-源码：`src/stdlib/collections/maps/hash-map.el:317` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/hash-map.el#L317)
+源码：`src/stdlib/collections/maps/hash-map.el:322` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/hash-map.el#L322)
 
 返回已有值；键缺失时调用 make 一次并返回结果。
 
 ```el-signature
-override fn getOrInsert(lookupKey: key, make): value | nil_t
+override fn getOrInsert(lookupKey: key, make): value
 ```
 
-**返回类型**：[`value`](../../../types.md#api-7c48d8992d96d7089902) | [`nil_t`](../../language/values.md#api-86357ad50ef0535f6333)
+**返回类型**：[`value`](../../../types.md#api-0b9ad8b5561e866a56ce)
 
 **参数**：lookupKey 要查询或插入的键。
 
 **参数**：make 无参数的值生成函数；键存在时不调用。
 
-**返回值**：已有值或 make 的结果；nil 不插入。
+**返回值**：已有值或 make 的结果，包括值类型允许的 nil。
 
 **失败与异常**：make 失败时传播其异常，条目不会插入；回调不得重入修改同一映射。
 
@@ -164,15 +164,15 @@ console.stdout.writeLine(counts.getOrInsert("red", () => 9))
 
 ## Map.update {#api-ecbb1ca6393ae8693785}
 
-源码：`src/stdlib/collections/maps/hash-map.el:345` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/hash-map.el#L345)
+源码：`src/stdlib/collections/maps/hash-map.el:350` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/hash-map.el#L350)
 
 用回调计算并保存新值；键缺失时以 initial 为输入。
 
 ```el-signature
-@discardable override fn update(lookupKey: key, change, initial: value): value | nil_t
+@discardable override fn update(lookupKey: key, change, initial: value): value
 ```
 
-**返回类型**：[`value`](../../../types.md#api-7c48d8992d96d7089902) | [`nil_t`](../../language/values.md#api-86357ad50ef0535f6333)
+**返回类型**：[`value`](../../../types.md#api-0b9ad8b5561e866a56ce)
 
 **参数**：lookupKey 要更新的键。
 
@@ -180,7 +180,7 @@ console.stdout.writeLine(counts.getOrInsert("red", () => 9))
 
 **参数**：initial 键缺失时传给回调的值。
 
-**返回值**：change 的结果；nil 删除键。
+**返回值**：change 的结果，包括值类型允许的 nil。
 
 **失败与异常**：change 失败时传播其异常，不提交新条目或替换值；回调不得重入修改同一映射。
 

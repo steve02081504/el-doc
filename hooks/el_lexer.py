@@ -27,8 +27,9 @@ from pygments.lexers._mapping import LEXERS
 # Shared between the source lexer and the REPL lexer's input state.
 _EL_CODE_RULES = [
     (r"\s+", Whitespace),
-    (r"//[^\n]*", Comment.Single),
-    (r"/\*", Comment.Multiline, "comment"),
+    (r"\A\ufeff?#![^\r\n]*", Comment.Preproc),
+    (r"(?<![^ \t\r\n])//[/!]?(?=[ \t\r\n]|\Z)[^\r\n]*", Comment.Single),
+    (r"(?<![^ \t\r\n])/\*\*?(?=[ \t\r\n]|\Z)", Comment.Multiline, "comment"),
     (r"`(?:[^`\\]|\\.)*`", String.Backtick),
     (r'"(?:[^"\\]|\\.)*"', String.Double),
     (r"'(?:[^'\\]|\\.)*'", String.Single),
@@ -82,8 +83,8 @@ _COMMENT_RULES = [
 
 class ELLexer(RegexLexer):
     name = "EL"
-    aliases = ["el", "els", "evil", "el-signature", "eol"]
-    filenames = ["*.el", "*.els", "*.eol", "*.eod"]
+    aliases = ["el", "els", "evil", "el-signature", "eol", "evl", "eir", "esh"]
+    filenames = ["*.el", "*.els", "*.eol", "*.evl", "*.eir", "*.esh"]
     mimetypes = ["text/x-el"]
 
     tokens = {

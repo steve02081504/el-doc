@@ -13,13 +13,13 @@
 
 ## 文件读取器 {#api-6e76e3b3e1ee0eb46bc7}
 
-源码：`src/stdlib/filesystem/reader.el:20` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/reader.el#L20)
+源码：`src/stdlib/filesystem/reader.el:21` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/reader.el#L21)
 
 提供顺序及可选随机访问的逻辑位置读取器。
 
 ## FileReader {#api-3152ff28a38c0533af33}
 
-源码：`src/stdlib/filesystem/reader.el:107` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/reader.el#L107)
+源码：`src/stdlib/filesystem/reader.el:109` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/reader.el#L109)
 
 共享一个底层来源、顺序位置与关闭状态的文件读取器。可使用的位置读取能力由来源决定。
 
@@ -34,13 +34,13 @@ class FileReader
 ```el
 import { FileReader, openFileReader } from "el:filesystem/low-level.el"
 let file: FileReader = openFileReader("file:./data.bin")
-try { let prefix = file.read(FileSize.fromAddressUnits(16)) }
+try { let prefix = file.read(16au) }
 finally { file.close() }
 ```
 
 ## FileReader.position {#api-340aedfb9eaf3818fb08}
 
-源码：`src/stdlib/filesystem/reader.el:143` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/reader.el#L143)
+源码：`src/stdlib/filesystem/reader.el:145` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/reader.el#L145)
 
 从打开位置开始，顺序读取已经交付的字节数。定位读取、EOF 与底层预取都不推进它。
 
@@ -54,14 +54,14 @@ get position(): Number
 
 ```el
 let reader = openFileReader("file:./data.bin")
-let header = reader.read(FileSize.fromAddressUnits(16))
+let header = reader.read(16au)
 let offset = reader.position
 reader.close()
 ```
 
 ## FileReader.remainingBytesHint {#api-0a090d0d54068f4b8136}
 
-源码：`src/stdlib/filesystem/reader.el:156` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/reader.el#L156)
+源码：`src/stdlib/filesystem/reader.el:165` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/reader.el#L165)
 
 下一次顺序读取起尚可交付的目标可寻址单元数，单位与 position 一致。
 不执行 I/O；读取中、源未声明长度或失败时返回 nil；定位读取不改变该提示。
@@ -85,7 +85,7 @@ try {
 
 ## FileReader.read {#api-de5485f845b68f2bcf8a}
 
-源码：`src/stdlib/filesystem/reader.el:194` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/reader.el#L194)
+源码：`src/stdlib/filesystem/reader.el:204` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/reader.el#L204)
 
 从当前位置读取至多指定数量的原始字节。
 
@@ -111,7 +111,7 @@ reader.close()
 
 ## FileReader.close {#api-226f1d4ed93e75e92625}
 
-源码：`src/stdlib/filesystem/reader.el:270` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/reader.el#L270)
+源码：`src/stdlib/filesystem/reader.el:282` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/reader.el#L282)
 
 关闭读取器并结束其底层资源使用。
 

@@ -17,8 +17,11 @@
 将输入复制到新的动态数组，供排序策略重排。
 
 ```el-signature
+@bounded(time: O(n), memory: O(n))
 export fn copy_sort_input(values)
 ```
+
+**复杂度预算（声明值，未验证）**：时间 `O(n)`；空间 `O(n)`
 
 **参数**：values 可迭代的输入序列。
 
@@ -33,14 +36,17 @@ let working = copy_sort_input(@[3, 1, 2])
 
 ## stable_memory_sort {#api-6f4ecce0a38661923bae}
 
-源码：`src/stdlib/collections/sorting/copy.el:40` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sorting/copy.el#L40)
+源码：`src/stdlib/collections/sorting/copy.el:41` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sorting/copy.el#L41)
 
 使用稳定插入排序或稳定归并排序重排工作区；按写入成本选择插入或归并。
 
 ```el-signature
 @discardable
+@bounded(time: O(values.count * log(values.count)), memory: O(values.count))
 export fn stable_memory_sort(values, less = (left, right) => left < right)
 ```
+
+**复杂度预算（声明值，未验证）**：时间 `O(values.count * log(values.count))`；空间 `O(values.count)`
 
 **参数**：values 可按下标读写的工作区，会被改写。
 
@@ -60,13 +66,16 @@ stable_memory_sort(values)
 
 ## copy_sort {#api-9e69003749314c9d21ab}
 
-源码：`src/stdlib/collections/sorting/copy.el:61` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sorting/copy.el#L61)
+源码：`src/stdlib/collections/sorting/copy.el:63` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sorting/copy.el#L63)
 
 复制输入，在副本上调用一次稳定排序策略，并返回该副本。
 
 ```el-signature
+@bounded(time: O(n * log(n)), memory: O(n))
 export fn copy_sort(values, less = (left, right) => left < right, strategy = stable_memory_sort)
 ```
+
+**复杂度预算（声明值，未验证）**：时间 `O(n * log(n))`；空间 `O(n)`
 
 **参数**：values 可迭代的输入序列。
 

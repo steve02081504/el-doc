@@ -6,7 +6,7 @@
 
 ## 数值张量归约 {#api-87971c168de59c1f7b6a}
 
-源码：`src/stdlib/numerical-computing/reductions.el:10` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/reductions.el#L10)
+源码：`src/stdlib/numerical-computing/reductions.el:11` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/reductions.el#L11)
 
 提供张量求和、均值、乘积、极值与布尔归约。
 
@@ -14,13 +14,18 @@
 
 ## sum~all {#api-d58fd8966d5de0726a4a}
 
-源码：`src/stdlib/numerical-computing/reductions.el:38` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/reductions.el#L38)
+源码：`src/stdlib/numerical-computing/reductions.el:46` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/reductions.el#L46)
 
 对张量的全部元素求和；空张量返回加法单位元 0。
 
 ```el-signature
+@bounded(sizes: {m: values.count}, time: O(m), memory: O(m))
 export fn sum(values)
 ```
+
+**复杂度预算（声明值，未验证）**：时间 `O(m)`；空间 `O(m)`
+
+规模：`m = values.count`
 
 **参数**：values 待归约张量。
 
@@ -34,7 +39,7 @@ let total = sum(@(1, 2; 3, 4))
 
 ## sum~axis {#api-da20ccaa7740d44e7fec}
 
-源码：`src/stdlib/numerical-computing/reductions.el:52` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/reductions.el#L52)
+源码：`src/stdlib/numerical-computing/reductions.el:61` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/reductions.el#L61)
 
 沿指定轴求和，并将该轴长度保留为 1。
 
@@ -60,13 +65,18 @@ let totals = sum(@(1, 2; 3, 4), 0)
 
 ## mean~all {#api-1b092a7a4f6058d36233}
 
-源码：`src/stdlib/numerical-computing/reductions.el:66` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/reductions.el#L66)
+源码：`src/stdlib/numerical-computing/reductions.el:75` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/reductions.el#L75)
 
 对张量全部元素求算术平均值。
 
 ```el-signature
+@bounded(sizes: {m: values.count}, time: O(m), memory: O(m))
 export fn mean(values)
 ```
+
+**复杂度预算（声明值，未验证）**：时间 `O(m)`；空间 `O(m)`
+
+规模：`m = values.count`
 
 **参数**：values 非空待归约张量。
 
@@ -83,7 +93,7 @@ let average = mean(@(1, 2; 3, 4))
 
 ## mean~axis {#api-f52f0b1491a320de2f06}
 
-源码：`src/stdlib/numerical-computing/reductions.el:82` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/reductions.el#L82)
+源码：`src/stdlib/numerical-computing/reductions.el:92` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/reductions.el#L92)
 
 沿指定轴求算术平均值，并将该轴长度保留为 1。
 

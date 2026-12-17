@@ -13,13 +13,13 @@
 
 ## 数值绘图 {#api-0072837f4ccf6b725f73}
 
-源码：`src/stdlib/graphics/plots/index.el:11` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/plots/index.el#L11)
+源码：`src/stdlib/graphics/plots/index.el:10` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/plots/index.el#L10)
 
 将浮点张量转换为线图场景，支持多格式导出和桌面窗口。
 
 ## Figure {#api-daf4fb6b08acdf355a69}
 
-源码：`src/stdlib/graphics/plots/index.el:32` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/plots/index.el#L32)
+源码：`src/stdlib/graphics/plots/index.el:31` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/plots/index.el#L31)
 
 持有由不可变数据快照生成的绘图场景。
 
@@ -30,7 +30,7 @@ export @assign(mode: "shared") class Figure
 ### 示例：绘制并保存一张曲线图
 
 ```el
-// @external xs: Tensor<element: F64>, ys: Tensor<element: F64>
+// @external xs: Tensor<element: WorkingFloat>, ys: Tensor<element: WorkingFloat>
 import { formats } from "el:formats/"
 let figure = plot(xs, ys)
 let svg = figure.image(640, 480)
@@ -39,7 +39,7 @@ figure.saveAs(formats.SVG, "curve.svg")
 
 ## Figure.axis {#api-a0ab54cd34a79111132b}
 
-源码：`src/stdlib/graphics/plots/index.el:39` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/plots/index.el#L39)
+源码：`src/stdlib/graphics/plots/index.el:38` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/plots/index.el#L38)
 
 可直接配置标题、坐标轴标签、图例、缩放范围的绘图场景对象。
 
@@ -57,7 +57,7 @@ figure.axis.title = "二次曲线"
 
 ## Figure.image {#api-05f4dfef014a883b90ed}
 
-源码：`src/stdlib/graphics/plots/index.el:50` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/plots/index.el#L50)
+源码：`src/stdlib/graphics/plots/index.el:49` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/plots/index.el#L49)
 
 将当前坐标场景渲染为 SVG 文本；不打开窗口。
 
@@ -81,7 +81,7 @@ let svg = figure.image(640, 480)
 
 ## Figure.saveAs {#api-5827c21545f7afe86a52}
 
-源码：`src/stdlib/graphics/plots/index.el:61` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/plots/index.el#L61)
+源码：`src/stdlib/graphics/plots/index.el:60` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/plots/index.el#L60)
 
 使用选定的编解码器渲染并写出图表，支持无头环境。
 
@@ -104,7 +104,7 @@ figure.saveAs(formats.SVG, "curve.svg")
 
 ## Figure.show {#api-f8da8e4d08474a501002}
 
-源码：`src/stdlib/graphics/plots/index.el:69` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/plots/index.el#L69)
+源码：`src/stdlib/graphics/plots/index.el:68` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/plots/index.el#L68)
 
 在可用的桌面显示环境中打开图表窗口并阻塞到窗口关闭。
 
@@ -122,7 +122,7 @@ figure.show()
 
 ## PlotHost {#api-5f295492cd4341ff9541}
 
-源码：`src/stdlib/graphics/plots/index.el:97` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/plots/index.el#L97)
+源码：`src/stdlib/graphics/plots/index.el:96` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/plots/index.el#L96)
 
 管理多个非阻塞图表窗口，并提供集中轮询、运行与关闭生命周期。
 
@@ -141,12 +141,12 @@ host.run()
 
 ## plot {#api-99a112e21dc6a727ab6d}
 
-源码：`src/stdlib/graphics/plots/index.el:151` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/plots/index.el#L151)
+源码：`src/stdlib/graphics/plots/index.el:150` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/plots/index.el#L150)
 
-从 F64 张量创建折线图；x 的行数须与 y 的行数相同，y 的每一列对应一条线。
+从 WorkingFloat 张量创建折线图；x 的行数须与 y 的行数相同，y 的每一列对应一条线。
 
 ```el-signature
-export fn plot(x: Tensor<element: F64>, y: Tensor<element: F64>, keys: Text[] = @[], model: Text = ""): Figure
+export fn plot(x: Tensor<element: WorkingFloat>, y: Tensor<element: WorkingFloat>, keys: Text[] = @[], model: Text = ""): Figure
 ```
 
 **返回类型**：[`Figure`](index.md#api-daf4fb6b08acdf355a69)
@@ -162,19 +162,19 @@ export fn plot(x: Tensor<element: F64>, y: Tensor<element: F64>, keys: Text[] = 
 ### 示例：绘制一条曲线并导出 SVG
 
 ```el
-// @external xs: Tensor<element: F64>, ys: Tensor<element: F64>
+// @external xs: Tensor<element: WorkingFloat>, ys: Tensor<element: WorkingFloat>
 let figure = plot(xs, ys)
 let svg = figure.image(640, 480)
 ```
 
 ## scatter {#api-3155648e2c71502e56cf}
 
-源码：`src/stdlib/graphics/plots/index.el:163` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/plots/index.el#L163)
+源码：`src/stdlib/graphics/plots/index.el:162` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/plots/index.el#L162)
 
 用独立标记显示样本。可提供与输入行对应的源键和模型身份。
 
 ```el-signature
-export fn scatter(x: Tensor<element: F64>, y: Tensor<element: F64>, keys: Text[] = @[], model: Text = ""): Figure
+export fn scatter(x: Tensor<element: WorkingFloat>, y: Tensor<element: WorkingFloat>, keys: Text[] = @[], model: Text = ""): Figure
 ```
 
 **返回类型**：[`Figure`](index.md#api-daf4fb6b08acdf355a69)
@@ -182,7 +182,7 @@ export fn scatter(x: Tensor<element: F64>, y: Tensor<element: F64>, keys: Text[]
 ### 示例：将样本散点导出为 SVG
 
 ```el
-// @external xs: Tensor<element: F64>, ys: Tensor<element: F64>
+// @external xs: Tensor<element: WorkingFloat>, ys: Tensor<element: WorkingFloat>
 let figure = scatter(xs, ys)
 let svg = figure.image(640, 480)
 ```

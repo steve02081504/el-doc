@@ -16,7 +16,7 @@
 
 ## TextPrefixDomain.longestPrefix {#api-c70b182080c34c0c1fa5}
 
-源码：`src/stdlib/text/patterns/prefix-domain.el:152` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/prefix-domain.el#L152)
+源码：`src/stdlib/text/patterns/prefix-domain.el:167` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/prefix-domain.el#L167)
 
 从指定 Unicode 标量位置开始，返回域接受的最长前缀。未匹配返回 nil，空匹配返回空文本。
 
@@ -35,11 +35,12 @@ let key = textKeys(@["a", "ab"]).longestPrefix("abc")
 
 ## textPrefix {#api-c7d3735f6503085affdf}
 
-源码：`src/stdlib/text/patterns/prefix-domain.el:210` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/prefix-domain.el#L210)
+源码：`src/stdlib/text/patterns/prefix-domain.el:225` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/prefix-domain.el#L225)
 
 返回接受该 Unicode 前缀及其所有扩展的不可变域。
 
 ```el-signature
+@valueDomain(role: "prefix")
 export fn textPrefix(prefix: Text): TextPrefixDomain
 ```
 
@@ -57,11 +58,12 @@ console.stdout.writeLine(assets.contains("assets/icon.png"))
 
 ## textKey {#api-a107e89b7f86f58dba4c}
 
-源码：`src/stdlib/text/patterns/prefix-domain.el:221` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/prefix-domain.el#L221)
+源码：`src/stdlib/text/patterns/prefix-domain.el:237` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/prefix-domain.el#L237)
 
 返回仅接受指定 Unicode 标量序列的不可变域。
 
 ```el-signature
+@valueDomain(role: "key")
 export fn textKey(key: Text): TextPrefixDomain
 ```
 
@@ -78,7 +80,7 @@ console.stdout.writeLine(target.contains("theme.dark"))
 
 ## textKeys {#api-85b06046cd9db3dd521a}
 
-源码：`src/stdlib/text/patterns/prefix-domain.el:237` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/prefix-domain.el#L237)
+源码：`src/stdlib/text/patterns/prefix-domain.el:254` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/prefix-domain.el#L254)
 
 返回仅接受所列完整文本的不可变域。分半合并以避免逐项重建整棵前缀树。
 

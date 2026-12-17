@@ -6,7 +6,7 @@
 
 ## 界面绘制主题 {#api-5c268392242b9719f437}
 
-源码：`src/stdlib/user-interface/drawing.el:23` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/drawing.el#L23)
+源码：`src/stdlib/user-interface/drawing.el:24` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/drawing.el#L24)
 
 定义窗口绘制阶段使用的颜色与度量，并把解析后的语义主题角色映射到绘制值。
 

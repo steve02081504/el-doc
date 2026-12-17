@@ -12,7 +12,7 @@
 
 ## UncheckedSyntax {#api-3628c09626a9be6ba1ba}
 
-源码：`src/stdlib/language/syntax/index.el:124` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/language/syntax/index.el#L124)
+源码：`src/stdlib/language/syntax/index.el:126` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/language/syntax/index.el#L126)
 
 表示尚未检查的语法对象，持有不透明的会话句柄；句柄不能伪造、跨会话使用或在失效后使用。
 

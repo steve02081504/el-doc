@@ -12,7 +12,7 @@
 
 ## shellCommandHeader {#api-da2d539d89e33a4e4868}
 
-源码：`src/stdlib/shell/command-header.el:46` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/shell/command-header.el#L46)
+源码：`src/stdlib/shell/command-header.el:47` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/shell/command-header.el#L47)
 
 读取脚本开头的 `@command` 块注释并解析命令定义。
 
@@ -31,7 +31,7 @@ export fn shellCommandHeader(source: Text): CommandDefinition | nil_t
 ```el
 import { shellCommandHeader } from "el:shell/command-header.el"
 let source = "/* @command @{\"name\":\"report\",\"options\":[]} */\nlet body = 1"
-let definition = shellCommandHeader(source) ?? throw "missing command definition"
+let definition = shellCommandHeader(source) ? throw CodedFailure("MissingCommandDefinition", key: "toolDiagnostics.codedMissingCommandDefinition")
 console.stdout.writeLine(definition.name)
 ```
 ```text
