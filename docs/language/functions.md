@@ -201,7 +201,7 @@ fn findName(target: Text) {
 - `return value from func`：把值交给目标函数的调用者，并结束目标那次调用。
 - `return from func` 取内置无结果值。`return nil from func` 先在表达式所在处查找名字 `nil`，因此可以返回同名局部的值。
 
-`from` 后的名字不是被求值的实参，也不参与返回值表达式，只是目标分隔符；括号内部按普通表达式解析。
+只有在当前 `return` 边界末尾出现 `from 目标`，且该 `目标` 是当前词法作用域里未被遮蔽的外围具名函数时，`from` 才作为目标分隔符（其后的名字不参与求值，括号内部仍按普通表达式解析）；否则整个右侧按普通表达式解析。因此 `let from = 1; return from` 返回名为 `from` 的值，而在 `fn from()` 内，`return from from` 表示无值定向返回到 `from`，`return from from from` 表示把 `from` 定向返回到 `from`。
 
 ### 目标是词法声明，不是运行时最近同名
 
