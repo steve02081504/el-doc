@@ -10,9 +10,28 @@
 
 单个八位组对应两个十六进制字符。
 
+## is_lower_hex {#api-d17f8da2721364f97183}
+
+源码：`src/stdlib/text/encoding/hex.el:17` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/encoding/hex.el#L17)
+
+判断文本是否为小写十六进制串；提供长度时同时要求字符数精确匹配。
+
+```el-signature
+export fn is_lower_hex(value: Text, length: Number | nil_t = nil): Bool
+```
+
+**返回类型**：[`Bool`](../../language/values.md#api-3f0af31783849ef30c6e)
+
+### 示例：使用示例
+
+```el
+import { is_lower_hex } from "el:text/encoding/hex.el"
+let ok = is_lower_hex("00ff", 4)
+```
+
 ## hex_of {#api-975da127782d4897dfeb}
 
-源码：`src/stdlib/text/encoding/hex.el:18` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/encoding/hex.el#L18)
+源码：`src/stdlib/text/encoding/hex.el:30` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/encoding/hex.el#L30)
 
 将字节数组编码为小写十六进制文本。
 
@@ -33,7 +52,7 @@ let encoded = hex_of(@[0, 255])
 
 ## hex_bytes {#api-56dd94f4a57641f15696}
 
-源码：`src/stdlib/text/encoding/hex.el:42` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/encoding/hex.el#L42)
+源码：`src/stdlib/text/encoding/hex.el:54` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/encoding/hex.el#L54)
 
 将偶数长度的十六进制文本解码为字节数组。
 

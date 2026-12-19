@@ -17,7 +17,7 @@
 对可计数序列的元素应用变换，并按输入顺序收集结果。
 
 ```el-signature
-export fn parallel_map(values, transform, limit: Number<min: 0, integer> = 0, minimum: Number<min: 0, integer> = 32)
+export fn parallel_map(values, transform, limit: Natural = 0, minimum: Natural = 32)
 ```
 
 **参数**：values 输入序列。
@@ -48,7 +48,7 @@ let squares = parallel_map(@[1, 2, 3], value => value * value, 2, 1)
 递归拆分问题，求解叶节点，并按子问题顺序合并两个结果。
 
 ```el-signature
-export fn parallel_divide(problem, is_leaf, solve, split, merge, limit: Number<min: 0, integer> = 0)
+export fn parallel_divide(problem, is_leaf, solve, split, merge, limit: Natural = 0)
 ```
 
 **参数**：problem 当前问题值。

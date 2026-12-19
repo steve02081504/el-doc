@@ -41,15 +41,15 @@ console.stdout.writeLine(index.contains(0, 2))
 
 ## subtreeIntervalBounds {#api-0bf33e80c12d2d598be0}
 
-源码：`src/stdlib/collections/trees/subtree-intervals.el:68` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/trees/subtree-intervals.el#L68)
+源码：`src/stdlib/collections/trees/subtree-intervals.el:71` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/trees/subtree-intervals.el#L71)
 
 直接构建调用方拥有的稠密子树区间表，不经索引包装和数组复制。
 
 ```el-signature
-export fn subtreeIntervalBounds(count: Number, root: Number, childrenOf: fn(key: Number): Number[]): Number[]
+export fn subtreeIntervalBounds(count: Number, root: Number, childrenOf: fn(key: Number): Number[]): (Number | nil_t)[]
 ```
 
-**返回类型**：[`Number`](../../number/number.md#api-3cc24d3ef702e8652fb4)[]
+**返回类型**：([`Number`](../../number/number.md#api-3cc24d3ef702e8652fb4) | [`nil_t`](../../language/values.md#api-86357ad50ef0535f6333))[]
 
 **参数**：count 节点键上界；有效键是 [0, count) 内的整数。
 
@@ -57,7 +57,7 @@ export fn subtreeIntervalBounds(count: Number, root: Number, childrenOf: fn(key:
 
 **参数**：childrenOf 返回给定键的直接子节点键数组；不保留返回的数组。
 
-**返回值**：每个节点两个端点；未索引键保持 [-1,-1)。
+**返回值**：每个节点两个端点；未索引键保持 nil。
 
 **失败与异常**：节点数、根键或子键非法，或同一键从根被到达多次时抛出 SubtreeIntervalError。
 

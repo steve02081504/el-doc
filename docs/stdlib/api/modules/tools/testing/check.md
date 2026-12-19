@@ -214,7 +214,7 @@ check.compiles(compileFixture("valid.el"))
 断言编译失败并包含指定阶段、诊断键或诊断码与源码位置。
 
 ```el-signature
-fn diagnostic(borrow result: FixtureResult, phase: Text, code: Text = "", source: Text = "", line: Number = 0, column: Number = 0, marker: Text = "", id: Text = "", arguments = nil)
+fn diagnostic(borrow result: FixtureResult, phase: Text, code: Text = "", source: Text = "", line: Number = 0, column: Natural = 0, marker: Text = "", id: Text = "", arguments = nil)
 ```
 
 **参数**：result compileFixture 返回的编译结果。

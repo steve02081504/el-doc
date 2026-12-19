@@ -74,7 +74,7 @@ let bounds = deformablePointBounds(Vec3(1, 0, 0), Vec3(0, 0, 0), 1 / 10)
 
 ## DeformableBoundsHierarchy {#api-f64dd1950884bec9d1df}
 
-源码：`src/stdlib/game/deformable-bounds.el:176` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/deformable-bounds.el#L176)
+源码：`src/stdlib/game/deformable-bounds.el:179` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/deformable-bounds.el#L179)
 
 输入包围盒的快照，用于重复查询同一批面。
 
@@ -93,7 +93,7 @@ let hierarchy = DeformableBoundsHierarchy(@[bounds])
 
 ## DeformableBoundsHierarchy.candidates {#api-071d22bebef06187258c}
 
-源码：`src/stdlib/game/deformable-bounds.el:204` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/deformable-bounds.el#L204)
+源码：`src/stdlib/game/deformable-bounds.el:208` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/deformable-bounds.el#L208)
 
 返回重叠叶子的输入下标，按确定的树遍历顺序排列。
 

@@ -55,9 +55,9 @@ console.stdout.writeLine("合计：", notebookCost + pencilCost, " 元")
 | 你在函数里写 | 调用者拿到什么 | 能继续做加法吗 |
 | --- | --- | --- |
 | `return price * quantity` | 总价这个数字 | 能 |
-| `console.stdout.writeLine(price * quantity)` | 写出内容的字节数 | 不能当金额用 |
+| `console.stdout.writeLine(price * quantity)` | 没有返回值（`nil`） | 不能，既不是数字也不能当金额用 |
 
-如果只写 `console.stdout.writeLine(price * quantity)`，屏幕虽然显示了总价，函数交回的却不是你要的总价。`writeLine` 本身返回的是写出的字节数，不能把它当成采购金额来加。
+如果只写 `console.stdout.writeLine(price * quantity)` 而不写 `return`，屏幕虽然显示了总价，函数却什么数字也没有交回（结果是 `nil`），不能拿来继续做加法。
 
 ## 你来改一次调用
 

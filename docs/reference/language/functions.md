@@ -10,7 +10,7 @@
 ## 声明与 lambda
 
 ```el
-fn add(left: Number, right: Number) { left + right }
+fn add(left: Number, right: Number) { return left + right }
 let increment = (value) => value + 1
 ```
 
@@ -30,7 +30,7 @@ let increment = (value) => value + 1
 
 函数名出现在取值位置时得到可调用体集合（重载集），不是立即选定单个函数。调用实参或具体目标函数类型提供足够信息时，才按候选适用程度选择唯一项；歧义会诊断。没有具体契约的传递或保存保留重载集，不随意选一个。
 
-没有显式 `return` 时，函数返回最后执行语句的值。空函数体、裸 `return` 和 `return from func` 产生内置无结果值；仅当 `return` 当前层边界末尾的 `from func` 指向未被遮蔽的词法外围具名函数时才按定向返回解析，否则按普通表达式解析（如 `return from` 返回名为 `from` 的绑定）。显式 `return nil` 按普通词法规则查找 `nil`，可以返回一个刚好同名的形参或局部值。闭包按词法绑定与生命周期规则捕获外部变量。
+普通具名函数、匿名函数和方法的非箭头块体（`{ ... }`）正常走到末尾时等价于裸 `return`，返回内置无结果值；若显式返回类型不接受该值则在相应出口报错。箭头体 `=> expression`（含 `=> { ... }`）等价于 `{ return expression }`，直接返回右侧表达式的值，块内显式 `return` 直接退出所属函数。空函数体、裸 `return` 和 `return from func` 产生内置无结果值；仅当 `return` 当前层边界末尾的 `from func` 不紧跟 `.`/`?.` 且指向未被遮蔽的词法外围具名函数时才按定向返回解析，否则按普通表达式解析（如 `return from` 返回名为 `from` 的绑定）。显式 `return nil` 按普通词法规则查找 `nil`，可以返回一个刚好同名的形参或局部值。闭包按词法绑定与生命周期规则捕获外部变量。
 
 ## 时空复杂度
 

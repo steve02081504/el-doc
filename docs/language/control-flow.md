@@ -3,16 +3,16 @@
 > `if`、块、循环都产生值。认出这一点，很多“先声明一个变量、再到处赋值”的写法就没有必要了。
 
 !!! abstract "🎯 读完这页，你能"
-    - 把 `if` 的值直接当初始化器、实参或返回值用
+    - 把 `if` 的值直接当初始化器、实参、箭头体返回值或 `return` 操作数用
     - 在 `while`、C 风格 `for`、范围循环之间选对那一个
-    - 用 `switch` 和带标签的 `break`／`continue` 把嵌套拉平
+    - 用 `match` 和带标签的 `break`／`continue` 把嵌套拉平
     - 写出局部跳转、跨函数入口和通过变量选目标的 `goto`
 
     <span class="el-chip">⏱ 约 15 分钟</span> <span class="el-chip">前置：[运算符与表达式](operators.md)</span>
 
 ## 一句话结论
 
-==EL 没有“语句不产生值”这回事：分支、循环、块都产生值，函数的返回值就是最后执行那条语句的值。==
+==EL 没有“语句不产生值”这回事：分支、循环、块都产生值；但普通块体函数必须显式写 `return`（或改用箭头体 `=>`）才会返回值。==
 
 ## `if` 是表达式，值从被选中的分支来
 
@@ -46,7 +46,7 @@ if pagesRead >= totalPages {
 
 - 不写外层括号时，条件到行末结束，下一条语句就是分支；同一行也可以用 `{` 或 `return` 等控制流起始项标出分支。例如 `if canBorrow book return book` 的条件是 `canBorrow(book)`，分支是 `return book`。函数有几个参数不改变条件与分支的边界。
 - `else` 结合最近的、尚未匹配的 `if`，嵌套时按这个规则读，不要靠缩进猜。
-- `if` 的值可以直接作为初始化器、实参或隐式返回值，不要求先赋给变量。
+- `if` 的值可以直接作为初始化器、实参、`return` 的操作数或箭头函数体（`=>`）的返回值，不要求先赋给变量。
 
 !!! example "动手 30 秒"
     把 `pagesRead` 改成 `100` 再跑，第一个输出变成“可以还书”。改成 `99`，应仍为“继续阅读”。先预测，后核对。
@@ -121,37 +121,35 @@ for in reminders {
 - 循环自动等待迭代结果、结束信号和清理，没有单独的 `for await` 语法。
 - 元素按元素类型的复制／共享协议交给循环体：共享类型元素改字段会反映到容器；整体重绑元素变量不会写回容器槽位。
 
-## `switch` 不贯穿，`case` 用 `=>` 分隔
+## `match` 不贯穿，分支用 `=>` 分隔
 
 ```el
 let command = "start"
 
-switch (command) {
-	case "start" => console.stdout.writeLine("starting")
-	case "stop" => console.stdout.writeLine("stopping")
-	default => console.stdout.writeLine("unknown")
+match command {
+	"start" => console.stdout.writeLine("starting")
+	"stop" => console.stdout.writeLine("stopping")
+	_ => console.stdout.writeLine("unknown")
 }
 ```
 
-??? question "先猜：在 `switch` 的某个 `case` 里写 `break`，会跳出 `switch` 吗？"
-    不会。`switch` 分支执行完直接离开，不需要 `break`；写在这里的 `break` 作用于外围循环，没有外围循环时直接报错。这是从 C 系语言带过来的最贵的一个习惯。
+??? question "先猜：在 `match` 的某个分支里写 `break`，会跳出 `match` 吗？"
+    不会。`match` 分支执行完直接离开，不需要 `break`；写在这里的 `break` 作用于外围循环，没有外围循环时直接报错。这是从 C 系语言带过来的最贵的一个习惯。
 
-- selector 只求值一次；普通 `case` 按顺序用 `==` 比较，只求值实际检查到的表达式。
-- 不贯穿：分支执行完直接离开 `switch`。
-- `case` 用 `=>` 分隔，不用冒号。
-- `switch` 的值由展开后的 `if` 链决定，因此同样遵守分支取值规则。
+- 目标值只求值一次；各分支按顺序匹配，只求值实际检查到的模式或守卫。
+- 不贯穿：分支执行完直接离开 `match`。
+- 分支用 `=>` 分隔，不用冒号；支持字面量、比较模式（如 `== expr`）、构造器解构和 `if` 守卫分支。
+- `match` 是表达式，结果取被选中分支的值；若没有任何分支命中则抛出 `MatchError`，需要兜底忽略时显式写 `_ => {}`。`switch`、`case`、`default` 已不再作为控制流关键字。
 
-构造器模式和载荷绑定使用 `match`；`switch case` 接收普通候选表达式或函数，不是模式分支。
-
-函数 case 写 `case predicate => ...`，会以 selector 为实参调用它，并沿用 `if` 的条件语义：
+可以用 `match let` / `match const` 给目标值命名并在守卫里使用：
 
 ```el
-let isReady = fn(state: Text) => state == "ready"
+let isReady = (state: Text) => state == "ready"
 let command = "ready"
 
-switch (command) {
-	case isReady => console.stdout.writeLine("ready")
-	default => console.stdout.writeLine("wait")
+match const state = command {
+	if isReady(state) => console.stdout.writeLine("ready")
+	_ => console.stdout.writeLine("wait")
 }
 ```
 
@@ -335,7 +333,7 @@ fn jumpTo(address: ptr) {
 
 本例用于说明底层语义。原生后端支持状态见[控制流参考](../reference/language/control-flow.md#unsafe-goto)。
 
-## 函数不写 `return`，返回值就是最后一句
+## 函数返回值：块体要写 `return`，箭头体直接返回
 
 ```el
 fn sumTo(limit: Number) {
@@ -343,22 +341,21 @@ fn sumTo(limit: Number) {
 	for (let i in 1..|limit) {
 		total += i
 	}
-	total
+	return total
 }
 
-fn describe(value: Number) {
-	if (value < 0) "negative"
+fn describe(value: Number) => if (value < 0) "negative"
 	else if (value == 0) "zero"
 	else "positive"
-}
 
 console.stdout.writeLine(sumTo(4))       // 10
 console.stdout.writeLine(describe(-5))   // negative
 ```
 
-- 循环零次执行时值是 `nil`；`break`／`continue` 保留此前最后产生的语句值，没有则为 `nil`。
-- 空函数体、空块和裸 `return` 产生内置无结果值。显式 `return nil` 会查找名字 `nil`，有同名局部时返回那个局部的值。
-- `return`、`throw` 这类不继续的控制转移不产生可读取的占位值，分支类型合并时忽略它们。
+- **块体 `{ ... }` 不会隐式返回最后一句**：普通具名函数、匿名函数和方法的非箭头体正常走到末尾时等价于裸 `return`，返回内置无结果值（`nil`）。想返回值就显式写 `return`，或者改用箭头体 `=>`（`fn b() => { 1 }` 等价于 `fn b() { return { 1 } }`，返回 `1`；而 `fn a() { 1 }` 返回 `nil`）。
+- 块表达式、分支和循环自身依然产生值：块取最后执行语句的值，循环零次执行时值是 `nil`，`break`／`continue` 保留此前最后产生的语句值。
+- 空函数体、空块、块体末尾和裸 `return` 都产生内置无结果值。显式 `return nil` 会查找名字 `nil`，有同名局部时返回那个局部的值。
+- `return`、`throw` 这类不继续的控制转移类型为 `Never`，不产生可读取的占位值，分支类型合并时忽略它们。
 
 ```el
 fn doNothing(): nil_t {
@@ -371,12 +368,10 @@ console.log.value(doNothing())   // nil
 ## 完整例子：FizzBuzz
 
 ```el
-fn fizzbuzz(n: Number) {
-	if (n % 15 == 0) "FizzBuzz"
+fn fizzbuzz(n: Number) => if (n % 15 == 0) "FizzBuzz"
 	else if (n % 5 == 0) "Buzz"
 	else if (n % 3 == 0) "Fizz"
 	else Text(n)
-}
 
 for (let n in 1..|15) {
 	console.stdout.writeLine(fizzbuzz(n))
@@ -425,13 +420,13 @@ if (found is Text) {
 
 ## 带走这三样
 
-- `if`、块、循环都产生值；函数不写 `return` 时返回最后执行语句的值。
-- `switch` 不贯穿、`case` 用 `=>`；在里面写 `break` 是错误习惯，它管的是外围循环。
+- `if`、块、循环都产生值；但普通块体函数走到末尾只返回 `nil`，需要返回值时写显式 `return` 或改用箭头体 `=>`。
+- `match` 不贯穿、分支用 `=>`，未命中时抛 `MatchError`；在里面写 `break` 是错误习惯，它管的是外围循环。
 - 用 `:` 标记当前调用中的落点，用 `:>` 声明跨函数入口。两种目标都能存进变量供 `goto` 使用。
 
 ## 下一站：函数与闭包
 
-> 既然返回值就是最后一句，`return 值 from 外层函数` 又是干什么的？
+> 普通 `return` 只退出当前函数，那 `return 值 from 外层函数` 又是干什么的？
 
 - 主推进：[函数与闭包](functions.md)：把控制流封进可复用的块，并读懂定向返回与闭包捕获。
 - 想补条件里用到的运算符：[运算符与表达式](operators.md)。

@@ -12,7 +12,7 @@
 
 ## WavWriter {#api-9a5a13565e8fd848cb66}
 
-源码：`src/stdlib/multimedia/audio/digit-wav.el:99` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/audio/digit-wav.el#L99)
+源码：`src/stdlib/multimedia/audio/digit-wav.el:109` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/audio/digit-wav.el#L109)
 
 增量写入数位 WAV。每次追加一块样本，关闭时写入终止符和校验。
 
@@ -31,7 +31,7 @@ writer.append(audio)
 
 ## encodeWav {#api-e2ba5e3e339d142eb72a}
 
-源码：`src/stdlib/multimedia/audio/digit-wav.el:142` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/audio/digit-wav.el#L142)
+源码：`src/stdlib/multimedia/audio/digit-wav.el:156` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/audio/digit-wav.el#L156)
 
 把 PCM16 样本及时间戳精确编码为数位 WAV。基数缺省为目标数位基数。
 
@@ -50,7 +50,7 @@ let data = encodeWav(audio)
 
 ## decodeWav {#api-02e9ff4d5ff9c586e3af}
 
-源码：`src/stdlib/multimedia/audio/digit-wav.el:153` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/audio/digit-wav.el#L153)
+源码：`src/stdlib/multimedia/audio/digit-wav.el:167` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/audio/digit-wav.el#L167)
 
 读入数位 WAV，将各块样本依次拼接并保留首块时间戳。
 
@@ -69,7 +69,7 @@ let audio = decodeWav(data)
 
 ## readWav {#api-371aa876b2e8cf64bf5d}
 
-源码：`src/stdlib/multimedia/audio/digit-wav.el:164` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/audio/digit-wav.el#L164)
+源码：`src/stdlib/multimedia/audio/digit-wav.el:178` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/audio/digit-wav.el#L178)
 
 按所选的基数配置读取数位 WAV 文件。
 
@@ -88,7 +88,7 @@ let audio = readWav(Path("song.wav"))
 
 ## writeWav {#api-f23313baccba366e8607}
 
-源码：`src/stdlib/multimedia/audio/digit-wav.el:174` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/audio/digit-wav.el#L174)
+源码：`src/stdlib/multimedia/audio/digit-wav.el:188` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/audio/digit-wav.el#L188)
 
 按所选的基数配置写出数位 WAV 文件。
 

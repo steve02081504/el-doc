@@ -17,10 +17,10 @@
 返回自身字段数量，不先创建键数组，供有界枚举预留工作空间。
 
 ```el-signature
-export fn ownKeyCount(value): Number
+export fn ownKeyCount(value): Natural
 ```
 
-**返回类型**：[`Number`](../number/number.md#api-3cc24d3ef702e8652fb4)
+**返回类型**：[`Natural`](../number/integer-types.md#api-8ac361966b3f4b035f56)
 
 ### 示例：查询对象字段数
 

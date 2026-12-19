@@ -44,7 +44,7 @@ let first = indices.next()
 
 ## ShuffledIndices.remainingHint {#api-04cedc3f83335dde385f}
 
-源码：`src/stdlib/random/shuffled-indices.el:194` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/shuffled-indices.el#L194)
+源码：`src/stdlib/random/shuffled-indices.el:193` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/shuffled-indices.el#L193)
 
 返回剩余编号的精确数量，不前进游标。
 
@@ -66,15 +66,15 @@ let remaining = indices.remainingHint().exact
 
 ## ShuffledIndices.next {#api-b0b947830c349ff074e0}
 
-源码：`src/stdlib/random/shuffled-indices.el:206` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/shuffled-indices.el#L206)
+源码：`src/stdlib/random/shuffled-indices.el:205` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/shuffled-indices.el#L205)
 
 读出下一个尚未使用的编号；耗尽时返回 nil，之后仍可追加。
 
 ```el-signature
-fn next(): Integer | nil_t
+fn next(): Natural | nil_t
 ```
 
-**返回类型**：[`Integer`](../number/integer.md#api-5576cb3365ff716689cd) | [`nil_t`](../language/values.md#api-86357ad50ef0535f6333)
+**返回类型**：[`Natural`](../number/integer-types.md#api-8ac361966b3f4b035f56) | [`nil_t`](../language/values.md#api-86357ad50ef0535f6333)
 
 **返回值**：非负整数编号，或表示耗尽的 nil。
 
@@ -90,12 +90,12 @@ let end = indices.next()
 
 ## ShuffledIndices.append {#api-789767186c16ebfcb7b6}
 
-源码：`src/stdlib/random/shuffled-indices.el:224` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/shuffled-indices.el#L224)
+源码：`src/stdlib/random/shuffled-indices.el:223` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/shuffled-indices.el#L223)
 
 将这一批新编号与所有未读编号重新洗牌，不改变已经读出的编号。
 
 ```el-signature
-fn append(size: Integer)
+fn append(size: Natural)
 ```
 
 **参数**：size 追加的数量（不是新总数），零不会重洗。
@@ -113,7 +113,7 @@ let remaining = indices.remainingHint().exact
 
 ## ShuffledIndices.iterator {#api-05abc011096b797c3e64}
 
-源码：`src/stdlib/random/shuffled-indices.el:251` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/shuffled-indices.el#L251)
+源码：`src/stdlib/random/shuffled-indices.el:249` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/shuffled-indices.el#L249)
 
 以标准迭代器读取同一个游标，不复制或重置位置。
 

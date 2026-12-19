@@ -69,5 +69,6 @@
 | [game/view.el](../modules/game/view.md) | 模块说明 |
 | [game/wired-memory.el](../modules/game/wired-memory.md) | 模块说明 |
 | [game/world-3d.el](../modules/game/world-3d.md) | [SceneConnection](../modules/game/world-3d.md#api-8889b5751b67a093ff79)、[SceneTemplate](../modules/game/world-3d.md#api-4cacd23b71bdf5390e6e)、[SceneInstance](../modules/game/world-3d.md#api-65e323cd4b86954427ab)、[QueryFilter](../modules/game/world-3d.md#api-aad94b3fa3f176d817ab)、[WorldSnapshot](../modules/game/world-3d.md#api-db90523e1d6796eafb2e)、[WorldSnapshot.raycast](../modules/game/world-3d.md#api-64304298c3f07f72a68f)、[WorldSnapshot.overlapSphere](../modules/game/world-3d.md#api-09c8f7b524c23ea242a8)、[WorldSnapshot.overlapBox](../modules/game/world-3d.md#api-23d3c6dbec6e33777c13)、[World](../modules/game/world-3d.md#api-6a7e17b88f2d29115073)、[World.restore](../modules/game/world-3d.md#api-7e050334fbff28e97bf4)、[instantiate](../modules/game/world-3d.md#api-5330ef3d847b99c90c40) |
+| [game/world-common.el](../modules/game/world-common.md) | 模块说明 |
 | [game/world-stream.el](../modules/game/world-stream.md) | 模块说明 |
 | [game/world-work.el](../modules/game/world-work.md) | 模块说明 |

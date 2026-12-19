@@ -16,7 +16,7 @@
 
 ## recoverInitialDeformableOverlap {#api-fb66fa3ccbc1571dc4de}
 
-源码：`src/stdlib/game/deformable-contact.el:661` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/deformable-contact.el#L661)
+源码：`src/stdlib/game/deformable-contact.el:666` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/deformable-contact.el#L666)
 
 对闭合且单元保持定向的体积执行初始深重叠位置修正。没有适用接触时返回 nil。
 
@@ -39,7 +39,7 @@ let corrected = recoverInitialDeformableOverlap(clothSpec, clothNext, clothWeigh
 
 ## solveDeformableMaterial {#api-ea25f739302f387e9b64}
 
-源码：`src/stdlib/game/deformable-contact.el:738` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/deformable-contact.el#L738)
+源码：`src/stdlib/game/deformable-contact.el:743` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/deformable-contact.el#L743)
 
 对单个可变形网格的预测位置应用材料约束，返回独立的位置数组。
 
@@ -61,7 +61,7 @@ let corrected = solveDeformableMaterial(clothSpec, clothNext, clothWeights, 1 / 
 
 ## DeformableImpact {#api-4e959c6d229ee586b649}
 
-源码：`src/stdlib/game/deformable-contact.el:836` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/deformable-contact.el#L836)
+源码：`src/stdlib/game/deformable-contact.el:841` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/deformable-contact.el#L841)
 
 一对布料与体积软体在给定线性运动段上的首次刚性接触。
 
@@ -79,7 +79,7 @@ let arrival = nextImpact.time
 
 ## DeformableImpact.apply {#api-00515eba52fadb604898}
 
-源码：`src/stdlib/game/deformable-contact.el:866` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/deformable-contact.el#L866)
+源码：`src/stdlib/game/deformable-contact.el:871` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/deformable-contact.el#L871)
 
 用双方已有的等尺度运动量施加接触冲量，返回是否修改了运动。
 
@@ -110,7 +110,7 @@ if (nextImpact is DeformableImpact) {
 
 ## findDeformableImpact {#api-e1645b9b2888419a68c9}
 
-源码：`src/stdlib/game/deformable-contact.el:895` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/deformable-contact.el#L895)
+源码：`src/stdlib/game/deformable-contact.el:900` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/deformable-contact.el#L900)
 
 查询首个可施加冲量的扫掠事件，预测位置和子步起点保持原值。
 给出不确定区间集合时也检查厚度入口和终点，并登记未判定区间的归一化时间下界。
@@ -136,7 +136,7 @@ let impact = findDeformableImpact(clothSpec, clothBefore, clothNext, clothWeight
 
 ## DeformableContactState {#api-4c7966c659195c31dc9b}
 
-源码：`src/stdlib/game/deformable-contact.el:923` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/deformable-contact.el#L923)
+源码：`src/stdlib/game/deformable-contact.el:928` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/deformable-contact.el#L928)
 
 同一个网格在当前子步的输入。求解器只读这些数组，结果使用独立的位置数组。
 
@@ -153,7 +153,7 @@ let state = DeformableContactState(shell, positions, @[1, 1, 1])
 
 ## solveDeformableContact {#api-7362a0c0ee49d777979d}
 
-源码：`src/stdlib/game/deformable-contact.el:974` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/deformable-contact.el#L974)
+源码：`src/stdlib/game/deformable-contact.el:979` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/deformable-contact.el#L979)
 
 对同一子步的世界坐标预测位置求解布料与体积软体接触。零逆质量固定顶点。
 返回独立数组，保持各自静止网格的顶点顺序。接触柔度使用子步秒数换算。

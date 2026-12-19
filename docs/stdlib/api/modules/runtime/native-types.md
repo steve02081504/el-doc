@@ -12,7 +12,7 @@
 
 ## NativeSignedWord {#api-b33b987a810fb17f83e0}
 
-源码：`src/stdlib/runtime/native-types.el:39` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/runtime/native-types.el#L39)
+源码：`src/stdlib/runtime/native-types.el:41` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/runtime/native-types.el#L41)
 
 目标原生字宽的有符号整数，用于运行时的机器字接口。
 
@@ -29,7 +29,7 @@ let value = NativeSignedWord(1)
 
 ## NativeStorageSize {#api-56e936010cbf9fb04ba1}
 
-源码：`src/stdlib/runtime/native-types.el:136` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/runtime/native-types.el#L136)
+源码：`src/stdlib/runtime/native-types.el:139` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/runtime/native-types.el#L139)
 
 表示原生存储大小的整数类型。
 

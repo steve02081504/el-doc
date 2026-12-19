@@ -12,7 +12,7 @@
 
 ## trainBytePairTokenizer {#api-408a7f0e6aa9d7ecfdf8}
 
-源码：`src/stdlib/neural-networks/text/tokenizer.el:355` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/text/tokenizer.el#L355)
+源码：`src/stdlib/neural-networks/text/tokenizer.el:356` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/text/tokenizer.el#L356)
 
 使用提供的全部文档训练字节级 BPE 分词器。文档分别编码，不会跨文档合并；词频相同时按令牌对的数值字典序选择。`vocabularySize` 是上限，若没有重复令牌对可合并，实际词表会更小。
 

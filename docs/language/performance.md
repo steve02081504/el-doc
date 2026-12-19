@@ -60,7 +60,7 @@ fn sumOfSquares(values: Number[]) {
 	for (let value in values) {
 		total += value * value
 	}
-	total
+	return total
 }
 ```
 
@@ -77,7 +77,7 @@ fn maximum(values: Number[]) {
 	for (let value in values) {
 		if (value > best) best = value
 	}
-	best
+	return best
 }
 ```
 
@@ -102,7 +102,7 @@ fn maximum(values: Number[]) {
     fn keepLeft(input: OptimizationInput, context: OptimizationContext): UncheckedSyntax {
     	let expression = input.expression()
     	if (Text(expression.kindView()) == "add") return expression.child("a")
-    	expression
+    	return expression
     }
 
     @optimize(using: keepLeft, data: @{ rule: "keep-left" })

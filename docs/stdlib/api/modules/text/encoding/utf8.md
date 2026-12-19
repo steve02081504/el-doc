@@ -12,7 +12,7 @@
 
 ## encodeUtf8 {#api-c1f27de8163403b7c981}
 
-源码：`src/stdlib/text/encoding/utf8.el:106` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/encoding/utf8.el#L106)
+源码：`src/stdlib/text/encoding/utf8.el:139` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/encoding/utf8.el#L139)
 
 将文本编码为 UTF-8 字节数组。
 

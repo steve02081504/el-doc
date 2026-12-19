@@ -82,7 +82,7 @@ console.stdout.writeLine(checkedTreeKey(2, 3))
 事件顺序保证先报告父节点的进入、再报告其子节点事件，最后报告父节点的退出。
 
 ```el-signature
-export fn visitTreeDepthFirst(count: Number, root: Number, childrenOf: fn(key: Number): Number[], visit: fn(key: Number, parent: Number, entering: Bool): nil_t): Number
+export fn visitTreeDepthFirst(count: Number, root: Number, childrenOf: fn(key: Number): Number[], visit: fn(key: Number, parent: Number | nil_t, entering: Bool): nil_t): Number
 ```
 
 **返回类型**：[`Number`](../../number/number.md#api-3cc24d3ef702e8652fb4)
@@ -93,7 +93,7 @@ export fn visitTreeDepthFirst(count: Number, root: Number, childrenOf: fn(key: N
 
 **参数**：childrenOf 返回给定键的直接子节点键数组；不保留返回的数组。
 
-**参数**：visit 接收 (key, parent, entering)；根节点的 parent 是 -1。
+**参数**：visit 接收 (key, parent, entering)；根节点的 parent 是 nil。
 
 **返回值**：根可达节点数。
 
@@ -103,7 +103,7 @@ export fn visitTreeDepthFirst(count: Number, root: Number, childrenOf: fn(key: N
 
 ```el
 let children: Number[][] = @[@[1], @[]]
-let count = visitTreeDepthFirst(2, 0, (key: Number): Number[] => children[key], (key: Number, parent: Number, entering: Bool): nil_t => {
+let count = visitTreeDepthFirst(2, 0, (key: Number): Number[] => children[key], (key: Number, parent: Number | nil_t, entering: Bool): nil_t => {
 	if (entering) console.stdout.writeLine(key)
 	return nil
 })

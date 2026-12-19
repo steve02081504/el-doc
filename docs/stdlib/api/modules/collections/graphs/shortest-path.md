@@ -18,7 +18,7 @@
 
 ```el-signature
 @bounded(sizes: {v: vertex_count, e: edges.count}, time: O((v + e) * log(e)), memory: O(v + e))
-export fn dijkstra(edges: WeightedEdge[], vertex_count: Number, start: Number): ShortestPaths
+export fn dijkstra(edges: WeightedEdge[], vertex_count: Natural, start: Natural): ShortestPaths
 ```
 
 **返回类型**：[`ShortestPaths`](../../../types.md#api-e7ae90fc16173c3ff8c2)
@@ -44,7 +44,7 @@ console.stdout.writeLine(paths.distances[1])
 
 ```el-signature
 @bounded(sizes: {v: vertex_count, e: edges.count}, time: O(v + e), memory: O(v + e))
-export fn zero_one_bfs(edges: WeightedEdge[], vertex_count: Number, start: Number): ShortestPaths
+export fn zero_one_bfs(edges: WeightedEdge[], vertex_count: Natural, start: Natural): ShortestPaths
 ```
 
 **返回类型**：[`ShortestPaths`](../../../types.md#api-e7ae90fc16173c3ff8c2)
@@ -71,7 +71,7 @@ heuristic(vertex) 必须稳定、不改输入且不高估到目标的距离；�
 不高估由调用方保证；不要求相邻顶点的估计一致。此时顶点可反复重开，不能沿用 Dijkstra 的堆大小与工作量预算。
 
 ```el-signature
-export fn a_star(edges: WeightedEdge[], vertex_count: Number, start: Number, goal: Number, heuristic): GraphPath | nil_t
+export fn a_star(edges: WeightedEdge[], vertex_count: Natural, start: Natural, goal: Natural, heuristic): GraphPath | nil_t
 ```
 
 **返回类型**：[`GraphPath`](../../../types.md#api-b60bdac36a94dcc1016b) | [`nil_t`](../../language/values.md#api-86357ad50ef0535f6333)

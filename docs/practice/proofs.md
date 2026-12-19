@@ -16,17 +16,17 @@
 把这段放进一个独立的 EL 文件。`h` 是已知条件，冒号后最后一个 `a <= b` 是要证明的结论。
 
 ```el
-import { Nat, add, nat_one } from "el:mathematics/arithmetic/natural.el"
+import { Natural, add, nat_one } from "el:mathematics/arithmetic/natural.el"
 import { Le, nat_arithmetic_rules } from "el:mathematics/arithmetic/natural-order.el"
 import { naturalNotation } from "el:mathematics/notation/natural.el"
 import { naturalOrderNotation } from "el:mathematics/notation/natural-order.el"
 
-fn cancelAddOne((a, b): Nat, h: a + 1 <= b + 1): a <= b => prove {
+fn cancelAddOne((a, b): Natural, h: a + 1 <= b + 1): a <= b => prove {
 	arith
 }
 ```
 
-`(a, b): Nat` 给两个参数各自标注 `Nat`。`naturalNotation` 把注解里的 `+` 和 `1` 展开成 `add` 和 `nat_one()`。`naturalOrderNotation` 把 `<=` 展开成 `Le`，也为这里的 `arith` 选定 `nat_arithmetic_rules()`。用这些规则，`arith` 从已知条件推出抵消相同偏移后的不等式，再由内核检查证据。把结论改成 `b <= a`，原来的条件就不足以证明它。
+`(a, b): Natural` 给两个参数各自标注 `Natural`。`naturalNotation` 把注解里的 `+` 和 `1` 展开成 `add` 和 `nat_one()`。`naturalOrderNotation` 把 `<=` 展开成 `Le`，也为这里的 `arith` 选定 `nat_arithmetic_rules()`。用这些规则，`arith` 从已知条件推出抵消相同偏移后的不等式，再由内核检查证据。把结论改成 `b <= a`，原来的条件就不足以证明它。
 
 ??? note "可选 · 证明里还能用哪些记号"
     记号包用普通具名导入启用，从导入处起在当前模块生效。用到的展开目标也要在当前模块可见。普通表达式中的 `<=`、`&` 和 `!` 沿用比较和布尔语义。
@@ -35,10 +35,10 @@ fn cancelAddOne((a, b): Nat, h: a + 1 <= b + 1): a <= b => prove {
     | --- | --- | --- |
     | `equalityNotation`（`equality.el`） | `(a = b)` 或 `a == b` | `Eq(a, b)`，由端点推断载体 |
     | `logicNotation`（`logic.el`） | `P & !Q` 或 `P ∧ ¬Q`，另有 `P ∨ Q` 和 `P ↔ Q` | `And(P, Not(Q))`、`Or(P, Q)`、`Iff(P, Q)` |
-    | `naturalNotation`（`natural.el`） | `0`、`1`、`succ(n)`、`a + b`、`a * b`、`a^b^c` | `Nat.zero()`、`nat_one()`、`Nat.succ(n)`、`add(a, b)`、`mul(a, b)`、`pow(a, pow(b, c))` |
+    | `naturalNotation`（`natural.el`） | `0`、`1`、`succ(n)`、`a + b`、`a * b`、`a^b^c` | `Natural.zero()`、`nat_one()`、`Natural.succ(n)`、`add(a, b)`、`mul(a, b)`、`pow(a, pow(b, c))` |
     | `naturalOrderNotation`（`natural-order.el`） | `<`、`<=`、`>`、`>=`、`!=`，也可写 `≤`、`≥`、`≠` | `Lt`、`Le`、`Gt`、`Ge`、`NatNe` |
 
-    命名调用和记号可以混用，例如 `Iff(a = b, b = a)`、`Dec(a = b)`。调用括号已经限定了单个 `=` 的范围。构造子模式仍用构造子名，例如 `case Nat.succ predecessor { ... }`。
+    命名调用和记号可以混用，例如 `Iff(a = b, b = a)`、`Dec(a = b)`。调用括号已经限定了单个 `=` 的范围。构造子模式仍用构造子名，例如 `case Natural.succ predecessor { ... }`。
 
 ## 目标与边界
 
@@ -76,7 +76,7 @@ import { equalityNotation } from "el:mathematics/notation/equality.el"
 data DemoNat { demoZero; succ(pred: DemoNat) }
 
 fn demoAdd(n: DemoNat, m: DemoNat): DemoNat {
-	match n {
+	return match n {
 		demoZero => m
 		succ k => succ(demoAdd(k, m))
 	}
@@ -294,7 +294,7 @@ import { equalityNotation } from "el:mathematics/notation/equality.el"
 data DemoNat { demoZero; succ(pred: DemoNat) }
 
 fn demoAdd(n: DemoNat, m: DemoNat): DemoNat {
-	match n {
+	return match n {
 		demoZero => m
 		succ k => succ(demoAdd(k, m))
 	}

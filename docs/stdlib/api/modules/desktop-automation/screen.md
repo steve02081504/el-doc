@@ -9,13 +9,13 @@
 源码：`src/stdlib/desktop-automation/screen.el:1` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/desktop-automation/screen.el#L1)
 
 捕获桌面矩形区域为拥有像素资源的帧，并提供帧内坐标到桌面坐标的换算。
-`captureScreen` 的宽高必须为正整数；使用完 `DesktopFrame` 后应关闭以释放图像资源。
+`captureScreen` 的原点须为整数、宽高须为正整数；使用完 `DesktopFrame` 后应调用 `close()` 释放图像资源。
 
 ## captureScreen {#api-55c495b6ab7a18bd6b31}
 
-源码：`src/stdlib/desktop-automation/screen.el:62` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/desktop-automation/screen.el#L62)
+源码：`src/stdlib/desktop-automation/screen.el:66` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/desktop-automation/screen.el#L66)
 
-捕获以桌面坐标为原点的矩形区域。原点与尺寸须在有符号 32 位整数范围内，宽高至少为 1；平台不支持时抛出 `DesktopError(Unsupported)`。
+捕获以桌面坐标为原点的矩形区域。原点须为有限整数，宽高须为正整数；具体坐标与尺寸上限由平台后端按原生接口约束校验，平台不支持时抛出 `DesktopError(Unsupported)`。
 
 ```el-signature
 export fn captureScreen(origin: DesktopPoint, width: Number, height: Number): DesktopFrame

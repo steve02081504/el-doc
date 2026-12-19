@@ -32,8 +32,8 @@ console.stdout.writeLine("含配送：", costWithDelivery(notebookCost + pencilC
 ```
 
 - 声明用 `fn 名字(参数) 返回注解? 函数体`，返回注解可以省略。
-- 块体不写 `return` 时，返回值是最后执行语句的值；写了 `return` 就提前返回。
-- `=>` 简写等价于单表达式块体，两种写法在类型与调用语义上没有区别。
+- 普通块体 `{ ... }` 不会隐式返回最后一句：走到末尾等价于裸 `return`（返回内置无结果值 `nil`）；需要返回值时显式写 `return`。
+- 箭头体 `=> expression`（包括 `=> { ... }`）等价于 `{ return expression }`，直接返回右侧表达式的值；`fn a() { 1 }` 返回 `nil`，`fn b() => { 1 }` 返回 `1`。
 - 没有 `main` 函数，模块顶层的代码就是入口。
 
 递归同样写：
@@ -41,7 +41,7 @@ console.stdout.writeLine("含配送：", costWithDelivery(notebookCost + pencilC
 ```el
 fn factorial(n: Number): Number {
 	if (n <= 1) return 1
-	n * factorial(n - 1)
+	return n * factorial(n - 1)
 }
 
 console.stdout.writeLine(factorial(5))   // 120
@@ -63,7 +63,7 @@ console.stdout.writeLine(factorialValue(5))   // 120
 let square = (value: Number) => value * value
 let classify = fn(value: Number) {
 	if (value < 0) return "negative"
-	"non-negative"
+	return "non-negative"
 }
 let immediate = ((x: Number) => x + 1)(2)
 
@@ -72,7 +72,7 @@ console.stdout.writeLine(classify(-1))    // negative
 console.stdout.writeLine(immediate)       // 3
 ```
 
-- `(a, b) => 表达式` 与 `fn(a, b) { ... }` 都是匿名函数，区别只在写法；箭头 lambda 也能写返回注解 `(value: Number): Number => value + 1`。
+- `(a, b) => 表达式` 与 `fn(a, b) { return 表达式 }` 都是匿名函数，前者直接返回右侧表达式的值，后者用块体时需显式写 `return`；箭头 lambda 也能写返回注解 `(value: Number): Number => value + 1`。
 - 括号包住 lambda 之后可以继续普通后缀调用，例如 `((x) => x + 1)(2)`。
 
 ## 裸 `=>` 与 `it`：参数可以省略
@@ -215,7 +215,7 @@ fn outer() {
 		}
 		inner()
 	}
-	middle()
+	return middle()
 }
 ```
 
@@ -297,7 +297,7 @@ let work = async {
 	for (let n in @[1, 2, 3]) {
 		total += n
 	}
-	total
+	return total
 }
 
 console.stdout.writeLine(await(work))   // 6
@@ -325,7 +325,7 @@ console.stdout.writeLine(cube(3))   // 27
 
 ## 带走这三样
 
-- 函数是值；`=>` 与 `fn` 只是写法差异，没有 `main`，模块顶层就是入口。
+- 函数是值；普通块体用显式 `return` 返回值，箭头体 `=>` 直接返回表达式；没有 `main`，模块顶层就是入口。
 - 闭包捕获绑定而不是快照，所以后赋值、互相写入、逃逸后继续用都成立。
 - 普通调用自动等待；`async`／`await` 是宏，`async` 一执行就启动。
 

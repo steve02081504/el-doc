@@ -14,7 +14,7 @@
 
 ## Char~type {#api-f77d02dfef333b10f57f}
 
-源码：`src/stdlib/text/character.el:28` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/character.el#L28)
+源码：`src/stdlib/text/character.el:29` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/character.el#L29)
 
 表示非负字符值；文本构造要求恰有一个字符，否则抛出 RangeError。
 
@@ -33,7 +33,7 @@ let text = character.text()
 
 ## Char~width {#api-5b7e35c8d6bfa741ca9d}
 
-源码：`src/stdlib/text/character.el:120` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/character.el#L120)
+源码：`src/stdlib/text/character.el:122` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/character.el#L122)
 
 构造固定宽度字符类型；宽度须为正整数，字符值须适合该宽度。
 

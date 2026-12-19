@@ -12,7 +12,7 @@
 
 ## runWindow {#api-fb6617debeb1a88a85d9}
 
-源码：`src/stdlib/user-interface/platform/linux/window.el:1503` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/platform/linux/window.el#L1503)
+源码：`src/stdlib/user-interface/platform/linux/window.el:1506` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/platform/linux/window.el#L1506)
 
 运行单个窗口的事件循环，并在退出时关闭窗口。
 

@@ -75,7 +75,7 @@ console.stdout.writeLine(moved[0].position.z)
 
 ## stepFlock {#api-c0509b3a497eb78cf98d}
 
-源码：`src/stdlib/game/flocking.el:225` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/flocking.el#L225)
+源码：`src/stdlib/game/flocking.el:232` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/flocking.el#L232)
 
 从同一份快照计算各个体的下一步，按原索引返回。
 surface 接收个体索引、当前位置和候选位置，返回落点及该处法向。

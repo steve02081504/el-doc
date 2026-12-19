@@ -12,14 +12,14 @@
 
 ## vf2_subgraph {#api-06e13f5f0cb828ce628c}
 
-源码：`src/stdlib/collections/graphs/subgraph.el:321` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/subgraph.el#L321)
+源码：`src/stdlib/collections/graphs/subgraph.el:327` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/subgraph.el#L327)
 
 用 VF2 的已匹配邻接和边界可行性剪枝找一个子图嵌入；返回按模式顶点编号索引的映射，无解为 nil。
 induced 为真时，两个已映射顶点间的所有边（包括重数及自环）必须完全一致。
 
 ```el-signature
 @bounded(sizes: {p: pattern_count, h: host_count, a: pattern_edges.count, b: host_edges.count}, memory: O(p + h + a + b))
-export fn vf2_subgraph(pattern_edges: GraphEdge[], pattern_count: Number, host_edges: GraphEdge[], host_count: Number, directed: Bool = t,
+export fn vf2_subgraph(pattern_edges: GraphEdge[], pattern_count: Natural, host_edges: GraphEdge[], host_count: Natural, directed: Bool = t,
 	induced: Bool = t, pattern_colors: Number[] | nil_t = nil, host_colors: Number[] | nil_t = nil): Number[] | nil_t
 ```
 
@@ -40,13 +40,13 @@ console.stdout.writeLine(vf2_subgraph(path, 3, cycle, 3, induced: f) isnot nil_t
 
 ## vf2pp_subgraph {#api-9c17dbc9e270ee640faa}
 
-源码：`src/stdlib/collections/graphs/subgraph.el:337` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/subgraph.el#L337)
+源码：`src/stdlib/collections/graphs/subgraph.el:343` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/subgraph.el#L343)
 
 VF2++ 搜索策略的有向多重图适配：按颜色稀有度、广度层次、已排序邻边与度选点，并按颜色裁剪剩余邻接。
 
 ```el-signature
 @bounded(sizes: {p: pattern_count, h: host_count, a: pattern_edges.count, b: host_edges.count}, memory: O(p + h + a + b))
-export fn vf2pp_subgraph(pattern_edges: GraphEdge[], pattern_count: Number, host_edges: GraphEdge[], host_count: Number, directed: Bool = t,
+export fn vf2pp_subgraph(pattern_edges: GraphEdge[], pattern_count: Natural, host_edges: GraphEdge[], host_count: Natural, directed: Bool = t,
 	induced: Bool = t, pattern_colors: Number[] | nil_t = nil, host_colors: Number[] | nil_t = nil): Number[] | nil_t
 ```
 

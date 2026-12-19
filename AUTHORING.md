@@ -48,9 +48,9 @@
 - 没有 `main`；模块顶层代码就是入口。
 - 静态名称导入默认按需。具名写 `import { a, b as c } from "..."`，全量选择写 `import /.*/ from "..."`，命名空间写 `import /.*/ as m from "..."`。只依赖初始化写 `import "..."`。重导出写 `export a as c from "..."`，本地和下游都用 `c`。不写 `lazy import` 或 `export import`。
 - `&&`、`||`、`**`、三目 `?:` 不是 EL 语法；逻辑运算是 `!`、`&`、`|`，乘方是 `^`。
-- `let`、`const`、`fn`、`class`、`import`/`export`、`if`/`while`/`for`/`switch` 等写法见规范 12。
+- `let`、`const`、`fn`、`class`、`import`/`export`、`if`/`while`/`for`/`match` 等写法见规范 12。
 - 矩阵字面量 `@(1, 2; 3, 4)`，数组 `@[1, 2]`，对象 `@{ name: "x" }`。
-- 类声明必须写 `@assign(mode: "copy")` 或 `@assign(mode: "shared")`；`@destruct` 可选，默认 aggressive。
+- 类声明必须写 `@assign(mode: "copy")`、`@assign(mode: "shared")` 或 `@assign(mode: "unique")`；`@destruct` 可选，默认 aggressive，有基类时继承直接基类中的最强策略作为下界。
 - 文字输出用 `console.stdout.write(...values)`（不换行）与 `console.stdout.writeLine(...values)`（追加 LF）；`console.stdout.writeText(text)` 和 `console.stdout.writeBytes(bytes)` 是显式的文本／字节入口。
 - `console.log`、`console.info`、`console.warning`、`console.error`、`console.fatal`、`console.debug`、`console.trace` 是普通可调用对象，同时提供 `.value(value, channel?)`。直接调用发本地化消息（`console.info("task.done", @{count: 3})`），`.value` 发该等级的结构化展示记录。
 - 等级调用与同等级 `.value` 默认走 stderr；要写 stdout 数据用 `console.stdout.write`，或给 `.value` 明确传 `stdoutChannel`。`fatal` 只是等级，不自动终止进程。

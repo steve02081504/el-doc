@@ -72,7 +72,7 @@ values.compact()
 virtual get count(): UnsignedInteger
 ```
 
-**返回类型**：[`UnsignedInteger`](../../number/integer.md#api-18d50d7b9b00bc84279f)
+**返回类型**：[`UnsignedInteger`](../../number/integer-types.md#api-8ac361966b3f4b035f56)
 
 **返回值**：数组长度，以精确的 UnsignedInteger 表示。
 
@@ -271,10 +271,10 @@ console.stdout.writeLine(@[1, 2, 3].take(2).join(", "))
 查找与给定值相等的第一个元素位置。
 
 ```el-signature
-fn indexOf(value: element): Number | nil_t
+fn indexOf(value: element): UnsignedInteger | nil_t
 ```
 
-**返回类型**：[`Number`](../../number/number.md#api-3cc24d3ef702e8652fb4) | [`nil_t`](../../language/values.md#api-86357ad50ef0535f6333)
+**返回类型**：[`UnsignedInteger`](../../number/integer-types.md#api-8ac361966b3f4b035f56) | [`nil_t`](../../language/values.md#api-86357ad50ef0535f6333)
 
 **参数**：value 要查找的元素。
 
@@ -293,10 +293,10 @@ console.stdout.writeLine(@[10, 20, 30].indexOf(20))
 从数组末尾向前查找与给定值相等的元素。
 
 ```el-signature
-fn lastIndexOf(value: element): Number | nil_t
+fn lastIndexOf(value: element): UnsignedInteger | nil_t
 ```
 
-**返回类型**：[`Number`](../../number/number.md#api-3cc24d3ef702e8652fb4) | [`nil_t`](../../language/values.md#api-86357ad50ef0535f6333)
+**返回类型**：[`UnsignedInteger`](../../number/integer-types.md#api-8ac361966b3f4b035f56) | [`nil_t`](../../language/values.md#api-86357ad50ef0535f6333)
 
 **参数**：value 要查找的元素。
 
@@ -372,10 +372,10 @@ if (hit isnot nil_t) console.stdout.writeLine(hit.index, ": ", hit.value)
 从头查找满足谓词的元素，返回从零开始的下标或 nil。
 
 ```el-signature
-fn findIndex(predicate): Number | nil_t
+fn findIndex(predicate): UnsignedInteger | nil_t
 ```
 
-**返回类型**：[`Number`](../../number/number.md#api-3cc24d3ef702e8652fb4) | [`nil_t`](../../language/values.md#api-86357ad50ef0535f6333)
+**返回类型**：[`UnsignedInteger`](../../number/integer-types.md#api-8ac361966b3f4b035f56) | [`nil_t`](../../language/values.md#api-86357ad50ef0535f6333)
 
 ### 示例：查找首个匹配下标
 
@@ -390,10 +390,10 @@ fn findIndex(predicate): Number | nil_t
 从尾查找满足谓词的元素，返回从零开始的下标或 nil。
 
 ```el-signature
-fn findLastIndex(predicate): Number | nil_t
+fn findLastIndex(predicate): UnsignedInteger | nil_t
 ```
 
-**返回类型**：[`Number`](../../number/number.md#api-3cc24d3ef702e8652fb4) | [`nil_t`](../../language/values.md#api-86357ad50ef0535f6333)
+**返回类型**：[`UnsignedInteger`](../../number/integer-types.md#api-8ac361966b3f4b035f56) | [`nil_t`](../../language/values.md#api-86357ad50ef0535f6333)
 
 ### 示例：查找末个匹配下标
 

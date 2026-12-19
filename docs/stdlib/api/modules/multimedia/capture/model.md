@@ -11,13 +11,13 @@
 
 ## 音视频捕获模型 {#api-318c16b07ac1855df25d}
 
-源码：`src/stdlib/multimedia/capture/model.el:10` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/capture/model.el#L10)
+源码：`src/stdlib/multimedia/capture/model.el:11` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/capture/model.el#L11)
 
 定义采集设备、音频格式以及供音频输入输出共用的 PCM 缓冲区。
 
 ## CameraOptions {#api-c7574ddcf4fa589db3f2}
 
-源码：`src/stdlib/multimedia/capture/model.el:60` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/capture/model.el#L60)
+源码：`src/stdlib/multimedia/capture/model.el:61` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/capture/model.el#L61)
 
 请求指定宽高和有理帧率。采集设备按该配置协商。
 
@@ -86,10 +86,10 @@ audio.setSample(0, 0, 12000)
 读取指定帧和声道的有符号 PCM16 整数样本。
 
 ```el-signature
-fn sample(frame: Number, channel: Number = 0): Number
+fn sample(frame: Number, channel: Number = 0): MathInteger
 ```
 
-**返回类型**：[`Number`](../../number/number.md#api-3cc24d3ef702e8652fb4)
+**返回类型**：[`MathInteger`](../../number/integer-types.md#api-9379b280cab4d17da9b8)
 
 **参数**：frame 零起始帧索引。
 

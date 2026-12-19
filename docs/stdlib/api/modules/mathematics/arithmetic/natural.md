@@ -4,41 +4,23 @@
 
 [库分类](../../../categories/mathematics.md) · [模块索引](../../../modules.md) · [符号索引](../../../symbols.md)
 
-## 归纳自然数 {#api-35b6ca167bc5f3669d62}
+## 自然数与归纳算术 {#api-35b6ca167bc5f3669d62}
 
 源码：`src/stdlib/mathematics/arithmetic/natural.el:1` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/arithmetic/natural.el#L1)
 
-定义零、后继和按构造子递归的算术，并给出相关等式证明。
-
-## Nat {#api-458aaf661a17a47f63c0}
-
-源码：`src/stdlib/mathematics/arithmetic/natural.el:18` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/arithmetic/natural.el#L18)
-
-归纳自然数，构造子为零与后继。可以按构造子递归定义函数并证明性质。
-
-```el-signature
-export data Nat: Type(0)
-```
-
-### 示例：构造零与它的后继
-
-```el
-import { Nat } from "el:mathematics/arithmetic/natural.el"
-let origin = Nat.zero()
-let successor = Nat.succ(origin)
-```
+复用公开统一自然数类型 Natural（与 UnsignedInteger 同源），定义零、后继递归算术及相关等式证明。
 
 ## nat_one {#api-ced70b0586538468598a}
 
-源码：`src/stdlib/mathematics/arithmetic/natural.el:27` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/arithmetic/natural.el#L27)
+源码：`src/stdlib/mathematics/arithmetic/natural.el:21` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/arithmetic/natural.el#L21)
 
-返回归纳自然数一。启用 `naturalNotation` 时，注解里的 `1` 展开为此调用。
+返回自然数一。启用 `naturalNotation` 时，注解里的 `1` 展开为此调用。
 
 ```el-signature
-export fn nat_one(): Nat
+export fn nat_one(): Natural
 ```
 
-**返回类型**：[`Nat`](natural.md#api-458aaf661a17a47f63c0)
+**返回类型**：[`Natural`](../../number/integer-types.md#api-8ac361966b3f4b035f56)
 
 ### 示例：使用 nat_one
 
@@ -47,21 +29,40 @@ import { nat_one } from "el:mathematics/arithmetic/natural.el"
 let unit = nat_one()
 ```
 
+## nat_two {#api-b50cada626ff004ef812}
+
+源码：`src/stdlib/mathematics/arithmetic/natural.el:30` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/arithmetic/natural.el#L30)
+
+返回自然数二，等价于 `Natural.succ(nat_one())`。
+
+```el-signature
+export fn nat_two(): Natural
+```
+
+**返回类型**：[`Natural`](../../number/integer-types.md#api-8ac361966b3f4b035f56)
+
+### 示例：使用 nat_two
+
+```el
+import { nat_two } from "el:mathematics/arithmetic/natural.el"
+let two = nat_two()
+```
+
 ## add {#api-214ecee2ae229fe3d934}
 
-源码：`src/stdlib/mathematics/arithmetic/natural.el:36` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/arithmetic/natural.el#L36)
+源码：`src/stdlib/mathematics/arithmetic/natural.el:39` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/arithmetic/natural.el#L39)
 
 按左端的构造子递归求两个自然数的和。
 
 ```el-signature
-export fn add(left: Nat, right: Nat): Nat
+export fn add(left: Natural, right: Natural): Natural
 ```
 
-**返回类型**：[`Nat`](natural.md#api-458aaf661a17a47f63c0)
+**返回类型**：[`Natural`](../../number/integer-types.md#api-8ac361966b3f4b035f56)
 
 ### 示例：使用 add
 
 ```el
-import { Nat, add } from "el:mathematics/arithmetic/natural.el"
-let sum = add(Nat.zero(), Nat.succ(Nat.zero()))
+import { Natural, add } from "el:mathematics/arithmetic/natural.el"
+let sum = add(Natural.zero(), Natural.succ(Natural.zero()))
 ```

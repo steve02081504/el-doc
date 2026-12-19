@@ -12,7 +12,7 @@
 
 ## FileSize {#api-0b1508ed7adb8c7aa82f}
 
-源码：`src/stdlib/quantities/file-size.el:36` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/quantities/file-size.el#L36)
+源码：`src/stdlib/quantities/file-size.el:31` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/quantities/file-size.el#L31)
 
 保存非负的精确整数目标数位数。dit、kd、md、gd、td、pd、ed 逐级按目标基数的十次方换算。
 复合输入按单位降序排列，只有最后一项允许小数，结果必须为整数数位。

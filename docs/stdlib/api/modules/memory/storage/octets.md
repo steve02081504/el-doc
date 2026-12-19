@@ -12,15 +12,15 @@
 
 ## octet_load {#api-d1b93be41d7f3c5e73cb}
 
-源码：`src/stdlib/memory/storage/octets.el:60` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/storage/octets.el#L60)
+源码：`src/stdlib/memory/storage/octets.el:86` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/storage/octets.el#L86)
 
 读取协议缓冲区中指定位置的八位组。
 
 ```el-signature
-export @unsafeCall fn octet_load(base: ptr, index: NativeStorageSize): Number
+export @unsafeCall fn octet_load(base: ptr, index: NativeStorageSize): Natural<max: 255>
 ```
 
-**返回类型**：[`Number`](../../number/number.md#api-3cc24d3ef702e8652fb4)
+**返回类型**：[`Natural`](../../number/integer-types.md#api-8ac361966b3f4b035f56)<max: 255>
 
 **参数**：base 有效且符合八位组布局的缓冲区首地址。
 

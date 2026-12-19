@@ -12,8 +12,9 @@
 | [number/dit-int.el](../modules/number/dit-int.md) | [DitInt](../modules/number/dit-int.md#api-f257d1fae552cc435b0b) |
 | [number/dit-operations.el](../modules/number/dit-operations.md) | [dit_add_mod](../modules/number/dit-operations.md#api-d0505a59ece12ababdb0)、[dit_sub_mod](../modules/number/dit-operations.md#api-463e78a922d32514490c)、[dit_min](../modules/number/dit-operations.md#api-adba7312cea79def5989)、[dit_max](../modules/number/dit-operations.md#api-ef7ccd1de40f01781213) |
 | [number/integer-text.el](../modules/number/integer-text.md) | [parse_integer~decimal](../modules/number/integer-text.md#api-c06d67ac4215f21403f4)、[parse_integer~radix](../modules/number/integer-text.md#api-375b627d008e11d6cb38) |
+| [number/integer-types.el](../modules/number/integer-types.md) | [Integer](../modules/number/integer-types.md#api-9379b280cab4d17da9b8)、[Natural](../modules/number/integer-types.md#api-8ac361966b3f4b035f56) |
 | [number/integer-value-domain.el](../modules/number/integer-value-domain.md) | [IntegerValueDomain](../modules/number/integer-value-domain.md#api-e8af87d0d7085b033514) |
-| [number/integer.el](../modules/number/integer.md) | [Integer](../modules/number/integer.md#api-5576cb3365ff716689cd)、[UnsignedInteger](../modules/number/integer.md#api-18d50d7b9b00bc84279f) |
+| [number/integer.el](../modules/number/integer.md) | 模块说明 |
 | [number/native-float.el](../modules/number/native-float.md) | [canRepresentExactly](../modules/number/native-float.md#api-4ba6311e8edff7e59788) |
 | [number/number.el](../modules/number/number.md) | [unbounded](../modules/number/number.md#api-db75efcb59f6dbd40ec8)、[Number~type](../modules/number/number.md#api-3cc24d3ef702e8652fb4)、[Number~constraints](../modules/number/number.md#api-ad6f905ba12a9a7c223e) |
 | [number/rational-value-domain.el](../modules/number/rational-value-domain.md) | 模块说明 |

@@ -14,6 +14,7 @@
 | [runtime/compute-offload/panel.el](../modules/runtime/compute-offload/panel.md) | 模块说明 |
 | [runtime/compute-offload/process.el](../modules/runtime/compute-offload/process.md) | 模块说明 |
 | [runtime/compute-offload/settings.el](../modules/runtime/compute-offload/settings.md) | 模块说明 |
+| [runtime/native-c-types.el](../modules/runtime/native-c-types.md) | 模块说明 |
 | [runtime/native-types.el](../modules/runtime/native-types.md) | [NativeSignedWord](../modules/runtime/native-types.md#api-b33b987a810fb17f83e0)、[NativeStorageSize](../modules/runtime/native-types.md#api-56e936010cbf9fb04ba1) |
 | [runtime/peer-sharing/authority.el](../modules/runtime/peer-sharing/authority.md) | 模块说明 |
 | [runtime/peer-sharing/client.el](../modules/runtime/peer-sharing/client.md) | 模块说明 |

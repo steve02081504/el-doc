@@ -68,10 +68,10 @@ let matrix = Dense(@[2, 2], @[1, 2, 3, 4])
 返回张量的轴数；标量张量的 rank 为 0。
 
 ```el-signature
-get rank(): Number
+get rank(): Natural
 ```
 
-**返回类型**：[`Number`](../number/number.md#api-3cc24d3ef702e8652fb4)
+**返回类型**：[`Natural`](../number/integer-types.md#api-8ac361966b3f4b035f56)
 
 **返回值**：形状数组中的维度数。
 

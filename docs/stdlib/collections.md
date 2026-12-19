@@ -35,10 +35,10 @@ let values = @[10, 20, 30]
 console.stdout.writeLine("count: ", values.count)
 console.stdout.writeLine("first: ", values[0])
 
-values.push(40)          // 追加到末尾，返回数组本身
-values.unshift(0)        // 插到开头，返回数组本身
-let last = values.pop()  // 取走末尾
-let first = values.shift()  // 取走开头
+values.push(40)              // 追加到末尾，返回数组本身（也可写 pushBack）
+values.pushFront(0)          // 插到开头，返回数组本身
+let last = values.popBack()  // 取走末尾（也可写 pop）
+let first = values.popFront() // 取走开头
 ```
 
 `@[0..4]` 展开成四个数 `0, 1, 2, 3`；`@[(0..4)]` 只存一个范围对象。也可以混写普通元素与范围，例如 `@[9, ..2]` 得到 `@[9, 0, 1]`。范围已经存在变量里时，`@[range]` 存这个变量的值，`@[...range]` 才展开。
@@ -51,7 +51,7 @@ let first = values.shift()  // 取走开头
 索引读取写 `values[i]`，赋值写 `values[i] = value`。下标从 0 开始，最后一项的下标是长度减 1。
 
 !!! example "动手 30 秒"
-    在第一个代码块末尾加一行 `console.stdout.writeLine(values[0])`，再把 `values.push(40)` 改成 `values.unshift(40)` 重跑。这一行从 `10` 变成 `40`：`unshift` 从开头插入，`push` 才是末尾追加。
+    在第一个代码块末尾加一行 `console.stdout.writeLine(values[0])`，再把 `values.push(40)` 改成 `values.pushFront(40)` 重跑。这一行从 `10` 变成 `40`：`pushFront` 从开头插入，`push`（或 `pushBack`）才是末尾追加。
 
 接着上面的例子，用 `slice(1..3)` 复制下标 1 和 2 的元素。区间 `1..3` 左闭右开，`1..|2` 则包含两端，两种写法都取到 20 和 30。用 `for in` 可以按顺序遍历原数组。
 

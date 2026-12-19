@@ -2,15 +2,15 @@
 
 ## 条件表达式
 
-`if condition { consequent } else { alternative }` 是表达式，值来自被选中块；省略 `else` 且条件为假时结果为 `nil`。条件外层括号可省略。`switch (value) { case candidate => expression; default => expression }` 只求值一次 selector，分支不会贯穿。
+`if condition { consequent } else { alternative }` 是表达式，值来自被选中块；省略 `else` 且条件为假时结果为 `nil`。条件外层括号可省略。多路分支使用 `match value { pattern => expression }`：只求值一次目标值，分支不会贯穿，也支持比较模式（如 `== expr`、`!= expr`、`=== expr`、`!== expr`）、`if expr` 守卫分支与构造器解构；未命中任何分支时抛出 `MatchError`（需要忽略其余情况时显式写 `_ => {}`）。`switch`、`case`、`default` 不再是控制流关键字（仅 `case` 在证明块内使用）。
 
-`switch` 的普通候选项按 `==` 比较；函数候选项以选择值为实参调用。构造器模式和载荷绑定使用 `match`，不属于 `switch case` 的模式语法。`matches` 与 `notmatches` 用模式检查值并返回布尔值，但不引入载荷绑定。完整依值模式的 parser 支持仍需按实际实现验证。
+`matches` 与 `notmatches` 用模式检查值并返回布尔值，但不引入载荷绑定。完整依值模式的 parser 支持仍需按实际实现验证。
 
 ## 控制头绑定
 
 - `if let x = expression { ... }` 或 `if const x = expression { ... }`：只求值一次。结果不是 `nil` 时执行真分支并绑定 `x`；`f`、零和空文本仍是已有值。绑定在 `else` 与 `if` 之后不可见。
 - `if (let x = initializer; condition) { ... } else { ... }`：先初始化一次，再判断条件。也可用 `const`，或用头部顶层换行替代分号。绑定在条件和两个分支中都可见，在整个 `if` 结束时清理。
-- `switch let x = expression { case ... => ... }` 或 `switch const x = expression { case ... => ... }`：只求值一次，`x` 在各 `case` 检查和分支（包括 `default`）内可见。`nil` 也按普通 selector 匹配。 当前 ELC 的编译期条件导入不接受具名 selector。
+- `match let x = expression { ... }` 或 `match const x = expression { ... }`：只求值一次，`x` 在各分支模式、守卫和分支体内可见。`nil` 也按普通目标值参与匹配。当前 ELC 的编译期条件导入不接受具名目标绑定。
 
 以下写法先计算一次剩余库存，再用比较结果选分支。两个分支都能读取 `remaining`。
 

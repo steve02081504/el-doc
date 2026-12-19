@@ -19,7 +19,7 @@
 
 ```el-signature
 @bounded(sizes: {v: vertex_count, e: edges.count}, memory: O(v^2 + e))
-export fn canonical_graph_labeling(edges: GraphEdge[], vertex_count: Number, directed: Bool = t, colors: Number[] | nil_t = nil): CanonicalGraph
+export fn canonical_graph_labeling(edges: GraphEdge[], vertex_count: Natural, directed: Bool = t, colors: Number[] | nil_t = nil): CanonicalGraph
 ```
 
 **返回类型**：[`CanonicalGraph`](../../../types.md#api-9fc8873b796b9a51e338)

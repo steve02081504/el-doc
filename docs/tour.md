@@ -54,16 +54,14 @@ for (let cost in costs) {
 买两件：6 元
 ```
 
-`fn name(...) => expression` 是表达式体函数，不写 `return` 时返回最后一条语句的值。这里每种商品都买两件，`map` 对每个单价调用同一个总价函数，得到一份小计清单，再用循环输出。
+`fn name(...) => expression` 是箭头体函数，直接返回右侧表达式的值；普通块体 `fn name(...) { ... }` 则需要显式写 `return` 才会返回值。这里每种商品都买两件，`map` 对每个单价调用同一个总价函数，得到一份小计清单，再用循环输出。
 
 ## 第三站：控制流是表达式
 
 ```el
-fn gradeOf(score: Number) {
-	if (score >= 90) "A"
+fn gradeOf(score: Number) => if (score >= 90) "A"
 	else if (score >= 60) "B"
 	else "C"
-}
 
 console.stdout.writeLine(gradeOf(72))
 ```
@@ -72,7 +70,7 @@ console.stdout.writeLine(gradeOf(72))
 B
 ```
 
-`if` 不只是语句，它产生值；函数没写 `return` 时，返回值就是最后执行的 `if` 的结果。这省掉了大量“先声明变量、再在分支里赋值、最后 return”的样板。
+`if` 不只是语句，它产生值；配合箭头体 `=>`（或者在块体里写 `return if (...) ...`），就能直接把分支结果作为返回值，省掉“先声明变量、再在分支里赋值、最后 return”的样板。
 
 循环也可以逐项累计开支：
 
@@ -112,7 +110,7 @@ console.stdout.writeLine(counter.advance(3))
 8
 ```
 
-- 类声明前必须写 `@assign(mode: "copy")` 或 `@assign(mode: "shared")`，明确普通赋值是复制还是共享。没有默认值。
+- 类声明前必须写 `@assign(mode: "copy")`、`@assign(mode: "shared")` 或 `@assign(mode: "unique")`，明确普通赋值是复制、共享还是独占所有权。没有默认值。
 - 构造器用 `constructor`，实例用 `Counter(5)` 创建，不需要 `new`。
 - 方法里可以省略 `this.` 读成员，但写清楚更好读。
 - 对象字面量 `@{ name: "Ada" }` 是另一条路：匿名、共享、字段可写，没有方法和继承。需要行为时用 `class`。
@@ -125,7 +123,7 @@ console.stdout.writeLine(counter.advance(3))
 ```el
 fn divide(a: Number, b: Number) {
 	if (b == 0) throw Error("division by zero")
-	a / b
+	return a / b
 }
 
 let result = try {
@@ -233,7 +231,7 @@ console.info.value(@{ total: tasks.count, finished })
 | 精确数字 | `Number`、`1/3` | [值与类型](language/values.md) |
 | 函数 | `fn name(...) => ...` | [函数与闭包](language/functions.md) |
 | 集合 | `@[...]`、`map`、`filter`、`join` | [集合与文本](stdlib/collections.md) |
-| 控制流 | `if`、`for`、`while`、`switch` | [控制流](language/control-flow.md) |
+| 控制流 | `if`、`for`、`while`、`match` | [控制流](language/control-flow.md) |
 | 类 | `@assign`、`constructor`、`fn` | [类与对象](language/classes.md) |
 | 错误 | `throw`、`try`/`catch` | [错误处理与异步](language/errors-async.md) |
 | 并发 | `async`、`await`、`spawn`、`.get()` | [错误处理与异步](language/errors-async.md) |

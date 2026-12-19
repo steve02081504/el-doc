@@ -6,4 +6,6 @@
 
 | 模块 | 接口 |
 | --- | --- |
-| [geometry/vector-3d.el](../modules/geometry/vector-3d.md) | [Vec3](../modules/geometry/vector-3d.md#api-eeac39eabda6a59469ff) |
+| [geometry/aabb-3d.el](../modules/geometry/aabb-3d.md) | [Aabb3D](../modules/geometry/aabb-3d.md#api-d56c3eb2cccec12ad88b)、[Aabb3D.fromPoint](../modules/geometry/aabb-3d.md#api-9f703af364295f371a84)、[Aabb3D.center](../modules/geometry/aabb-3d.md#api-43253067f2efa7ddeb90)、[Aabb3D.extent](../modules/geometry/aabb-3d.md#api-9098cf49ddb4957039ec)、[Aabb3D.maxExtent](../modules/geometry/aabb-3d.md#api-af3aec73520ac619b27c)、[Aabb3D.surfaceArea](../modules/geometry/aabb-3d.md#api-202f623b33f812beffda)、[Aabb3D.volume](../modules/geometry/aabb-3d.md#api-54b9a21431235805e0e5)、[Aabb3D.includePoint](../modules/geometry/aabb-3d.md#api-a6287dbd88670f90c594)、[Aabb3D.union](../modules/geometry/aabb-3d.md#api-b6ca001f3ea49041883a)、[Aabb3D.containsPoint](../modules/geometry/aabb-3d.md#api-f703247bb01451108c93)、[Aabb3D.intersects](../modules/geometry/aabb-3d.md#api-205151e5f525963badae)、[Aabb3D.squaredDistanceToPoint](../modules/geometry/aabb-3d.md#api-4c95c96c80b78fdc4aa3)、[Aabb3D.rayHitDistance](../modules/geometry/aabb-3d.md#api-8d10769fb2cb6618c923) |
+| [geometry/index.el](../modules/geometry/index.md) | 模块说明 |
+| [geometry/vector-3d.el](../modules/geometry/vector-3d.md) | [Axis3D](../modules/geometry/vector-3d.md#api-d26768e031ddbdeb3996)、[Vec3](../modules/geometry/vector-3d.md#api-eeac39eabda6a59469ff) |

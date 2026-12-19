@@ -33,7 +33,7 @@ let value = Whole(3)
 
 ## Number~type {#api-3cc24d3ef702e8652fb4}
 
-源码：`src/stdlib/number/number.el:66` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/number/number.el#L66)
+源码：`src/stdlib/number/number.el:67` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/number/number.el#L67)
 
 表示精确有理数的数值类型，普通算术在约分后的整数分子和分母上进行。
 它也可表示 unordered 状态；该状态不是 浮点 浮点近似值。
@@ -87,7 +87,7 @@ t
 
 ## Number~constraints {#api-ad6f905ba12a9a7c223e}
 
-源码：`src/stdlib/number/number.el:540` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/number/number.el#L540)
+源码：`src/stdlib/number/number.el:573` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/number/number.el#L573)
 
 创建带数值域约束的 Number 类型。min/max 可用 unbounded 表示无下界或无上界；epsilon 必须是有限非负值。
 integer 为真时结果必须为整数。overflow 支持 ub、error、nan、wrap；wrap 要求有限端点和有效周期。
@@ -95,7 +95,7 @@ epsilon 表示允许的最大绝对误差。普通算术从操作数建立新结
 
 ```el-signature
 @typeFlags(parameters: @["integer"])
-export fn Number(min = nil, max = nil, epsilon = nil, integer = f, overflow = "ub", period = nil, step = nil): type
+export fn Number(min = nil, max = nil, epsilon = nil, integer = f, overflow = nil, period = nil, step = nil): type
 ```
 
 **返回类型**：[`type`](../../../../reference/language/types.md)

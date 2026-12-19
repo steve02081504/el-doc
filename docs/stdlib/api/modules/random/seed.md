@@ -17,10 +17,10 @@
 从当前平台的系统熵来源取得随机种子。
 
 ```el-signature
-export fn generateSeed(): Number
+export fn generateSeed(): Natural
 ```
 
-**返回类型**：[`Number`](../number/number.md#api-3cc24d3ef702e8652fb4)
+**返回类型**：[`Natural`](../number/integer-types.md#api-8ac361966b3f4b035f56)
 
 ### 示例：读取系统随机种子
 
@@ -39,10 +39,10 @@ let seed = generateSeed()
 优先取得系统随机种子；熵不可用时使用当前墙上时间纳秒构造种子。
 
 ```el-signature
-export fn automaticSeed(): Number
+export fn automaticSeed(): Natural
 ```
 
-**返回类型**：[`Number`](../number/number.md#api-3cc24d3ef702e8652fb4)
+**返回类型**：[`Natural`](../number/integer-types.md#api-8ac361966b3f4b035f56)
 
 ### 示例：取得自动种子
 

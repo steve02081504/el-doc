@@ -17,7 +17,7 @@
 表示左端加上某个自然数后等于右端。
 
 ```el-signature
-export fn Le(left: Nat, right: Nat): Prop
+export fn Le(left: Natural, right: Natural): Prop
 ```
 
 **返回类型**：[`Prop`](../../language/proofs.md#api-a376131941dc82f3eb3f)
@@ -26,8 +26,8 @@ export fn Le(left: Nat, right: Nat): Prop
 
 ```el
 import { Le } from "el:mathematics/arithmetic/natural-order.el"
-import { Nat } from "el:mathematics/arithmetic/natural.el"
-fn keep(a: Nat, b: Nat, h: Le(a, b)): Le(a, b) => h
+import { Natural } from "el:mathematics/arithmetic/natural.el"
+fn keep(a: Natural, b: Natural, h: Le(a, b)): Le(a, b) => h
 ```
 
 ## nat_arithmetic_refutation_rules {#api-ce27618fbeea48da1be5}
@@ -47,7 +47,7 @@ export fn nat_arithmetic_refutation_rules(): (((cancel_order_shift() & (lift_ord
 ### 示例：从自然数上的严格自环推出矛盾
 
 ```el
-fn refuteStrictSelfBound(a: Nat, strict: a < a): False => prove {
+fn refuteStrictSelfBound(a: Natural, strict: a < a): False => prove {
 	arith [nat_arithmetic_refutation_rules()]
 }
 ```
@@ -69,7 +69,7 @@ export fn nat_arithmetic_equality_rules(): (((((cancel_order_shift() & (lift_ord
 ### 示例：由等式与反向严格顺序推出矛盾
 
 ```el
-fn refuteOrderCycle((a, b): Nat, equal: Eq(Nat, a, b), strict: b < a): False => prove {
+fn refuteOrderCycle((a, b): Natural, equal: Eq(Natural, a, b), strict: b < a): False => prove {
 	arith [nat_arithmetic_equality_rules()]
 }
 ```
@@ -91,7 +91,7 @@ export fn nat_affine_rules(): naturalAffineLaws()
 ### 示例：由和的上界推出首个加数的上界
 
 ```el
-fn first_bound((x, y, n): Nat, h: Le(add(x, y), n)): Le(x, n) => prove {
+fn first_bound((x, y, n): Natural, h: Le(add(x, y), n)): Le(x, n) => prove {
 	arith [nat_affine_rules()]
 }
 ```

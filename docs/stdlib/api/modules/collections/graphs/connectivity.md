@@ -19,7 +19,7 @@
 
 ```el-signature
 @bounded(sizes: {v: vertex_count, e: edges.count}, time: O(v + e), memory: O(v + e))
-export fn tarjan_scc(edges: GraphEdge[], vertex_count: Number): StrongComponents
+export fn tarjan_scc(edges: GraphEdge[], vertex_count: Natural): StrongComponents
 ```
 
 **返回类型**：[`StrongComponents`](../../../types.md#api-3f55de5ff50009df4373)
@@ -40,14 +40,14 @@ console.stdout.writeLine(components.count)
 
 ## kosaraju_scc {#api-1f092805f44d7df5b414}
 
-源码：`src/stdlib/collections/graphs/connectivity.el:105` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/connectivity.el#L105)
+源码：`src/stdlib/collections/graphs/connectivity.el:109` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/connectivity.el#L109)
 
 在有向图上找强连通分量；分量编号与成员分组遵循和 Tarjan 相同的拓扑约定。
 内部自行构造转置。时间与附加空间 O(V+E)。
 
 ```el-signature
 @bounded(sizes: {v: vertex_count, e: edges.count}, time: O(v + e), memory: O(v + e))
-export fn kosaraju_scc(edges: GraphEdge[], vertex_count: Number): StrongComponents
+export fn kosaraju_scc(edges: GraphEdge[], vertex_count: Natural): StrongComponents
 ```
 
 **返回类型**：[`StrongComponents`](../../../types.md#api-3f55de5ff50009df4373)
@@ -67,14 +67,14 @@ console.stdout.writeLine(components.count)
 
 ## bridges_and_articulation_points {#api-5092cf2d9a097422ce8f}
 
-源码：`src/stdlib/collections/graphs/connectivity.el:140` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/connectivity.el#L140)
+源码：`src/stdlib/collections/graphs/connectivity.el:143` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/connectivity.el#L143)
 
 把输入边解释为无向边。返回桥的原始边索引和按编号升序排列的割点。
 桥索引的次序不保证。平行边各自独立，自环不属于桥。时间与附加空间 O(V+E)。
 
 ```el-signature
 @bounded(sizes: {v: vertex_count, e: edges.count}, time: O(v + e), memory: O(v + e))
-export fn bridges_and_articulation_points(edges: GraphEdge[], vertex_count: Number): CutVerticesAndBridges
+export fn bridges_and_articulation_points(edges: GraphEdge[], vertex_count: Natural): CutVerticesAndBridges
 ```
 
 **返回类型**：[`CutVerticesAndBridges`](../../../types.md#api-475c1ad73cfba1fdd42e)

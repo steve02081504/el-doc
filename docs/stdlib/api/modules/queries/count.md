@@ -17,10 +17,10 @@
 返回行集合中的行数，包括字段值为 nil 的行。
 
 ```el-signature
-export fn count(rows: any): Number
+export fn count(rows: any): Natural
 ```
 
-**返回类型**：[`Number`](../number/number.md#api-3cc24d3ef702e8652fb4)
+**返回类型**：[`Natural`](../number/integer-types.md#api-8ac361966b3f4b035f56)
 
 **参数**：rows 支持 count 属性的有限行集合。
 

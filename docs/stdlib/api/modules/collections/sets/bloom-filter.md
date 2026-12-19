@@ -12,7 +12,7 @@
 
 ## BloomFilter {#api-ab22d3d9f31ddc79ba83}
 
-源码：`src/stdlib/collections/sets/bloom-filter.el:315` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/bloom-filter.el#L315)
+源码：`src/stdlib/collections/sets/bloom-filter.el:313` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/bloom-filter.el#L313)
 
 固定容量的紧凑布隆过滤器；提供完整快照来源 replay 时可后台重建。
 
@@ -41,7 +41,7 @@ console.stdout.writeLine(seen.mightContain("docs/index.md"))
 
 ## CountingBloomFilter {#api-66b769212dd0df549477}
 
-源码：`src/stdlib/collections/sets/bloom-filter.el:336` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/bloom-filter.el#L336)
+源码：`src/stdlib/collections/sets/bloom-filter.el:334` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/bloom-filter.el#L334)
 
 可撤销插入的计数布隆过滤器。重复插入计多次；重放时必须保留重数。
 removeKnown 的前置条件：这一个键确实还有一笔可撤销的插入，不能用 mightContain 证明。
@@ -64,7 +64,7 @@ console.stdout.writeLine(recent.mightContain("batch-a"))
 
 ## VerifiedBloomFilter {#api-0b916af442e8a1895f7c}
 
-源码：`src/stdlib/collections/sets/bloom-filter.el:360` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/bloom-filter.el#L360)
+源码：`src/stdlib/collections/sets/bloom-filter.el:358` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/bloom-filter.el#L358)
 
 只有带核验能力的类型才公开 contains；首次填充期间直接查核验函数。
 
@@ -87,7 +87,7 @@ console.stdout.writeLine(known.contains("missing.md"))
 
 ## VerifiedCountingBloomFilter {#api-0653587d74e0052df39e}
 
-源码：`src/stdlib/collections/sets/bloom-filter.el:386` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/bloom-filter.el#L386)
+源码：`src/stdlib/collections/sets/bloom-filter.el:384` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/bloom-filter.el#L384)
 
 带精确核验能力的计数布隆过滤器。
 

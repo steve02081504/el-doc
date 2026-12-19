@@ -12,7 +12,7 @@
 
 ## Sequential {#api-c22f8460d04e3408b529}
 
-源码：`src/stdlib/control/selection/policies.el:20` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/control/selection/policies.el#L20)
+源码：`src/stdlib/control/selection/policies.el:21` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/control/selection/policies.el#L21)
 
 依目录顺序选择候选项的策略常量。
 

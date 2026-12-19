@@ -48,10 +48,10 @@ console.stdout.writeLine(flags.toNumber())
 将数位序列按目标基数解释为精确数值。
 
 ```el-signature
-fn toNumber(): Number
+fn toNumber(): Natural
 ```
 
-**返回类型**：[`Number`](../../number/number.md#api-3cc24d3ef702e8652fb4)
+**返回类型**：[`Natural`](../../number/integer-types.md#api-8ac361966b3f4b035f56)
 
 **返回值**：数位序列对应的非负整数。
 
@@ -70,7 +70,7 @@ console.stdout.writeLine(flags.toNumber())
 
 ```el-signature
 @optimize(using: optimizeDigits, data: @{ work: digitWork, step: rotateDigitsLeft })
-		fn rotateLeft(count: Number<min: 0, integer>): DitSet<size: size>
+		fn rotateLeft(count: Natural): DitSet<size: size>
 ```
 
 **返回类型**：[`DitSet`](dit-set.md#api-6b020efe38e03cdb8638)<size: [`size`](../../../types.md#api-2cb695880a9303eda132)>
@@ -94,7 +94,7 @@ console.stdout.writeLine(flags.rotateLeft(1).toNumber())
 
 ```el-signature
 @optimize(using: optimizeDigits, data: @{ work: digitWork, step: rotateDigitsRight })
-		fn rotateRight(count: Number<min: 0, integer>): DitSet<size: size>
+		fn rotateRight(count: Natural): DitSet<size: size>
 ```
 
 **返回类型**：[`DitSet`](dit-set.md#api-6b020efe38e03cdb8638)<size: [`size`](../../../types.md#api-2cb695880a9303eda132)>

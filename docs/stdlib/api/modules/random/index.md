@@ -61,10 +61,10 @@ let value = random(1..|6)
 返回构造或最近一次 reseed 使用的原始种子。
 
 ```el-signature
-get seed(): Number
+get seed(): Natural
 ```
 
-**返回类型**：[`Number`](../number/number.md#api-3cc24d3ef702e8652fb4)
+**返回类型**：[`Natural`](../number/integer-types.md#api-8ac361966b3f4b035f56)
 
 **返回值**：当前流记录的种子值。
 
@@ -81,7 +81,7 @@ let seed = Random(72).seed
 将生成器状态重置为指定种子对应的初始状态。
 
 ```el-signature
-fn reseed(seed: Number)
+fn reseed(seed: Natural)
 ```
 
 **参数**：seed 新的有限非负整数种子。
@@ -101,10 +101,10 @@ random.reseed(72)
 
 ```el-signature
 @optimize(data: @{ sortingScalar: "finiteInteger" })
-	fn nextWord(width: Number): Number
+	fn nextWord(width: Natural): Natural
 ```
 
-**返回类型**：[`Number`](../number/number.md#api-3cc24d3ef702e8652fb4)
+**返回类型**：[`Natural`](../number/integer-types.md#api-8ac361966b3f4b035f56)
 
 ### 示例：抽取一个 16 位无符号字
 
@@ -120,10 +120,10 @@ const word = Random(72).nextWord(16)
 
 ```el-signature
 @optimize(data: @{ sortingScalar: "finiteInteger" })
-	fn nextBits(bitCount: Number): Number
+	fn nextBits(bitCount: Natural): Natural
 ```
 
-**返回类型**：[`Number`](../number/number.md#api-3cc24d3ef702e8652fb4)
+**返回类型**：[`Natural`](../number/integer-types.md#api-8ac361966b3f4b035f56)
 
 ### 示例：抽取 0 到 7 的整数
 
@@ -133,16 +133,16 @@ const bits = Random(72).nextBits(3)
 
 ## Random.nextDits {#api-ed87a427d26253de62d3}
 
-源码：`src/stdlib/random/index.el:104` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/index.el#L104)
+源码：`src/stdlib/random/index.el:102` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/index.el#L102)
 
 抽取 [0, dit_radix()^ditCount) 中的整数；零数位不推进状态。
 
 ```el-signature
 @optimize(data: @{ sortingScalar: "finiteInteger" })
-	fn nextDits(ditCount: Number): Number
+	fn nextDits(ditCount: Natural): Natural
 ```
 
-**返回类型**：[`Number`](../number/number.md#api-3cc24d3ef702e8652fb4)
+**返回类型**：[`Natural`](../number/integer-types.md#api-8ac361966b3f4b035f56)
 
 ### 示例：抽取一个目标数位
 
@@ -152,16 +152,16 @@ const digit = Random(72).nextDits(1)
 
 ## Random.integer {#api-87503f9259a2b8a985ca}
 
-源码：`src/stdlib/random/index.el:124` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/index.el#L124)
+源码：`src/stdlib/random/index.el:120` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/index.el#L120)
 
 等概率抽取从零到 limit 之前的整数。
 
 ```el-signature
 @optimize(data: @{ sortingScalar: "finiteInteger" })
-	fn integer(limit: Number): Number
+	fn integer(limit: ExactInteger<min: 1>): Natural
 ```
 
-**返回类型**：[`Number`](../number/number.md#api-3cc24d3ef702e8652fb4)
+**返回类型**：[`Natural`](../number/integer-types.md#api-8ac361966b3f4b035f56)
 
 **失败与异常**：RangeError 上界不是正整数。
 
@@ -174,16 +174,16 @@ let index = random.integer(6)
 
 ## Random.integer~range {#api-090b236e914000b8257e}
 
-源码：`src/stdlib/random/index.el:135` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/index.el#L135)
+源码：`src/stdlib/random/index.el:130` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/index.el#L130)
 
 端点和步长必须是有限整数。空区间抛出 RangeError。
 
 ```el-signature
 @optimize(data: @{ sortingScalar: "finiteInteger" })
-	fn integer(bounds: NumericRange): Number
+	fn integer(bounds: NumericRange): ExactInteger
 ```
 
-**返回类型**：[`Number`](../number/number.md#api-3cc24d3ef702e8652fb4)
+**返回类型**：[`ExactInteger`](../number/integer-types.md#api-9379b280cab4d17da9b8)
 
 ### 示例：掷一个六面骰
 
@@ -193,12 +193,12 @@ let die = Random(72).integer(1..|6)
 
 ## Random.real {#api-838570539a02b91c3581}
 
-源码：`src/stdlib/random/index.el:158` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/index.el#L158)
+源码：`src/stdlib/random/index.el:151` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/index.el#L151)
 
 在 [0, limit) 上的目标基数网格抽样，默认上界为 1。
 
 ```el-signature
-fn real(limit: Number = 1, ditCount: Number = default_unit_dits()): Number
+fn real(limit: Number = 1, ditCount: ExactInteger<min: 1> = default_unit_dits()): Number
 ```
 
 **返回类型**：[`Number`](../number/number.md#api-3cc24d3ef702e8652fb4)
@@ -212,12 +212,12 @@ let fraction = random.real()
 
 ## Random.real~range {#api-ca961a2944b3603b787a}
 
-源码：`src/stdlib/random/index.el:167` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/index.el#L167)
+源码：`src/stdlib/random/index.el:160` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/index.el#L160)
 
 开闭性由范围决定，ditCount 指定网格精度。
 
 ```el-signature
-fn real(bounds: NumericRange, ditCount: Number = default_unit_dits()): Number
+fn real(bounds: NumericRange, ditCount: ExactInteger<min: 1> = default_unit_dits()): Number
 ```
 
 **返回类型**：[`Number`](../number/number.md#api-3cc24d3ef702e8652fb4)
@@ -230,7 +230,7 @@ let sample = Random(72).real(-1..|1)
 
 ## Random.boolean {#api-6e4a27bee2d63ff38225}
 
-源码：`src/stdlib/random/index.el:188` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/index.el#L188)
+源码：`src/stdlib/random/index.el:180` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/index.el#L180)
 
 从随机流抽取一个布尔值。
 
@@ -250,7 +250,7 @@ let heads = Random(72).boolean()
 
 ## Random.sample {#api-90d0a69805d7f1988197}
 
-源码：`src/stdlib/random/index.el:198` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/index.el#L198)
+源码：`src/stdlib/random/index.el:190` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/index.el#L190)
 
 依 distribution 的抽样规则消费当前随机流。自定义分布实现 sample(drawBelow)；
 drawBelow 接受正整数上界，返回小于该上界的均匀整数，不能保留到调用结束后。
@@ -269,7 +269,7 @@ let choice = Random(72).sample(Categorical<element: Text>(@["red", "blue"], @[1,
 
 ## Random.pick {#api-3277706d087c8d369660}
 
-源码：`src/stdlib/random/index.el:214` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/index.el#L214)
+源码：`src/stdlib/random/index.el:205` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/index.el#L205)
 
 从非空范围、步长序列或可按整数索引读取的集合中均匀选择一个元素。
 
@@ -293,13 +293,13 @@ let choice = Random(72).pick(@["red", "blue"])
 
 ## Random.bytes {#api-ced6c72398fdb237f1e5}
 
-源码：`src/stdlib/random/index.el:231` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/index.el#L231)
+源码：`src/stdlib/random/index.el:222` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/index.el#L222)
 
 生成指定长度、每项取值 0 到 255 的随机字节数组。
 
 ```el-signature
 @optimize(data: @{ sortingResult: @{ fresh: t, element: "finiteInteger", minimum: 0, maximum: 255, lengthArgument: 0 } })
-	fn bytes(count: Number<min: 0, integer>): Array<element: Number>
+	fn bytes(count: Natural): Array<element: Number>
 ```
 
 **返回类型**：[`Array`](../../types.md#api-02f04934b15030edb96d)<element: [`Number`](../number/number.md#api-3cc24d3ef702e8652fb4)>
@@ -318,7 +318,7 @@ let data = Random(72).bytes(4)
 
 ## Random.shuffle {#api-2622caa6ab97ff7091e9}
 
-源码：`src/stdlib/random/index.el:246` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/index.el#L246)
+源码：`src/stdlib/random/index.el:237` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/index.el#L237)
 
 原地随机打乱可读写、支持 count 和整数索引的集合。
 
@@ -339,12 +339,12 @@ Random(72).shuffle(values)
 
 ## rand.shuffledIndices {#api-91c9072a9c71ddebd990}
 
-源码：`src/stdlib/random/index.el:349` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/index.el#L349)
+源码：`src/stdlib/random/index.el:339` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/index.el#L339)
 
 使用显式或自动种子，为半开区间创建不放回的洗牌游标。
 
 ```el-signature
-fn shuffledIndices(size: ExactInteger, seed: ExactInteger | nil_t = nil): ShuffledIndices
+fn shuffledIndices(size: Natural, seed: Natural | nil_t = nil): ShuffledIndices
 ```
 
 **返回类型**：`ShuffledIndices`
@@ -369,7 +369,7 @@ let first = indices.next()
 
 ## rand {#api-0e70a2dfa7186c77e160}
 
-源码：`src/stdlib/random/index.el:372` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/index.el#L372)
+源码：`src/stdlib/random/index.el:361` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/index.el#L361)
 
 共享的线程安全随机数流；直接抽样按同一状态序列消耗随机值。不放回洗牌缺省时抽一个种子，之后游标不消耗这个随机流。
 

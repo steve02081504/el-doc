@@ -4,32 +4,52 @@
 
 [库分类](../../categories/streams.md) · [模块索引](../../modules.md) · [符号索引](../../symbols.md)
 
-## 字节缓冲区 {#api-ca201872cdd382f13f7d}
+## 目标存储单元缓冲区 {#api-ca201872cdd382f13f7d}
 
-源码：`src/stdlib/streams/buffer.el:5` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/streams/buffer.el#L5)
+源码：`src/stdlib/streams/buffer.el:16` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/streams/buffer.el#L16)
 
-在目标存储单元数组和普通数值字节数组之间转换。
+提供基数原生、零装箱的连续 `StorageUnit` 缓冲区 `Buffer`、`BufferSlice` 与 `Dyte`。
+在二进制机器上一个单元是 8-bit；在三进制机器上一个单元是完整的目标寻址单元（如 27-trit）。
 
-## bufferFromBytes {#api-fb6f09fd21ddefe91f98}
+## BufferSlice {#api-3a5c51873eb669d73ddf}
 
-源码：`src/stdlib/streams/buffer.el:21` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/streams/buffer.el#L21)
+源码：`src/stdlib/streams/buffer.el:94` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/streams/buffer.el#L94)
 
-将数值字节数组转换为目标存储单元组成的 Buffer。
+`Buffer` 上的零拷贝只读视图，按目标 `StorageUnit` 偏移与长度借用底层连续内存。
 
 ```el-signature
-export fn bufferFromBytes(bytes: Number[]): Buffer
+export @assign(mode: "shared") class BufferSlice
 ```
 
-**返回类型**：[`Buffer`](../../types.md#api-80af2b4a017fc9c8d506)
-
-**参数**：bytes 每个元素都必须能转换为 Byte 的数值数组。
-
-**返回值**：按输入顺序保存元素的新 Buffer。
-
-**失败与异常**：某个值无法转换为目标 Byte 类型时抛出转换错误。
-
-### 示例：从两个字节创建缓冲区
+### 示例：切分缓冲区的只读视图
 
 ```el
-let buffer = bufferFromBytes(@[65, 66])
+import { Buffer, BufferSlice } from "el:streams/buffer.el"
+
+let buffer = Buffer.from(@[1, 2, 3, 4])
+let view: BufferSlice = buffer.slice(1, 2)
+let first = view[0]
+buffer.close()
+```
+
+## Buffer {#api-80af2b4a017fc9c8d506}
+
+源码：`src/stdlib/streams/buffer.el:181` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/streams/buffer.el#L181)
+
+以连续原生 `StorageRegion` 紧凑保存目标寻址单元的可增长缓冲区。
+
+```el-signature
+export @assign(mode: "shared") class Buffer
+```
+
+### 示例：追加并读取目标存储单元
+
+```el
+import { Buffer } from "el:streams/buffer.el"
+
+let buffer = Buffer()
+buffer.push(1)
+buffer.push(2)
+let total = buffer.count
+buffer.close()
 ```

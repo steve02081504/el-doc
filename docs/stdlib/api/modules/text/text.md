@@ -9,11 +9,13 @@
 - [Text.replaceAll](#api-29663683ec276c29c64c)
 - [Text.split](#api-571742e199721a51aeb1)
 - [Text.splitOnce](#api-4a2ed1ffe88a0d259372)
+- [Text.splitLastOnce](#api-bd69ed7e011b7aa7e604)
 - [Text.compact](#api-f186aaf724ad8de13d29)
 - [Text.byte_count](#api-13f81dad5b9b0b1e9d52)
 - [Text.startsWith](#api-92f3f2d6c9caa632ff40)
 - [Text.endsWith](#api-a0002f7421f94384e4e1)
 - [Text.indexOf](#api-c4985f768195ddc70afb)
+- [Text.lastIndexOf](#api-f86f9529c0d93a965eac)
 - [Text.contains](#api-60a702a27df0fb3b6913)
 - [Text.trimEndChars](#api-3f97c8338da803f449ff)
 - [Text.slice](#api-79542d4a724d1d48d0f4)
@@ -121,9 +123,30 @@ let setting = "theme=dark=extra".splitOnce("=")
 if (setting isnot nil_t) console.stdout.writeLine(setting.before, ": ", setting.after)
 ```
 
+## Text.splitLastOnce {#api-bd69ed7e011b7aa7e604}
+
+源码：`src/stdlib/text/text.el:575` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L575)
+
+按最后一次匹配的文本分隔符拆分，保留此前出现的分隔符。
+
+```el-signature
+fn splitLastOnce(separator: Text)
+```
+
+**参数**：separator 按 lastIndexOf 的规则匹配；空分隔符在末尾匹配。
+
+**返回值**：两个 Text 字段 before 和 after；未匹配时返回 nil。
+
+### 示例：按最后一个分隔符拆分选择器
+
+```el
+let parts = "a/b.el#Category".splitLastOnce("#")
+if (parts isnot nil_t) console.stdout.writeLine(parts.before, ": ", parts.after)
+```
+
 ## Text.compact {#api-f186aaf724ad8de13d29}
 
-源码：`src/stdlib/text/text.el:763` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L763)
+源码：`src/stdlib/text/text.el:779` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L779)
 
 展平当前 rope，释放本值对多余片段及编码缓存的持有，保持字符宽度。
 
@@ -140,7 +163,7 @@ text.compact()
 
 ## Text.byte_count {#api-13f81dad5b9b0b1e9d52}
 
-源码：`src/stdlib/text/text.el:780` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L780)
+源码：`src/stdlib/text/text.el:796` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L796)
 
 返回文本编码为 UTF-8 后占用的字节数。
 
@@ -161,7 +184,7 @@ console.stdout.writeLine(text.count, " ", text.byte_count)
 
 ## Text.startsWith {#api-92f3f2d6c9caa632ff40}
 
-源码：`src/stdlib/text/text.el:864` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L864)
+源码：`src/stdlib/text/text.el:880` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L880)
 
 判断文本是否以给定前缀开头。
 
@@ -183,7 +206,7 @@ console.stdout.writeLine("reports/2026".startsWith("reports"))
 
 ## Text.endsWith {#api-a0002f7421f94384e4e1}
 
-源码：`src/stdlib/text/text.el:876` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L876)
+源码：`src/stdlib/text/text.el:892` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L892)
 
 判断文本是否以给定后缀结尾。
 
@@ -205,15 +228,15 @@ console.stdout.writeLine("summary.txt".endsWith(".txt"))
 
 ## Text.indexOf {#api-c4985f768195ddc70afb}
 
-源码：`src/stdlib/text/text.el:890` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L890)
+源码：`src/stdlib/text/text.el:906` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L906)
 
 查找子串，返回首个匹配的标量下标，未找到为 nil。
 
 ```el-signature
-fn indexOf(needle: Text, start: Number = 0): Number | nil_t
+fn indexOf(needle: Text, start: UnsignedInteger = 0): UnsignedInteger | nil_t
 ```
 
-**返回类型**：[`Number`](../number/number.md#api-3cc24d3ef702e8652fb4) | [`nil_t`](../language/values.md#api-86357ad50ef0535f6333)
+**返回类型**：[`UnsignedInteger`](../number/integer-types.md#api-8ac361966b3f4b035f56) | [`nil_t`](../language/values.md#api-86357ad50ef0535f6333)
 
 **参数**：needle 要查找的子串。
 
@@ -226,9 +249,32 @@ let text = "one two one"
 console.stdout.writeLine(text.indexOf("one", 1))
 ```
 
+## Text.lastIndexOf {#api-f86f9529c0d93a965eac}
+
+源码：`src/stdlib/text/text.el:921` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L921)
+
+在 [0, end) 范围内从右向左查找子串，返回最后一个完整匹配的标量下标，未找到为 nil。
+
+```el-signature
+fn lastIndexOf(needle: Text, end: UnsignedInteger | nil_t = nil): UnsignedInteger | nil_t
+```
+
+**返回类型**：[`UnsignedInteger`](../number/integer-types.md#api-8ac361966b3f4b035f56) | [`nil_t`](../language/values.md#api-86357ad50ef0535f6333)
+
+**参数**：needle 要查找的子串。
+
+**参数**：end 结束标量边界（不含），默认为文本长度；超出范围抛出 RangeError。空子串返回该边界。
+
+### 示例：查找最后一次出现的子串
+
+```el
+let text = "one two one"
+console.stdout.writeLine(text.lastIndexOf("one"))
+```
+
 ## Text.contains {#api-60a702a27df0fb3b6913}
 
-源码：`src/stdlib/text/text.el:940` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L940)
+源码：`src/stdlib/text/text.el:1001` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L1001)
 
 判断文本是否包含给定子串。
 
@@ -250,7 +296,7 @@ console.stdout.writeLine("reports/2026".contains("2026"))
 
 ## Text.trimEndChars {#api-3f97c8338da803f449ff}
 
-源码：`src/stdlib/text/text.el:964` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L964)
+源码：`src/stdlib/text/text.el:1025` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L1025)
 
 从末尾移除属于给定字符集合的连续标量，返回文本值，不修改接收者。
 
@@ -278,7 +324,7 @@ abc
 
 ## Text.slice {#api-79542d4a724d1d48d0f4}
 
-源码：`src/stdlib/text/text.el:1057` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L1057)
+源码：`src/stdlib/text/text.el:1117` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L1117)
 
 复制指定标量下标区间。
 
@@ -302,7 +348,7 @@ console.stdout.writeLine("reports/2026".slice(0..7))
 
 ## text_scalar {#api-0d11d4c56187bc5fad70}
 
-源码：`src/stdlib/text/text.el:1222` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L1222)
+源码：`src/stdlib/text/text.el:1282` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L1282)
 
 将 Unicode 标量值转换为只含该标量的文本；拒绝代理项和超出 Unicode 范围的值。
 
@@ -330,7 +376,7 @@ console.stdout.writeLine(text_scalar(20013))
 
 ## TextView {#api-5684c75000d17c66817d}
 
-源码：`src/stdlib/text/text.el:1328` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L1328)
+源码：`src/stdlib/text/text.el:1388` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L1388)
 
 只读 Unicode 标量视图。可用 for 按标量遍历，enumerate、findEntry 和 findLastEntry 的下标从视图起点算起。
 固定宽度的视图产出相同宽度的 Char。
@@ -351,7 +397,7 @@ console.stdout.writeLine(view.toText())
 
 ## TextRangeView {#api-ea0b39b574895c30c0b7}
 
-源码：`src/stdlib/text/text.el:1432` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L1432)
+源码：`src/stdlib/text/text.el:1492` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L1492)
 
 Text 的只读标量范围视图。下标从视图起点算起，来源退役或区间被截断后拒绝读取。
 
@@ -371,7 +417,7 @@ console.stdout.writeLine(view.toText())
 
 ## TextView~constraints {#api-0c1cf6c54bcc86167e47}
 
-源码：`src/stdlib/text/text.el:1545` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L1545)
+源码：`src/stdlib/text/text.el:1605` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L1605)
 
 创建只读 TextView 类型；可固定元素统一宽度 ditWidth 和非负的标量数量 size。
 固定宽度要求来源宽度相同，固定长度要求请求的视图长度相同。
@@ -405,7 +451,7 @@ console.stdout.writeLine(view.count)
 
 ## Text~constraints {#api-82ffe95d03da0efc6fde}
 
-源码：`src/stdlib/text/text.el:1604` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L1604)
+源码：`src/stdlib/text/text.el:1664` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L1664)
 
 创建受约束的 Text 类型。ditWidth 固定统一元素宽度，size 固定非负的 Unicode 标量数量。
 固定宽度构造和写入会检查字符声明宽度及标量值，固定长度文本不能改变长度。

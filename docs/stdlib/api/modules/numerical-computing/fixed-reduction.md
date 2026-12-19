@@ -12,7 +12,7 @@
 
 ## fixedTensorSum {#api-c44aa2e1678437693a7d}
 
-源码：`src/stdlib/numerical-computing/fixed-reduction.el:98` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/fixed-reduction.el#L98)
+源码：`src/stdlib/numerical-computing/fixed-reduction.el:100` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/fixed-reduction.el#L100)
 
 按列主序展平张量，用固定的中点二叉树求和。被排除的元素保留在树中的原位置。
 

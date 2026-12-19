@@ -8,4 +8,4 @@
 
 源码：`src/stdlib/tools/wiki/search.el:1` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/search.el#L1)
 
-为当前可见的 Wiki 内容建立索引，并返回匹配的页面和位置。
+为当前可见的 Wiki 内容建立索引，按名称精确匹配、名称多词、来源/签名与正文优先级返回匹配节点。

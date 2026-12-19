@@ -63,10 +63,8 @@ done
 `write` 不是通用对象打印机。`console.stdout.write(obj)` 会按 `Text(value)` 的失败合同报错，不会自动调用同名方法或猜格式；要展示结构用 `.value(...)`，要保存或传输用 EOL/EOD。需要明确控制文本或字节时，用成对的显式入口：
 
 ```el
-import { bufferFromBytes } from "el:formats/"
-
 console.stdout.writeText("already text")
-console.stdout.writeBytes(bufferFromBytes(@[72, 105]))
+console.stdout.writeBytes(Buffer.from(@[72, 105]))
 ```
 
 - `writeText(text)` 只接受已经确定的 `Text`，不做任意值转换。

@@ -391,8 +391,8 @@ console.stdout.writeLine("count: ", 3)
 ### 示例：写出字节缓冲
 
 ```el
-import { bufferFromBytes } from "el:formats/"
-console.stdout.writeBytes(bufferFromBytes(@[72, 105]))
+import { Buffer } from "el:formats/"
+console.stdout.writeBytes(Buffer.from(@[72, 105]))
 ```
 
 ## ConsolePort.emit {#api-74e095bfa3652f82157f}

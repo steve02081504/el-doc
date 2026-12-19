@@ -8,4 +8,4 @@
 
 源码：`src/stdlib/network/evil/evfs.el:1` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/evil/evfs.el#L1)
 
-规范化 EVFS 相对路径，并核对数据块的内容摘要。
+规范化 EVFS 相对路径，定义加密模式与密钥封装枚举，并核对数据块的内容摘要。

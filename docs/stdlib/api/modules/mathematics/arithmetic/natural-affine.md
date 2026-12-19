@@ -18,18 +18,18 @@
 
 ```el-signature
 export fn nat_arithmetic_rules(): And(naturalAffineLaws(),
-	And(forall(a: Nat, b: Nat) => Eq(Nat, mul(a, b), mul(b, a)),
-	And(divisionLaws(), And(forall(a: Nat, b: Nat, h: Le(b, a)) => Eq(Nat, add(sub(a, b), b), a), subtractionCases()))))
+	And(forall(a: Natural, b: Natural) => Eq(Natural, mul(a, b), mul(b, a)),
+	And(divisionLaws(), And(forall(a: Natural, b: Natural, h: Le(b, a)) => Eq(Natural, add(sub(a, b), b), a), subtractionCases()))))
 ```
 
 **返回类型**：[`And`](../proof/logic.md#api-9556cb62a74531299a24)(`naturalAffineLaws`(),
-	[`And`](../proof/logic.md#api-9556cb62a74531299a24)(`forall`(a: [`Nat`](natural.md#api-458aaf661a17a47f63c0), b: [`Nat`](natural.md#api-458aaf661a17a47f63c0)) => [`Eq`](../../language/proofs.md#api-d323fe4b5742a94294fc)([`Nat`](natural.md#api-458aaf661a17a47f63c0), `mul`(`a`, `b`), `mul`(`b`, `a`)),
-	[`And`](../proof/logic.md#api-9556cb62a74531299a24)(`divisionLaws`(), [`And`](../proof/logic.md#api-9556cb62a74531299a24)(`forall`(a: [`Nat`](natural.md#api-458aaf661a17a47f63c0), b: [`Nat`](natural.md#api-458aaf661a17a47f63c0), h: `Le`(`b`, `a`)) => [`Eq`](../../language/proofs.md#api-d323fe4b5742a94294fc)([`Nat`](natural.md#api-458aaf661a17a47f63c0), `add`(`sub`(`a`, `b`), `b`), `a`), `subtractionCases`()))))
+	[`And`](../proof/logic.md#api-9556cb62a74531299a24)(`forall`(a: [`Natural`](../../number/integer-types.md#api-8ac361966b3f4b035f56), b: [`Natural`](../../number/integer-types.md#api-8ac361966b3f4b035f56)) => [`Eq`](../../language/proofs.md#api-d323fe4b5742a94294fc)([`Natural`](../../number/integer-types.md#api-8ac361966b3f4b035f56), `mul`(`a`, `b`), `mul`(`b`, `a`)),
+	[`And`](../proof/logic.md#api-9556cb62a74531299a24)(`divisionLaws`(), [`And`](../proof/logic.md#api-9556cb62a74531299a24)(`forall`(a: [`Natural`](../../number/integer-types.md#api-8ac361966b3f4b035f56), b: [`Natural`](../../number/integer-types.md#api-8ac361966b3f4b035f56), h: `Le`(`b`, `a`)) => [`Eq`](../../language/proofs.md#api-d323fe4b5742a94294fc)([`Natural`](../../number/integer-types.md#api-8ac361966b3f4b035f56), `add`(`sub`(`a`, `b`), `b`), `a`), `subtractionCases`()))))
 
 未解析：`naturalAffineLaws`、`forall`、`mul`、`a`、`b`、`divisionLaws`、`Le`、`add`、`sub`、`subtractionCases`
 
 ### 示例：由倍数上界推出整数界
 
 ```el
-fn floorHalf(x: Nat, h: Le(add(x, x), Nat.succ(Nat.zero()))): Le(x, Nat.zero()) => prove { arith }
+fn floorHalf(x: Natural, h: Le(add(x, x), Natural.succ(Natural.zero()))): Le(x, Natural.zero()) => prove { arith }
 ```

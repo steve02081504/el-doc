@@ -8,4 +8,4 @@
 
 源码：`src/stdlib/cryptography/tokens.el:1` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/cryptography/tokens.el#L1)
 
-生成用于会话验证的随机令牌及其摘要。
+生成用于会话验证的随机令牌及其基数原生摘要。

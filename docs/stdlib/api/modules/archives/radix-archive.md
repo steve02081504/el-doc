@@ -12,7 +12,7 @@
 
 ## compressDigits {#api-8a6f985fe2ea53bec761}
 
-源码：`src/stdlib/archives/radix-archive.el:275` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/archives/radix-archive.el#L275)
+源码：`src/stdlib/archives/radix-archive.el:415` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/archives/radix-archive.el#L415)
 
 使用与数位归档共用的自适应游程编码压缩地址单元数组。
 
@@ -31,7 +31,7 @@ let units = compressDigits(@[5, 5, 5, 5, 5])
 
 ## decompressDigits {#api-4afa577110bd475339d9}
 
-源码：`src/stdlib/archives/radix-archive.el:294` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/archives/radix-archive.el#L294)
+源码：`src/stdlib/archives/radix-archive.el:436` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/archives/radix-archive.el#L436)
 
 按选定数位基数恢复地址单元数组，展开前检查 options.limits 的输出额度。
 

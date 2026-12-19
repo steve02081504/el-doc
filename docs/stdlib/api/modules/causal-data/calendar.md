@@ -16,7 +16,7 @@
 
 ## ZoneRulesSnapshot {#api-305d275ba76686f0817d}
 
-源码：`src/stdlib/causal-data/calendar.el:39` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/causal-data/calendar.el#L39)
+源码：`src/stdlib/causal-data/calendar.el:43` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/causal-data/calendar.el#L43)
 
 保存指定时段的时区规则。转换时刻已经排序，初始偏移从时段起点起生效。
 
@@ -35,7 +35,7 @@ console.stdout.writeLine(rules.identity)
 
 ## ZoneRulesSnapshot.resolve {#api-74f93d50bdb8bad34c11}
 
-源码：`src/stdlib/causal-data/calendar.el:106` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/causal-data/calendar.el#L106)
+源码：`src/stdlib/causal-data/calendar.el:114` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/causal-data/calendar.el#L114)
 
 用快照中的偏移解析本地时间。重叠或缺失时刻的选择与 `Time.fromCalendar` 相同。
 

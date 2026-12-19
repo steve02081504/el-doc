@@ -23,9 +23,9 @@ export syntax naturalOrderNotation
 ### 示例：抵消不等式两边的加一
 
 ```el
-import { Nat, add, nat_one } from "el:mathematics/arithmetic/natural.el"
+import { Natural, add, nat_one } from "el:mathematics/arithmetic/natural.el"
 import { Le, nat_arithmetic_rules } from "el:mathematics/arithmetic/natural-order.el"
 import { naturalNotation } from "el:mathematics/notation/natural.el"
 import { naturalOrderNotation } from "el:mathematics/notation/natural-order.el"
-fn cancelAddOne((a, b): Nat, h: a + 1 <= b + 1): a <= b => prove { arith }
+fn cancelAddOne((a, b): Natural, h: a + 1 <= b + 1): a <= b => prove { arith }
 ```

@@ -20,7 +20,7 @@ directed 默认开启；无向边的两个邻接项共享边下标。没有回�
 
 ```el-signature
 @bounded(sizes: {v: vertex_count, e: edges.count}, time: O(v + e), memory: O(v + e))
-export fn hierholzer(edges: GraphEdge[], vertex_count: Number, directed: Bool = t, start: Number | nil_t = nil): EulerCircuit | nil_t
+export fn hierholzer(edges: GraphEdge[], vertex_count: Natural, directed: Bool = t, start: Natural | nil_t = nil): EulerCircuit | nil_t
 ```
 
 **返回类型**：[`EulerCircuit`](../../../types.md#api-29c1d047370c9713adcb) | [`nil_t`](../../language/values.md#api-86357ad50ef0535f6333)

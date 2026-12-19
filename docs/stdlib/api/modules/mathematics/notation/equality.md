@@ -24,7 +24,7 @@ export syntax equalityNotation
 
 ```el
 import { Eq } from "el:language/proofs.el"
-import { Nat } from "el:mathematics/arithmetic/natural.el"
+import { Natural } from "el:mathematics/arithmetic/natural.el"
 import { equalityNotation } from "el:mathematics/notation/equality.el"
-fn same(value: Nat): (value = value) => prove { refl }
+fn same(value: Natural): (value = value) => prove { refl }
 ```

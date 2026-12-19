@@ -8,4 +8,4 @@
 
 源码：`src/stdlib/cryptography/internal/edwards-sha512.el:1` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/cryptography/internal/edwards-sha512.el#L1)
 
-为 Ed25519 的内部定宽字表示提供 SHA-512 和字节转换。
+为 Ed25519 的内部定宽字表示提供 SHA-512 增量摘要。

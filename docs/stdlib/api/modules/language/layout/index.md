@@ -61,7 +61,7 @@ let context = LayoutContext(4096, 16)
 
 ## compact {#api-e36b00d5690e57627642}
 
-源码：`src/stdlib/language/layout/index.el:199` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/language/layout/index.el#L199)
+源码：`src/stdlib/language/layout/index.el:198` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/language/layout/index.el#L198)
 
 按区域对齐要求安排布局，相同对齐要求保留声明顺序。
 
@@ -90,7 +90,7 @@ let policy = layouts(compact, @{})
 
 ## layouts~field-order {#api-4c46acc4d1f39e4c3b74}
 
-源码：`src/stdlib/language/layout/index.el:220` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/language/layout/index.el#L220)
+源码：`src/stdlib/language/layout/index.el:219` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/language/layout/index.el#L219)
 
 按字段名给出的顺序安排字段；未列出的基类区域会附加到字段之后。
 
@@ -114,7 +114,7 @@ let policy = layouts(@["payload", "tag"])
 
 ## layouts~delegate {#api-473c732a320e5d20faa5}
 
-源码：`src/stdlib/language/layout/index.el:243` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/language/layout/index.el#L243)
+源码：`src/stdlib/language/layout/index.el:242` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/language/layout/index.el#L242)
 
 将已有布局策略包装为可传入布局选项的策略。
 

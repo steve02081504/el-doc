@@ -8,7 +8,7 @@
 
 源码：`src/stdlib/mathematics/notation/natural.el:1` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/notation/natural.el#L1)
 
-自然数算术。Nat、nat_one、add、mul 和 pow 由导入记号包的模块按需提供。
+自然数算术。Natural、nat_one、add、mul 和 pow 由导入记号包的模块按需提供。
 
 ## naturalNotation {#api-04468304dfcfd127cef5}
 
@@ -24,8 +24,8 @@ export syntax naturalNotation
 
 ```el
 import { Eq } from "el:language/proofs.el"
-import { Nat, add } from "el:mathematics/arithmetic/natural.el"
+import { Natural, add } from "el:mathematics/arithmetic/natural.el"
 import { equalityNotation } from "el:mathematics/notation/equality.el"
 import { naturalNotation } from "el:mathematics/notation/natural.el"
-fn zeroPlus(value: Nat): (0 + value = value) => prove { refl }
+fn zeroPlus(value: Natural): (0 + value = value) => prove { refl }
 ```

@@ -45,7 +45,7 @@ console.stdout.writeLine(square(count), " ", twice(count), " ", values[0], " ", 
 | JavaScript | EL | 差别在哪 |
 | --- | --- | --- |
 | `let` / `const` | `let` / `const` | 没有 `var`，也没有变量提升：绑定从声明处开始生效。`let` 不写类型注解时之后可以换类型；`const` 必须初始化且不能再赋值 |
-| `function f() {}` / `x => …` | `fn f(…) => …` / `(x) => …` | `fn` 声明与箭头 lambda 是两种函数写法，后者与匿名 `fn` 等价 |
+| `function f() {}` / `x => …` | `fn f(…) => …` / `(x) => …` | `fn` 声明与箭头 lambda 是两种函数写法；箭头体 `(x) => expr` 等价于 `fn(x) { return expr }`，普通块体 `{ ... }` 需显式 `return` 才返回值 |
 | `[]` / `{}` | `@[…]` / `@{…}` | 两者都带 `@` 前缀，避免和块、类型参数混淆 |
 | `async` / `await` | `async { … }` / `await(p)` | 两者是标准库宏，不是关键字；普通调用仍自动等待结果。独立任务用 `async` 或 `spawn` 启动，`await`/`get` 等待 |
 | `Promise` 拒绝 | 普通异常 | 错误不是被拒绝的 Promise，而是普通异常，`throw` 之后由 `try`/`catch` 处理 |
@@ -129,7 +129,7 @@ let values = @[3, 1, 2]
 | `&` 引用 | 逻辑与 | 借用不写成 Rust 那样的引用前缀；所有权与借用通过参数标记（`take`、`ref`、`rvalue`）和返回来源合同表达，规范第 6 章与第 20 章管这块 |
 | `Result` | 异常 | 没有 `Result` 组合子，直接抛异常 |
 | `Option<T>` + `match` | `T` 与 `nil_t` 的联合类型 + `is nil_t` | 可能缺失的值用 `nil` 和联合类型，用 `is nil_t` 判断 |
-| 宏／模式匹配／trait | 普通库宏／`switch` 加 `data` 与 `match`／`interface` | 类还是普通 `class` 加 `@assign`；这些能力按规范分阶段实现，别把 Rust 的心智模型整套搬来 |
+| 宏／模式匹配／trait | 普通库宏／`match` 加 `data`／`interface` | 类还是普通 `class` 加 `@assign`；这些能力按规范分阶段实现，别把 Rust 的心智模型整套搬来 |
 
 ## 对象：赋值是复制还是共享，由类自己声明
 

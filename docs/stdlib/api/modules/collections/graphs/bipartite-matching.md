@@ -12,7 +12,7 @@
 
 ## hopcroft_karp {#api-fe924954eb09207a4bd0}
 
-源码：`src/stdlib/collections/graphs/bipartite-matching.el:153` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/bipartite-matching.el#L153)
+源码：`src/stdlib/collections/graphs/bipartite-matching.el:156` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/bipartite-matching.el#L156)
 
 求二分图最大基数匹配。每一项为对侧顶点编号，未匹配时为 nil。
 顶点编号分别落在 [0, left_count) 和 [0, right_count)；越界时抛出 RangeError。
@@ -20,7 +20,7 @@
 
 ```el-signature
 @bounded(sizes: {l: left_count, r: right_count, e: edges.count}, time: O((l + r) * (l + r + e)), memory: O(l + r + e))
-export fn hopcroft_karp(edges: GraphEdge[], left_count: Number, right_count: Number): BipartiteMatching
+export fn hopcroft_karp(edges: GraphEdge[], left_count: Natural, right_count: Natural): BipartiteMatching
 ```
 
 **返回类型**：[`BipartiteMatching`](../../../types.md#api-24556882adf540539f34)

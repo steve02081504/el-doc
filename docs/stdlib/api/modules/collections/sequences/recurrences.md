@@ -21,7 +21,7 @@
 export fn edit_distance(left, right, equal = (a, b) => a == b): UnsignedInteger
 ```
 
-**返回类型**：[`UnsignedInteger`](../../number/integer.md#api-18d50d7b9b00bc84279f)
+**返回类型**：[`UnsignedInteger`](../../number/integer-types.md#api-8ac361966b3f4b035f56)
 
 **复杂度预算（声明值，未验证）**：时间 `O(a * b)`；空间 `O(a + b)`
 
@@ -45,7 +45,7 @@ console.stdout.writeLine(edit_distance(@[1, 2, 3], @[1, 9, 3]))
 export fn longest_increasing_subsequence_length(values, less = (a, b) => a < b): UnsignedInteger
 ```
 
-**返回类型**：[`UnsignedInteger`](../../number/integer.md#api-18d50d7b9b00bc84279f)
+**返回类型**：[`UnsignedInteger`](../../number/integer-types.md#api-8ac361966b3f4b035f56)
 
 **复杂度预算（声明值，未验证）**：时间 `O(m * log(m))`；空间 `O(m)`
 

@@ -12,7 +12,7 @@
 
 ## GraphEdge {#api-a6fdc126c1e48d0b6a5b}
 
-源码：`src/stdlib/collections/graphs/internal/adjacency.el:15` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/internal/adjacency.el#L15)
+源码：`src/stdlib/collections/graphs/internal/adjacency.el:14` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/internal/adjacency.el#L14)
 
 不带权的有向边，保存起点和终点编号。可用的编号范围由使用该边的图决定。
 

@@ -8,11 +8,11 @@
 
 源码：`src/stdlib/formats/binary/integers.el:1` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/binary/integers.el#L1)
 
-在八位组序列和精确整数之间进行端序转换。
+在协议八位组序列和精确无符号整数之间进行端序转换。
 
 ## append_u32le {#api-adf221603112d0b72673}
 
-源码：`src/stdlib/formats/binary/integers.el:22` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/binary/integers.el#L22)
+源码：`src/stdlib/formats/binary/integers.el:31` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/binary/integers.el#L31)
 
 将无符号 32 位整数按小端顺序追加到目标数组。
 
@@ -32,17 +32,17 @@ append_u32le(bytes, 258)
 
 ## read_u32le {#api-b2174b551adaf7dc2ee2}
 
-源码：`src/stdlib/formats/binary/integers.el:71` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/binary/integers.el#L71)
+源码：`src/stdlib/formats/binary/integers.el:85` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/binary/integers.el#L85)
 
-从给定偏移读取四个小端字节，返回无符号整数。
+从给定偏移读取四个小端八位组，返回无符号整数。
 
 ```el-signature
-export fn read_u32le(source: Number[], at: Number): Number
+export fn read_u32le(source: Number[], at: Number): Natural
 ```
 
-**返回类型**：[`Number`](../../number/number.md#api-3cc24d3ef702e8652fb4)
+**返回类型**：[`Natural`](../../number/integer-types.md#api-8ac361966b3f4b035f56)
 
-**失败与异常**：范围越界或输入包含无效字节时抛出 BinaryError。
+**失败与异常**：范围越界或输入包含无效八位组时抛出 BinaryError。
 
 ### 示例：使用示例
 

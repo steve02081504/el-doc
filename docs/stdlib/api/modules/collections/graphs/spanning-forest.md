@@ -18,7 +18,7 @@
 
 ```el-signature
 @bounded(sizes: {v: vertex_count, e: edges.count}, time: O((v + e) * log(e)), memory: O(v + e))
-export fn prim_forest(edges: WeightedEdge[], vertex_count: Number): SpanningForest
+export fn prim_forest(edges: WeightedEdge[], vertex_count: Natural): SpanningForest
 ```
 
 **返回类型**：[`SpanningForest`](../../../types.md#api-f64b2c5efbb1672e2f48)
@@ -44,7 +44,7 @@ console.stdout.writeLine(forest.component_count)
 
 ```el-signature
 @bounded(sizes: {v: vertex_count, e: edges.count}, time: O((v + e) * log(e)), memory: O(v + e))
-export fn kruskal_forest(edges: WeightedEdge[], vertex_count: Number): SpanningForest
+export fn kruskal_forest(edges: WeightedEdge[], vertex_count: Natural): SpanningForest
 ```
 
 **返回类型**：[`SpanningForest`](../../../types.md#api-f64b2c5efbb1672e2f48)

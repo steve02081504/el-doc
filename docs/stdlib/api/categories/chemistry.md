@@ -6,4 +6,9 @@
 
 | 模块 | 接口 |
 | --- | --- |
+| [chemistry/internal/numerics.el](../modules/chemistry/internal/numerics.md) | 模块说明 |
 | [chemistry/syntax.el](../modules/chemistry/syntax.md) | 模块说明 |
+| [chemistry/vle.el](../modules/chemistry/vle.md) | 模块说明 |
+| [chemistry/vle/distillation.el](../modules/chemistry/vle/distillation.md) | 模块说明 |
+| [chemistry/vle/flash.el](../modules/chemistry/vle/flash.md) | 模块说明 |
+| [chemistry/vle/models.el](../modules/chemistry/vle/models.md) | 模块说明 |

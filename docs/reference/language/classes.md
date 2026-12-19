@@ -2,7 +2,7 @@
 
 | 查询 | 规则 |
 | --- | --- |
-| 赋值模式 | 具名用户类必须选择 copy 或 shared |
+| 赋值模式 | 具名用户类必须选择 `copy`、`shared` 或 `unique` |
 | 构造转换 | 默认显式；合格的 `implicit constructor` 可隐式参与 |
 | 析构 | 默认 `aggressive`，也可选择 `statement` 或 `scope` |
 | 共享 | 引用同一对象，不提供并发同步 |
@@ -17,7 +17,7 @@ class Point {
 }
 ```
 
-用户类型必须明确选择 `@assign(mode: "copy")` 或 `@assign(mode: "shared")`，没有默认赋值模式。`assign` 和 `destruct` 已由默认环境提供，通常无需显式导入。类可声明字段、方法、构造器、析构器和运算符。继承用 `extends`，接口使用结构匹配；`implements` 可声明完整契约断言。普通字段在构造时确定类型，动态类则通过 `@dynamic` 采用专门的动态字段操作。
+用户类型必须明确选择 `@assign(mode: "copy")`、`@assign(mode: "shared")` 或 `@assign(mode: "unique")`，没有默认赋值模式。`assign` 和 `destruct` 已由默认环境提供，通常无需显式导入。类可声明字段、方法、构造器、析构器和运算符。继承用 `extends`，接口使用结构匹配；`implements` 可声明完整契约断言。普通字段在构造时确定类型，动态类则通过 `@dynamic` 采用专门的动态字段操作。
 
 ## 构造与分派
 
@@ -42,7 +42,7 @@ class Point {
 
 带完整代码和输出的对照见[激进生命周期与析构时机](aggressive-lifetimes.md)。默认策略允许对象在作用域内部就结束生命；`scope` 才要求至少等到名称作用域末尾。
 
-类声明通过 `@destruct(mode: ...)` 选择 `aggressive`、`statement` 或 `scope`。默认使用 `aggressive`。实际具体类自己的设置决定策略。析构失败、异步清理及构造失败时的部分对象清理由生命周期合同规定；控制转移也必须履行清理义务。
+类声明通过 `@destruct(mode: ...)` 选择 `aggressive`、`statement` 或 `scope`，强度顺序为 `aggressive < statement < scope`。未声明时默认采用 `aggressive`，有基类时则继承全部直接基类中的最强策略作为下界；派生类不能把继承来的策略改弱，否则编译报错。析构失败、异步清理及构造失败时的部分对象清理由生命周期合同规定；控制转移也必须履行清理义务。
 
 赋值模式属性是必需的。经 const 访问路径的写入受限，但不会冻结所有别名。构造失败后的部分初始化清理有独立规则。
 

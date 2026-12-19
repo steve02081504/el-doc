@@ -54,7 +54,7 @@ console.stdout.writeLine(grid.pairs(1).count)
 
 ## SpatialGrid3D.visitWithin {#api-dceb2342b45a24bd506f}
 
-源码：`src/stdlib/collections/spatial/grid.el:97` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/spatial/grid.el#L97)
+源码：`src/stdlib/collections/spatial/grid.el:102` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/spatial/grid.el#L102)
 
 闭球查询，按编号和平方距离访问匹配位置。返回顺序不构成合同。
 
@@ -75,7 +75,7 @@ grid.visitWithin(Vec3(0, 0, 0), 1, (index: Number, squared: Number): nil_t => {
 
 ## SpatialGrid3D.visitPairs {#api-b9c04e2ed4206df5df5e}
 
-源码：`src/stdlib/collections/spatial/grid.el:113` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/spatial/grid.el#L113)
+源码：`src/stdlib/collections/spatial/grid.el:118` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/spatial/grid.el#L118)
 
 每对距离不超过半径的位置只访问一次，首编号小于次编号。
 
@@ -96,7 +96,7 @@ grid.visitPairs(1, (pair: SpatialNeighbor): nil_t => {
 
 ## neighborList3D {#api-0f3ab804c7d12a23a5d8}
 
-源码：`src/stdlib/collections/spatial/grid.el:140` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/spatial/grid.el#L140)
+源码：`src/stdlib/collections/spatial/grid.el:145` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/spatial/grid.el#L145)
 
 临时邻居列表；多个查询可改用同一 SpatialGrid3D，避免重复构建。
 

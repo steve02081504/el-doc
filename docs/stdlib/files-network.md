@@ -30,7 +30,7 @@ writeFileAs(formats.Text, "file:./copy.txt", text + "\n")
 - `readFileAs(formats.Text, reference, maximumSize: limit)` 在可选的容量上限内读取整个文件，并按 UTF-8 解码成 `Text`；
 - `writeFileAs(formats.Text, reference, value)` 把 `Text` 按 UTF-8 写入，返回写入的原生地址单元数；
 - `readFileAs(formats.Buffer, reference, maximumSize: limit)` 在可选的容量上限内读取整个文件，返回 `Buffer`；
-- `writeFileAs(formats.Buffer, reference, buffer)` 写入缓冲区并返回原生地址单元数。用 `bufferFromBytes(bytes)` 把数值字节数组转为缓冲区。
+- `writeFileAs(formats.Buffer, reference, buffer)` 写入缓冲区并返回原生地址单元数。用 `Buffer.from(units)` 把地址单元数组转为缓冲区。
 - `readOptionalFileAs(formats.Buffer, reference)` 在实际打开确认目标缺失时返回 `nil`。空文件返回空缓冲区，仍与缺失不同。
 
 `maximumSize` 使用 `FileSize`，按目标原生数位保存非负整数容量。它的字面量使用 `dit`、`kd`、`md`、`gd`、`td`、`pd`、`ed`；目标基数为 `r` 时，`kd` 是 `r^10` 个 `dit`，之后每级再乘 `r^10`。当目标基数为 2 且每个地址单元有 8 个数位时，`32kd` 对应 4096 个地址单元。
