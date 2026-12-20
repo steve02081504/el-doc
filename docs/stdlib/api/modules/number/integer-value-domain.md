@@ -12,7 +12,7 @@
 
 ## IntegerValueDomain {#api-e8af87d0d7085b033514}
 
-源码：`src/stdlib/number/integer-value-domain.el:39` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/number/integer-value-domain.el#L39)
+源码：`src/stdlib/number/integer-value-domain.el:40` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/number/integer-value-domain.el#L40)
 
 有界整数值域，由若干互不相邻的闭区间组成。端点使用任意精度整数。
 

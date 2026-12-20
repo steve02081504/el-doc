@@ -10,18 +10,26 @@
 
 提供数字、标识符与文本的词法匹配模式。
 
-## integer {#api-05bb58ab88da201c5d66}
+## decimal {#api-1716fb43e020e0d2c224}
 
-源码：`src/stdlib/text/patterns/lexical.el:29` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/lexical.el#L29)
+源码：`src/stdlib/text/patterns/lexical.el:62` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/lexical.el#L62)
 
-创建匹配可选符号和十进制数字的整数模式，转换后的值受指定数值约束。
+匹配十进制数并按目标类型转换。整数部分必填，小数点后和指数标记后都至少需要一位数字。
 
 ```el-signature
-export fn integer(min, max, epsilon)
+export fn decimal(target: type = Number, format: DecimalFormat = DecimalFormat.General): Pattern<output: target>
 ```
 
-### 示例：用法
+**返回类型**：[`Pattern`](../../../types.md#api-bd89f1e74ac0a63ed21c)<output: [`target`](../../../types.md#api-4625012c9cc53f7bee0b)>
+
+**参数**：target 默认得到 Number。传入 Natural 可要求非负整数。
+
+**参数**：format 通用模式允许前导正号。JSON 模式限制符号和整数部分的前导零，校验整段输入时使用 parse。
+
+### 示例：解析科学计数法和非负数量
 
 ```el
-let pattern = integer(0, 100, 0)
+import { decimal } from "el:text/patterns/index.el"
+let distance = decimal().asParser().parse("1.25e2")
+let count = decimal(Natural).asParser().parse("72")
 ```

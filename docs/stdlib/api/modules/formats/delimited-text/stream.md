@@ -16,7 +16,7 @@
 
 ## CsvRowReader {#api-d1a32b0db6f02835cc7e}
 
-源码：`src/stdlib/formats/delimited-text/stream.el:196` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/delimited-text/stream.el#L196)
+源码：`src/stdlib/formats/delimited-text/stream.el:194` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/delimited-text/stream.el#L194)
 
 用一个已打开的文件读取器按 CSV 记录逐项读取。此对象拥有输入源，关闭时也清理该输入源。
 

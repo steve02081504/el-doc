@@ -12,19 +12,15 @@
 
 ## decimal {#api-5f3b4e076722a4edc4ee}
 
-源码：`src/stdlib/parsing/tokens.el:53` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/parsing/tokens.el#L53)
+源码：`src/stdlib/parsing/tokens.el:52` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/parsing/tokens.el#L52)
 
 构造解析十进制数字记号的解析器；前导 ASCII 空白会被跳过。
 
 ```el-signature
-export fn decimal(min, max, epsilon)
+export fn decimal(target: type = Number)
 ```
 
-**参数**：min 最小允许值。
-
-**参数**：max 最大允许值。
-
-**参数**：epsilon 数值解析精度。
+**参数**：target 目标数值类型，默认为 `Number`；可传入 `Number<epsilon: ...>` 或带 `where { ... }` 约束的精化类型。
 
 **返回值**：解析数字记号的解析器。
 
@@ -32,5 +28,5 @@ export fn decimal(min, max, epsilon)
 
 ```el
 import { decimal } from "el:parsing/tokens.el"
-let value = decimal(unbounded, unbounded, 0).parse(" 1.5")
+let value = decimal(Number<epsilon: 0>).parse(" 1.5")
 ```

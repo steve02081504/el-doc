@@ -16,7 +16,7 @@
 
 ## QuantityVector {#api-41d14bd1ae7596d5412d}
 
-源码：`src/stdlib/units/vector.el:37` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/vector.el#L37)
+源码：`src/stdlib/units/vector.el:40` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/vector.el#L40)
 
 创建指定坐标系和维数的带单位向量类型。分量必须有限且量纲相容。
 
@@ -39,7 +39,7 @@ let displacement = WorldPlane(@[2metre, 0metre])
 
 ## QuantityVector.dot {#api-f12d85b10b7543e8697c}
 
-源码：`src/stdlib/units/vector.el:96` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/vector.el#L96)
+源码：`src/stdlib/units/vector.el:101` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/vector.el#L101)
 
 计算同坐标系、同维数向量的点积，结果单位为两个向量单位的乘积。
 

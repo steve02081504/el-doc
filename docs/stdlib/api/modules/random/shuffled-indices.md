@@ -74,7 +74,7 @@ let remaining = indices.remainingHint().exact
 fn next(): Natural | nil_t
 ```
 
-**返回类型**：[`Natural`](../number/integer-types.md#api-8ac361966b3f4b035f56) | [`nil_t`](../language/values.md#api-86357ad50ef0535f6333)
+**返回类型**：[`Natural`](../number/integer-types.md#api-463502a3ebd53d95a880) | [`nil_t`](../language/values.md#api-86357ad50ef0535f6333)
 
 **返回值**：非负整数编号，或表示耗尽的 nil。
 

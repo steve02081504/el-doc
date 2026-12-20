@@ -67,7 +67,7 @@ let extra = validateAs(config, '{"title":"A","debug":true}')
 import { formats, validateAndParseAs } from "el:formats/"
 
 @assign(mode: "copy") class User {
-	let id: Number<min: 1, integer>
+	let id: PositiveInteger
 	let name: Text
 	let tags: Text[]
 }

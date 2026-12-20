@@ -40,7 +40,7 @@ append_u32le(bytes, 258)
 export fn read_u32le(source: Number[], at: Number): Natural
 ```
 
-**返回类型**：[`Natural`](../../number/integer-types.md#api-8ac361966b3f4b035f56)
+**返回类型**：[`Natural`](../../number/integer-types.md#api-463502a3ebd53d95a880)
 
 **失败与异常**：范围越界或输入包含无效八位组时抛出 BinaryError。
 

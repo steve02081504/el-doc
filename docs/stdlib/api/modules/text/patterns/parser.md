@@ -222,8 +222,8 @@ export fn Parser(output: type): type
 ### 示例：将整数模式包装成有类型的解析器
 
 ```el
-import { Parser, integer } from "el:text/patterns/index.el"
-let parser: Parser<output: Number<min: unbounded, max: unbounded, epsilon: 0, integer: t>> = integer(min: unbounded, max: unbounded, epsilon: 0).asParser()
+import { Parser, decimal } from "el:text/patterns/index.el"
+let parser: Parser<output: Positive> = decimal(Positive).asParser()
 let value = parser.parse("72")
 ```
 
@@ -242,7 +242,7 @@ fn asParser()
 ### 示例：解析完整输入
 
 ```el
-let value = integer(min: unbounded, max: unbounded, epsilon: 0).asParser().parse("72")
+let value = decimal(Integer).asParser().parse("72")
 ```
 
 ## Parser.parse {#api-d313f1ac56d1be2399e2}
@@ -268,8 +268,8 @@ fn parse(source: Text, limits: PatternLimits = PatternLimits()): output
 ### 示例：解析完整整数
 
 ```el
-import { integer } from "el:text/patterns/index.el"
-let value = integer(min: unbounded, max: unbounded, epsilon: 0).asParser().parse("72")
+import { decimal } from "el:text/patterns/index.el"
+let value = decimal(Natural).asParser().parse("72")
 console.stdout.writeLine(value)
 ```
 
@@ -296,8 +296,8 @@ fn parsePrefix(source: Text, from: Natural = 0, limits: PatternLimits = PatternL
 ### 示例：只解析数字前缀
 
 ```el
-import { integer } from "el:text/patterns/index.el"
-let reply = integer(min: unbounded, max: unbounded, epsilon: 0).asParser().parsePrefix("12 items")
+import { decimal } from "el:text/patterns/index.el"
+let reply = decimal(Positive).asParser().parsePrefix("12 items")
 console.stdout.writeLine(reply.matched, " ", reply.end)
 ```
 
@@ -397,6 +397,6 @@ export fn list(open, element, close, separator = ",", allowTrailing: Bool = f)
 ### 示例：解析逗号分隔数组
 
 ```el
-import { list, integer } from "el:text/patterns/index.el"
-let numbers = list("[", integer(min: unbounded, max: unbounded, epsilon: 0), "]", separator: ",")
+import { list, decimal } from "el:text/patterns/index.el"
+let numbers = list("[", decimal(Integer), "]", separator: ",")
 ```

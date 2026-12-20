@@ -60,6 +60,8 @@ _EL_CODE_RULES = [
         r"implements|enum|typeof|unsafe|goto|init|borrow|forward)\b",
         Keyword,
     ),
+    (r"\bwhere(?=\s*\{)", Keyword),
+    (r"\bgiven(?=\s+\w+\s*:)", Keyword),
     (r"\b(t|f|nil|true|false|any)\b", Keyword.Constant),
     (r"\b(0[xX][0-9a-fA-F_]+|0[bB][01_]+|0[oO][0-7_]+)\b", Number.Hex),
     (

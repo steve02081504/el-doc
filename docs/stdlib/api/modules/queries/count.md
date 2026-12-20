@@ -20,7 +20,7 @@
 export fn count(rows: any): Natural
 ```
 
-**返回类型**：[`Natural`](../number/integer-types.md#api-8ac361966b3f4b035f56)
+**返回类型**：[`Natural`](../number/integer-types.md#api-463502a3ebd53d95a880)
 
 **参数**：rows 支持 count 属性的有限行集合。
 

@@ -80,6 +80,7 @@
 - [collections/arrays/operations.el](modules/collections/arrays/operations.md)（6 个 API）
 - [collections/arrays/plus-minus-rmq.el](modules/collections/arrays/plus-minus-rmq.md)（1 个 API）
 - [collections/arrays/positional.el](modules/collections/arrays/positional.md)（1 个 API）
+- [collections/arrays/representation-plan.el](modules/collections/arrays/representation-plan.md)（4 个 API）
 - [collections/arrays/run-array.el](modules/collections/arrays/run-array.md)（1 个 API）
 - [collections/arrays/sparse-argmin.el](modules/collections/arrays/sparse-argmin.md)（1 个 API）
 - [collections/arrays/view.el](modules/collections/arrays/view.md)（1 个 API）
@@ -230,6 +231,7 @@
 - [cryptography/rand.el](modules/cryptography/rand.md)（2 个 API）
 - [cryptography/schnorr-secp256k1-signing.el](modules/cryptography/schnorr-secp256k1-signing.md)（0 个 API）
 - [cryptography/schnorr-secp256k1.el](modules/cryptography/schnorr-secp256k1.md)（0 个 API）
+- [cryptography/sha2.el](modules/cryptography/sha2.md)（0 个 API）
 - [cryptography/sha256.el](modules/cryptography/sha256.md)（2 个 API）
 - [cryptography/sha512.el](modules/cryptography/sha512.md)（0 个 API）
 - [cryptography/tokens.el](modules/cryptography/tokens.md)（0 个 API）
@@ -475,6 +477,8 @@
 
 ## graphics
 
+- [graphics/color-representation-plan.el](modules/graphics/color-representation-plan.md)（3 个 API）
+- [graphics/color.el](modules/graphics/color.md)（1 个 API）
 - [graphics/plots/font.el](modules/graphics/plots/font.md)（1 个 API）
 - [graphics/plots/index.el](modules/graphics/plots/index.md)（8 个 API）
 - [graphics/plots/scene.el](modules/graphics/plots/scene.md)（6 个 API）
@@ -500,11 +504,12 @@
 ## language
 
 - [language/callback-contracts.el](modules/language/callback-contracts.md)（0 个 API）
-- [language/contracts.el](modules/language/contracts.md)（2 个 API）
+- [language/contracts.el](modules/language/contracts.md)（5 个 API）
 - [language/layout/index.el](modules/language/layout/index.md)（6 个 API）
 - [language/objects.el](modules/language/objects.md)（4 个 API）
 - [language/proofs.el](modules/language/proofs.md)（4 个 API）
 - [language/replace.el](modules/language/replace.md)（1 个 API）
+- [language/representation-plan.el](modules/language/representation-plan.md)（11 个 API）
 - [language/syntax/index.el](modules/language/syntax/index.md)（1 个 API）
 - [language/value-operations.el](modules/language/value-operations.md)（1 个 API）
 - [language/values.el](modules/language/values.md)（8 个 API）
@@ -537,10 +542,20 @@
 - [mathematics/arithmetic/natural.el](modules/mathematics/arithmetic/natural.md)（3 个 API）
 - [mathematics/arithmetic/rational-affine.el](modules/mathematics/arithmetic/rational-affine.md)（0 个 API）
 - [mathematics/functions/aggregation.el](modules/mathematics/functions/aggregation.md)（1 个 API）
-- [mathematics/functions/constants.el](modules/mathematics/functions/constants.md)（14 个 API）
+- [mathematics/functions/constants.el](modules/mathematics/functions/constants.md)（11 个 API）
 - [mathematics/functions/discrete.el](modules/mathematics/functions/discrete.md)（3 个 API）
-- [mathematics/functions/elementary.el](modules/mathematics/functions/elementary.md)（7 个 API）
+- [mathematics/functions/elementary.el](modules/mathematics/functions/elementary.md)（10 个 API）
 - [mathematics/functions/pi.el](modules/mathematics/functions/pi.md)（1 个 API）
+- [mathematics/geometry/tensors/comparison.el](modules/mathematics/geometry/tensors/comparison.md)（4 个 API）
+- [mathematics/geometry/tensors/decomposition.el](modules/mathematics/geometry/tensors/decomposition.md)（4 个 API）
+- [mathematics/geometry/tensors/dyadic.el](modules/mathematics/geometry/tensors/dyadic.md)（4 个 API）
+- [mathematics/geometry/tensors/local-maps.el](modules/mathematics/geometry/tensors/local-maps.md)（0 个 API）
+- [mathematics/geometry/tensors/operations.el](modules/mathematics/geometry/tensors/operations.md)（14 个 API）
+- [mathematics/geometry/tensors/robust-rank.el](modules/mathematics/geometry/tensors/robust-rank.md)（2 个 API）
+- [mathematics/geometry/tensors/shared-indices.el](modules/mathematics/geometry/tensors/shared-indices.md)（5 个 API）
+- [mathematics/geometry/tensors/transport.el](modules/mathematics/geometry/tensors/transport.md)（2 个 API）
+- [mathematics/geometry/tensors/wire-tree.el](modules/mathematics/geometry/tensors/wire-tree.md)（2 个 API）
+- [mathematics/geometry/tensors/wires.el](modules/mathematics/geometry/tensors/wires.md)（2 个 API）
 - [mathematics/notation/equality.el](modules/mathematics/notation/equality.md)（1 个 API）
 - [mathematics/notation/logic.el](modules/mathematics/notation/logic.md)（1 个 API）
 - [mathematics/notation/natural-order.el](modules/mathematics/notation/natural-order.md)（1 个 API）
@@ -777,13 +792,16 @@
 - [number/dit-int.el](modules/number/dit-int.md)（1 个 API）
 - [number/dit-operations.el](modules/number/dit-operations.md)（4 个 API）
 - [number/integer-text.el](modules/number/integer-text.md)（2 个 API）
-- [number/integer-types.el](modules/number/integer-types.md)（2 个 API）
+- [number/integer-types.el](modules/number/integer-types.md)（5 个 API）
 - [number/integer-value-domain.el](modules/number/integer-value-domain.md)（1 个 API）
 - [number/integer.el](modules/number/integer.md)（0 个 API）
+- [number/internal/pi-bounds.el](modules/number/internal/pi-bounds.md)（1 个 API）
 - [number/native-float.el](modules/number/native-float.md)（1 个 API）
-- [number/number.el](modules/number/number.md)（3 个 API）
+- [number/number.el](modules/number/number.md)（2 个 API）
 - [number/rational-value-domain.el](modules/number/rational-value-domain.md)（0 个 API）
+- [number/representation-plan.el](modules/number/representation-plan.md)（10 个 API）
 - [number/working-float.el](modules/number/working-float.md)（1 个 API）
+- [number/wrapping-integer.el](modules/number/wrapping-integer.md)（1 个 API）
 
 ## numerical-computing
 
@@ -964,6 +982,7 @@
 
 ## text
 
+- [text/ascii.el](modules/text/ascii.md)（0 个 API）
 - [text/char-code-domain.el](modules/text/char-code-domain.md)（1 个 API）
 - [text/character.el](modules/text/character.md)（2 个 API）
 - [text/encoding/base64.el](modules/text/encoding/base64.md)（0 个 API）
@@ -980,7 +999,7 @@
 - [text/patterns/syntax.el](modules/text/patterns/syntax.md)（1 个 API）
 - [text/resources.el](modules/text/resources.md)（0 个 API）
 - [text/rope.el](modules/text/rope.md)（17 个 API）
-- [text/text.el](modules/text/text.md)（19 个 API）
+- [text/text.el](modules/text/text.md)（21 个 API）
 
 ## time
 
@@ -1026,9 +1045,10 @@
 - [tools/wiki/embedded.el](modules/tools/wiki/embedded.md)（2 个 API）
 - [tools/wiki/export-facts.el](modules/tools/wiki/export-facts.md)（0 个 API）
 - [tools/wiki/legacy-routes.el](modules/tools/wiki/legacy-routes.md)（0 个 API）
-- [tools/wiki/markdown-character-references.el](modules/tools/wiki/markdown-character-references.md)（0 个 API）
 - [tools/wiki/markdown-presentation.el](modules/tools/wiki/markdown-presentation.md)（2 个 API）
 - [tools/wiki/markdown.el](modules/tools/wiki/markdown.md)（0 个 API）
+- [tools/wiki/markdown/blocks.el](modules/tools/wiki/markdown/blocks.md)（0 个 API）
+- [tools/wiki/markdown/character-references.el](modules/tools/wiki/markdown/character-references.md)（0 个 API）
 - [tools/wiki/markdown/headings.el](modules/tools/wiki/markdown/headings.md)（0 个 API）
 - [tools/wiki/markdown/inline.el](modules/tools/wiki/markdown/inline.md)（0 个 API）
 - [tools/wiki/markdown/lexer.el](modules/tools/wiki/markdown/lexer.md)（0 个 API）
@@ -1043,6 +1063,7 @@
 - [tools/wiki/native-main.el](modules/tools/wiki/native-main.md)（0 个 API）
 - [tools/wiki/native-reader.el](modules/tools/wiki/native-reader.md)（0 个 API）
 - [tools/wiki/native-reader/inline-flow.el](modules/tools/wiki/native-reader/inline-flow.md)（0 个 API）
+- [tools/wiki/native-reader/markdown-blocks.el](modules/tools/wiki/native-reader/markdown-blocks.md)（0 个 API）
 - [tools/wiki/native-reader/markdown-renderer.el](modules/tools/wiki/native-reader/markdown-renderer.md)（0 个 API）
 - [tools/wiki/native-reader/state.el](modules/tools/wiki/native-reader/state.md)（0 个 API）
 - [tools/wiki/native-reader/widgets.el](modules/tools/wiki/native-reader/widgets.md)（0 个 API）
@@ -1059,14 +1080,13 @@
 - [units/astronomy.el](modules/units/astronomy.md)（22 个 API）
 - [units/builtins.el](modules/units/builtins.md)（27 个 API）
 - [units/constants.el](modules/units/constants.md)（20 个 API）
-- [units/core.el](modules/units/core.md)（5 个 API）
+- [units/core.el](modules/units/core.md)（4 个 API）
 - [units/derived-quantities.el](modules/units/derived-quantities.md)（0 个 API）
 - [units/dits.el](modules/units/dits.md)（7 个 API）
 - [units/everyday.el](modules/units/everyday.md)（32 个 API）
 - [units/laboratory.el](modules/units/laboratory.md)（27 个 API）
 - [units/photometry.el](modules/units/photometry.md)（2 个 API）
 - [units/references.el](modules/units/references.md)（4 个 API）
-- [units/roots.el](modules/units/roots.md)（1 个 API）
 - [units/si.el](modules/units/si.md)（20 个 API）
 - [units/vector.el](modules/units/vector.md)（2 个 API）
 

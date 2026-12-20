@@ -13,13 +13,13 @@
 
 ## 文件读取器 {#api-6e76e3b3e1ee0eb46bc7}
 
-源码：`src/stdlib/filesystem/reader.el:21` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/reader.el#L21)
+源码：`src/stdlib/filesystem/reader.el:22` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/reader.el#L22)
 
 提供顺序及可选随机访问的逻辑位置读取器。
 
 ## FileReader {#api-3152ff28a38c0533af33}
 
-源码：`src/stdlib/filesystem/reader.el:109` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/reader.el#L109)
+源码：`src/stdlib/filesystem/reader.el:110` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/reader.el#L110)
 
 共享一个底层来源、顺序位置与关闭状态的文件读取器。可使用的位置读取能力由来源决定。
 
@@ -40,7 +40,7 @@ finally { file.close() }
 
 ## FileReader.position {#api-340aedfb9eaf3818fb08}
 
-源码：`src/stdlib/filesystem/reader.el:145` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/reader.el#L145)
+源码：`src/stdlib/filesystem/reader.el:146` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/reader.el#L146)
 
 从打开位置开始，顺序读取已经交付的字节数。定位读取、EOF 与底层预取都不推进它。
 
@@ -61,7 +61,7 @@ reader.close()
 
 ## FileReader.remainingBytesHint {#api-0a090d0d54068f4b8136}
 
-源码：`src/stdlib/filesystem/reader.el:165` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/reader.el#L165)
+源码：`src/stdlib/filesystem/reader.el:166` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/reader.el#L166)
 
 下一次顺序读取起尚可交付的目标可寻址单元数，单位与 position 一致。
 不执行 I/O；读取中、源未声明长度或失败时返回 nil；定位读取不改变该提示。
@@ -85,7 +85,7 @@ try {
 
 ## FileReader.read {#api-de5485f845b68f2bcf8a}
 
-源码：`src/stdlib/filesystem/reader.el:202` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/reader.el#L202)
+源码：`src/stdlib/filesystem/reader.el:203` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/reader.el#L203)
 
 从当前位置读取至多指定数量的原始字节。
 
@@ -111,7 +111,7 @@ reader.close()
 
 ## FileReader.close {#api-226f1d4ed93e75e92625}
 
-源码：`src/stdlib/filesystem/reader.el:280` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/reader.el#L280)
+源码：`src/stdlib/filesystem/reader.el:281` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/reader.el#L281)
 
 关闭读取器并结束其底层资源使用。
 

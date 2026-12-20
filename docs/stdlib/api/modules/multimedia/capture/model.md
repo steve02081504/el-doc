@@ -89,7 +89,7 @@ audio.setSample(0, 0, 12000)
 fn sample(frame: Number, channel: Number = 0): MathInteger
 ```
 
-**返回类型**：[`MathInteger`](../../number/integer-types.md#api-9379b280cab4d17da9b8)
+**返回类型**：[`MathInteger`](../../number/integer-types.md#api-e6464852a41e557da275)
 
 **参数**：frame 零起始帧索引。
 

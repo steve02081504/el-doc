@@ -51,7 +51,7 @@ console.stdout.writeLine(flags.toNumber())
 fn toNumber(): Natural
 ```
 
-**返回类型**：[`Natural`](../../number/integer-types.md#api-8ac361966b3f4b035f56)
+**返回类型**：[`Natural`](../../number/integer-types.md#api-463502a3ebd53d95a880)
 
 **返回值**：数位序列对应的非负整数。
 

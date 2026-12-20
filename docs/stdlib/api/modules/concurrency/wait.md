@@ -19,7 +19,7 @@ timeout 限制等待和后续启动，不中断已经开始的操作。
 失败默认只保留首末两次异常。history: .All 保留全部异常。
 
 ```el-signature
-export fn retry(work, maxAttempts: Integer<min: 1>, delay: TimeDiff = 0ns, timeout: TimeDiff | nil_t = nil, history: RetryHistory = .FirstAndLast)
+export fn retry(work, maxAttempts: PositiveInteger, delay: TimeDiff = 0ns, timeout: TimeDiff | nil_t = nil, history: RetryHistory = .FirstAndLast)
 ```
 
 ### 示例：最多尝试三次

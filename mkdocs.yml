@@ -149,6 +149,7 @@ nav:
     - 类型、绑定与资源:
       - 类型: reference/language/types.md
       - 泛型与约束: reference/language/generics.md
+      - 能力参数与关联类型: reference/language/type-evidence.md
       - 左值、右值与亡值: reference/language/value-categories.md
       - 赋值、复制与共享: reference/language/assignment-semantics.md
       - 复制消除: reference/language/copy-elision.md

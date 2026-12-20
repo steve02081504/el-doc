@@ -6,179 +6,203 @@
 
 ## 数学初等函数 {#api-7d8af95145ca6c477bdb}
 
-源码：`src/stdlib/mathematics/functions/elementary.el:19` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/functions/elementary.el#L19)
+源码：`src/stdlib/mathematics/functions/elementary.el:2` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/functions/elementary.el#L2)
 
-提供常用初等函数与圆周率近似，精度遵循输入 Number 类型的数值合同。
+
 
 ## sqrt {#api-fb173a899ba66d1e403d}
 
-源码：`src/stdlib/mathematics/functions/elementary.el:34` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/functions/elementary.el#L34)
+源码：`src/stdlib/mathematics/functions/elementary.el:30` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/functions/elementary.el#L30)
 
-计算非负输入的平方根近似值。
+计算平方根。普通 Number 使用精确运算，数位浮点输入走浮点路径。
 
 ```el-signature
 @pure
-export fn sqrt(value, epsilon = nil)
+export fn sqrt(value)
 ```
 
-**参数**：value 非负数值。
-
-**参数**：epsilon 可选的有限非负最大绝对误差；零仅接受精确结果，省略时使用目标类型合同或 DitFloat 布局。
-
-**返回值**：DitFloat 保留输入类型；显式精度的普通数值返回带该精度的 Number。
-
-**失败与异常**：DomainError 当输入不在平方根定义域时抛出。
-
-**失败与异常**：PrecisionError 当精度无效或固定布局无法满足显式精度时抛出。
-
-### 示例：计算平方根
+### 示例：求平方根
 
 ```el
-let root = sqrt(9, 0.001)
+import { sqrt } from "el:mathematics/functions/elementary.el"
+let result = sqrt(9)
 ```
-示例展示接口用法；未运行验证。
+
+## sqrt~interval {#api-3c96c599ef1afbbdc25a}
+
+源码：`src/stdlib/mathematics/functions/elementary.el:51` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/functions/elementary.el#L51)
+
+用正的有限有理数 epsilon 指定精度，求普通 Number 输入的平方根包围区间。
+
+```el-signature
+@pure
+export fn sqrt(value, epsilon)
+```
+
+### 示例：求平方根的上下界
+
+```el
+import { sqrt } from "el:mathematics/functions/elementary.el"
+let bounds = sqrt(2, epsilon: 1e-8)
+let width = bounds.upper - bounds.lower
+```
+
+## invsqrt {#api-4e1a959a7cda2737d9b7}
+
+源码：`src/stdlib/mathematics/functions/elementary.el:69` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/functions/elementary.el#L69)
+
+计算平方根的倒数。普通 Number 使用精确运算，数位浮点输入走浮点路径。
+
+```el-signature
+@pure
+export fn invsqrt(value)
+```
+
+### 示例：求平方根的倒数
+
+```el
+import { invsqrt } from "el:mathematics/functions/elementary.el"
+let result = invsqrt(4)
+```
+
+## invsqrt~interval {#api-16c53583ac27f70fe2c1}
+
+源码：`src/stdlib/mathematics/functions/elementary.el:90` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/functions/elementary.el#L90)
+
+用正的有限有理数 epsilon 指定精度，求普通 Number 输入的平方根的倒数包围区间。
+
+```el-signature
+@pure
+export fn invsqrt(value, epsilon)
+```
+
+### 示例：求平方根的倒数的上下界
+
+```el
+import { invsqrt } from "el:mathematics/functions/elementary.el"
+let bounds = invsqrt(2, epsilon: 1e-8)
+let width = bounds.upper - bounds.lower
+```
 
 ## exp {#api-0eb3fa03c258f8a9125a}
 
-源码：`src/stdlib/mathematics/functions/elementary.el:75` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/functions/elementary.el#L75)
+源码：`src/stdlib/mathematics/functions/elementary.el:133` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/functions/elementary.el#L133)
 
-计算自然指数函数的近似值。
+用正的有限有理数 epsilon 指定精度，求普通 Number 输入的自然指数包围区间。省略 epsilon 时需要能提供精度的输入类型，普通 Number 会触发 PrecisionError。
 
 ```el-signature
 @pure
-export fn exp(value)
+export fn exp(value, epsilon): Interval
 ```
 
-**参数**：value 指数输入。
+**返回类型**：[`Interval`](../../../types.md#api-885ddd4df060d6fa20e9)
 
-**返回值**：e 的 value 次幂近似值。
-
-### 示例：计算自然指数
+### 示例：求自然指数的上下界
 
 ```el
-let growth = exp(1)
+import { exp } from "el:mathematics/functions/elementary.el"
+let bounds = exp(1, epsilon: 1e-8)
+let width = bounds.upper - bounds.lower
 ```
 
 ## log {#api-1c0e614a110e84422686}
 
-源码：`src/stdlib/mathematics/functions/elementary.el:90` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/functions/elementary.el#L90)
+源码：`src/stdlib/mathematics/functions/elementary.el:151` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/functions/elementary.el#L151)
 
-计算自然对数近似值。
+用正的有限有理数 epsilon 指定精度，求普通 Number 输入的自然对数包围区间。省略 epsilon 时需要能提供精度的输入类型，普通 Number 会触发 PrecisionError。输入必须为正。
 
 ```el-signature
 @pure
-export fn log(value)
+export fn log(value, epsilon): Interval
 ```
 
-**参数**：value 正数输入。
+**返回类型**：[`Interval`](../../../types.md#api-885ddd4df060d6fa20e9)
 
-**返回值**：value 的自然对数近似值。
-
-**失败与异常**：DomainError 当输入不为正数时抛出。
-
-### 示例：计算自然对数
+### 示例：求自然对数的上下界
 
 ```el
-let logarithm = log(2)
+import { log } from "el:mathematics/functions/elementary.el"
+let bounds = log(2, epsilon: 1e-8)
+let width = bounds.upper - bounds.lower
 ```
 
 ## sin {#api-b86d1300e2b18347e166}
 
-源码：`src/stdlib/mathematics/functions/elementary.el:157` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/functions/elementary.el#L157)
+源码：`src/stdlib/mathematics/functions/elementary.el:173` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/functions/elementary.el#L173)
 
-计算以弧度表示的正弦近似值。
-
-```el-signature
-@pure
-@optimize(data: @{ operation: "sin" })
-export fn sin(value)
-```
-
-**参数**：value 有限弧度输入。
-
-**返回值**：正弦函数近似值。
-
-### 示例：计算单位圆上的正弦值
-
-```el
-import { sin } from "el:mathematics/"
-let sample = sin(1.5707963267948966)
-```
-示例展示接口用法；未运行验证。
-
-<span id="api-ef44ff89f90725f1110c"></span>
-
-## pi~type {#api-db5eafc741d4b25c54c3}
-
-源码：`src/stdlib/mathematics/functions/elementary.el:265` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/functions/elementary.el#L265)
-
-按指定数值类型的精度合同构造圆周率近似值。DitFloat 直接舍入已证明的区间，Number 使用其正误差界。
+用正的有限有理数 epsilon 指定精度，求普通 Number 输入的正弦包围区间。角度以弧度计。省略 epsilon 时需要能提供精度的输入类型，普通 Number 会触发 PrecisionError。
 
 ```el-signature
 @pure
-@optimize(data: @{ operation: "pi" })
-export fn pi(Result: type): Result
+export fn sin(value, epsilon): Interval
 ```
 
-**返回类型**：[`Result`](../../../types.md#api-fdd3b910ee3f30b2e8ec)
+**返回类型**：[`Interval`](../../../types.md#api-885ddd4df060d6fa20e9)
 
-**参数**：Result 有正误差界的 Number 类型或固定布局的 DitFloat 类型。
-
-**返回值**：Result 类型中的圆周率近似值。
-
-**失败与异常**：PrecisionError 当输出类型要求不受支持的精度时抛出。
-
-### 示例：请求指定精度的圆周率
+### 示例：求正弦的上下界
 
 ```el
-let Scalar = Number<min: unbounded, max: unbounded, epsilon: 0.001>
-let circle = pi(Scalar)
+import { sin } from "el:mathematics/functions/elementary.el"
+let bounds = sin(1, epsilon: 1e-8)
+let width = bounds.upper - bounds.lower
 ```
 
-## pi~tolerance {#api-62d37bbd0504bd7c32aa}
+## cos {#api-61cb04a09dc011b9daea}
 
-源码：`src/stdlib/mathematics/functions/elementary.el:281` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/functions/elementary.el#L281)
+源码：`src/stdlib/mathematics/functions/elementary.el:191` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/functions/elementary.el#L191)
 
-计算与圆周率相差至多 epsilon 的具体有理近似值。
+用正的有限有理数 epsilon 指定精度，求普通 Number 输入的余弦包围区间。角度以弧度计。省略 epsilon 时需要能提供精度的输入类型，普通 Number 会触发 PrecisionError。
 
 ```el-signature
 @pure
-export fn pi(epsilon: Number): Number
+export fn cos(value, epsilon): Interval
 ```
 
-**返回类型**：[`Number`](../../number/number.md#api-3cc24d3ef702e8652fb4)
+**返回类型**：[`Interval`](../../../types.md#api-885ddd4df060d6fa20e9)
 
-**参数**：epsilon 有限正最大绝对误差。
-
-**返回值**：带所请求误差界的 Number。
-
-**失败与异常**：PrecisionError 当 epsilon 不为有限正数时抛出。
-
-### 示例：请求误差至多 10^-30 的圆周率
+### 示例：求余弦的上下界
 
 ```el
-let circle = pi(1e-30)
+import { cos } from "el:mathematics/functions/elementary.el"
+let bounds = cos(1, epsilon: 1e-8)
+let width = bounds.upper - bounds.lower
 ```
 
 ## pow {#api-fa68c880d86864b1595c}
 
-源码：`src/stdlib/mathematics/functions/elementary.el:305` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/functions/elementary.el#L305)
+源码：`src/stdlib/mathematics/functions/elementary.el:360` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/functions/elementary.el#L360)
 
-计算底数的实数幂；省略 exponent 时计算平方。
+计算幂。普通 Number 使用精确运算，数位浮点输入走浮点路径。
 
 ```el-signature
+@pure
 export fn pow(base, exponent = Number(2))
 ```
 
-**参数**：base 底数。
-
-**参数**：exponent 指数，默认 2。
-
-**返回值**：幂运算的近似结果。
-
-### 示例：计算三次方
+### 示例：求幂
 
 ```el
 import { pow } from "el:mathematics/functions/elementary.el"
-let cube = pow(2, 3)
+let result = pow(2, 3)
+```
+
+## pow~interval {#api-93dd39d5a849e90f0931}
+
+源码：`src/stdlib/mathematics/functions/elementary.el:376` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/functions/elementary.el#L376)
+
+用正的有限有理数 epsilon 指定精度，求普通 Number 输入的幂包围区间。
+
+```el-signature
+@pure
+export fn pow(base, exponent, epsilon): Interval
+```
+
+**返回类型**：[`Interval`](../../../types.md#api-885ddd4df060d6fa20e9)
+
+### 示例：求幂的上下界
+
+```el
+import { pow } from "el:mathematics/functions/elementary.el"
+let bounds = pow(2, Number(1) / 3, epsilon: 1e-8)
+let width = bounds.upper - bounds.lower
 ```

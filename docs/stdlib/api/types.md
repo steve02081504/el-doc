@@ -562,7 +562,7 @@ class RadixWriter
 
 ## RansModel · archives/rans.el {#api-98661fdbc158867d2ee5}
 
-[源码 archives/rans.el:145](https://github.com/steve02081504/el/blob/master/src/stdlib/archives/rans.el#L145)
+[源码 archives/rans.el:144](https://github.com/steve02081504/el/blob/master/src/stdlib/archives/rans.el#L144)
 
 ```el-signature
 class RansModel
@@ -836,7 +836,7 @@ class Validation
 
 ## IntakeEstimate · biology/animals/mammals/pig/nutrition.el {#api-6898d3a77b8c076e3630}
 
-[源码 biology/animals/mammals/pig/nutrition.el:15](https://github.com/steve02081504/el/blob/master/src/stdlib/biology/animals/mammals/pig/nutrition.el#L15)
+[源码 biology/animals/mammals/pig/nutrition.el:16](https://github.com/steve02081504/el/blob/master/src/stdlib/biology/animals/mammals/pig/nutrition.el#L16)
 
 ```el-signature
 class IntakeEstimate
@@ -852,7 +852,7 @@ class DeliveryAssessment
 
 ## ExposureReport · biology/exposure.el {#api-ee50b8b6c3933da8c5e5}
 
-[源码 biology/exposure.el:23](https://github.com/steve02081504/el/blob/master/src/stdlib/biology/exposure.el#L23)
+[源码 biology/exposure.el:24](https://github.com/steve02081504/el/blob/master/src/stdlib/biology/exposure.el#L24)
 
 ```el-signature
 class ExposureReport
@@ -900,7 +900,7 @@ class Offer
 
 ## InterventionKind · biology/medical.el {#api-2b43e3453ec9d913fe9a}
 
-[源码 biology/medical.el:9](https://github.com/steve02081504/el/blob/master/src/stdlib/biology/medical.el#L9)
+[源码 biology/medical.el:10](https://github.com/steve02081504/el/blob/master/src/stdlib/biology/medical.el#L10)
 
 ```el-signature
 enum InterventionKind
@@ -908,7 +908,7 @@ enum InterventionKind
 
 ## MedicalAction · biology/medical.el {#api-533f7a3660fcf7cdf80f}
 
-[源码 biology/medical.el:11](https://github.com/steve02081504/el/blob/master/src/stdlib/biology/medical.el#L11)
+[源码 biology/medical.el:12](https://github.com/steve02081504/el/blob/master/src/stdlib/biology/medical.el#L12)
 
 ```el-signature
 class MedicalAction
@@ -924,7 +924,7 @@ class Nutrition
 
 ## PathologyEntry · biology/pathology.el {#api-a7ec1c8b5305b77f4914}
 
-[源码 biology/pathology.el:13](https://github.com/steve02081504/el/blob/master/src/stdlib/biology/pathology.el#L13)
+[源码 biology/pathology.el:14](https://github.com/steve02081504/el/blob/master/src/stdlib/biology/pathology.el#L14)
 
 ```el-signature
 class PathologyEntry
@@ -932,7 +932,7 @@ class PathologyEntry
 
 ## PathologyKind · biology/pathology.el {#api-d8220e5c1b2c9db9c2ad}
 
-[源码 biology/pathology.el:10](https://github.com/steve02081504/el/blob/master/src/stdlib/biology/pathology.el#L10)
+[源码 biology/pathology.el:11](https://github.com/steve02081504/el/blob/master/src/stdlib/biology/pathology.el#L11)
 
 ```el-signature
 enum PathologyKind
@@ -940,7 +940,7 @@ enum PathologyKind
 
 ## PathologyProfile · biology/pathology.el {#api-205faf522dac60c06f64}
 
-[源码 biology/pathology.el:30](https://github.com/steve02081504/el/blob/master/src/stdlib/biology/pathology.el#L30)
+[源码 biology/pathology.el:31](https://github.com/steve02081504/el/blob/master/src/stdlib/biology/pathology.el#L31)
 
 ```el-signature
 class PathologyProfile
@@ -948,7 +948,7 @@ class PathologyProfile
 
 ## PathologySeverity · biology/pathology.el {#api-77022922371aa8591b17}
 
-[源码 biology/pathology.el:11](https://github.com/steve02081504/el/blob/master/src/stdlib/biology/pathology.el#L11)
+[源码 biology/pathology.el:12](https://github.com/steve02081504/el/blob/master/src/stdlib/biology/pathology.el#L12)
 
 ```el-signature
 enum PathologySeverity
@@ -1060,7 +1060,7 @@ enum TaxonRank
 
 ## BleedSeverity · biology/trauma.el {#api-9caa2100f415aed4d6a7}
 
-[源码 biology/trauma.el:12](https://github.com/steve02081504/el/blob/master/src/stdlib/biology/trauma.el#L12)
+[源码 biology/trauma.el:13](https://github.com/steve02081504/el/blob/master/src/stdlib/biology/trauma.el#L13)
 
 ```el-signature
 enum BleedSeverity
@@ -1068,7 +1068,7 @@ enum BleedSeverity
 
 ## ConsciousnessLevel · biology/trauma.el {#api-93b573ca48644eaec559}
 
-[源码 biology/trauma.el:14](https://github.com/steve02081504/el/blob/master/src/stdlib/biology/trauma.el#L14)
+[源码 biology/trauma.el:15](https://github.com/steve02081504/el/blob/master/src/stdlib/biology/trauma.el#L15)
 
 ```el-signature
 enum ConsciousnessLevel
@@ -1076,7 +1076,7 @@ enum ConsciousnessLevel
 
 ## HeadInjuryGrade · biology/trauma.el {#api-11b1f29fe929844b5e2c}
 
-[源码 biology/trauma.el:15](https://github.com/steve02081504/el/blob/master/src/stdlib/biology/trauma.el#L15)
+[源码 biology/trauma.el:16](https://github.com/steve02081504/el/blob/master/src/stdlib/biology/trauma.el#L16)
 
 ```el-signature
 enum HeadInjuryGrade
@@ -1084,7 +1084,7 @@ enum HeadInjuryGrade
 
 ## IntegrityState · biology/trauma.el {#api-7b808bf0b6e65a082537}
 
-[源码 biology/trauma.el:11](https://github.com/steve02081504/el/blob/master/src/stdlib/biology/trauma.el#L11)
+[源码 biology/trauma.el:12](https://github.com/steve02081504/el/blob/master/src/stdlib/biology/trauma.el#L12)
 
 ```el-signature
 enum IntegrityState
@@ -1092,7 +1092,7 @@ enum IntegrityState
 
 ## PartStatus · biology/trauma.el {#api-d8e86afe87eaea33cbb5}
 
-[源码 biology/trauma.el:33](https://github.com/steve02081504/el/blob/master/src/stdlib/biology/trauma.el#L33)
+[源码 biology/trauma.el:34](https://github.com/steve02081504/el/blob/master/src/stdlib/biology/trauma.el#L34)
 
 ```el-signature
 class PartStatus
@@ -1100,7 +1100,7 @@ class PartStatus
 
 ## PartTopology · biology/trauma.el {#api-868a687901660ecd742a}
 
-[源码 biology/trauma.el:17](https://github.com/steve02081504/el/blob/master/src/stdlib/biology/trauma.el#L17)
+[源码 biology/trauma.el:18](https://github.com/steve02081504/el/blob/master/src/stdlib/biology/trauma.el#L18)
 
 ```el-signature
 class PartTopology
@@ -1108,7 +1108,7 @@ class PartTopology
 
 ## ShockStage · biology/trauma.el {#api-9fb8110b0190da8d120e}
 
-[源码 biology/trauma.el:13](https://github.com/steve02081504/el/blob/master/src/stdlib/biology/trauma.el#L13)
+[源码 biology/trauma.el:14](https://github.com/steve02081504/el/blob/master/src/stdlib/biology/trauma.el#L14)
 
 ```el-signature
 enum ShockStage
@@ -1116,7 +1116,7 @@ enum ShockStage
 
 ## TraumaState · biology/trauma.el {#api-ec9ccc1549952d881245}
 
-[源码 biology/trauma.el:58](https://github.com/steve02081504/el/blob/master/src/stdlib/biology/trauma.el#L58)
+[源码 biology/trauma.el:59](https://github.com/steve02081504/el/blob/master/src/stdlib/biology/trauma.el#L59)
 
 ```el-signature
 class TraumaState
@@ -1682,7 +1682,7 @@ enum SourceState
 
 ## ExactQuantity · causal-data/market-values.el {#api-235ca029672cd5efc7e2}
 
-[源码 causal-data/market-values.el:15](https://github.com/steve02081504/el/blob/master/src/stdlib/causal-data/market-values.el#L15)
+[源码 causal-data/market-values.el:17](https://github.com/steve02081504/el/blob/master/src/stdlib/causal-data/market-values.el#L17)
 
 ```el-signature
 let ExactQuantity: type
@@ -1690,7 +1690,7 @@ let ExactQuantity: type
 
 ## InstrumentRules · causal-data/market-values.el {#api-194c4b953ea05e4d4d18}
 
-[源码 causal-data/market-values.el:140](https://github.com/steve02081504/el/blob/master/src/stdlib/causal-data/market-values.el#L140)
+[源码 causal-data/market-values.el:142](https://github.com/steve02081504/el/blob/master/src/stdlib/causal-data/market-values.el#L142)
 
 ```el-signature
 class InstrumentRules
@@ -1698,7 +1698,7 @@ class InstrumentRules
 
 ## InstrumentSchedule · causal-data/market-values.el {#api-dbee9e63854998c233b6}
 
-[源码 causal-data/market-values.el:235](https://github.com/steve02081504/el/blob/master/src/stdlib/causal-data/market-values.el#L235)
+[源码 causal-data/market-values.el:244](https://github.com/steve02081504/el/blob/master/src/stdlib/causal-data/market-values.el#L244)
 
 ```el-signature
 class InstrumentSchedule
@@ -1706,7 +1706,7 @@ class InstrumentSchedule
 
 ## MarketSettlementReceipt · causal-data/market-values.el {#api-1a928d7763bba7c74147}
 
-[源码 causal-data/market-values.el:108](https://github.com/steve02081504/el/blob/master/src/stdlib/causal-data/market-values.el#L108)
+[源码 causal-data/market-values.el:110](https://github.com/steve02081504/el/blob/master/src/stdlib/causal-data/market-values.el#L110)
 
 ```el-signature
 class MarketSettlementReceipt
@@ -1714,7 +1714,7 @@ class MarketSettlementReceipt
 
 ## QuoteBand · causal-data/market-values.el {#api-5154c7a21d19502a310a}
 
-[源码 causal-data/market-values.el:25](https://github.com/steve02081504/el/blob/master/src/stdlib/causal-data/market-values.el#L25)
+[源码 causal-data/market-values.el:27](https://github.com/steve02081504/el/blob/master/src/stdlib/causal-data/market-values.el#L27)
 
 ```el-signature
 class QuoteBand
@@ -1722,7 +1722,7 @@ class QuoteBand
 
 ## QuoteReceipt · causal-data/market-values.el {#api-7bc75e5f8f3acd6a8412}
 
-[源码 causal-data/market-values.el:93](https://github.com/steve02081504/el/blob/master/src/stdlib/causal-data/market-values.el#L93)
+[源码 causal-data/market-values.el:95](https://github.com/steve02081504/el/blob/master/src/stdlib/causal-data/market-values.el#L95)
 
 ```el-signature
 class QuoteReceipt
@@ -1730,7 +1730,7 @@ class QuoteReceipt
 
 ## QuoteRounding · causal-data/market-values.el {#api-cd205f7bccdbc19852fb}
 
-[源码 causal-data/market-values.el:23](https://github.com/steve02081504/el/blob/master/src/stdlib/causal-data/market-values.el#L23)
+[源码 causal-data/market-values.el:25](https://github.com/steve02081504/el/blob/master/src/stdlib/causal-data/market-values.el#L25)
 
 ```el-signature
 enum QuoteRounding
@@ -1738,7 +1738,7 @@ enum QuoteRounding
 
 ## QuotedPrice · causal-data/market-values.el {#api-37119d57f0b142553c38}
 
-[源码 causal-data/market-values.el:69](https://github.com/steve02081504/el/blob/master/src/stdlib/causal-data/market-values.el#L69)
+[源码 causal-data/market-values.el:71](https://github.com/steve02081504/el/blob/master/src/stdlib/causal-data/market-values.el#L71)
 
 ```el-signature
 class QuotedPrice
@@ -1746,7 +1746,7 @@ class QuotedPrice
 
 ## TradeQuantity · causal-data/market-values.el {#api-04b4a9263b94f0615059}
 
-[源码 causal-data/market-values.el:81](https://github.com/steve02081504/el/blob/master/src/stdlib/causal-data/market-values.el#L81)
+[源码 causal-data/market-values.el:83](https://github.com/steve02081504/el/blob/master/src/stdlib/causal-data/market-values.el#L83)
 
 ```el-signature
 class TradeQuantity
@@ -1834,7 +1834,7 @@ enum Lookup
 
 ## ActivityModel · chemistry/activity.el {#api-4fa30d56b10613a79d47}
 
-[源码 chemistry/activity.el:17](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/activity.el#L17)
+[源码 chemistry/activity.el:18](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/activity.el#L18)
 
 ```el-signature
 enum ActivityModel
@@ -1842,7 +1842,7 @@ enum ActivityModel
 
 ## ActivityReport · chemistry/activity.el {#api-c41299f23005a59822df}
 
-[源码 chemistry/activity.el:152](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/activity.el#L152)
+[源码 chemistry/activity.el:153](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/activity.el#L153)
 
 ```el-signature
 class ActivityReport
@@ -1850,7 +1850,7 @@ class ActivityReport
 
 ## PitzerBinaryParameters · chemistry/activity.el {#api-ea1a7fe44ee0a75f9a18}
 
-[源码 chemistry/activity.el:22](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/activity.el#L22)
+[源码 chemistry/activity.el:23](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/activity.el#L23)
 
 ```el-signature
 class PitzerBinaryParameters
@@ -1866,7 +1866,7 @@ class AqueousEquilibrium
 
 ## Dissociation · chemistry/carbonate.el {#api-98537839378666d74802}
 
-[源码 chemistry/carbonate.el:32](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/carbonate.el#L32)
+[源码 chemistry/carbonate.el:33](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/carbonate.el#L33)
 
 ```el-signature
 class Dissociation
@@ -1938,7 +1938,7 @@ class HenryPoint
 
 ## HydrogenAbstraction · chemistry/compounds/methane/index.el {#api-1b887ac1c8e1d613142b}
 
-[源码 chemistry/compounds/methane/index.el:17](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/compounds/methane/index.el#L17)
+[源码 chemistry/compounds/methane/index.el:16](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/compounds/methane/index.el#L16)
 
 ```el-signature
 class HydrogenAbstraction
@@ -1946,7 +1946,7 @@ class HydrogenAbstraction
 
 ## Methane · chemistry/compounds/methane/index.el {#api-95920caf5654eef942da}
 
-[源码 chemistry/compounds/methane/index.el:62](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/compounds/methane/index.el#L62)
+[源码 chemistry/compounds/methane/index.el:61](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/compounds/methane/index.el#L61)
 
 ```el-signature
 class Methane extends Substance
@@ -2066,7 +2066,7 @@ class Silicon extends Substance
 
 ## Equilibrium · chemistry/equilibrium.el {#api-b93c6ce60d42a0862ac1}
 
-[源码 chemistry/equilibrium.el:63](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/equilibrium.el#L63)
+[源码 chemistry/equilibrium.el:64](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/equilibrium.el#L64)
 
 ```el-signature
 class Equilibrium
@@ -2074,7 +2074,7 @@ class Equilibrium
 
 ## Term · chemistry/equilibrium.el {#api-5538c292669cf5a1f3d7}
 
-[源码 chemistry/equilibrium.el:14](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/equilibrium.el#L14)
+[源码 chemistry/equilibrium.el:15](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/equilibrium.el#L15)
 
 ```el-signature
 class Term
@@ -2082,7 +2082,7 @@ class Term
 
 ## BarrierKind · chemistry/experiments/index.el {#api-3bdc4af586fd48b31d0b}
 
-[源码 chemistry/experiments/index.el:24](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/experiments/index.el#L24)
+[源码 chemistry/experiments/index.el:25](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/experiments/index.el#L25)
 
 ```el-signature
 enum BarrierKind
@@ -2090,7 +2090,7 @@ enum BarrierKind
 
 ## BottleObservation · chemistry/experiments/index.el {#api-08abe98445418a21d313}
 
-[源码 chemistry/experiments/index.el:65](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/experiments/index.el#L65)
+[源码 chemistry/experiments/index.el:66](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/experiments/index.el#L66)
 
 ```el-signature
 class BottleObservation
@@ -2098,7 +2098,7 @@ class BottleObservation
 
 ## GasSolubility · chemistry/experiments/index.el {#api-30800201be5b24e3396e}
 
-[源码 chemistry/experiments/index.el:35](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/experiments/index.el#L35)
+[源码 chemistry/experiments/index.el:36](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/experiments/index.el#L36)
 
 ```el-signature
 class GasSolubility
@@ -2106,7 +2106,7 @@ class GasSolubility
 
 ## NetReaction · chemistry/experiments/index.el {#api-f9d9a79ce501b0dab14c}
 
-[源码 chemistry/experiments/index.el:134](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/experiments/index.el#L134)
+[源码 chemistry/experiments/index.el:135](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/experiments/index.el#L135)
 
 ```el-signature
 class NetReaction
@@ -2202,7 +2202,7 @@ class PathReport
 
 ## ArrheniusLaw · chemistry/kinetics.el {#api-329106d7aacac251d1b7}
 
-[源码 chemistry/kinetics.el:23](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/kinetics.el#L23)
+[源码 chemistry/kinetics.el:24](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/kinetics.el#L24)
 
 ```el-signature
 class ArrheniusLaw
@@ -2210,7 +2210,7 @@ class ArrheniusLaw
 
 ## KineticNetwork · chemistry/kinetics.el {#api-2ce5eb29734d48af5336}
 
-[源码 chemistry/kinetics.el:122](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/kinetics.el#L122)
+[源码 chemistry/kinetics.el:126](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/kinetics.el#L126)
 
 ```el-signature
 class KineticNetwork
@@ -2218,7 +2218,7 @@ class KineticNetwork
 
 ## KineticStep · chemistry/kinetics.el {#api-86abf16752066ddd51a1}
 
-[源码 chemistry/kinetics.el:74](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/kinetics.el#L74)
+[源码 chemistry/kinetics.el:78](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/kinetics.el#L78)
 
 ```el-signature
 class KineticStep
@@ -2226,7 +2226,7 @@ class KineticStep
 
 ## KineticTerm · chemistry/kinetics.el {#api-8026c2b75434498fd44e}
 
-[源码 chemistry/kinetics.el:56](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/kinetics.el#L56)
+[源码 chemistry/kinetics.el:60](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/kinetics.el#L60)
 
 ```el-signature
 class KineticTerm
@@ -2234,7 +2234,7 @@ class KineticTerm
 
 ## KineticTrajectory · chemistry/kinetics.el {#api-09bc0ad39bd0d848d4f5}
 
-[源码 chemistry/kinetics.el:235](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/kinetics.el#L235)
+[源码 chemistry/kinetics.el:239](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/kinetics.el#L239)
 
 ```el-signature
 class KineticTrajectory
@@ -2242,7 +2242,7 @@ class KineticTrajectory
 
 ## ResolvedKineticTerm · chemistry/kinetics.el {#api-ebeeced4149456f289da}
 
-[源码 chemistry/kinetics.el:102](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/kinetics.el#L102)
+[源码 chemistry/kinetics.el:106](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/kinetics.el#L106)
 
 ```el-signature
 class ResolvedKineticTerm
@@ -2314,7 +2314,7 @@ enum StereoParity
 
 ## GasBoundary · chemistry/network.el {#api-d3578ba730bdbc7c406f}
 
-[源码 chemistry/network.el:9](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/network.el#L9)
+[源码 chemistry/network.el:11](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/network.el#L11)
 
 ```el-signature
 class GasBoundary
@@ -2322,7 +2322,7 @@ class GasBoundary
 
 ## Network · chemistry/network.el {#api-16444e26e47903e86838}
 
-[源码 chemistry/network.el:105](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/network.el#L105)
+[源码 chemistry/network.el:108](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/network.el#L108)
 
 ```el-signature
 class Network
@@ -2330,7 +2330,7 @@ class Network
 
 ## Phase · chemistry/network.el {#api-948a45acf43ce8293d54}
 
-[源码 chemistry/network.el:7](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/network.el#L7)
+[源码 chemistry/network.el:9](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/network.el#L9)
 
 ```el-signature
 enum Phase
@@ -2338,7 +2338,7 @@ enum Phase
 
 ## Reaction · chemistry/network.el {#api-42e3198b7d4392258543}
 
-[源码 chemistry/network.el:59](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/network.el#L59)
+[源码 chemistry/network.el:62](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/network.el#L62)
 
 ```el-signature
 class Reaction
@@ -2346,7 +2346,7 @@ class Reaction
 
 ## Species · chemistry/network.el {#api-cf02fcf60b25e2179f8f}
 
-[源码 chemistry/network.el:31](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/network.el#L31)
+[源码 chemistry/network.el:34](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/network.el#L34)
 
 ```el-signature
 class Species
@@ -2418,7 +2418,7 @@ enum VisualColor
 
 ## AbsorptionSpectrum · chemistry/photochemistry.el {#api-d586994a4c399a9e9024}
 
-[源码 chemistry/photochemistry.el:47](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/photochemistry.el#L47)
+[源码 chemistry/photochemistry.el:48](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/photochemistry.el#L48)
 
 ```el-signature
 class AbsorptionSpectrum
@@ -2426,7 +2426,7 @@ class AbsorptionSpectrum
 
 ## GaussianBand · chemistry/photochemistry.el {#api-513d53a37916d40c4333}
 
-[源码 chemistry/photochemistry.el:28](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/photochemistry.el#L28)
+[源码 chemistry/photochemistry.el:29](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/photochemistry.el#L29)
 
 ```el-signature
 class GaussianBand
@@ -2434,7 +2434,7 @@ class GaussianBand
 
 ## LightSource · chemistry/photochemistry.el {#api-3288a0d7ca7b02c7f4b3}
 
-[源码 chemistry/photochemistry.el:71](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/photochemistry.el#L71)
+[源码 chemistry/photochemistry.el:72](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/photochemistry.el#L72)
 
 ```el-signature
 class LightSource
@@ -2442,7 +2442,7 @@ class LightSource
 
 ## PhotoisomerizationModel · chemistry/photochemistry.el {#api-f8e8846384663a589393}
 
-[源码 chemistry/photochemistry.el:213](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/photochemistry.el#L213)
+[源码 chemistry/photochemistry.el:214](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/photochemistry.el#L214)
 
 ```el-signature
 class PhotoisomerizationModel
@@ -2450,7 +2450,7 @@ class PhotoisomerizationModel
 
 ## PhotoisomerizationSnapshot · chemistry/photochemistry.el {#api-0ee81cea89f3bfd8a8de}
 
-[源码 chemistry/photochemistry.el:195](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/photochemistry.el#L195)
+[源码 chemistry/photochemistry.el:196](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/photochemistry.el#L196)
 
 ```el-signature
 class PhotoisomerizationSnapshot
@@ -2458,7 +2458,7 @@ class PhotoisomerizationSnapshot
 
 ## SpectralColor · chemistry/photochemistry.el {#api-fb77402620eed6307534}
 
-[源码 chemistry/photochemistry.el:89](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/photochemistry.el#L89)
+[源码 chemistry/photochemistry.el:90](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/photochemistry.el#L90)
 
 ```el-signature
 class SpectralColor
@@ -2562,7 +2562,7 @@ class ReactionDiffusionGrid2D
 
 ## ReactionEnthalpy · chemistry/redox.el {#api-d4284549558cbcc599a0}
 
-[源码 chemistry/redox.el:54](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/redox.el#L54)
+[源码 chemistry/redox.el:55](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/redox.el#L55)
 
 ```el-signature
 class ReactionEnthalpy
@@ -2570,7 +2570,7 @@ class ReactionEnthalpy
 
 ## ReactionKind · chemistry/redox.el {#api-90aeb11e1002d777d4e2}
 
-[源码 chemistry/redox.el:15](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/redox.el#L15)
+[源码 chemistry/redox.el:16](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/redox.el#L16)
 
 ```el-signature
 enum ReactionKind
@@ -2618,7 +2618,7 @@ enum SubstanceCategory
 
 ## HeatBalance · chemistry/thermal.el {#api-7dfd41656b3130ab911b}
 
-[源码 chemistry/thermal.el:9](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/thermal.el#L9)
+[源码 chemistry/thermal.el:11](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/thermal.el#L11)
 
 ```el-signature
 class HeatBalance
@@ -2626,7 +2626,7 @@ class HeatBalance
 
 ## HeterogeneousReactionSpec · chemistry/thermochemistry.el {#api-39d48fce92c895a17b5d}
 
-[源码 chemistry/thermochemistry.el:82](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/thermochemistry.el#L82)
+[源码 chemistry/thermochemistry.el:83](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/thermochemistry.el#L83)
 
 ```el-signature
 class HeterogeneousReactionSpec
@@ -2634,7 +2634,7 @@ class HeterogeneousReactionSpec
 
 ## NonIsothermalReactor · chemistry/thermochemistry.el {#api-80af955812ad33541ae3}
 
-[源码 chemistry/thermochemistry.el:160](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/thermochemistry.el#L160)
+[源码 chemistry/thermochemistry.el:161](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/thermochemistry.el#L161)
 
 ```el-signature
 class NonIsothermalReactor
@@ -2642,7 +2642,7 @@ class NonIsothermalReactor
 
 ## NonIsothermalSnapshot · chemistry/thermochemistry.el {#api-15e2ca5b74ee4be1769a}
 
-[源码 chemistry/thermochemistry.el:129](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/thermochemistry.el#L129)
+[源码 chemistry/thermochemistry.el:130](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/thermochemistry.el#L130)
 
 ```el-signature
 class NonIsothermalSnapshot
@@ -2650,7 +2650,7 @@ class NonIsothermalSnapshot
 
 ## PhaseTransitionSpec · chemistry/thermochemistry.el {#api-60b3fe822684d3db7f1e}
 
-[源码 chemistry/thermochemistry.el:52](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/thermochemistry.el#L52)
+[源码 chemistry/thermochemistry.el:53](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/thermochemistry.el#L53)
 
 ```el-signature
 class PhaseTransitionSpec
@@ -2658,7 +2658,7 @@ class PhaseTransitionSpec
 
 ## SolidChargeSpec · chemistry/thermochemistry.el {#api-73a5c00ffd800043e353}
 
-[源码 chemistry/thermochemistry.el:21](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/thermochemistry.el#L21)
+[源码 chemistry/thermochemistry.el:22](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/thermochemistry.el#L22)
 
 ```el-signature
 class SolidChargeSpec
@@ -2666,7 +2666,7 @@ class SolidChargeSpec
 
 ## SolidMorphology · chemistry/thermochemistry.el {#api-f8720192a4b7c8657d67}
 
-[源码 chemistry/thermochemistry.el:14](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/thermochemistry.el#L14)
+[源码 chemistry/thermochemistry.el:15](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/thermochemistry.el#L15)
 
 ```el-signature
 enum SolidMorphology
@@ -2674,7 +2674,7 @@ enum SolidMorphology
 
 ## Action · chemistry/vessel.el {#api-895df3b3bb69d0ce402e}
 
-[源码 chemistry/vessel.el:9](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/vessel.el#L9)
+[源码 chemistry/vessel.el:11](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/vessel.el#L11)
 
 ```el-signature
 enum Action
@@ -2682,7 +2682,7 @@ enum Action
 
 ## Operation · chemistry/vessel.el {#api-c03f2c6d5a4b0e10bedc}
 
-[源码 chemistry/vessel.el:76](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/vessel.el#L76)
+[源码 chemistry/vessel.el:78](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/vessel.el#L78)
 
 ```el-signature
 class Operation
@@ -2690,7 +2690,7 @@ class Operation
 
 ## Reagent · chemistry/vessel.el {#api-d96bbb529be00f5660b0}
 
-[源码 chemistry/vessel.el:52](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/vessel.el#L52)
+[源码 chemistry/vessel.el:54](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/vessel.el#L54)
 
 ```el-signature
 class Reagent
@@ -2698,7 +2698,7 @@ class Reagent
 
 ## Vessel · chemistry/vessel.el {#api-858378d6595378bae7d1}
 
-[源码 chemistry/vessel.el:92](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/vessel.el#L92)
+[源码 chemistry/vessel.el:94](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/vessel.el#L94)
 
 ```el-signature
 class Vessel
@@ -2706,7 +2706,7 @@ class Vessel
 
 ## VesselInterval · chemistry/vessel.el {#api-b193888d693b445e1787}
 
-[源码 chemistry/vessel.el:16](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/vessel.el#L16)
+[源码 chemistry/vessel.el:18](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/vessel.el#L18)
 
 ```el-signature
 class VesselInterval
@@ -2770,7 +2770,7 @@ class DistillationStage
 
 ## AzeotropePoint · chemistry/vle/flash.el {#api-7a95c5e1ac8e54d9498e}
 
-[源码 chemistry/vle/flash.el:35](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/vle/flash.el#L35)
+[源码 chemistry/vle/flash.el:36](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/vle/flash.el#L36)
 
 ```el-signature
 class AzeotropePoint
@@ -2778,7 +2778,7 @@ class AzeotropePoint
 
 ## FlashResult · chemistry/vle/flash.el {#api-b2c3350781dca44df33c}
 
-[源码 chemistry/vle/flash.el:51](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/vle/flash.el#L51)
+[源码 chemistry/vle/flash.el:52](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/vle/flash.el#L52)
 
 ```el-signature
 class FlashResult
@@ -2786,7 +2786,7 @@ class FlashResult
 
 ## VleState · chemistry/vle/flash.el {#api-04c921aefaa6a52fe922}
 
-[源码 chemistry/vle/flash.el:10](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/vle/flash.el#L10)
+[源码 chemistry/vle/flash.el:11](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/vle/flash.el#L11)
 
 ```el-signature
 class VleState
@@ -2794,7 +2794,7 @@ class VleState
 
 ## AntoineParameters · chemistry/vle/models.el {#api-8e52266ca674c4cf57d9}
 
-[源码 chemistry/vle/models.el:28](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/vle/models.el#L28)
+[源码 chemistry/vle/models.el:29](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/vle/models.el#L29)
 
 ```el-signature
 class AntoineParameters
@@ -2802,7 +2802,7 @@ class AntoineParameters
 
 ## NrtlParameters · chemistry/vle/models.el {#api-fe1b86bd8b886f37bcce}
 
-[源码 chemistry/vle/models.el:88](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/vle/models.el#L88)
+[源码 chemistry/vle/models.el:89](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/vle/models.el#L89)
 
 ```el-signature
 class NrtlParameters
@@ -2828,7 +2828,7 @@ fn TableChunk(value: type): type
 
 ## AddressableArray · collections/arrays/dynamic.el {#api-5aa572a781fce8f0446b}
 
-[源码 collections/arrays/dynamic.el:566](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L566)
+[源码 collections/arrays/dynamic.el:569](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L569)
 
 ```el-signature
 fn AddressableArray(element: type): type
@@ -2836,13 +2836,13 @@ fn AddressableArray(element: type): type
 
 ## Array · collections/arrays/dynamic.el {#api-02f04934b15030edb96d}
 
-[源码 collections/arrays/dynamic.el:52](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L52)
+[源码 collections/arrays/dynamic.el:51](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L51)
 
 ```el-signature
 class Array
 ```
 
-[源码 collections/arrays/dynamic.el:160](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L160)
+[源码 collections/arrays/dynamic.el:163](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L163)
 
 ```el-signature
 fn Array(element: type): type
@@ -2852,7 +2852,7 @@ fn Array(element: type): type
 
 ## ArrayConstruction · collections/arrays/dynamic.el {#api-151228f9e5f0aa2323d9}
 
-[源码 collections/arrays/dynamic.el:591](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L591)
+[源码 collections/arrays/dynamic.el:593](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L593)
 
 ```el-signature
 class ArrayConstruction extends TypeCompanion
@@ -2860,7 +2860,7 @@ class ArrayConstruction extends TypeCompanion
 
 ## ArrayCursor · collections/arrays/dynamic.el {#api-745e67b3b180acb3f95c}
 
-[源码 collections/arrays/dynamic.el:126](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L126)
+[源码 collections/arrays/dynamic.el:125](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L125)
 
 ```el-signature
 fn ArrayCursor(element: type): type
@@ -2868,7 +2868,7 @@ fn ArrayCursor(element: type): type
 
 ## ArrayLiteral · collections/arrays/dynamic.el {#api-f40d10c4b48f00a5cfee}
 
-[源码 collections/arrays/dynamic.el:586](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L586)
+[源码 collections/arrays/dynamic.el:588](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L588)
 
 ```el-signature
 fn ArrayLiteral(element: type, length: UnsignedInteger | nil_t = nil): type
@@ -2876,17 +2876,17 @@ fn ArrayLiteral(element: type, length: UnsignedInteger | nil_t = nil): type
 
 ## DynamicArray · collections/arrays/dynamic.el {#api-1d30e7929db536315a31}
 
-[源码 collections/arrays/dynamic.el:613](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L613)
+[源码 collections/arrays/dynamic.el:615](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L615)
 
 ```el-signature
-fn DynamicArray(element: type, maxCount: UnsignedInteger | nil_t = nil): type
+fn DynamicArray(element: type): type
 ```
 
 [API 文档](modules/collections/arrays/dynamic.md#api-1d30e7929db536315a31)
 
 ## ResizableArray · collections/arrays/dynamic.el {#api-14bf2452083fbf2cbefc}
 
-[源码 collections/arrays/dynamic.el:472](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L472)
+[源码 collections/arrays/dynamic.el:475](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L475)
 
 ```el-signature
 fn ResizableArray(element: type): type
@@ -2896,7 +2896,7 @@ fn ResizableArray(element: type): type
 
 ## ResizableArrayBase · collections/arrays/dynamic.el {#api-37042a7e6fdbd6a4ce4c}
 
-[源码 collections/arrays/dynamic.el:100](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L100)
+[源码 collections/arrays/dynamic.el:99](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L99)
 
 ```el-signature
 class ResizableArrayBase extends @shared Array
@@ -2987,6 +2987,36 @@ class PlusMinusRmqError extends Error
 ```el-signature
 fn PositionalArray(element: type, storage: type, length = 0): type
 ```
+
+## ArrayPlanInput · collections/arrays/representation-plan.el {#api-99a13c6fb85254d7b499}
+
+[源码 collections/arrays/representation-plan.el:239](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/representation-plan.el#L239)
+
+```el-signature
+class ArrayPlanInput
+```
+
+[API 文档](modules/collections/arrays/representation-plan.md#api-99a13c6fb85254d7b499)
+
+## BoundedInlineArray · collections/arrays/representation-plan.el {#api-2d685ad943880a562d27}
+
+[源码 collections/arrays/representation-plan.el:61](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/representation-plan.el#L61)
+
+```el-signature
+fn BoundedInlineArray(element: type = any, max_length: Number = 0): type
+```
+
+[API 文档](modules/collections/arrays/representation-plan.md#api-2d685ad943880a562d27)
+
+## FixedHeapSlice · collections/arrays/representation-plan.el {#api-c25226f236de41623368}
+
+[源码 collections/arrays/representation-plan.el:168](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/representation-plan.el#L168)
+
+```el-signature
+fn FixedHeapSlice(element: type = any, fixed_length: Number | nil_t = nil): type
+```
+
+[API 文档](modules/collections/arrays/representation-plan.md#api-c25226f236de41623368)
 
 ## ArrayResources · collections/arrays/resources.el {#api-e96b4cc5b841c1b4773e}
 
@@ -4090,7 +4120,7 @@ fn TreeNode(key: type, value: type): type
 
 ## TextIndex · collections/maps/text-index.el {#api-4109822a996a3939c5b3}
 
-[源码 collections/maps/text-index.el:24](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/text-index.el#L24)
+[源码 collections/maps/text-index.el:25](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/text-index.el#L25)
 
 ```el-signature
 class TextIndex
@@ -4098,7 +4128,7 @@ class TextIndex
 
 ## TextIndexPrefix · collections/maps/text-index.el {#api-8ce7bb196ee6c7505375}
 
-[源码 collections/maps/text-index.el:8](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/text-index.el#L8)
+[源码 collections/maps/text-index.el:9](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/text-index.el#L9)
 
 ```el-signature
 class TextIndexPrefix
@@ -5094,7 +5124,7 @@ class ReadFrame
 
 ## CapabilityRequest · compiler/ast.el {#api-0b18b66db27f33fb805a}
 
-[源码 compiler/ast.el:1207](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/ast.el#L1207)
+[源码 compiler/ast.el:1219](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/ast.el#L1219)
 
 ```el-signature
 class CapabilityRequest
@@ -5150,7 +5180,7 @@ class AttributeExpansion
 
 ## Attribute · compiler/attributes/attribute-value.el {#api-979950ec341d252e78a6}
 
-[源码 compiler/attributes/attribute-value.el:87](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/attributes/attribute-value.el#L87)
+[源码 compiler/attributes/attribute-value.el:90](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/attributes/attribute-value.el#L90)
 
 ```el-signature
 class Attribute
@@ -5358,7 +5388,7 @@ class BindingSlotTable
 
 ## Binding · compiler/bindings/binding-model.el {#api-935658ff95ceeb0c8dc9}
 
-[源码 compiler/bindings/binding-model.el:16](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/bindings/binding-model.el#L16)
+[源码 compiler/bindings/binding-model.el:17](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/bindings/binding-model.el#L17)
 
 ```el-signature
 class Binding extends BindingCurrentFacts
@@ -5366,7 +5396,7 @@ class Binding extends BindingCurrentFacts
 
 ## ClassBase · compiler/bindings/binding-model.el {#api-50771550b98aaccca601}
 
-[源码 compiler/bindings/binding-model.el:432](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/bindings/binding-model.el#L432)
+[源码 compiler/bindings/binding-model.el:435](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/bindings/binding-model.el#L435)
 
 ```el-signature
 class ClassBase
@@ -5374,7 +5404,7 @@ class ClassBase
 
 ## ClassField · compiler/bindings/binding-model.el {#api-2dcdcdee3491c1f2c96f}
 
-[源码 compiler/bindings/binding-model.el:410](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/bindings/binding-model.el#L410)
+[源码 compiler/bindings/binding-model.el:413](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/bindings/binding-model.el#L413)
 
 ```el-signature
 class ClassField
@@ -5382,7 +5412,7 @@ class ClassField
 
 ## ClassFieldLayout · compiler/bindings/binding-model.el {#api-ebb7a03c76b04ecd5973}
 
-[源码 compiler/bindings/binding-model.el:369](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/bindings/binding-model.el#L369)
+[源码 compiler/bindings/binding-model.el:372](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/bindings/binding-model.el#L372)
 
 ```el-signature
 class ClassFieldLayout
@@ -5390,7 +5420,7 @@ class ClassFieldLayout
 
 ## ClassInfo · compiler/bindings/binding-model.el {#api-3df79a43772b9be91da2}
 
-[源码 compiler/bindings/binding-model.el:445](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/bindings/binding-model.el#L445)
+[源码 compiler/bindings/binding-model.el:448](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/bindings/binding-model.el#L448)
 
 ```el-signature
 class ClassInfo
@@ -5398,7 +5428,7 @@ class ClassInfo
 
 ## ClassMethod · compiler/bindings/binding-model.el {#api-7c51a65ad1dc6c761aec}
 
-[源码 compiler/bindings/binding-model.el:397](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/bindings/binding-model.el#L397)
+[源码 compiler/bindings/binding-model.el:400](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/bindings/binding-model.el#L400)
 
 ```el-signature
 class ClassMethod
@@ -5406,7 +5436,7 @@ class ClassMethod
 
 ## EnumMember · compiler/bindings/binding-model.el {#api-329ff124ff12ecd889ec}
 
-[源码 compiler/bindings/binding-model.el:388](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/bindings/binding-model.el#L388)
+[源码 compiler/bindings/binding-model.el:391](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/bindings/binding-model.el#L391)
 
 ```el-signature
 class EnumMember
@@ -5414,7 +5444,7 @@ class EnumMember
 
 ## ExternInfo · compiler/bindings/binding-model.el {#api-64f63de6560024ec2b9a}
 
-[源码 compiler/bindings/binding-model.el:233](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/bindings/binding-model.el#L233)
+[源码 compiler/bindings/binding-model.el:236](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/bindings/binding-model.el#L236)
 
 ```el-signature
 class ExternInfo
@@ -5422,7 +5452,7 @@ class ExternInfo
 
 ## ExternNoescape · compiler/bindings/binding-model.el {#api-10975f8eab114cec0cdd}
 
-[源码 compiler/bindings/binding-model.el:221](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/bindings/binding-model.el#L221)
+[源码 compiler/bindings/binding-model.el:224](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/bindings/binding-model.el#L224)
 
 ```el-signature
 class ExternNoescape
@@ -5430,7 +5460,7 @@ class ExternNoescape
 
 ## ExternNoescapeKind · compiler/bindings/binding-model.el {#api-1fefff18356000c9510e}
 
-[源码 compiler/bindings/binding-model.el:218](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/bindings/binding-model.el#L218)
+[源码 compiler/bindings/binding-model.el:221](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/bindings/binding-model.el#L221)
 
 ```el-signature
 enum ExternNoescapeKind
@@ -5438,7 +5468,7 @@ enum ExternNoescapeKind
 
 ## FactoryEodCapture · compiler/bindings/binding-model.el {#api-607d31b4261bc0727457}
 
-[源码 compiler/bindings/binding-model.el:168](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/bindings/binding-model.el#L168)
+[源码 compiler/bindings/binding-model.el:171](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/bindings/binding-model.el#L171)
 
 ```el-signature
 class FactoryEodCapture
@@ -5446,7 +5476,7 @@ class FactoryEodCapture
 
 ## FactoryReturnInput · compiler/bindings/binding-model.el {#api-512e31a6c9c45978fe5f}
 
-[源码 compiler/bindings/binding-model.el:152](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/bindings/binding-model.el#L152)
+[源码 compiler/bindings/binding-model.el:155](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/bindings/binding-model.el#L155)
 
 ```el-signature
 class FactoryReturnInput
@@ -5454,7 +5484,7 @@ class FactoryReturnInput
 
 ## FactoryReturnResult · compiler/bindings/binding-model.el {#api-957b43b5806c2e5d1e6f}
 
-[源码 compiler/bindings/binding-model.el:161](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/bindings/binding-model.el#L161)
+[源码 compiler/bindings/binding-model.el:164](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/bindings/binding-model.el#L164)
 
 ```el-signature
 class FactoryReturnResult
@@ -5462,7 +5492,7 @@ class FactoryReturnResult
 
 ## FactoryValueStorage · compiler/bindings/binding-model.el {#api-c99784c021ba76c118ce}
 
-[源码 compiler/bindings/binding-model.el:212](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/bindings/binding-model.el#L212)
+[源码 compiler/bindings/binding-model.el:215](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/bindings/binding-model.el#L215)
 
 ```el-signature
 class FactoryValueStorage
@@ -5470,7 +5500,7 @@ class FactoryValueStorage
 
 ## ForeignAbiUse · compiler/bindings/binding-model.el {#api-9bbfc021511011717e35}
 
-[源码 compiler/bindings/binding-model.el:265](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/bindings/binding-model.el#L265)
+[源码 compiler/bindings/binding-model.el:268](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/bindings/binding-model.el#L268)
 
 ```el-signature
 class ForeignAbiUse
@@ -5478,7 +5508,7 @@ class ForeignAbiUse
 
 ## ForeignAbiUseKind · compiler/bindings/binding-model.el {#api-2fcc538dfd2b662c88ea}
 
-[源码 compiler/bindings/binding-model.el:262](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/bindings/binding-model.el#L262)
+[源码 compiler/bindings/binding-model.el:265](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/bindings/binding-model.el#L265)
 
 ```el-signature
 enum ForeignAbiUseKind
@@ -5486,7 +5516,7 @@ enum ForeignAbiUseKind
 
 ## InheritanceSubobject · compiler/bindings/binding-model.el {#api-0b33e91eb661b9ae40cc}
 
-[源码 compiler/bindings/binding-model.el:356](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/bindings/binding-model.el#L356)
+[源码 compiler/bindings/binding-model.el:359](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/bindings/binding-model.el#L359)
 
 ```el-signature
 class InheritanceSubobject
@@ -5494,7 +5524,7 @@ class InheritanceSubobject
 
 ## LexicalImport · compiler/bindings/binding-model.el {#api-c72effa38fccafbf615c}
 
-[源码 compiler/bindings/binding-model.el:281](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/bindings/binding-model.el#L281)
+[源码 compiler/bindings/binding-model.el:284](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/bindings/binding-model.el#L284)
 
 ```el-signature
 class LexicalImport
@@ -5502,7 +5532,7 @@ class LexicalImport
 
 ## MoveReadGroup · compiler/bindings/binding-model.el {#api-e7d16b969ceea2d36dfd}
 
-[源码 compiler/bindings/binding-model.el:310](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/bindings/binding-model.el#L310)
+[源码 compiler/bindings/binding-model.el:313](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/bindings/binding-model.el#L313)
 
 ```el-signature
 class MoveReadGroup
@@ -5510,7 +5540,7 @@ class MoveReadGroup
 
 ## MoveState · compiler/bindings/binding-model.el {#api-5c67916b1614f76dc817}
 
-[源码 compiler/bindings/binding-model.el:322](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/bindings/binding-model.el#L322)
+[源码 compiler/bindings/binding-model.el:325](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/bindings/binding-model.el#L325)
 
 ```el-signature
 class MoveState
@@ -5518,7 +5548,7 @@ class MoveState
 
 ## MoveTail · compiler/bindings/binding-model.el {#api-4b4ba7927ff4718fa8cd}
 
-[源码 compiler/bindings/binding-model.el:334](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/bindings/binding-model.el#L334)
+[源码 compiler/bindings/binding-model.el:337](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/bindings/binding-model.el#L337)
 
 ```el-signature
 class MoveTail
@@ -5526,7 +5556,7 @@ class MoveTail
 
 ## ProofScopeLease · compiler/bindings/binding-model.el {#api-6dccde2f458457b7ecc0}
 
-[源码 compiler/bindings/binding-model.el:278](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/bindings/binding-model.el#L278)
+[源码 compiler/bindings/binding-model.el:281](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/bindings/binding-model.el#L281)
 
 ```el-signature
 class ProofScopeLease
@@ -5534,7 +5564,7 @@ class ProofScopeLease
 
 ## RuntimeBindingCellPlan · compiler/bindings/binding-model.el {#api-9bc72680d30e6f3bc542}
 
-[源码 compiler/bindings/binding-model.el:141](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/bindings/binding-model.el#L141)
+[源码 compiler/bindings/binding-model.el:144](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/bindings/binding-model.el#L144)
 
 ```el-signature
 class RuntimeBindingCellPlan
@@ -5542,7 +5572,7 @@ class RuntimeBindingCellPlan
 
 ## RuntimeBindingCellRequest · compiler/bindings/binding-model.el {#api-2b22c24aafda0d5f3ecc}
 
-[源码 compiler/bindings/binding-model.el:86](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/bindings/binding-model.el#L86)
+[源码 compiler/bindings/binding-model.el:89](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/bindings/binding-model.el#L89)
 
 ```el-signature
 class RuntimeBindingCellRequest
@@ -5550,7 +5580,7 @@ class RuntimeBindingCellRequest
 
 ## Scope · compiler/bindings/binding-model.el {#api-4bda03f2d21339178611}
 
-[源码 compiler/bindings/binding-model.el:295](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/bindings/binding-model.el#L295)
+[源码 compiler/bindings/binding-model.el:298](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/bindings/binding-model.el#L298)
 
 ```el-signature
 class Scope
@@ -5558,7 +5588,7 @@ class Scope
 
 ## VomeCall · compiler/bindings/binding-model.el {#api-8f81baffdb6ff37e687d}
 
-[源码 compiler/bindings/binding-model.el:343](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/bindings/binding-model.el#L343)
+[源码 compiler/bindings/binding-model.el:346](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/bindings/binding-model.el#L346)
 
 ```el-signature
 class VomeCall
@@ -5942,7 +5972,7 @@ enum SyntaxWhileArchiveKind
 
 ## AssignmentBranch · compiler/calls/assignment-dispatch.el {#api-2b238426512d34995856}
 
-[源码 compiler/calls/assignment-dispatch.el:20](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/calls/assignment-dispatch.el#L20)
+[源码 compiler/calls/assignment-dispatch.el:40](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/calls/assignment-dispatch.el#L40)
 
 ```el-signature
 class AssignmentBranch
@@ -5950,7 +5980,7 @@ class AssignmentBranch
 
 ## AssignmentPartition · compiler/calls/assignment-dispatch.el {#api-e514b9bb0d1e3d824695}
 
-[源码 compiler/calls/assignment-dispatch.el:35](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/calls/assignment-dispatch.el#L35)
+[源码 compiler/calls/assignment-dispatch.el:55](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/calls/assignment-dispatch.el#L55)
 
 ```el-signature
 class AssignmentPartition
@@ -6156,6 +6186,14 @@ class ContractFunction
 class ContractFunctionGroup
 ```
 
+## CallableMetadataQuery · compiler/calls/callable-metadata.el {#api-e8e9bc19f59ef71ae9d8}
+
+[源码 compiler/calls/callable-metadata.el:12](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/calls/callable-metadata.el#L12)
+
+```el-signature
+enum CallableMetadataQuery
+```
+
 ## CallableSelection · compiler/calls/callable-selection.el {#api-2c089a93474867bb01da}
 
 [源码 compiler/calls/callable-selection.el:12](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/calls/callable-selection.el#L12)
@@ -6182,7 +6220,7 @@ class CallableSelectionStatus
 
 ## DeferredCallArguments · compiler/calls/calls.el {#api-0becdfb9e6aa23fe8cb8}
 
-[源码 compiler/calls/calls.el:2087](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/calls/calls.el#L2087)
+[源码 compiler/calls/calls.el:2114](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/calls/calls.el#L2114)
 
 ```el-signature
 class DeferredCallArguments
@@ -6430,7 +6468,7 @@ class ReferenceParameterSequenceCapture
 
 ## AdapterRequest · compiler/calls/polymorphic-dispatch.el {#api-e74e2fe84b8f587bd96d}
 
-[源码 compiler/calls/polymorphic-dispatch.el:23](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/calls/polymorphic-dispatch.el#L23)
+[源码 compiler/calls/polymorphic-dispatch.el:53](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/calls/polymorphic-dispatch.el#L53)
 
 ```el-signature
 class AdapterRequest
@@ -6438,7 +6476,7 @@ class AdapterRequest
 
 ## PolymorphicDispatch · compiler/calls/polymorphic-dispatch.el {#api-d188eed39686f9784aa2}
 
-[源码 compiler/calls/polymorphic-dispatch.el:141](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/calls/polymorphic-dispatch.el#L141)
+[源码 compiler/calls/polymorphic-dispatch.el:182](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/calls/polymorphic-dispatch.el#L182)
 
 ```el-signature
 class PolymorphicDispatch
@@ -6446,7 +6484,7 @@ class PolymorphicDispatch
 
 ## SignatureFamily · compiler/calls/polymorphic-dispatch.el {#api-5cae3e0c5f6fbe1c8d8e}
 
-[源码 compiler/calls/polymorphic-dispatch.el:111](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/calls/polymorphic-dispatch.el#L111)
+[源码 compiler/calls/polymorphic-dispatch.el:151](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/calls/polymorphic-dispatch.el#L151)
 
 ```el-signature
 class SignatureFamily
@@ -6790,7 +6828,7 @@ enum BuildPurpose
 
 ## CleanupAggregateProvider · compiler/context/compiler-session.el {#api-eca30b8b52a02548f4df}
 
-[源码 compiler/context/compiler-session.el:200](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/compiler-session.el#L200)
+[源码 compiler/context/compiler-session.el:199](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/compiler-session.el#L199)
 
 ```el-signature
 class CleanupAggregateProvider
@@ -6798,7 +6836,7 @@ class CleanupAggregateProvider
 
 ## Compiler · compiler/context/compiler-session.el {#api-0cd91638596151a11a5c}
 
-[源码 compiler/context/compiler-session.el:229](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/compiler-session.el#L229)
+[源码 compiler/context/compiler-session.el:228](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/compiler-session.el#L228)
 
 ```el-signature
 class Compiler
@@ -6806,7 +6844,7 @@ class Compiler
 
 ## CopyBoundRequest · compiler/context/compiler-session.el {#api-745aa6ba433ec86df060}
 
-[源码 compiler/context/compiler-session.el:214](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/compiler-session.el#L214)
+[源码 compiler/context/compiler-session.el:213](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/compiler-session.el#L213)
 
 ```el-signature
 enum CopyBoundRequest
@@ -6814,7 +6852,7 @@ enum CopyBoundRequest
 
 ## DefaultOperationChoice · compiler/context/compiler-session.el {#api-2600cf480a9fb1105f0d}
 
-[源码 compiler/context/compiler-session.el:175](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/compiler-session.el#L175)
+[源码 compiler/context/compiler-session.el:174](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/compiler-session.el#L174)
 
 ```el-signature
 class DefaultOperationChoice
@@ -6822,7 +6860,7 @@ class DefaultOperationChoice
 
 ## DefaultSelection · compiler/context/compiler-session.el {#api-4516f898147e33d32e5e}
 
-[源码 compiler/context/compiler-session.el:188](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/compiler-session.el#L188)
+[源码 compiler/context/compiler-session.el:187](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/compiler-session.el#L187)
 
 ```el-signature
 class DefaultSelection
@@ -6830,7 +6868,7 @@ class DefaultSelection
 
 ## FactoryInstance · compiler/context/compiler-session.el {#api-1f916469609bdc72dd0b}
 
-[源码 compiler/context/compiler-session.el:122](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/compiler-session.el#L122)
+[源码 compiler/context/compiler-session.el:121](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/compiler-session.el#L121)
 
 ```el-signature
 class FactoryInstance
@@ -6838,7 +6876,7 @@ class FactoryInstance
 
 ## FactoryKeyPrefix · compiler/context/compiler-session.el {#api-13019b10b9f8b780ed2e}
 
-[源码 compiler/context/compiler-session.el:134](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/compiler-session.el#L134)
+[源码 compiler/context/compiler-session.el:133](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/compiler-session.el#L133)
 
 ```el-signature
 class FactoryKeyPrefix
@@ -6846,7 +6884,7 @@ class FactoryKeyPrefix
 
 ## LoopBodyTarget · compiler/context/compiler-session.el {#api-59a2a0cd9e239b9e123c}
 
-[源码 compiler/context/compiler-session.el:70](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/compiler-session.el#L70)
+[源码 compiler/context/compiler-session.el:69](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/compiler-session.el#L69)
 
 ```el-signature
 class LoopBodyTarget
@@ -6854,7 +6892,7 @@ class LoopBodyTarget
 
 ## LoweredModuleBody · compiler/context/compiler-session.el {#api-dc2b0095d7fd7656398d}
 
-[源码 compiler/context/compiler-session.el:219](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/compiler-session.el#L219)
+[源码 compiler/context/compiler-session.el:218](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/compiler-session.el#L218)
 
 ```el-signature
 class LoweredModuleBody
@@ -6862,7 +6900,7 @@ class LoweredModuleBody
 
 ## MethodClassOwners · compiler/context/compiler-session.el {#api-56c956ff22a3d59e2358}
 
-[源码 compiler/context/compiler-session.el:209](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/compiler-session.el#L209)
+[源码 compiler/context/compiler-session.el:208](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/compiler-session.el#L208)
 
 ```el-signature
 class MethodClassOwners
@@ -6870,7 +6908,7 @@ class MethodClassOwners
 
 ## PolymorphicBodyCheck · compiler/context/compiler-session.el {#api-c1c6a80352d4c9e48ddc}
 
-[源码 compiler/context/compiler-session.el:139](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/compiler-session.el#L139)
+[源码 compiler/context/compiler-session.el:138](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/compiler-session.el#L138)
 
 ```el-signature
 class PolymorphicBodyCheck
@@ -6878,7 +6916,7 @@ class PolymorphicBodyCheck
 
 ## ResolvedTypeHole · compiler/context/compiler-session.el {#api-89ccafd16b383a4dc068}
 
-[源码 compiler/context/compiler-session.el:148](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/compiler-session.el#L148)
+[源码 compiler/context/compiler-session.el:147](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/compiler-session.el#L147)
 
 ```el-signature
 class ResolvedTypeHole
@@ -6886,7 +6924,7 @@ class ResolvedTypeHole
 
 ## RuntimeImportIndex · compiler/context/compiler-session.el {#api-c3d651b72e647d76baa4}
 
-[源码 compiler/context/compiler-session.el:105](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/compiler-session.el#L105)
+[源码 compiler/context/compiler-session.el:104](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/compiler-session.el#L104)
 
 ```el-signature
 class RuntimeImportIndex
@@ -6894,7 +6932,7 @@ class RuntimeImportIndex
 
 ## RuntimeImportSignature · compiler/context/compiler-session.el {#api-2f5d486e0a08d0f36ae8}
 
-[源码 compiler/context/compiler-session.el:89](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/compiler-session.el#L89)
+[源码 compiler/context/compiler-session.el:88](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/compiler-session.el#L88)
 
 ```el-signature
 class RuntimeImportSignature
@@ -6902,7 +6940,7 @@ class RuntimeImportSignature
 
 ## SourceResultMethod · compiler/context/compiler-session.el {#api-e06b0f3652f4c976f8ef}
 
-[源码 compiler/context/compiler-session.el:157](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/compiler-session.el#L157)
+[源码 compiler/context/compiler-session.el:156](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/compiler-session.el#L156)
 
 ```el-signature
 class SourceResultMethod
@@ -6910,15 +6948,39 @@ class SourceResultMethod
 
 ## SourceResultSignature · compiler/context/compiler-session.el {#api-e9fa9c3a945e4e2e69a8}
 
-[源码 compiler/context/compiler-session.el:164](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/compiler-session.el#L164)
+[源码 compiler/context/compiler-session.el:163](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/compiler-session.el#L163)
 
 ```el-signature
 class SourceResultSignature
 ```
 
+## ArtifactInitializerCall · compiler/context/context-artifact-initializers.el {#api-9a50f8904f70d99cfd32}
+
+[源码 compiler/context/context-artifact-initializers.el:293](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/context-artifact-initializers.el#L293)
+
+```el-signature
+class ArtifactInitializerCall
+```
+
+## ArtifactInitializerComponent · compiler/context/context-artifact-initializers.el {#api-441f4014266c61625f2a}
+
+[源码 compiler/context/context-artifact-initializers.el:436](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/context-artifact-initializers.el#L436)
+
+```el-signature
+class ArtifactInitializerComponent
+```
+
+## ArtifactInitializerRow · compiler/context/context-artifact-initializers.el {#api-f40a39ee64214f1b748f}
+
+[源码 compiler/context/context-artifact-initializers.el:423](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/context-artifact-initializers.el#L423)
+
+```el-signature
+class ArtifactInitializerRow
+```
+
 ## ContextOperationSnapshot · compiler/context/context-error-snapshots.el {#api-6377b312434c1a9931fe}
 
-[源码 compiler/context/context-error-snapshots.el:34](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/context-error-snapshots.el#L34)
+[源码 compiler/context/context-error-snapshots.el:24](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/context-error-snapshots.el#L24)
 
 ```el-signature
 class ContextOperationSnapshot extends AbiOp
@@ -6950,7 +7012,7 @@ class NeedsWrittenRow
 
 ## ContextNeedsWalk · compiler/context/context-needs-evidence.el {#api-8a8bd98afe1023592040}
 
-[源码 compiler/context/context-needs-evidence.el:16](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/context-needs-evidence.el#L16)
+[源码 compiler/context/context-needs-evidence.el:15](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/context-needs-evidence.el#L15)
 
 ```el-signature
 class ContextNeedsWalk
@@ -6958,7 +7020,7 @@ class ContextNeedsWalk
 
 ## ContextNeedsAnswer · compiler/context/context-needs-graph.el {#api-92bf9e0aa79d15c6d4e0}
 
-[源码 compiler/context/context-needs-graph.el:61](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/context-needs-graph.el#L61)
+[源码 compiler/context/context-needs-graph.el:68](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/context-needs-graph.el#L68)
 
 ```el-signature
 class ContextNeedsAnswer
@@ -6966,7 +7028,7 @@ class ContextNeedsAnswer
 
 ## ContextNeedsEdge · compiler/context/context-needs-graph.el {#api-fd886f6c47967c0d25cb}
 
-[源码 compiler/context/context-needs-graph.el:43](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/context-needs-graph.el#L43)
+[源码 compiler/context/context-needs-graph.el:50](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/context-needs-graph.el#L50)
 
 ```el-signature
 class ContextNeedsEdge
@@ -6974,7 +7036,7 @@ class ContextNeedsEdge
 
 ## ContextNeedsGraph · compiler/context/context-needs-graph.el {#api-df694caf86acc376a76e}
 
-[源码 compiler/context/context-needs-graph.el:292](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/context-needs-graph.el#L292)
+[源码 compiler/context/context-needs-graph.el:293](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/context-needs-graph.el#L293)
 
 ```el-signature
 class ContextNeedsGraph
@@ -6982,7 +7044,7 @@ class ContextNeedsGraph
 
 ## ContextNeedsProjection · compiler/context/context-needs-graph.el {#api-23b69741d49a55e53dae}
 
-[源码 compiler/context/context-needs-graph.el:36](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/context-needs-graph.el#L36)
+[源码 compiler/context/context-needs-graph.el:43](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/context-needs-graph.el#L43)
 
 ```el-signature
 class ContextNeedsProjection
@@ -6990,7 +7052,7 @@ class ContextNeedsProjection
 
 ## ContextNeedsRow · compiler/context/context-needs-graph.el {#api-c1c8291b752b18a01cf7}
 
-[源码 compiler/context/context-needs-graph.el:17](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/context-needs-graph.el#L17)
+[源码 compiler/context/context-needs-graph.el:24](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/context-needs-graph.el#L24)
 
 ```el-signature
 class ContextNeedsRow
@@ -6998,7 +7060,7 @@ class ContextNeedsRow
 
 ## ContextNeedsSolution · compiler/context/context-needs-graph.el {#api-94f0890f06984755bd18}
 
-[源码 compiler/context/context-needs-graph.el:107](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/context-needs-graph.el#L107)
+[源码 compiler/context/context-needs-graph.el:113](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/context-needs-graph.el#L113)
 
 ```el-signature
 class ContextNeedsSolution
@@ -7006,7 +7068,7 @@ class ContextNeedsSolution
 
 ## NeedsAtom · compiler/context/context-needs-graph.el {#api-ef611556edc3362bf5b6}
 
-[源码 compiler/context/context-needs-graph.el:32](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/context-needs-graph.el#L32)
+[源码 compiler/context/context-needs-graph.el:39](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/context-needs-graph.el#L39)
 
 ```el-signature
 class NeedsAtom
@@ -7014,7 +7076,7 @@ class NeedsAtom
 
 ## NeedsDomain · compiler/context/context-needs-graph.el {#api-c91f2dce91aa8adfac12}
 
-[源码 compiler/context/context-needs-graph.el:16](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/context-needs-graph.el#L16)
+[源码 compiler/context/context-needs-graph.el:23](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/context-needs-graph.el#L23)
 
 ```el-signature
 class NeedsDomain
@@ -7022,7 +7084,7 @@ class NeedsDomain
 
 ## NeedsGraphPhase · compiler/context/context-needs-graph.el {#api-199a0fcc0dfb82648c37}
 
-[源码 compiler/context/context-needs-graph.el:11](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/context-needs-graph.el#L11)
+[源码 compiler/context/context-needs-graph.el:12](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/context-needs-graph.el#L12)
 
 ```el-signature
 enum NeedsGraphPhase
@@ -7030,7 +7092,7 @@ enum NeedsGraphPhase
 
 ## NeedsInput · compiler/context/context-needs-graph.el {#api-a8471ac788da976f9e34}
 
-[源码 compiler/context/context-needs-graph.el:39](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/context-needs-graph.el#L39)
+[源码 compiler/context/context-needs-graph.el:46](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/context-needs-graph.el#L46)
 
 ```el-signature
 class NeedsInput
@@ -7038,7 +7100,7 @@ class NeedsInput
 
 ## NeedsKey · compiler/context/context-needs-graph.el {#api-1cdfc81ba5c5cf0053b1}
 
-[源码 compiler/context/context-needs-graph.el:23](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/context-needs-graph.el#L23)
+[源码 compiler/context/context-needs-graph.el:30](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/context-needs-graph.el#L30)
 
 ```el-signature
 class NeedsKey
@@ -7046,10 +7108,18 @@ class NeedsKey
 
 ## NeedsState · compiler/context/context-needs-graph.el {#api-09bffb8a1fadf06432fb}
 
-[源码 compiler/context/context-needs-graph.el:56](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/context-needs-graph.el#L56)
+[源码 compiler/context/context-needs-graph.el:63](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/context-needs-graph.el#L63)
 
 ```el-signature
 class NeedsState
+```
+
+## ReadonlyCheckState · compiler/context/context-needs-graph.el {#api-09e2c8aade4b7c04e041}
+
+[源码 compiler/context/context-needs-graph.el:13](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/context-needs-graph.el#L13)
+
+```el-signature
+enum ReadonlyCheckState
 ```
 
 ## ImportedDomain · compiler/context/context-needs-imports.el {#api-bc1f0da8930326de8da9}
@@ -7062,7 +7132,7 @@ class ImportedDomain
 
 ## NeedsDomainImport · compiler/context/context-needs-imports.el {#api-a3f4ebe114d2e2a83859}
 
-[源码 compiler/context/context-needs-imports.el:29](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/context-needs-imports.el#L29)
+[源码 compiler/context/context-needs-imports.el:28](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/context-needs-imports.el#L28)
 
 ```el-signature
 class NeedsDomainImport
@@ -7070,7 +7140,7 @@ class NeedsDomainImport
 
 ## NeedsDomainImports · compiler/context/context-needs-imports.el {#api-7eb2d82e4c957ced7622}
 
-[源码 compiler/context/context-needs-imports.el:54](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/context-needs-imports.el#L54)
+[源码 compiler/context/context-needs-imports.el:53](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/context-needs-imports.el#L53)
 
 ```el-signature
 class NeedsDomainImports
@@ -7172,6 +7242,14 @@ enum ContextNeedsShape
 enum ContextNeedsStatus
 ```
 
+## ContextEntrySlot · compiler/context/context-protocol.el {#api-4ae668e8f345f30fe857}
+
+[源码 compiler/context/context-protocol.el:11](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/context-protocol.el#L11)
+
+```el-signature
+enum ContextEntrySlot
+```
+
 ## ContextSupply · compiler/context/context-supply.el {#api-74a019d034edbc46a184}
 
 [源码 compiler/context/context-supply.el:8](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/context-supply.el#L8)
@@ -7180,44 +7258,12 @@ enum ContextNeedsStatus
 class ContextSupply
 ```
 
-## ArtifactInitializerCall · compiler/context/context-symbolic.el {#api-326558b4905bc16217f7}
-
-[源码 compiler/context/context-symbolic.el:863](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/context-symbolic.el#L863)
-
-```el-signature
-class ArtifactInitializerCall
-```
-
-## ArtifactInitializerComponent · compiler/context/context-symbolic.el {#api-3ace7dc8446de4e9b8e9}
-
-[源码 compiler/context/context-symbolic.el:1026](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/context-symbolic.el#L1026)
-
-```el-signature
-class ArtifactInitializerComponent
-```
-
-## ArtifactInitializerRow · compiler/context/context-symbolic.el {#api-017c493c24db9af05864}
-
-[源码 compiler/context/context-symbolic.el:1014](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/context-symbolic.el#L1014)
-
-```el-signature
-class ArtifactInitializerRow
-```
-
 ## ContextBinding · compiler/context/contract-state.el {#api-f520c85fcf11c346acbe}
-
-[源码 compiler/context/contract-state.el:684](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/contract-state.el#L684)
-
-```el-signature
-class ContextBinding
-```
-
-## ContextCallReceipt · compiler/context/contract-state.el {#api-7f50347612355c6bbff9}
 
 [源码 compiler/context/contract-state.el:679](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/contract-state.el#L679)
 
 ```el-signature
-class ContextCallReceipt
+class ContextBinding
 ```
 
 ## ContextCallUse · compiler/context/contract-state.el {#api-888fa72089b558b4f2e5}
@@ -7542,7 +7588,7 @@ class PrimitiveTypedValue
 
 ## ActiveSourceImport · compiler/context/session-model.el {#api-7b6eb41d8a371540f783}
 
-[源码 compiler/context/session-model.el:762](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L762)
+[源码 compiler/context/session-model.el:763](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L763)
 
 ```el-signature
 class ActiveSourceImport
@@ -7550,7 +7596,7 @@ class ActiveSourceImport
 
 ## CategoryCandidate · compiler/context/session-model.el {#api-87bb1f207f468c1d8279}
 
-[源码 compiler/context/session-model.el:256](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L256)
+[源码 compiler/context/session-model.el:257](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L257)
 
 ```el-signature
 data CategoryCandidate
@@ -7558,7 +7604,7 @@ data CategoryCandidate
 
 ## CheckedExpressionOwnership · compiler/context/session-model.el {#api-b919b1a7c48626b46cbe}
 
-[源码 compiler/context/session-model.el:498](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L498)
+[源码 compiler/context/session-model.el:499](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L499)
 
 ```el-signature
 class CheckedExpressionOwnership
@@ -7566,7 +7612,7 @@ class CheckedExpressionOwnership
 
 ## CheckedExpressionRecord · compiler/context/session-model.el {#api-f302befeac173a1f35fb}
 
-[源码 compiler/context/session-model.el:516](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L516)
+[源码 compiler/context/session-model.el:517](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L517)
 
 ```el-signature
 class CheckedExpressionRecord
@@ -7574,7 +7620,7 @@ class CheckedExpressionRecord
 
 ## CodeTransportEntry · compiler/context/session-model.el {#api-f44bc54e2f7b5f574c7c}
 
-[源码 compiler/context/session-model.el:537](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L537)
+[源码 compiler/context/session-model.el:538](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L538)
 
 ```el-signature
 class CodeTransportEntry
@@ -7582,7 +7628,7 @@ class CodeTransportEntry
 
 ## ComparisonContinuation · compiler/context/session-model.el {#api-f8e658dbb77eb37e47c5}
 
-[源码 compiler/context/session-model.el:144](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L144)
+[源码 compiler/context/session-model.el:145](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L145)
 
 ```el-signature
 class ComparisonContinuation
@@ -7590,7 +7636,7 @@ class ComparisonContinuation
 
 ## ComparisonDomain · compiler/context/session-model.el {#api-2f4938d0a7032a0c9d8e}
 
-[源码 compiler/context/session-model.el:170](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L170)
+[源码 compiler/context/session-model.el:171](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L171)
 
 ```el-signature
 class ComparisonDomain
@@ -7598,7 +7644,7 @@ class ComparisonDomain
 
 ## CompilerDebugSource · compiler/context/session-model.el {#api-973bad0171709febda37}
 
-[源码 compiler/context/session-model.el:222](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L222)
+[源码 compiler/context/session-model.el:223](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L223)
 
 ```el-signature
 class CompilerDebugSource
@@ -7606,7 +7652,7 @@ class CompilerDebugSource
 
 ## CompilerInput · compiler/context/session-model.el {#api-11a5609af5f17ca85eaf}
 
-[源码 compiler/context/session-model.el:211](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L211)
+[源码 compiler/context/session-model.el:212](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L212)
 
 ```el-signature
 class CompilerInput
@@ -7614,7 +7660,7 @@ class CompilerInput
 
 ## CompilerRuntimeFactory · compiler/context/session-model.el {#api-be19ce4f669ca0dfa9c0}
 
-[源码 compiler/context/session-model.el:202](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L202)
+[源码 compiler/context/session-model.el:203](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L203)
 
 ```el-signature
 class CompilerRuntimeFactory
@@ -7622,7 +7668,7 @@ class CompilerRuntimeFactory
 
 ## ConversionReplay · compiler/context/session-model.el {#api-db85c415f20c55f8e4ac}
 
-[源码 compiler/context/session-model.el:415](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L415)
+[源码 compiler/context/session-model.el:416](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L416)
 
 ```el-signature
 class ConversionReplay
@@ -7630,7 +7676,7 @@ class ConversionReplay
 
 ## ConversionSite · compiler/context/session-model.el {#api-3bfa64a0b808f81789fd}
 
-[源码 compiler/context/session-model.el:402](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L402)
+[源码 compiler/context/session-model.el:403](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L403)
 
 ```el-signature
 class ConversionSite
@@ -7638,7 +7684,7 @@ class ConversionSite
 
 ## DeclarationCategoryIndex · compiler/context/session-model.el {#api-b1c9ba2f24dcad6c5850}
 
-[源码 compiler/context/session-model.el:262](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L262)
+[源码 compiler/context/session-model.el:263](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L263)
 
 ```el-signature
 class DeclarationCategoryIndex
@@ -7646,7 +7692,7 @@ class DeclarationCategoryIndex
 
 ## DeclarationCollection · compiler/context/session-model.el {#api-8259a2080781bce291fa}
 
-[源码 compiler/context/session-model.el:233](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L233)
+[源码 compiler/context/session-model.el:234](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L234)
 
 ```el-signature
 class DeclarationCollection
@@ -7654,7 +7700,7 @@ class DeclarationCollection
 
 ## DeclarationCollectionRegistry · compiler/context/session-model.el {#api-e5655eb368d93aca41c4}
 
-[源码 compiler/context/session-model.el:244](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L244)
+[源码 compiler/context/session-model.el:245](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L245)
 
 ```el-signature
 class DeclarationCollectionRegistry
@@ -7662,7 +7708,7 @@ class DeclarationCollectionRegistry
 
 ## DeclarationLookup · compiler/context/session-model.el {#api-51b21fa2af40b233c780}
 
-[源码 compiler/context/session-model.el:71](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L71)
+[源码 compiler/context/session-model.el:72](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L72)
 
 ```el-signature
 class DeclarationLookup
@@ -7670,7 +7716,7 @@ class DeclarationLookup
 
 ## DeclarationSelection · compiler/context/session-model.el {#api-6808f4ab09260392dff9}
 
-[源码 compiler/context/session-model.el:311](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L311)
+[源码 compiler/context/session-model.el:312](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L312)
 
 ```el-signature
 class DeclarationSelection
@@ -7678,7 +7724,7 @@ class DeclarationSelection
 
 ## DemandRequirement · compiler/context/session-model.el {#api-8dd39e6170f016cdf2e3}
 
-[源码 compiler/context/session-model.el:300](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L300)
+[源码 compiler/context/session-model.el:301](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L301)
 
 ```el-signature
 class DemandRequirement
@@ -7686,7 +7732,7 @@ class DemandRequirement
 
 ## ExportSegmentSlot · compiler/context/session-model.el {#api-11b60f34545f4591add1}
 
-[源码 compiler/context/session-model.el:576](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L576)
+[源码 compiler/context/session-model.el:577](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L577)
 
 ```el-signature
 class ExportSegmentSlot
@@ -7694,7 +7740,7 @@ class ExportSegmentSlot
 
 ## FamilyIdentityRecord · compiler/context/session-model.el {#api-47921cb5be686ec6b2d2}
 
-[源码 compiler/context/session-model.el:463](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L463)
+[源码 compiler/context/session-model.el:464](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L464)
 
 ```el-signature
 class FamilyIdentityRecord
@@ -7702,7 +7748,7 @@ class FamilyIdentityRecord
 
 ## FamilyRequirement · compiler/context/session-model.el {#api-4d2770e80874e5f88205}
 
-[源码 compiler/context/session-model.el:290](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L290)
+[源码 compiler/context/session-model.el:291](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L291)
 
 ```el-signature
 class FamilyRequirement
@@ -7710,7 +7756,7 @@ class FamilyRequirement
 
 ## ImportDependency · compiler/context/session-model.el {#api-0be9c1953177bd3111ff}
 
-[源码 compiler/context/session-model.el:696](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L696)
+[源码 compiler/context/session-model.el:697](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L697)
 
 ```el-signature
 class ImportDependency
@@ -7718,7 +7764,7 @@ class ImportDependency
 
 ## ImportOwnerIndex · compiler/context/session-model.el {#api-d76198b4c8783dcbdf7d}
 
-[源码 compiler/context/session-model.el:634](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L634)
+[源码 compiler/context/session-model.el:635](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L635)
 
 ```el-signature
 class ImportOwnerIndex
@@ -7726,7 +7772,7 @@ class ImportOwnerIndex
 
 ## ImportProbe · compiler/context/session-model.el {#api-0d95d8828343d0cb4945}
 
-[源码 compiler/context/session-model.el:31](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L31)
+[源码 compiler/context/session-model.el:32](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L32)
 
 ```el-signature
 class ImportProbe
@@ -7734,7 +7780,7 @@ class ImportProbe
 
 ## ImportedAlias · compiler/context/session-model.el {#api-97642bbf17446c6803a5}
 
-[源码 compiler/context/session-model.el:720](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L720)
+[源码 compiler/context/session-model.el:721](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L721)
 
 ```el-signature
 class ImportedAlias
@@ -7742,7 +7788,7 @@ class ImportedAlias
 
 ## ImportedName · compiler/context/session-model.el {#api-7fd25c32db228b68aef0}
 
-[源码 compiler/context/session-model.el:704](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L704)
+[源码 compiler/context/session-model.el:705](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L705)
 
 ```el-signature
 class ImportedName
@@ -7750,7 +7796,7 @@ class ImportedName
 
 ## ImportedNamespace · compiler/context/session-model.el {#api-82a0860a64a6edfd9f14}
 
-[源码 compiler/context/session-model.el:731](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L731)
+[源码 compiler/context/session-model.el:732](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L732)
 
 ```el-signature
 class ImportedNamespace
@@ -7758,7 +7804,7 @@ class ImportedNamespace
 
 ## ImportedNamespaceMember · compiler/context/session-model.el {#api-166400edf19f880dbfe6}
 
-[源码 compiler/context/session-model.el:754](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L754)
+[源码 compiler/context/session-model.el:755](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L755)
 
 ```el-signature
 class ImportedNamespaceMember
@@ -7766,7 +7812,7 @@ class ImportedNamespaceMember
 
 ## LiteralProviderQuery · compiler/context/session-model.el {#api-1ed1e28083dafe676d2b}
 
-[源码 compiler/context/session-model.el:335](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L335)
+[源码 compiler/context/session-model.el:336](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L336)
 
 ```el-signature
 class LiteralProviderQuery
@@ -7774,7 +7820,7 @@ class LiteralProviderQuery
 
 ## ModuleExportCacheEntry · compiler/context/session-model.el {#api-2bb06eea048647c5971a}
 
-[源码 compiler/context/session-model.el:610](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L610)
+[源码 compiler/context/session-model.el:611](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L611)
 
 ```el-signature
 class ModuleExportCacheEntry
@@ -7782,7 +7828,7 @@ class ModuleExportCacheEntry
 
 ## ModuleExportCandidate · compiler/context/session-model.el {#api-552d12c3cbb743073563}
 
-[源码 compiler/context/session-model.el:58](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L58)
+[源码 compiler/context/session-model.el:59](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L59)
 
 ```el-signature
 class ModuleExportCandidate
@@ -7790,7 +7836,7 @@ class ModuleExportCandidate
 
 ## ModuleExportEntry · compiler/context/session-model.el {#api-c77fd4a1e3ef51264e41}
 
-[源码 compiler/context/session-model.el:566](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L566)
+[源码 compiler/context/session-model.el:567](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L567)
 
 ```el-signature
 class ModuleExportEntry
@@ -7798,7 +7844,7 @@ class ModuleExportEntry
 
 ## ModuleExportKind · compiler/context/session-model.el {#api-8bd67eed10f023fba3c5}
 
-[源码 compiler/context/session-model.el:45](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L45)
+[源码 compiler/context/session-model.el:46](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L46)
 
 ```el-signature
 data ModuleExportKind
@@ -7806,7 +7852,7 @@ data ModuleExportKind
 
 ## ModuleExportSegment · compiler/context/session-model.el {#api-a73a0b7a9f4e6ad47d64}
 
-[源码 compiler/context/session-model.el:583](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L583)
+[源码 compiler/context/session-model.el:584](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L584)
 
 ```el-signature
 class ModuleExportSegment
@@ -7814,7 +7860,7 @@ class ModuleExportSegment
 
 ## ModuleExportSpan · compiler/context/session-model.el {#api-a91eb955823f400af542}
 
-[源码 compiler/context/session-model.el:555](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L555)
+[源码 compiler/context/session-model.el:556](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L556)
 
 ```el-signature
 class ModuleExportSpan
@@ -7822,7 +7868,7 @@ class ModuleExportSpan
 
 ## ModuleImportEdge · compiler/context/session-model.el {#api-95598583ea38c8b66f28}
 
-[源码 compiler/context/session-model.el:657](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L657)
+[源码 compiler/context/session-model.el:658](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L658)
 
 ```el-signature
 class ModuleImportEdge
@@ -7830,7 +7876,7 @@ class ModuleImportEdge
 
 ## ModuleImportGuard · compiler/context/session-model.el {#api-1aabf849f3d7e55883f0}
 
-[源码 compiler/context/session-model.el:688](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L688)
+[源码 compiler/context/session-model.el:689](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L689)
 
 ```el-signature
 class ModuleImportGuard
@@ -7838,7 +7884,7 @@ class ModuleImportGuard
 
 ## NamedSlotIndex · compiler/context/session-model.el {#api-44db13d1f377f63f38dc}
 
-[源码 compiler/context/session-model.el:626](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L626)
+[源码 compiler/context/session-model.el:627](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L627)
 
 ```el-signature
 class NamedSlotIndex
@@ -7846,7 +7892,7 @@ class NamedSlotIndex
 
 ## NamespaceAttributeEntry · compiler/context/session-model.el {#api-6755f5b5a01679997da3}
 
-[源码 compiler/context/session-model.el:743](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L743)
+[源码 compiler/context/session-model.el:744](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L744)
 
 ```el-signature
 class NamespaceAttributeEntry
@@ -7854,7 +7900,7 @@ class NamespaceAttributeEntry
 
 ## NodeIdentityIndex · compiler/context/session-model.el {#api-c79764ddbc02db036a6a}
 
-[源码 compiler/context/session-model.el:138](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L138)
+[源码 compiler/context/session-model.el:139](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L139)
 
 ```el-signature
 class NodeIdentityIndex
@@ -7862,7 +7908,7 @@ class NodeIdentityIndex
 
 ## NodeIdentityValues · compiler/context/session-model.el {#api-1f7097a7c248281537ed}
 
-[源码 compiler/context/session-model.el:115](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L115)
+[源码 compiler/context/session-model.el:116](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L116)
 
 ```el-signature
 class NodeIdentityValues
@@ -7870,7 +7916,7 @@ class NodeIdentityValues
 
 ## ObjectLiteralPlan · compiler/context/session-model.el {#api-b41f4f72a0e4fc627239}
 
-[源码 compiler/context/session-model.el:362](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L362)
+[源码 compiler/context/session-model.el:363](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L363)
 
 ```el-signature
 class ObjectLiteralPlan
@@ -7878,7 +7924,7 @@ class ObjectLiteralPlan
 
 ## ParsedModule · compiler/context/session-model.el {#api-5aa091f7e03671b386c9}
 
-[源码 compiler/context/session-model.el:22](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L22)
+[源码 compiler/context/session-model.el:23](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L23)
 
 ```el-signature
 class ParsedModule
@@ -7886,7 +7932,7 @@ class ParsedModule
 
 ## PreprocessingRecord · compiler/context/session-model.el {#api-a9f7d778b703be01d3ad}
 
-[源码 compiler/context/session-model.el:487](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L487)
+[源码 compiler/context/session-model.el:488](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L488)
 
 ```el-signature
 class PreprocessingRecord
@@ -7894,7 +7940,7 @@ class PreprocessingRecord
 
 ## QuantityPreferenceEntry · compiler/context/session-model.el {#api-e2e4ba9db41e7afdb7ce}
 
-[源码 compiler/context/session-model.el:672](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L672)
+[源码 compiler/context/session-model.el:673](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L673)
 
 ```el-signature
 class QuantityPreferenceEntry
@@ -7902,7 +7948,7 @@ class QuantityPreferenceEntry
 
 ## SelectedDeclaration · compiler/context/session-model.el {#api-62fef99ab83f9a7c63a2}
 
-[源码 compiler/context/session-model.el:324](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L324)
+[源码 compiler/context/session-model.el:325](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L325)
 
 ```el-signature
 class SelectedDeclaration
@@ -7910,7 +7956,7 @@ class SelectedDeclaration
 
 ## SourceConversionAdmission · compiler/context/session-model.el {#api-b36bd0932470c0c3f3cb}
 
-[源码 compiler/context/session-model.el:428](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L428)
+[源码 compiler/context/session-model.el:429](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L429)
 
 ```el-signature
 class SourceConversionAdmission
@@ -7918,7 +7964,7 @@ class SourceConversionAdmission
 
 ## SourceExpressionTarget · compiler/context/session-model.el {#api-28b6fb10511ec0f19dff}
 
-[源码 compiler/context/session-model.el:391](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L391)
+[源码 compiler/context/session-model.el:392](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L392)
 
 ```el-signature
 class SourceExpressionTarget
@@ -7926,7 +7972,7 @@ class SourceExpressionTarget
 
 ## SourceExpressionTargetKind · compiler/context/session-model.el {#api-64561f58d5afac11ae58}
 
-[源码 compiler/context/session-model.el:388](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L388)
+[源码 compiler/context/session-model.el:389](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L389)
 
 ```el-signature
 data SourceExpressionTargetKind
@@ -7934,7 +7980,7 @@ data SourceExpressionTargetKind
 
 ## SourceModuleRecord · compiler/context/session-model.el {#api-a21c2049fcfa0af1cac5}
 
-[源码 compiler/context/session-model.el:452](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L452)
+[源码 compiler/context/session-model.el:453](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L453)
 
 ```el-signature
 class SourceModuleRecord
@@ -7942,7 +7988,7 @@ class SourceModuleRecord
 
 ## SourceSiteRecord · compiler/context/session-model.el {#api-7df6035c2fff0509012a}
 
-[源码 compiler/context/session-model.el:442](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L442)
+[源码 compiler/context/session-model.el:443](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L443)
 
 ```el-signature
 class SourceSiteRecord
@@ -7950,7 +7996,7 @@ class SourceSiteRecord
 
 ## StaticTypeEntry · compiler/context/session-model.el {#api-073e1ec8809610884cba}
 
-[源码 compiler/context/session-model.el:376](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L376)
+[源码 compiler/context/session-model.el:377](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L377)
 
 ```el-signature
 class StaticTypeEntry
@@ -7958,7 +8004,7 @@ class StaticTypeEntry
 
 ## SyntaxImportTarget · compiler/context/session-model.el {#api-35d38a8b070c95adf158}
 
-[源码 compiler/context/session-model.el:350](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L350)
+[源码 compiler/context/session-model.el:351](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L351)
 
 ```el-signature
 class SyntaxImportTarget
@@ -7966,7 +8012,7 @@ class SyntaxImportTarget
 
 ## TypeAliasEntry · compiler/context/session-model.el {#api-74bf532a028c9fec51e6}
 
-[源码 compiler/context/session-model.el:187](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L187)
+[源码 compiler/context/session-model.el:188](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L188)
 
 ```el-signature
 class TypeAliasEntry
@@ -7974,7 +8020,7 @@ class TypeAliasEntry
 
 ## UnsafeBlockObservation · compiler/context/session-model.el {#api-94eba750e286306396e1}
 
-[源码 compiler/context/session-model.el:664](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L664)
+[源码 compiler/context/session-model.el:665](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L665)
 
 ```el-signature
 class UnsafeBlockObservation
@@ -7982,7 +8028,7 @@ class UnsafeBlockObservation
 
 ## VomePair · compiler/context/session-model.el {#api-21f17d1e663f4ebb1765}
 
-[源码 compiler/context/session-model.el:474](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L474)
+[源码 compiler/context/session-model.el:475](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/context/session-model.el#L475)
 
 ```el-signature
 class VomePair
@@ -8174,7 +8220,7 @@ class StaticShapeMetadataImport extends ExecutionImport
 
 ## RequiredConditionResult · compiler/contracts/capability-session.el {#api-ad1a7a5e57c5b4411d07}
 
-[源码 compiler/contracts/capability-session.el:323](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/contracts/capability-session.el#L323)
+[源码 compiler/contracts/capability-session.el:322](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/contracts/capability-session.el#L322)
 
 ```el-signature
 class RequiredConditionResult
@@ -8182,7 +8228,7 @@ class RequiredConditionResult
 
 ## SourceDataBatchEntry · compiler/contracts/capability-session.el {#api-330a717125a83f069609}
 
-[源码 compiler/contracts/capability-session.el:776](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/contracts/capability-session.el#L776)
+[源码 compiler/contracts/capability-session.el:775](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/contracts/capability-session.el#L775)
 
 ```el-signature
 class SourceDataBatchEntry
@@ -8190,7 +8236,7 @@ class SourceDataBatchEntry
 
 ## SourceDataBatchRange · compiler/contracts/capability-session.el {#api-3d5176ef26c003dc4de6}
 
-[源码 compiler/contracts/capability-session.el:789](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/contracts/capability-session.el#L789)
+[源码 compiler/contracts/capability-session.el:788](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/contracts/capability-session.el#L788)
 
 ```el-signature
 class SourceDataBatchRange
@@ -8198,7 +8244,7 @@ class SourceDataBatchRange
 
 ## StaticExpressionResult · compiler/contracts/capability-session.el {#api-41b04abca47cc4688cec}
 
-[源码 compiler/contracts/capability-session.el:443](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/contracts/capability-session.el#L443)
+[源码 compiler/contracts/capability-session.el:442](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/contracts/capability-session.el#L442)
 
 ```el-signature
 class StaticExpressionResult
@@ -8524,6 +8570,14 @@ class ExceptionProgram
 class ExceptionState
 ```
 
+## FamilyGraphSection · compiler/contracts/family-graph-code.el {#api-ea7fc5dd5500d056089f}
+
+[源码 compiler/contracts/family-graph-code.el:13](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/contracts/family-graph-code.el#L13)
+
+```el-signature
+enum FamilyGraphSection
+```
+
 ## FamilyComponent · compiler/contracts/family-graph-state.el {#api-0848d0ef440ec6abdc34}
 
 [源码 compiler/contracts/family-graph-state.el:6](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/contracts/family-graph-state.el#L6)
@@ -8550,7 +8604,7 @@ class LexicalOrdinal
 
 ## NumericRepresentation · compiler/contracts/numeric-representation.el {#api-42af5b2d5a59de55419f}
 
-[源码 compiler/contracts/numeric-representation.el:17](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/contracts/numeric-representation.el#L17)
+[源码 compiler/contracts/numeric-representation.el:19](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/contracts/numeric-representation.el#L19)
 
 ```el-signature
 class NumericRepresentation
@@ -8558,7 +8612,7 @@ class NumericRepresentation
 
 ## NumericRepresentationKind · compiler/contracts/numeric-representation.el {#api-b797e9a81fab55095f41}
 
-[源码 compiler/contracts/numeric-representation.el:12](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/contracts/numeric-representation.el#L12)
+[源码 compiler/contracts/numeric-representation.el:14](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/contracts/numeric-representation.el#L14)
 
 ```el-signature
 enum NumericRepresentationKind
@@ -8566,7 +8620,7 @@ enum NumericRepresentationKind
 
 ## UnboundedNumericKind · compiler/contracts/numeric-representation.el {#api-3c834876c1a6c3ee1f80}
 
-[源码 compiler/contracts/numeric-representation.el:169](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/contracts/numeric-representation.el#L169)
+[源码 compiler/contracts/numeric-representation.el:172](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/contracts/numeric-representation.el#L172)
 
 ```el-signature
 enum UnboundedNumericKind
@@ -9630,7 +9684,7 @@ class BranchWitnessMark
 
 ## NestedPayload · compiler/data/data-lowering.el {#api-ebafede294cd8b149a7f}
 
-[源码 compiler/data/data-lowering.el:275](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/data/data-lowering.el#L275)
+[源码 compiler/data/data-lowering.el:407](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/data/data-lowering.el#L407)
 
 ```el-signature
 class NestedPayload
@@ -9638,7 +9692,7 @@ class NestedPayload
 
 ## PatternRejection · compiler/data/data-lowering.el {#api-a6228d1f53ebeacae512}
 
-[源码 compiler/data/data-lowering.el:283](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/data/data-lowering.el#L283)
+[源码 compiler/data/data-lowering.el:415](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/data/data-lowering.el#L415)
 
 ```el-signature
 class PatternRejection
@@ -9756,9 +9810,17 @@ class ConstructionFieldEvent
 class ConstructionPlan
 ```
 
+## ArgumentMatch · compiler/declarations/constructor-resolution.el {#api-480ff80b5c5e8741ab88}
+
+[源码 compiler/declarations/constructor-resolution.el:94](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/declarations/constructor-resolution.el#L94)
+
+```el-signature
+data ArgumentMatch
+```
+
 ## ConversionContract · compiler/declarations/constructor-resolution.el {#api-4bd4d5d8260b61f1ca4a}
 
-[源码 compiler/declarations/constructor-resolution.el:156](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/declarations/constructor-resolution.el#L156)
+[源码 compiler/declarations/constructor-resolution.el:179](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/declarations/constructor-resolution.el#L179)
 
 ```el-signature
 class ConversionContract
@@ -9766,15 +9828,23 @@ class ConversionContract
 
 ## ConversionContractKind · compiler/declarations/constructor-resolution.el {#api-983a30caec6b04725fb4}
 
-[源码 compiler/declarations/constructor-resolution.el:153](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/declarations/constructor-resolution.el#L153)
+[源码 compiler/declarations/constructor-resolution.el:176](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/declarations/constructor-resolution.el#L176)
 
 ```el-signature
 enum ConversionContractKind
 ```
 
+## ConversionRank · compiler/declarations/constructor-resolution.el {#api-7106f33248c765759030}
+
+[源码 compiler/declarations/constructor-resolution.el:92](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/declarations/constructor-resolution.el#L92)
+
+```el-signature
+enum ConversionRank
+```
+
 ## ImplicitConstructorCandidate · compiler/declarations/constructor-resolution.el {#api-7cb8edcb05763daab2ee}
 
-[源码 compiler/declarations/constructor-resolution.el:311](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/declarations/constructor-resolution.el#L311)
+[源码 compiler/declarations/constructor-resolution.el:339](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/declarations/constructor-resolution.el#L339)
 
 ```el-signature
 class ImplicitConstructorCandidate
@@ -9782,7 +9852,7 @@ class ImplicitConstructorCandidate
 
 ## ImplicitConversionPlan · compiler/declarations/constructor-resolution.el {#api-43aca9243eeb5098e9a7}
 
-[源码 compiler/declarations/constructor-resolution.el:28](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/declarations/constructor-resolution.el#L28)
+[源码 compiler/declarations/constructor-resolution.el:27](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/declarations/constructor-resolution.el#L27)
 
 ```el-signature
 data ImplicitConversionPlan
@@ -9790,7 +9860,7 @@ data ImplicitConversionPlan
 
 ## ParameterConversionPlan · compiler/declarations/constructor-resolution.el {#api-be18690ace46bf078626}
 
-[源码 compiler/declarations/constructor-resolution.el:298](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/declarations/constructor-resolution.el#L298)
+[源码 compiler/declarations/constructor-resolution.el:321](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/declarations/constructor-resolution.el#L321)
 
 ```el-signature
 class ParameterConversionPlan
@@ -9814,7 +9884,7 @@ class UnpublishedValueFunctions
 
 ## FactoryRewriteScope · compiler/declarations/factories.el {#api-62db284453e28c3b0c4a}
 
-[源码 compiler/declarations/factories.el:931](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/declarations/factories.el#L931)
+[源码 compiler/declarations/factories.el:930](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/declarations/factories.el#L930)
 
 ```el-signature
 class FactoryRewriteScope
@@ -9862,7 +9932,7 @@ class FactorySourcePreparation
 
 ## FactoryAnnotationCopy · compiler/declarations/factory/syntax.el {#api-2bbab6dc156f9a2fe626}
 
-[源码 compiler/declarations/factory/syntax.el:45](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/declarations/factory/syntax.el#L45)
+[源码 compiler/declarations/factory/syntax.el:43](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/declarations/factory/syntax.el#L43)
 
 ```el-signature
 class FactoryAnnotationCopy
@@ -9870,7 +9940,7 @@ class FactoryAnnotationCopy
 
 ## FactoryAnnotationMemo · compiler/declarations/factory/syntax.el {#api-dc33d8048e6a559eec17}
 
-[源码 compiler/declarations/factory/syntax.el:40](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/declarations/factory/syntax.el#L40)
+[源码 compiler/declarations/factory/syntax.el:38](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/declarations/factory/syntax.el#L38)
 
 ```el-signature
 class FactoryAnnotationMemo
@@ -9878,7 +9948,7 @@ class FactoryAnnotationMemo
 
 ## FactoryCopyScope · compiler/declarations/factory/syntax.el {#api-8127299bb0bdeced14ae}
 
-[源码 compiler/declarations/factory/syntax.el:406](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/declarations/factory/syntax.el#L406)
+[源码 compiler/declarations/factory/syntax.el:363](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/declarations/factory/syntax.el#L363)
 
 ```el-signature
 class FactoryCopyScope
@@ -11008,12 +11078,28 @@ class NativeFailurePolicy
 data NativeFailureValue
 ```
 
-## NativeCallbackCode · compiler/native/native-callback-code.el {#api-58b8fedafcb6bac63fdc}
+## NativeCallbackCode · compiler/native/native-callback-model.el {#api-0a1adeb464bf21642c31}
 
-[源码 compiler/native/native-callback-code.el:16](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/native/native-callback-code.el#L16)
+[源码 compiler/native/native-callback-model.el:14](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/native/native-callback-model.el#L14)
 
 ```el-signature
 class NativeCallbackCode
+```
+
+## CallbackInfoField · compiler/native/native-callbacks.el {#api-d619091c804dd3aeada5}
+
+[源码 compiler/native/native-callbacks.el:30](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/native/native-callbacks.el#L30)
+
+```el-signature
+class CallbackInfoField
+```
+
+## EligibleCallback · compiler/native/native-callbacks.el {#api-5e01c299befc171a773e}
+
+[源码 compiler/native/native-callbacks.el:37](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/native/native-callbacks.el#L37)
+
+```el-signature
+class EligibleCallback
 ```
 
 ## NativeMemberTransition · compiler/native/native-member-effects.el {#api-fd31a6347a7ad2ce9ff1}
@@ -11080,9 +11166,17 @@ class NativeIntegerRead
 class NativeMemberPost
 ```
 
+## NativeIntegerConversion · compiler/native/native-memory-domains.el {#api-74e7a6bb7aa9520f04b1}
+
+[源码 compiler/native/native-memory-domains.el:87](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/native/native-memory-domains.el#L87)
+
+```el-signature
+class NativeIntegerConversion
+```
+
 ## NativeMemberProjection · compiler/native/native-memory-domains.el {#api-20bedf4b5f491ddfe4fa}
 
-[源码 compiler/native/native-memory-domains.el:306](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/native/native-memory-domains.el#L306)
+[源码 compiler/native/native-memory-domains.el:316](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/native/native-memory-domains.el#L316)
 
 ```el-signature
 class NativeMemberProjection
@@ -11858,7 +11952,7 @@ class ResolvedReferenceSource
 
 ## CategoryCallSlot · compiler/ownership/references.el {#api-19b278528793fa211ea4}
 
-[源码 compiler/ownership/references.el:1132](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/ownership/references.el#L1132)
+[源码 compiler/ownership/references.el:1131](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/ownership/references.el#L1131)
 
 ```el-signature
 class CategoryCallSlot
@@ -11866,7 +11960,7 @@ class CategoryCallSlot
 
 ## NullableAssignmentBranch · compiler/ownership/references.el {#api-a1385fbe07311d1fdb9b}
 
-[源码 compiler/ownership/references.el:1566](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/ownership/references.el#L1566)
+[源码 compiler/ownership/references.el:1565](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/ownership/references.el#L1565)
 
 ```el-signature
 class NullableAssignmentBranch
@@ -11874,7 +11968,7 @@ class NullableAssignmentBranch
 
 ## UnionArgumentProtocol · compiler/ownership/references.el {#api-0732e760738b60899c46}
 
-[源码 compiler/ownership/references.el:72](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/ownership/references.el#L72)
+[源码 compiler/ownership/references.el:71](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/ownership/references.el#L71)
 
 ```el-signature
 enum UnionArgumentProtocol
@@ -11882,7 +11976,7 @@ enum UnionArgumentProtocol
 
 ## UnionCallArm · compiler/ownership/references.el {#api-0e785d323da3b4f14751}
 
-[源码 compiler/ownership/references.el:84](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/ownership/references.el#L84)
+[源码 compiler/ownership/references.el:83](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/ownership/references.el#L83)
 
 ```el-signature
 class UnionCallArm
@@ -11890,7 +11984,7 @@ class UnionCallArm
 
 ## UnionMember · compiler/ownership/references.el {#api-a0a5f0e5c448f2cee15d}
 
-[源码 compiler/ownership/references.el:117](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/ownership/references.el#L117)
+[源码 compiler/ownership/references.el:116](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/ownership/references.el#L116)
 
 ```el-signature
 class UnionMember
@@ -12066,7 +12160,7 @@ enum DocumentationCommentKind
 
 ## CompactQuantityPlan · compiler/parser/expressions.el {#api-cffee91859dfa5c8c7a6}
 
-[源码 compiler/parser/expressions.el:934](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/parser/expressions.el#L934)
+[源码 compiler/parser/expressions.el:936](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/parser/expressions.el#L936)
 
 ```el-signature
 class CompactQuantityPlan
@@ -12130,7 +12224,7 @@ class LexicalName
 
 ## BindingSite · compiler/parser/parser.el {#api-c55c0a04bac7e4a5f1b3}
 
-[源码 compiler/parser/parser.el:1601](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/parser/parser.el#L1601)
+[源码 compiler/parser/parser.el:1649](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/parser/parser.el#L1649)
 
 ```el-signature
 enum BindingSite
@@ -12226,7 +12320,7 @@ class Token
 
 ## FactoryShapePreparation · compiler/pipeline.el {#api-4bd50ee9340ecdc1c508}
 
-[源码 compiler/pipeline.el:526](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/pipeline.el#L526)
+[源码 compiler/pipeline.el:527](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/pipeline.el#L527)
 
 ```el-signature
 class FactoryShapePreparation
@@ -13140,39 +13234,23 @@ class IndexedQueryBranch
 
 ## NativeNumericConstructorInfo · compiler/proof/native-numeric.el {#api-7df291d6305affa8dbc6}
 
-[源码 compiler/proof/native-numeric.el:266](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/proof/native-numeric.el#L266)
+[源码 compiler/proof/native-numeric.el:83](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/proof/native-numeric.el#L83)
 
 ```el-signature
 class NativeNumericConstructorInfo
 ```
 
-## NativeNumericGroup · compiler/proof/native-numeric.el {#api-57ddcdef1f04cfc70b58}
-
-[源码 compiler/proof/native-numeric.el:206](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/proof/native-numeric.el#L206)
-
-```el-signature
-class NativeNumericGroup
-```
-
 ## NativeNumericKind · compiler/proof/native-numeric.el {#api-0b650011f2487b99e388}
 
-[源码 compiler/proof/native-numeric.el:21](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/proof/native-numeric.el#L21)
+[源码 compiler/proof/native-numeric.el:14](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/proof/native-numeric.el#L14)
 
 ```el-signature
 enum NativeNumericKind
 ```
 
-## NativeNumericMatch · compiler/proof/native-numeric.el {#api-aafabec7c6eacb82d7dd}
-
-[源码 compiler/proof/native-numeric.el:228](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/proof/native-numeric.el#L228)
-
-```el-signature
-class NativeNumericMatch
-```
-
 ## NativeNumericMember · compiler/proof/native-numeric.el {#api-1d8ec889a93fc476092e}
 
-[源码 compiler/proof/native-numeric.el:221](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/proof/native-numeric.el#L221)
+[源码 compiler/proof/native-numeric.el:69](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/proof/native-numeric.el#L69)
 
 ```el-signature
 class NativeNumericMember
@@ -13180,7 +13258,7 @@ class NativeNumericMember
 
 ## NativeNumericRuntimeTarget · compiler/proof/native-numeric.el {#api-1aa0995601fff7fccdd5}
 
-[源码 compiler/proof/native-numeric.el:259](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/proof/native-numeric.el#L259)
+[源码 compiler/proof/native-numeric.el:76](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/proof/native-numeric.el#L76)
 
 ```el-signature
 class NativeNumericRuntimeTarget
@@ -13188,23 +13266,15 @@ class NativeNumericRuntimeTarget
 
 ## NativeNumericSchema · compiler/proof/native-numeric.el {#api-c6990d67d766199c1b4d}
 
-[源码 compiler/proof/native-numeric.el:277](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/proof/native-numeric.el#L277)
+[源码 compiler/proof/native-numeric.el:94](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/proof/native-numeric.el#L94)
 
 ```el-signature
 class NativeNumericSchema
 ```
 
-## PendingRuntimeNumeric · compiler/proof/native-numeric.el {#api-b7933506490ec1360d38}
-
-[源码 compiler/proof/native-numeric.el:247](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/proof/native-numeric.el#L247)
-
-```el-signature
-class PendingRuntimeNumeric
-```
-
 ## ProofNativeNumeric · compiler/proof/native-numeric.el {#api-3d1aca813c98364c68d3}
 
-[源码 compiler/proof/native-numeric.el:442](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/proof/native-numeric.el#L442)
+[源码 compiler/proof/native-numeric.el:115](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/proof/native-numeric.el#L115)
 
 ```el-signature
 class ProofNativeNumeric
@@ -14204,7 +14274,7 @@ class SourceTypeIdentity
 
 ## SignatureBinder · compiler/proof/source-inference.el {#api-f2423a7b673d752153ed}
 
-[源码 compiler/proof/source-inference.el:27](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/proof/source-inference.el#L27)
+[源码 compiler/proof/source-inference.el:26](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/proof/source-inference.el#L26)
 
 ```el-signature
 class SignatureBinder
@@ -14212,7 +14282,7 @@ class SignatureBinder
 
 ## SignatureBinding · compiler/proof/source-inference.el {#api-27f516ecfd358107bd9f}
 
-[源码 compiler/proof/source-inference.el:22](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/proof/source-inference.el#L22)
+[源码 compiler/proof/source-inference.el:21](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/proof/source-inference.el#L21)
 
 ```el-signature
 class SignatureBinding
@@ -14220,7 +14290,7 @@ class SignatureBinding
 
 ## SignatureInference · compiler/proof/source-inference.el {#api-ad156b9eebbc9972960e}
 
-[源码 compiler/proof/source-inference.el:37](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/proof/source-inference.el#L37)
+[源码 compiler/proof/source-inference.el:36](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/proof/source-inference.el#L36)
 
 ```el-signature
 class SignatureInference
@@ -14228,7 +14298,7 @@ class SignatureInference
 
 ## SignatureType · compiler/proof/source-inference.el {#api-8eacda84170ec3b9517b}
 
-[源码 compiler/proof/source-inference.el:11](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/proof/source-inference.el#L11)
+[源码 compiler/proof/source-inference.el:10](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/proof/source-inference.el#L10)
 
 ```el-signature
 class SignatureType
@@ -14636,7 +14706,7 @@ class StructureViewCandidate
 
 ## ProofSourceCompiler · compiler/proof/source.el {#api-b394b7be3cab9833bad3}
 
-[源码 compiler/proof/source.el:106](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/proof/source.el#L106)
+[源码 compiler/proof/source.el:105](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/proof/source.el#L105)
 
 ```el-signature
 class ProofSourceCompiler
@@ -14644,7 +14714,7 @@ class ProofSourceCompiler
 
 ## NativeSyntaxModel · compiler/proof/syntax-model.el {#api-2e4b1811f4751c8e8af7}
 
-[源码 compiler/proof/syntax-model.el:46](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/proof/syntax-model.el#L46)
+[源码 compiler/proof/syntax-model.el:45](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/proof/syntax-model.el#L45)
 
 ```el-signature
 class NativeSyntaxModel
@@ -14652,7 +14722,7 @@ class NativeSyntaxModel
 
 ## PolicyBinding · compiler/proof/syntax-model.el {#api-63c4eae558d5857e93d6}
 
-[源码 compiler/proof/syntax-model.el:35](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/proof/syntax-model.el#L35)
+[源码 compiler/proof/syntax-model.el:34](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/proof/syntax-model.el#L34)
 
 ```el-signature
 class PolicyBinding
@@ -14660,7 +14730,7 @@ class PolicyBinding
 
 ## SyntaxModelLocal · compiler/proof/syntax-model.el {#api-1286d73c2f32ea7bd26e}
 
-[源码 compiler/proof/syntax-model.el:25](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/proof/syntax-model.el#L25)
+[源码 compiler/proof/syntax-model.el:24](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/proof/syntax-model.el#L24)
 
 ```el-signature
 class SyntaxModelLocal
@@ -17268,6 +17338,22 @@ data DeclarationCollectionState
 class SyntaxDeclarationCollection
 ```
 
+## ContractClause · compiler/syntax/declaration-payload.el {#api-3849744b89efc3d12b06}
+
+[源码 compiler/syntax/declaration-payload.el:232](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/syntax/declaration-payload.el#L232)
+
+```el-signature
+class ContractClause
+```
+
+## ContractClauseKind · compiler/syntax/declaration-payload.el {#api-5f1a9bc72c4fbdd2fb28}
+
+[源码 compiler/syntax/declaration-payload.el:230](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/syntax/declaration-payload.el#L230)
+
+```el-signature
+enum ContractClauseKind
+```
+
 ## ParameterValueConstraint · compiler/syntax/declaration-payload.el {#api-d6770d102114203c335b}
 
 [源码 compiler/syntax/declaration-payload.el:8](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/syntax/declaration-payload.el#L8)
@@ -17278,7 +17364,7 @@ class ParameterValueConstraint
 
 ## SyntaxCallable · compiler/syntax/declaration-payload.el {#api-18296408c1726350cc5e}
 
-[源码 compiler/syntax/declaration-payload.el:239](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/syntax/declaration-payload.el#L239)
+[源码 compiler/syntax/declaration-payload.el:254](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/syntax/declaration-payload.el#L254)
 
 ```el-signature
 class SyntaxCallable
@@ -17286,7 +17372,7 @@ class SyntaxCallable
 
 ## SyntaxCallableKind · compiler/syntax/declaration-payload.el {#api-063b7cde64f9558975fd}
 
-[源码 compiler/syntax/declaration-payload.el:230](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/syntax/declaration-payload.el#L230)
+[源码 compiler/syntax/declaration-payload.el:245](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/syntax/declaration-payload.el#L245)
 
 ```el-signature
 data SyntaxCallableKind
@@ -17294,7 +17380,7 @@ data SyntaxCallableKind
 
 ## SyntaxClass · compiler/syntax/declaration-payload.el {#api-5d663033da3b93569fd9}
 
-[源码 compiler/syntax/declaration-payload.el:278](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/syntax/declaration-payload.el#L278)
+[源码 compiler/syntax/declaration-payload.el:294](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/syntax/declaration-payload.el#L294)
 
 ```el-signature
 class SyntaxClass
@@ -17302,7 +17388,7 @@ class SyntaxClass
 
 ## SyntaxClassKind · compiler/syntax/declaration-payload.el {#api-87ff0b859e1ce6f2fc98}
 
-[源码 compiler/syntax/declaration-payload.el:273](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/syntax/declaration-payload.el#L273)
+[源码 compiler/syntax/declaration-payload.el:289](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/syntax/declaration-payload.el#L289)
 
 ```el-signature
 data SyntaxClassKind
@@ -17310,7 +17396,7 @@ data SyntaxClassKind
 
 ## SyntaxData · compiler/syntax/declaration-payload.el {#api-0ff8814b725dbdcb7e58}
 
-[源码 compiler/syntax/declaration-payload.el:265](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/syntax/declaration-payload.el#L265)
+[源码 compiler/syntax/declaration-payload.el:281](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/syntax/declaration-payload.el#L281)
 
 ```el-signature
 class SyntaxData
@@ -17318,7 +17404,7 @@ class SyntaxData
 
 ## SyntaxEnum · compiler/syntax/declaration-payload.el {#api-718333b8e5b32c80bc5b}
 
-[源码 compiler/syntax/declaration-payload.el:253](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/syntax/declaration-payload.el#L253)
+[源码 compiler/syntax/declaration-payload.el:269](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/syntax/declaration-payload.el#L269)
 
 ```el-signature
 class SyntaxEnum
@@ -17748,6 +17834,14 @@ class OwnerFreshSlot
 enum SelectedBranch
 ```
 
+## NodeCopyPolicy · compiler/syntax/node-metadata-copy.el {#api-3b0add12fa49775956c2}
+
+[源码 compiler/syntax/node-metadata-copy.el:54](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/syntax/node-metadata-copy.el#L54)
+
+```el-signature
+class NodeCopyPolicy
+```
+
 ## NodeSyntax · compiler/syntax/node-syntax.el {#api-e13aba5b0e68ca977a15}
 
 [源码 compiler/syntax/node-syntax.el:21](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/syntax/node-syntax.el#L21)
@@ -17900,6 +17994,14 @@ class SyntaxOptimizationRegion
 enum ParameterMode
 ```
 
+## ProofSyntaxTransport · compiler/syntax/proof-native-transport.el {#api-633ca156e6b9ce4546c0}
+
+[源码 compiler/syntax/proof-native-transport.el:11](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/syntax/proof-native-transport.el#L11)
+
+```el-signature
+data ProofSyntaxTransport
+```
+
 ## ScopeSyntaxCopy · compiler/syntax/scope-copy.el {#api-afd2cf68d3ad858e5c4b}
 
 [源码 compiler/syntax/scope-copy.el:9](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/syntax/scope-copy.el#L9)
@@ -17910,7 +18012,7 @@ class ScopeSyntaxCopy
 
 ## ExecutionEffectTarget · compiler/syntax/session-syntax.el {#api-56e7110940a04eec9aff}
 
-[源码 compiler/syntax/session-syntax.el:41](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/syntax/session-syntax.el#L41)
+[源码 compiler/syntax/session-syntax.el:38](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/syntax/session-syntax.el#L38)
 
 ```el-signature
 class ExecutionEffectTarget
@@ -17918,7 +18020,7 @@ class ExecutionEffectTarget
 
 ## ExecutionNeedsDomain · compiler/syntax/session-syntax.el {#api-391dc4c2928fc8bb3b7c}
 
-[源码 compiler/syntax/session-syntax.el:34](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/syntax/session-syntax.el#L34)
+[源码 compiler/syntax/session-syntax.el:31](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/syntax/session-syntax.el#L31)
 
 ```el-signature
 class ExecutionNeedsDomain
@@ -17926,7 +18028,7 @@ class ExecutionNeedsDomain
 
 ## ExecutionNeedsTarget · compiler/syntax/session-syntax.el {#api-3c3eaad80c08625fc7ca}
 
-[源码 compiler/syntax/session-syntax.el:30](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/syntax/session-syntax.el#L30)
+[源码 compiler/syntax/session-syntax.el:27](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/syntax/session-syntax.el#L27)
 
 ```el-signature
 class ExecutionNeedsTarget
@@ -17934,7 +18036,7 @@ class ExecutionNeedsTarget
 
 ## ExecutionSyntax · compiler/syntax/session-syntax.el {#api-41cf918b0b48eee999a4}
 
-[源码 compiler/syntax/session-syntax.el:48](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/syntax/session-syntax.el#L48)
+[源码 compiler/syntax/session-syntax.el:45](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/syntax/session-syntax.el#L45)
 
 ```el-signature
 class ExecutionSyntax
@@ -18478,7 +18580,7 @@ class SyntaxImport extends ExecutionImport
 
 ## SyntaxEvidencePolicy · compiler/syntax/syntax-identity-domain.el {#api-12bbace30520b6d2f810}
 
-[源码 compiler/syntax/syntax-identity-domain.el:7](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/syntax/syntax-identity-domain.el#L7)
+[源码 compiler/syntax/syntax-identity-domain.el:6](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/syntax/syntax-identity-domain.el#L6)
 
 ```el-signature
 data SyntaxEvidencePolicy
@@ -18486,7 +18588,7 @@ data SyntaxEvidencePolicy
 
 ## SyntaxIdentityDomain · compiler/syntax/syntax-identity-domain.el {#api-570a605a51f03aba3533}
 
-[源码 compiler/syntax/syntax-identity-domain.el:10](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/syntax/syntax-identity-domain.el#L10)
+[源码 compiler/syntax/syntax-identity-domain.el:9](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/syntax/syntax-identity-domain.el#L9)
 
 ```el-signature
 class SyntaxIdentityDomain
@@ -18562,14 +18664,6 @@ class DocumentationSyntax
 
 ```el-signature
 class PassiveSyntaxInterface
-```
-
-## ProofSyntaxTransport · compiler/syntax/syntax-payload.el {#api-d506f712cec6dd12fa04}
-
-[源码 compiler/syntax/syntax-payload.el:1713](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/syntax/syntax-payload.el#L1713)
-
-```el-signature
-data ProofSyntaxTransport
 ```
 
 ## QuoteBuilder · compiler/syntax/syntax-quote.el {#api-d2e7a50fa5b7f63064cc}
@@ -19004,6 +19098,78 @@ class NativeTypeAcceptanceAdapter
 class NativeTypeAcceptanceReceipt
 ```
 
+## CompilerFactQuery · compiler/types/representation-planner.el {#api-f64f4df6586afa3e90dc}
+
+[源码 compiler/types/representation-planner.el:149](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/types/representation-planner.el#L149)
+
+```el-signature
+class CompilerFactQuery implements FactQuery
+```
+
+## FactProvenance · compiler/types/representation-planner.el {#api-070d12f57d3b2d2ae3da}
+
+[源码 compiler/types/representation-planner.el:17](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/types/representation-planner.el#L17)
+
+```el-signature
+class FactProvenance
+```
+
+## PlanVerificationResult · compiler/types/representation-planner.el {#api-8817315cd7947b9c5bda}
+
+[源码 compiler/types/representation-planner.el:313](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/types/representation-planner.el#L313)
+
+```el-signature
+class PlanVerificationResult
+```
+
+## RecordedBounds · compiler/types/representation-planner.el {#api-6bd258c78072d6bce824}
+
+[源码 compiler/types/representation-planner.el:101](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/types/representation-planner.el#L101)
+
+```el-signature
+class RecordedBounds
+```
+
+## RecordedProof · compiler/types/representation-planner.el {#api-d4431b505a2dcab52c44}
+
+[源码 compiler/types/representation-planner.el:113](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/types/representation-planner.el#L113)
+
+```el-signature
+class RecordedProof
+```
+
+## RepresentationEvidence · compiler/types/representation-planner.el {#api-ea5ca8f67167ec332b5f}
+
+[源码 compiler/types/representation-planner.el:279](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/types/representation-planner.el#L279)
+
+```el-signature
+class RepresentationEvidence
+```
+
+## RepresentationPlanDecision · compiler/types/representation-planner.el {#api-fdda83a0140fb100f2b4}
+
+[源码 compiler/types/representation-planner.el:443](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/types/representation-planner.el#L443)
+
+```el-signature
+class RepresentationPlanDecision
+```
+
+## RepresentationPlannerRegistry · compiler/types/representation-planner.el {#api-5bba75e066060cc9b6a3}
+
+[源码 compiler/types/representation-planner.el:464](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/types/representation-planner.el#L464)
+
+```el-signature
+class RepresentationPlannerRegistry
+```
+
+## TrustGateResult · compiler/types/representation-planner.el {#api-2eabf46dcbfb8efd1344}
+
+[源码 compiler/types/representation-planner.el:51](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/types/representation-planner.el#L51)
+
+```el-signature
+class TrustGateResult
+```
+
 ## RepresentationTypeCache · compiler/types/representation-type-cache.el {#api-a7421e9f766d3ba38c2e}
 
 [源码 compiler/types/representation-type-cache.el:16](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/types/representation-type-cache.el#L16)
@@ -19182,7 +19348,7 @@ enum TypeChildOrder
 
 ## DataQueryPayload · compiler/types/type-query.el {#api-7a5a405c0ddf5e81ed80}
 
-[源码 compiler/types/type-query.el:3438](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/types/type-query.el#L3438)
+[源码 compiler/types/type-query.el:3439](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/types/type-query.el#L3439)
 
 ```el-signature
 class DataQueryPayload
@@ -19198,7 +19364,7 @@ class RegionQueryUnavailable
 
 ## ArrayTypeContext · compiler/types/type-reference.el {#api-292bce83f3343a2c6243}
 
-[源码 compiler/types/type-reference.el:139](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/types/type-reference.el#L139)
+[源码 compiler/types/type-reference.el:140](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/types/type-reference.el#L140)
 
 ```el-signature
 class ArrayTypeContext
@@ -22148,7 +22314,7 @@ class CryptoError extends Error
 
 ## DefaultHash · cryptography/hash.el {#api-715e1828144faba22a44}
 
-[源码 cryptography/hash.el:479](https://github.com/steve02081504/el/blob/master/src/stdlib/cryptography/hash.el#L479)
+[源码 cryptography/hash.el:459](https://github.com/steve02081504/el/blob/master/src/stdlib/cryptography/hash.el#L459)
 
 ```el-signature
 let DefaultHash: type
@@ -22156,7 +22322,7 @@ let DefaultHash: type
 
 ## Hash · cryptography/hash.el {#api-98f4e4ccf78448d089d8}
 
-[源码 cryptography/hash.el:74](https://github.com/steve02081504/el/blob/master/src/stdlib/cryptography/hash.el#L74)
+[源码 cryptography/hash.el:75](https://github.com/steve02081504/el/blob/master/src/stdlib/cryptography/hash.el#L75)
 
 ```el-signature
 fn Hash(exponent: Number = 8, radix: Number | nil_t = nil, unitDits: Number | nil_t = nil): type
@@ -22412,28 +22578,36 @@ class SchnorrSecp256k1SigningKey
 class Point
 ```
 
-## Sha256 · cryptography/sha256.el {#api-28654e697ead11eedf3d}
+## Sha2 · cryptography/sha2.el {#api-572bc25922eaf9578992}
 
-[源码 cryptography/sha256.el:104](https://github.com/steve02081504/el/blob/master/src/stdlib/cryptography/sha256.el#L104)
+[源码 cryptography/sha2.el:133](https://github.com/steve02081504/el/blob/master/src/stdlib/cryptography/sha2.el#L133)
 
 ```el-signature
-class Sha256
+class Sha2
 ```
 
-## Sha2Wide · cryptography/sha512.el {#api-e1e4bbdf5fb9e338564a}
+## Sha2Variant · cryptography/sha2.el {#api-1759af8b97f910a8beb4}
 
-[源码 cryptography/sha512.el:74](https://github.com/steve02081504/el/blob/master/src/stdlib/cryptography/sha512.el#L74)
+[源码 cryptography/sha2.el:11](https://github.com/steve02081504/el/blob/master/src/stdlib/cryptography/sha2.el#L11)
 
 ```el-signature
-class Sha2Wide
+enum Sha2Variant
+```
+
+## Sha256 · cryptography/sha256.el {#api-28654e697ead11eedf3d}
+
+[源码 cryptography/sha256.el:17](https://github.com/steve02081504/el/blob/master/src/stdlib/cryptography/sha256.el#L17)
+
+```el-signature
+class Sha256 extends @shared Sha2
 ```
 
 ## Sha512 · cryptography/sha512.el {#api-0151a80e58d1078bb011}
 
-[源码 cryptography/sha512.el:124](https://github.com/steve02081504/el/blob/master/src/stdlib/cryptography/sha512.el#L124)
+[源码 cryptography/sha512.el:8](https://github.com/steve02081504/el/blob/master/src/stdlib/cryptography/sha512.el#L8)
 
 ```el-signature
-class Sha512 extends @shared Sha2Wide
+class Sha512 extends @shared Sha2
 ```
 
 ## BackupKind · database/admin/backup-job.el {#api-b26c1d39f3d6b8768916}
@@ -23430,7 +23604,7 @@ class TransferCertificate
 
 ## DecodedStatistics · database/cluster/shard-rpc.el {#api-72b5077975c04cc2e0f3}
 
-[源码 database/cluster/shard-rpc.el:172](https://github.com/steve02081504/el/blob/master/src/stdlib/database/cluster/shard-rpc.el#L172)
+[源码 database/cluster/shard-rpc.el:171](https://github.com/steve02081504/el/blob/master/src/stdlib/database/cluster/shard-rpc.el#L171)
 
 ```el-signature
 class DecodedStatistics
@@ -23438,7 +23612,7 @@ class DecodedStatistics
 
 ## DistributedIndexCursor · database/cluster/shard-rpc.el {#api-18edcbc46d29111d0198}
 
-[源码 database/cluster/shard-rpc.el:828](https://github.com/steve02081504/el/blob/master/src/stdlib/database/cluster/shard-rpc.el#L828)
+[源码 database/cluster/shard-rpc.el:827](https://github.com/steve02081504/el/blob/master/src/stdlib/database/cluster/shard-rpc.el#L827)
 
 ```el-signature
 class DistributedIndexCursor extends @shared RowCursor
@@ -23446,7 +23620,7 @@ class DistributedIndexCursor extends @shared RowCursor
 
 ## DistributedProvider · database/cluster/shard-rpc.el {#api-f095061b1d5157779ae5}
 
-[源码 database/cluster/shard-rpc.el:657](https://github.com/steve02081504/el/blob/master/src/stdlib/database/cluster/shard-rpc.el#L657)
+[源码 database/cluster/shard-rpc.el:656](https://github.com/steve02081504/el/blob/master/src/stdlib/database/cluster/shard-rpc.el#L656)
 
 ```el-signature
 class DistributedProvider extends @shared RelationProvider
@@ -23454,7 +23628,7 @@ class DistributedProvider extends @shared RelationProvider
 
 ## DistributedShard · database/cluster/shard-rpc.el {#api-0662cfc8b8cfc30adec6}
 
-[源码 database/cluster/shard-rpc.el:638](https://github.com/steve02081504/el/blob/master/src/stdlib/database/cluster/shard-rpc.el#L638)
+[源码 database/cluster/shard-rpc.el:637](https://github.com/steve02081504/el/blob/master/src/stdlib/database/cluster/shard-rpc.el#L637)
 
 ```el-signature
 class DistributedShard
@@ -23462,7 +23636,7 @@ class DistributedShard
 
 ## RemoteShardCursor · database/cluster/shard-rpc.el {#api-367f2d2685615bca009b}
 
-[源码 database/cluster/shard-rpc.el:533](https://github.com/steve02081504/el/blob/master/src/stdlib/database/cluster/shard-rpc.el#L533)
+[源码 database/cluster/shard-rpc.el:532](https://github.com/steve02081504/el/blob/master/src/stdlib/database/cluster/shard-rpc.el#L532)
 
 ```el-signature
 class RemoteShardCursor extends @shared RowCursor
@@ -23470,7 +23644,7 @@ class RemoteShardCursor extends @shared RowCursor
 
 ## ServerCursor · database/cluster/shard-rpc.el {#api-4689d684c734a2312602}
 
-[源码 database/cluster/shard-rpc.el:296](https://github.com/steve02081504/el/blob/master/src/stdlib/database/cluster/shard-rpc.el#L296)
+[源码 database/cluster/shard-rpc.el:295](https://github.com/steve02081504/el/blob/master/src/stdlib/database/cluster/shard-rpc.el#L295)
 
 ```el-signature
 class ServerCursor
@@ -23478,7 +23652,7 @@ class ServerCursor
 
 ## ShardOp · database/cluster/shard-rpc.el {#api-2be744ac8348659bc616}
 
-[源码 database/cluster/shard-rpc.el:36](https://github.com/steve02081504/el/blob/master/src/stdlib/database/cluster/shard-rpc.el#L36)
+[源码 database/cluster/shard-rpc.el:35](https://github.com/steve02081504/el/blob/master/src/stdlib/database/cluster/shard-rpc.el#L35)
 
 ```el-signature
 enum ShardOp
@@ -23486,7 +23660,7 @@ enum ShardOp
 
 ## ShardRequest · database/cluster/shard-rpc.el {#api-ce5f94f42b8ab24bac30}
 
-[源码 database/cluster/shard-rpc.el:41](https://github.com/steve02081504/el/blob/master/src/stdlib/database/cluster/shard-rpc.el#L41)
+[源码 database/cluster/shard-rpc.el:40](https://github.com/steve02081504/el/blob/master/src/stdlib/database/cluster/shard-rpc.el#L40)
 
 ```el-signature
 class ShardRequest
@@ -23494,7 +23668,7 @@ class ShardRequest
 
 ## ShardResponse · database/cluster/shard-rpc.el {#api-2da1e2195e18120676be}
 
-[源码 database/cluster/shard-rpc.el:64](https://github.com/steve02081504/el/blob/master/src/stdlib/database/cluster/shard-rpc.el#L64)
+[源码 database/cluster/shard-rpc.el:63](https://github.com/steve02081504/el/blob/master/src/stdlib/database/cluster/shard-rpc.el#L63)
 
 ```el-signature
 class ShardResponse
@@ -23502,7 +23676,7 @@ class ShardResponse
 
 ## ShardScanService · database/cluster/shard-rpc.el {#api-a3f4ab794395950982d6}
 
-[源码 database/cluster/shard-rpc.el:340](https://github.com/steve02081504/el/blob/master/src/stdlib/database/cluster/shard-rpc.el#L340)
+[源码 database/cluster/shard-rpc.el:339](https://github.com/steve02081504/el/blob/master/src/stdlib/database/cluster/shard-rpc.el#L339)
 
 ```el-signature
 class ShardScanService
@@ -25818,7 +25992,7 @@ class StorageEnvelope
 
 ## RecordHeader · database/security/records.el {#api-a212413611b7658258eb}
 
-[源码 database/security/records.el:70](https://github.com/steve02081504/el/blob/master/src/stdlib/database/security/records.el#L70)
+[源码 database/security/records.el:68](https://github.com/steve02081504/el/blob/master/src/stdlib/database/security/records.el#L68)
 
 ```el-signature
 class RecordHeader
@@ -25826,7 +26000,7 @@ class RecordHeader
 
 ## SecureRecord · database/security/records.el {#api-a193133ebfa46b9deb92}
 
-[源码 database/security/records.el:113](https://github.com/steve02081504/el/blob/master/src/stdlib/database/security/records.el#L113)
+[源码 database/security/records.el:112](https://github.com/steve02081504/el/blob/master/src/stdlib/database/security/records.el#L112)
 
 ```el-signature
 class SecureRecord
@@ -25834,7 +26008,7 @@ class SecureRecord
 
 ## SecureRecordSession · database/security/records.el {#api-2ff5aa2d51ded2b3e1ef}
 
-[源码 database/security/records.el:126](https://github.com/steve02081504/el/blob/master/src/stdlib/database/security/records.el#L126)
+[源码 database/security/records.el:125](https://github.com/steve02081504/el/blob/master/src/stdlib/database/security/records.el#L125)
 
 ```el-signature
 class SecureRecordSession
@@ -27848,7 +28022,7 @@ class ClipboardSnapshot
 
 ## CredentialKey · desktop-automation/credential-model.el {#api-1eaa4fb5e16bcb671e28}
 
-[源码 desktop-automation/credential-model.el:25](https://github.com/steve02081504/el/blob/master/src/stdlib/desktop-automation/credential-model.el#L25)
+[源码 desktop-automation/credential-model.el:26](https://github.com/steve02081504/el/blob/master/src/stdlib/desktop-automation/credential-model.el#L26)
 
 ```el-signature
 class CredentialKey
@@ -27856,7 +28030,7 @@ class CredentialKey
 
 ## CredentialPrompt · desktop-automation/credential-model.el {#api-96b59c212db75411683a}
 
-[源码 desktop-automation/credential-model.el:23](https://github.com/steve02081504/el/blob/master/src/stdlib/desktop-automation/credential-model.el#L23)
+[源码 desktop-automation/credential-model.el:24](https://github.com/steve02081504/el/blob/master/src/stdlib/desktop-automation/credential-model.el#L24)
 
 ```el-signature
 enum CredentialPrompt
@@ -27864,7 +28038,7 @@ enum CredentialPrompt
 
 ## CredentialResult · desktop-automation/credential-model.el {#api-65382ebb237554385e39}
 
-[源码 desktop-automation/credential-model.el:110](https://github.com/steve02081504/el/blob/master/src/stdlib/desktop-automation/credential-model.el#L110)
+[源码 desktop-automation/credential-model.el:111](https://github.com/steve02081504/el/blob/master/src/stdlib/desktop-automation/credential-model.el#L111)
 
 ```el-signature
 class CredentialResult
@@ -27872,7 +28046,7 @@ class CredentialResult
 
 ## CredentialSecret · desktop-automation/credential-model.el {#api-941b72941438a4687de0}
 
-[源码 desktop-automation/credential-model.el:55](https://github.com/steve02081504/el/blob/master/src/stdlib/desktop-automation/credential-model.el#L55)
+[源码 desktop-automation/credential-model.el:56](https://github.com/steve02081504/el/blob/master/src/stdlib/desktop-automation/credential-model.el#L56)
 
 ```el-signature
 class CredentialSecret
@@ -27880,7 +28054,7 @@ class CredentialSecret
 
 ## CredentialStatus · desktop-automation/credential-model.el {#api-45dd276fadab778afbde}
 
-[源码 desktop-automation/credential-model.el:22](https://github.com/steve02081504/el/blob/master/src/stdlib/desktop-automation/credential-model.el#L22)
+[源码 desktop-automation/credential-model.el:23](https://github.com/steve02081504/el/blob/master/src/stdlib/desktop-automation/credential-model.el#L23)
 
 ```el-signature
 enum CredentialStatus
@@ -30278,7 +30452,7 @@ enum RegisterEffect
 
 ## DeviceAbi · devices/requests.el {#api-5cba0ca7413878c71220}
 
-[源码 devices/requests.el:108](https://github.com/steve02081504/el/blob/master/src/stdlib/devices/requests.el#L108)
+[源码 devices/requests.el:98](https://github.com/steve02081504/el/blob/master/src/stdlib/devices/requests.el#L98)
 
 ```el-signature
 class DeviceAbi
@@ -30294,7 +30468,7 @@ enum DeviceByteOrder
 
 ## DeviceCancellation · devices/requests.el {#api-3814cfc279046ecefe06}
 
-[源码 devices/requests.el:125](https://github.com/steve02081504/el/blob/master/src/stdlib/devices/requests.el#L125)
+[源码 devices/requests.el:115](https://github.com/steve02081504/el/blob/master/src/stdlib/devices/requests.el#L115)
 
 ```el-signature
 class DeviceCancellation
@@ -30318,7 +30492,7 @@ class DeviceLayout
 
 ## DeviceOperation · devices/requests.el {#api-35d72260d999060f1c36}
 
-[源码 devices/requests.el:161](https://github.com/steve02081504/el/blob/master/src/stdlib/devices/requests.el#L161)
+[源码 devices/requests.el:151](https://github.com/steve02081504/el/blob/master/src/stdlib/devices/requests.el#L151)
 
 ```el-signature
 fn DeviceOperation(element: type): type
@@ -30326,7 +30500,7 @@ fn DeviceOperation(element: type): type
 
 ## DeviceReply · devices/requests.el {#api-1731688eb8c5099abcff}
 
-[源码 devices/requests.el:150](https://github.com/steve02081504/el/blob/master/src/stdlib/devices/requests.el#L150)
+[源码 devices/requests.el:140](https://github.com/steve02081504/el/blob/master/src/stdlib/devices/requests.el#L140)
 
 ```el-signature
 fn DeviceReply(element: type): type
@@ -30334,7 +30508,7 @@ fn DeviceReply(element: type): type
 
 ## DeviceRequest · devices/requests.el {#api-032f27c0cc077093af32}
 
-[源码 devices/requests.el:180](https://github.com/steve02081504/el/blob/master/src/stdlib/devices/requests.el#L180)
+[源码 devices/requests.el:170](https://github.com/steve02081504/el/blob/master/src/stdlib/devices/requests.el#L170)
 
 ```el-signature
 fn DeviceRequest(input: type, output: type): type
@@ -30350,7 +30524,7 @@ enum DeviceRequestStatus
 
 ## DeviceTransfer · devices/requests.el {#api-f805a3899693b8826dbd}
 
-[源码 devices/requests.el:139](https://github.com/steve02081504/el/blob/master/src/stdlib/devices/requests.el#L139)
+[源码 devices/requests.el:129](https://github.com/steve02081504/el/blob/master/src/stdlib/devices/requests.el#L129)
 
 ```el-signature
 class DeviceTransfer
@@ -30442,6 +30616,14 @@ class ScreenStartupFailure
 class ScreenState
 ```
 
+## OoxmlPart · documents/content.el {#api-359f8c1e121413e2342b}
+
+[源码 documents/content.el:10](https://github.com/steve02081504/el/blob/master/src/stdlib/documents/content.el#L10)
+
+```el-signature
+class OoxmlPart
+```
+
 ## DocumentParagraph · documents/document.el {#api-0511446b058b14e2d2b9}
 
 [源码 documents/document.el:7](https://github.com/steve02081504/el/blob/master/src/stdlib/documents/document.el#L7)
@@ -30484,7 +30666,7 @@ enum OfficeFormat
 
 ## OfficePackage · documents/package.el {#api-7fca6822013b6b181832}
 
-[源码 documents/package.el:81](https://github.com/steve02081504/el/blob/master/src/stdlib/documents/package.el#L81)
+[源码 documents/package.el:83](https://github.com/steve02081504/el/blob/master/src/stdlib/documents/package.el#L83)
 
 ```el-signature
 class OfficePackage
@@ -30492,7 +30674,7 @@ class OfficePackage
 
 ## OfficePackageFileFormat · documents/package.el {#api-68dad8c15250ce6c8f6e}
 
-[源码 documents/package.el:186](https://github.com/steve02081504/el/blob/master/src/stdlib/documents/package.el#L186)
+[源码 documents/package.el:188](https://github.com/steve02081504/el/blob/master/src/stdlib/documents/package.el#L188)
 
 ```el-signature
 class OfficePackageFileFormat
@@ -30500,7 +30682,7 @@ class OfficePackageFileFormat
 
 ## OfficePartReader · documents/package.el {#api-3738a99c4aceb665d27b}
 
-[源码 documents/package.el:134](https://github.com/steve02081504/el/blob/master/src/stdlib/documents/package.el#L134)
+[源码 documents/package.el:136](https://github.com/steve02081504/el/blob/master/src/stdlib/documents/package.el#L136)
 
 ```el-signature
 class OfficePartReader
@@ -30508,7 +30690,7 @@ class OfficePartReader
 
 ## CellValue · documents/workbook-model.el {#api-fc76f3c1c0220723677a}
 
-[源码 documents/workbook-model.el:31](https://github.com/steve02081504/el/blob/master/src/stdlib/documents/workbook-model.el#L31)
+[源码 documents/workbook-model.el:30](https://github.com/steve02081504/el/blob/master/src/stdlib/documents/workbook-model.el#L30)
 
 ```el-signature
 data CellValue
@@ -30518,7 +30700,7 @@ data CellValue
 
 ## SharedFormulaRange · documents/workbook-model.el {#api-dcfc32d1bdda9f81920e}
 
-[源码 documents/workbook-model.el:179](https://github.com/steve02081504/el/blob/master/src/stdlib/documents/workbook-model.el#L179)
+[源码 documents/workbook-model.el:178](https://github.com/steve02081504/el/blob/master/src/stdlib/documents/workbook-model.el#L178)
 
 ```el-signature
 class SharedFormulaRange
@@ -30526,7 +30708,7 @@ class SharedFormulaRange
 
 ## SpreadsheetCell · documents/workbook-model.el {#api-fd078147726fe6435111}
 
-[源码 documents/workbook-model.el:87](https://github.com/steve02081504/el/blob/master/src/stdlib/documents/workbook-model.el#L87)
+[源码 documents/workbook-model.el:86](https://github.com/steve02081504/el/blob/master/src/stdlib/documents/workbook-model.el#L86)
 
 ```el-signature
 class SpreadsheetCell
@@ -30534,7 +30716,7 @@ class SpreadsheetCell
 
 ## Workbook · documents/workbook-model.el {#api-a3eabcfcfd35fc660af4}
 
-[源码 documents/workbook-model.el:124](https://github.com/steve02081504/el/blob/master/src/stdlib/documents/workbook-model.el#L124)
+[源码 documents/workbook-model.el:123](https://github.com/steve02081504/el/blob/master/src/stdlib/documents/workbook-model.el#L123)
 
 ```el-signature
 class Workbook
@@ -30542,7 +30724,7 @@ class Workbook
 
 ## Worksheet · documents/workbook-model.el {#api-2a2776a35e533aff0f87}
 
-[源码 documents/workbook-model.el:110](https://github.com/steve02081504/el/blob/master/src/stdlib/documents/workbook-model.el#L110)
+[源码 documents/workbook-model.el:109](https://github.com/steve02081504/el/blob/master/src/stdlib/documents/workbook-model.el#L109)
 
 ```el-signature
 class Worksheet
@@ -30552,7 +30734,7 @@ class Worksheet
 
 ## XlsxRow · documents/workbook-model.el {#api-c547deea74257ff7c8a1}
 
-[源码 documents/workbook-model.el:337](https://github.com/steve02081504/el/blob/master/src/stdlib/documents/workbook-model.el#L337)
+[源码 documents/workbook-model.el:336](https://github.com/steve02081504/el/blob/master/src/stdlib/documents/workbook-model.el#L336)
 
 ```el-signature
 class XlsxRow
@@ -30560,7 +30742,7 @@ class XlsxRow
 
 ## XlsxSharedFormula · documents/workbook-model.el {#api-8bfea3856b80a069b964}
 
-[源码 documents/workbook-model.el:46](https://github.com/steve02081504/el/blob/master/src/stdlib/documents/workbook-model.el#L46)
+[源码 documents/workbook-model.el:45](https://github.com/steve02081504/el/blob/master/src/stdlib/documents/workbook-model.el#L45)
 
 ```el-signature
 class XlsxSharedFormula
@@ -30570,7 +30752,7 @@ class XlsxSharedFormula
 
 ## XlsxSharedFormulaGroups · documents/workbook-model.el {#api-254db4b84c206db12be2}
 
-[源码 documents/workbook-model.el:191](https://github.com/steve02081504/el/blob/master/src/stdlib/documents/workbook-model.el#L191)
+[源码 documents/workbook-model.el:190](https://github.com/steve02081504/el/blob/master/src/stdlib/documents/workbook-model.el#L190)
 
 ```el-signature
 class XlsxSharedFormulaGroups
@@ -30676,7 +30858,7 @@ class XlsxRowReader
 
 ## OfficeElement · documents/xml.el {#api-eaab2ebc1e0e41af9b3e}
 
-[源码 documents/xml.el:67](https://github.com/steve02081504/el/blob/master/src/stdlib/documents/xml.el#L67)
+[源码 documents/xml.el:68](https://github.com/steve02081504/el/blob/master/src/stdlib/documents/xml.el#L68)
 
 ```el-signature
 class OfficeElement
@@ -30770,6 +30952,14 @@ class AllocationError extends Error
 class CompileError extends Error
 ```
 
+## DomainError · errors/index.el {#api-5a8fb00a531b45912f20}
+
+[源码 errors/index.el:50](https://github.com/steve02081504/el/blob/master/src/stdlib/errors/index.el#L50)
+
+```el-signature
+class DomainError extends Error
+```
+
 ## EncodingError · errors/index.el {#api-7999111b7b234f9189ca}
 
 [源码 errors/index.el:40](https://github.com/steve02081504/el/blob/master/src/stdlib/errors/index.el#L40)
@@ -30784,6 +30974,14 @@ class EncodingError extends Error
 
 ```el-signature
 class MatchError extends Error
+```
+
+## PrecisionError · errors/index.el {#api-231405e4dd52397df665}
+
+[源码 errors/index.el:55](https://github.com/steve02081504/el/blob/master/src/stdlib/errors/index.el#L55)
+
+```el-signature
+class PrecisionError extends Error
 ```
 
 ## RangeError · errors/index.el {#api-390eebbefb11a3fdc270}
@@ -30995,7 +31193,7 @@ enum ClassIndexProjection
 [源码 execution/compute/numeric-map.el:116](https://github.com/steve02081504/el/blob/master/src/stdlib/execution/compute/numeric-map.el#L116)
 
 ```el-signature
-fn DitFloatKernel(sign_dits = 1, fraction_dits = 0, exponent_dits = 0, exponent_bias = 0, min = nil, max = nil, overflow = "ub"): type
+fn DitFloatKernel(sign_dits = 1, fraction_dits = 0, exponent_dits = 0, exponent_bias = 0, overflow = "ub"): type
 ```
 
 ## DitIntKernel · execution/compute/numeric-map.el {#api-7b6544dcdb7718e5cde0}
@@ -31003,7 +31201,7 @@ fn DitFloatKernel(sign_dits = 1, fraction_dits = 0, exponent_dits = 0, exponent_
 [源码 execution/compute/numeric-map.el:113](https://github.com/steve02081504/el/blob/master/src/stdlib/execution/compute/numeric-map.el#L113)
 
 ```el-signature
-fn DitIntKernel(digits = 0, signed = f, min = nil, max = nil, overflow = "ub"): type
+fn DitIntKernel(digits = 0, signed = f, overflow = "ub"): type
 ```
 
 ## NumberKernel · execution/compute/numeric-map.el {#api-47326b0cacb34f4f1d1f}
@@ -32344,7 +32542,7 @@ class FileOperationResolution
 
 ## DeviceExportGrant · filesystem/device-export.el {#api-3b4ddb010d7a2d0335c5}
 
-[源码 filesystem/device-export.el:235](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/device-export.el#L235)
+[源码 filesystem/device-export.el:241](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/device-export.el#L241)
 
 ```el-signature
 class DeviceExportGrant
@@ -32352,7 +32550,7 @@ class DeviceExportGrant
 
 ## DeviceExportProvider · filesystem/device-export.el {#api-78ef436e49aeec9aabed}
 
-[源码 filesystem/device-export.el:105](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/device-export.el#L105)
+[源码 filesystem/device-export.el:111](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/device-export.el#L111)
 
 ```el-signature
 class DeviceExportProvider
@@ -32360,7 +32558,7 @@ class DeviceExportProvider
 
 ## DeviceExportRoute · filesystem/device-export.el {#api-40a149b08905103a4536}
 
-[源码 filesystem/device-export.el:69](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/device-export.el#L69)
+[源码 filesystem/device-export.el:70](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/device-export.el#L70)
 
 ```el-signature
 class DeviceExportRoute
@@ -32368,7 +32566,7 @@ class DeviceExportRoute
 
 ## DeviceReader · filesystem/device-export.el {#api-f9a795742d2c211f804b}
 
-[源码 filesystem/device-export.el:81](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/device-export.el#L81)
+[源码 filesystem/device-export.el:82](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/device-export.el#L82)
 
 ```el-signature
 class DeviceReader extends FileReaderSource
@@ -32376,7 +32574,7 @@ class DeviceReader extends FileReaderSource
 
 ## EvilProvider · filesystem/evil-provider.el {#api-595db7759cfb5ac8bbba}
 
-[源码 filesystem/evil-provider.el:62](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/evil-provider.el#L62)
+[源码 filesystem/evil-provider.el:63](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/evil-provider.el#L63)
 
 ```el-signature
 class EvilProvider
@@ -32384,7 +32582,7 @@ class EvilProvider
 
 ## FileProvider · filesystem/file-provider.el {#api-413d6623b616d720d945}
 
-[源码 filesystem/file-provider.el:220](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/file-provider.el#L220)
+[源码 filesystem/file-provider.el:235](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/file-provider.el#L235)
 
 ```el-signature
 class FileProvider
@@ -32392,7 +32590,7 @@ class FileProvider
 
 ## FtpProvider · filesystem/ftp-provider.el {#api-75c2489e33bc06f5e7f6}
 
-[源码 filesystem/ftp-provider.el:74](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/ftp-provider.el#L74)
+[源码 filesystem/ftp-provider.el:75](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/ftp-provider.el#L75)
 
 ```el-signature
 class FtpProvider
@@ -32408,7 +32606,7 @@ class FtpControl
 
 ## HttpProvider · filesystem/http-provider.el {#api-17c1905e0aedc0043c18}
 
-[源码 filesystem/http-provider.el:60](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/http-provider.el#L60)
+[源码 filesystem/http-provider.el:61](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/http-provider.el#L61)
 
 ```el-signature
 class HttpProvider
@@ -32432,7 +32630,7 @@ class HttpFileReaderSource extends FileReaderSource
 
 ## FileReference · filesystem/model.el {#api-16fe87d98247ac831ace}
 
-[源码 filesystem/model.el:111](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/model.el#L111)
+[源码 filesystem/model.el:112](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/model.el#L112)
 
 ```el-signature
 class FileReference extends TextOperand
@@ -32442,7 +32640,7 @@ class FileReference extends TextOperand
 
 ## FileSystemContext · filesystem/model.el {#api-c9a84e452371f1003179}
 
-[源码 filesystem/model.el:218](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/model.el#L218)
+[源码 filesystem/model.el:207](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/model.el#L207)
 
 ```el-signature
 class FileSystemContext
@@ -32450,7 +32648,7 @@ class FileSystemContext
 
 ## FileSystemError · filesystem/model.el {#api-f107c055c9e6e7597652}
 
-[源码 filesystem/model.el:21](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/model.el#L21)
+[源码 filesystem/model.el:22](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/model.el#L22)
 
 ```el-signature
 class FileSystemError extends Error
@@ -32458,7 +32656,7 @@ class FileSystemError extends Error
 
 ## Location · filesystem/model.el {#api-547a9b261b17d994f444}
 
-[源码 filesystem/model.el:119](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/model.el#L119)
+[源码 filesystem/model.el:120](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/model.el#L120)
 
 ```el-signature
 class Location extends TextOperand
@@ -32466,7 +32664,7 @@ class Location extends TextOperand
 
 ## ProviderRegistration · filesystem/model.el {#api-1377928886dbe891a307}
 
-[源码 filesystem/model.el:63](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/model.el#L63)
+[源码 filesystem/model.el:64](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/model.el#L64)
 
 ```el-signature
 class ProviderRegistration
@@ -32488,9 +32686,17 @@ class NativeFileReaderSource extends FileReaderSource
 class NativeFileWriterSource extends FileWriterSource
 ```
 
+## ProviderOperation · filesystem/provider-operations.el {#api-40deae9fbc792be14743}
+
+[源码 filesystem/provider-operations.el:4](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/provider-operations.el#L4)
+
+```el-signature
+class ProviderOperation
+```
+
 ## PrivateRandomFileSystem · filesystem/random-file.el {#api-e1f95c660f660a0447cc}
 
-[源码 filesystem/random-file.el:47](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/random-file.el#L47)
+[源码 filesystem/random-file.el:48](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/random-file.el#L48)
 
 ```el-signature
 class PrivateRandomFileSystem
@@ -32550,7 +32756,7 @@ enum ReadProtectionState
 
 ## FileReader · filesystem/reader.el {#api-3152ff28a38c0533af33}
 
-[源码 filesystem/reader.el:111](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/reader.el#L111)
+[源码 filesystem/reader.el:112](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/reader.el#L112)
 
 ```el-signature
 class FileReader
@@ -32560,7 +32766,7 @@ class FileReader
 
 ## FileReaderCloseReceipt · filesystem/reader.el {#api-0ee449b0586c6d126fc8}
 
-[源码 filesystem/reader.el:24](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/reader.el#L24)
+[源码 filesystem/reader.el:25](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/reader.el#L25)
 
 ```el-signature
 class FileReaderCloseReceipt
@@ -32568,7 +32774,7 @@ class FileReaderCloseReceipt
 
 ## FileReaderCloseState · filesystem/reader.el {#api-8ac77064ec660f534edc}
 
-[源码 filesystem/reader.el:17](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/reader.el#L17)
+[源码 filesystem/reader.el:18](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/reader.el#L18)
 
 ```el-signature
 enum FileReaderCloseState
@@ -32576,7 +32782,7 @@ enum FileReaderCloseState
 
 ## FileReaderSource · filesystem/reader.el {#api-c93170a66b8c3c024897}
 
-[源码 filesystem/reader.el:44](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/reader.el#L44)
+[源码 filesystem/reader.el:45](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/reader.el#L45)
 
 ```el-signature
 class FileReaderSource
@@ -32584,7 +32790,7 @@ class FileReaderSource
 
 ## RegistryAddress · filesystem/registry-provider.el {#api-63f81ee4615c96536eb9}
 
-[源码 filesystem/registry-provider.el:18](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/registry-provider.el#L18)
+[源码 filesystem/registry-provider.el:19](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/registry-provider.el#L19)
 
 ```el-signature
 class RegistryAddress
@@ -32592,7 +32798,7 @@ class RegistryAddress
 
 ## RegistryProvider · filesystem/registry-provider.el {#api-d5b6a3f86572e945b8d0}
 
-[源码 filesystem/registry-provider.el:114](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/registry-provider.el#L114)
+[源码 filesystem/registry-provider.el:115](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/registry-provider.el#L115)
 
 ```el-signature
 class RegistryProvider
@@ -32626,7 +32832,7 @@ class FileWatcher
 
 ## FileWriter · filesystem/writer.el {#api-4abf891ad64ec031618d}
 
-[源码 filesystem/writer.el:80](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/writer.el#L80)
+[源码 filesystem/writer.el:81](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/writer.el#L81)
 
 ```el-signature
 class FileWriter
@@ -32634,7 +32840,7 @@ class FileWriter
 
 ## FileWriterCloseReceipt · filesystem/writer.el {#api-280801d1f5d1cf7cac27}
 
-[源码 filesystem/writer.el:25](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/writer.el#L25)
+[源码 filesystem/writer.el:26](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/writer.el#L26)
 
 ```el-signature
 class FileWriterCloseReceipt
@@ -32642,7 +32848,7 @@ class FileWriterCloseReceipt
 
 ## FileWriterCloseState · filesystem/writer.el {#api-68062e88a313802e0208}
 
-[源码 filesystem/writer.el:22](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/writer.el#L22)
+[源码 filesystem/writer.el:23](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/writer.el#L23)
 
 ```el-signature
 enum FileWriterCloseState
@@ -32650,7 +32856,7 @@ enum FileWriterCloseState
 
 ## FileWriterSource · filesystem/writer.el {#api-8f4a7524ce5861c816f9}
 
-[源码 filesystem/writer.el:43](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/writer.el#L43)
+[源码 filesystem/writer.el:44](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/writer.el#L44)
 
 ```el-signature
 class FileWriterSource
@@ -32658,7 +32864,7 @@ class FileWriterSource
 
 ## AbiArguments · foreign-functions/abi.el {#api-69e3253ededec3fc60b4}
 
-[源码 foreign-functions/abi.el:616](https://github.com/steve02081504/el/blob/master/src/stdlib/foreign-functions/abi.el#L616)
+[源码 foreign-functions/abi.el:617](https://github.com/steve02081504/el/blob/master/src/stdlib/foreign-functions/abi.el#L617)
 
 ```el-signature
 class AbiArguments
@@ -32666,7 +32872,7 @@ class AbiArguments
 
 ## AbiCatalog · foreign-functions/abi.el {#api-47cbe7d8557d106f7607}
 
-[源码 foreign-functions/abi.el:807](https://github.com/steve02081504/el/blob/master/src/stdlib/foreign-functions/abi.el#L807)
+[源码 foreign-functions/abi.el:808](https://github.com/steve02081504/el/blob/master/src/stdlib/foreign-functions/abi.el#L808)
 
 ```el-signature
 class AbiCatalog
@@ -32674,7 +32880,7 @@ class AbiCatalog
 
 ## AbiDescriptor · foreign-functions/abi.el {#api-ff07b3d894f75d019296}
 
-[源码 foreign-functions/abi.el:648](https://github.com/steve02081504/el/blob/master/src/stdlib/foreign-functions/abi.el#L648)
+[源码 foreign-functions/abi.el:649](https://github.com/steve02081504/el/blob/master/src/stdlib/foreign-functions/abi.el#L649)
 
 ```el-signature
 class AbiDescriptor
@@ -32738,7 +32944,7 @@ class CallFramePlan
 
 ## CleanupCatalog · foreign-functions/abi.el {#api-fc84c84ce54779937b90}
 
-[源码 foreign-functions/abi.el:641](https://github.com/steve02081504/el/blob/master/src/stdlib/foreign-functions/abi.el#L641)
+[源码 foreign-functions/abi.el:642](https://github.com/steve02081504/el/blob/master/src/stdlib/foreign-functions/abi.el#L642)
 
 ```el-signature
 class CleanupCatalog
@@ -32746,7 +32952,7 @@ class CleanupCatalog
 
 ## ForeignAbiArgumentExport · foreign-functions/abi.el {#api-745c24be72f6c480638a}
 
-[源码 foreign-functions/abi.el:909](https://github.com/steve02081504/el/blob/master/src/stdlib/foreign-functions/abi.el#L909)
+[源码 foreign-functions/abi.el:910](https://github.com/steve02081504/el/blob/master/src/stdlib/foreign-functions/abi.el#L910)
 
 ```el-signature
 class ForeignAbiArgumentExport
@@ -32754,7 +32960,7 @@ class ForeignAbiArgumentExport
 
 ## ForeignAbiBatchExport · foreign-functions/abi.el {#api-7e1618dddb9bd2636706}
 
-[源码 foreign-functions/abi.el:1012](https://github.com/steve02081504/el/blob/master/src/stdlib/foreign-functions/abi.el#L1012)
+[源码 foreign-functions/abi.el:1013](https://github.com/steve02081504/el/blob/master/src/stdlib/foreign-functions/abi.el#L1013)
 
 ```el-signature
 class ForeignAbiBatchExport
@@ -32762,7 +32968,7 @@ class ForeignAbiBatchExport
 
 ## ForeignAbiFacts · foreign-functions/abi.el {#api-c0567c76c351263fc09b}
 
-[源码 foreign-functions/abi.el:890](https://github.com/steve02081504/el/blob/master/src/stdlib/foreign-functions/abi.el#L890)
+[源码 foreign-functions/abi.el:891](https://github.com/steve02081504/el/blob/master/src/stdlib/foreign-functions/abi.el#L891)
 
 ```el-signature
 class ForeignAbiFacts
@@ -32770,7 +32976,7 @@ class ForeignAbiFacts
 
 ## ForeignAbiParameterFact · foreign-functions/abi.el {#api-7f2620c817e15973aa43}
 
-[源码 foreign-functions/abi.el:866](https://github.com/steve02081504/el/blob/master/src/stdlib/foreign-functions/abi.el#L866)
+[源码 foreign-functions/abi.el:867](https://github.com/steve02081504/el/blob/master/src/stdlib/foreign-functions/abi.el#L867)
 
 ```el-signature
 class ForeignAbiParameterFact
@@ -32778,7 +32984,7 @@ class ForeignAbiParameterFact
 
 ## ForeignAbiPieceExport · foreign-functions/abi.el {#api-fa2137a4c47e450edece}
 
-[源码 foreign-functions/abi.el:944](https://github.com/steve02081504/el/blob/master/src/stdlib/foreign-functions/abi.el#L944)
+[源码 foreign-functions/abi.el:945](https://github.com/steve02081504/el/blob/master/src/stdlib/foreign-functions/abi.el#L945)
 
 ```el-signature
 class ForeignAbiPieceExport
@@ -32786,7 +32992,7 @@ class ForeignAbiPieceExport
 
 ## ForeignAbiPlanExport · foreign-functions/abi.el {#api-dd10ce4dd20e4acacf39}
 
-[源码 foreign-functions/abi.el:963](https://github.com/steve02081504/el/blob/master/src/stdlib/foreign-functions/abi.el#L963)
+[源码 foreign-functions/abi.el:964](https://github.com/steve02081504/el/blob/master/src/stdlib/foreign-functions/abi.el#L964)
 
 ```el-signature
 class ForeignAbiPlanExport
@@ -32794,7 +33000,7 @@ class ForeignAbiPlanExport
 
 ## ForeignAbiResultExport · foreign-functions/abi.el {#api-104061af602b3c58885e}
 
-[源码 foreign-functions/abi.el:928](https://github.com/steve02081504/el/blob/master/src/stdlib/foreign-functions/abi.el#L928)
+[源码 foreign-functions/abi.el:929](https://github.com/steve02081504/el/blob/master/src/stdlib/foreign-functions/abi.el#L929)
 
 ```el-signature
 class ForeignAbiResultExport
@@ -32802,7 +33008,7 @@ class ForeignAbiResultExport
 
 ## ForeignAbiSignatureFact · foreign-functions/abi.el {#api-235505444452fa903b69}
 
-[源码 foreign-functions/abi.el:874](https://github.com/steve02081504/el/blob/master/src/stdlib/foreign-functions/abi.el#L874)
+[源码 foreign-functions/abi.el:875](https://github.com/steve02081504/el/blob/master/src/stdlib/foreign-functions/abi.el#L875)
 
 ```el-signature
 class ForeignAbiSignatureFact
@@ -32834,7 +33040,7 @@ class MachinePattern
 
 ## SysvAbi · foreign-functions/abi.el {#api-a4aa46432c3371269f14}
 
-[源码 foreign-functions/abi.el:793](https://github.com/steve02081504/el/blob/master/src/stdlib/foreign-functions/abi.el#L793)
+[源码 foreign-functions/abi.el:794](https://github.com/steve02081504/el/blob/master/src/stdlib/foreign-functions/abi.el#L794)
 
 ```el-signature
 class SysvAbi
@@ -32842,7 +33048,7 @@ class SysvAbi
 
 ## X86Abi · foreign-functions/abi.el {#api-4540a7fc264b9548e271}
 
-[源码 foreign-functions/abi.el:798](https://github.com/steve02081504/el/blob/master/src/stdlib/foreign-functions/abi.el#L798)
+[源码 foreign-functions/abi.el:799](https://github.com/steve02081504/el/blob/master/src/stdlib/foreign-functions/abi.el#L799)
 
 ```el-signature
 class X86Abi
@@ -33042,7 +33248,7 @@ class CallbackSize
 
 ## AbiAddress · foreign-functions/machine-frame.el {#api-cba624b58de621f9f5df}
 
-[源码 foreign-functions/machine-frame.el:9](https://github.com/steve02081504/el/blob/master/src/stdlib/foreign-functions/machine-frame.el#L9)
+[源码 foreign-functions/machine-frame.el:8](https://github.com/steve02081504/el/blob/master/src/stdlib/foreign-functions/machine-frame.el#L8)
 
 ```el-signature
 enum AbiAddress
@@ -33050,7 +33256,7 @@ enum AbiAddress
 
 ## AbiChannel · foreign-functions/machine-frame.el {#api-e267afd62f14ddc7d639}
 
-[源码 foreign-functions/machine-frame.el:8](https://github.com/steve02081504/el/blob/master/src/stdlib/foreign-functions/machine-frame.el#L8)
+[源码 foreign-functions/machine-frame.el:7](https://github.com/steve02081504/el/blob/master/src/stdlib/foreign-functions/machine-frame.el#L7)
 
 ```el-signature
 enum AbiChannel
@@ -33058,7 +33264,7 @@ enum AbiChannel
 
 ## AbiExtension · foreign-functions/machine-frame.el {#api-e95fa6ecc1e760932c2b}
 
-[源码 foreign-functions/machine-frame.el:10](https://github.com/steve02081504/el/blob/master/src/stdlib/foreign-functions/machine-frame.el#L10)
+[源码 foreign-functions/machine-frame.el:9](https://github.com/steve02081504/el/blob/master/src/stdlib/foreign-functions/machine-frame.el#L9)
 
 ```el-signature
 enum AbiExtension
@@ -33066,7 +33272,7 @@ enum AbiExtension
 
 ## AbiMachineFrame · foreign-functions/machine-frame.el {#api-11cfbc8b4141003a6f81}
 
-[源码 foreign-functions/machine-frame.el:75](https://github.com/steve02081504/el/blob/master/src/stdlib/foreign-functions/machine-frame.el#L75)
+[源码 foreign-functions/machine-frame.el:114](https://github.com/steve02081504/el/blob/master/src/stdlib/foreign-functions/machine-frame.el#L114)
 
 ```el-signature
 class AbiMachineFrame
@@ -33074,7 +33280,7 @@ class AbiMachineFrame
 
 ## AbiMachineParameter · foreign-functions/machine-frame.el {#api-56251a315449d55a4a40}
 
-[源码 foreign-functions/machine-frame.el:62](https://github.com/steve02081504/el/blob/master/src/stdlib/foreign-functions/machine-frame.el#L62)
+[源码 foreign-functions/machine-frame.el:101](https://github.com/steve02081504/el/blob/master/src/stdlib/foreign-functions/machine-frame.el#L101)
 
 ```el-signature
 class AbiMachineParameter
@@ -33082,10 +33288,18 @@ class AbiMachineParameter
 
 ## AbiMachinePiece · foreign-functions/machine-frame.el {#api-3a2fb92d1a4b6e94cbbb}
 
-[源码 foreign-functions/machine-frame.el:37](https://github.com/steve02081504/el/blob/master/src/stdlib/foreign-functions/machine-frame.el#L37)
+[源码 foreign-functions/machine-frame.el:73](https://github.com/steve02081504/el/blob/master/src/stdlib/foreign-functions/machine-frame.el#L73)
 
 ```el-signature
 class AbiMachinePiece
+```
+
+## AbiValueLayout · foreign-functions/machine-frame.el {#api-632aa777f981ba77f583}
+
+[源码 foreign-functions/machine-frame.el:39](https://github.com/steve02081504/el/blob/master/src/stdlib/foreign-functions/machine-frame.el#L39)
+
+```el-signature
+class AbiValueLayout
 ```
 
 ## NativeFunction · foreign-functions/native-function.el {#api-5f4b1a01f3ac551fae32}
@@ -33150,6 +33364,14 @@ class PointerOwnershipBatch
 
 ```el-signature
 class PointerOwnershipExport
+```
+
+## ProcedurePlan · foreign-functions/procedure-plan.el {#api-9c81a1e36e8c1af55098}
+
+[源码 foreign-functions/procedure-plan.el:13](https://github.com/steve02081504/el/blob/master/src/stdlib/foreign-functions/procedure-plan.el#L13)
+
+```el-signature
+class ProcedurePlan
 ```
 
 ## NativePairReceiptSlot · foreign-functions/receipt-slot.el {#api-03b1b2c62a70e4f31ea1}
@@ -33238,7 +33460,7 @@ class TargetFacts
 
 ## BinaryError · formats/binary/bytes.el {#api-1e398a2a8f8129f40e11}
 
-[源码 formats/binary/bytes.el:14](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/binary/bytes.el#L14)
+[源码 formats/binary/bytes.el:12](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/binary/bytes.el#L12)
 
 ```el-signature
 class BinaryError extends Error
@@ -33246,7 +33468,7 @@ class BinaryError extends Error
 
 ## DigitColumnOp · formats/binary/packed-fields.el {#api-315139eb062b959fd58d}
 
-[源码 formats/binary/packed-fields.el:11](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/binary/packed-fields.el#L11)
+[源码 formats/binary/packed-fields.el:10](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/binary/packed-fields.el#L10)
 
 ```el-signature
 enum DigitColumnOp
@@ -33298,7 +33520,7 @@ class DelimitedTextCursor extends FormatReader
 
 ## CsvCancellationReceipt · formats/delimited-text/stream.el {#api-21e5b86ac2b4006217c9}
 
-[源码 formats/delimited-text/stream.el:46](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/delimited-text/stream.el#L46)
+[源码 formats/delimited-text/stream.el:44](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/delimited-text/stream.el#L44)
 
 ```el-signature
 class CsvCancellationReceipt
@@ -33306,7 +33528,7 @@ class CsvCancellationReceipt
 
 ## CsvErrorKind · formats/delimited-text/stream.el {#api-64eb06a5578696bafd4c}
 
-[源码 formats/delimited-text/stream.el:19](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/delimited-text/stream.el#L19)
+[源码 formats/delimited-text/stream.el:17](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/delimited-text/stream.el#L17)
 
 ```el-signature
 enum CsvErrorKind
@@ -33314,7 +33536,7 @@ enum CsvErrorKind
 
 ## CsvFileCursor · formats/delimited-text/stream.el {#api-99c33d7d27738d0b637a}
 
-[源码 formats/delimited-text/stream.el:73](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/delimited-text/stream.el#L73)
+[源码 formats/delimited-text/stream.el:71](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/delimited-text/stream.el#L71)
 
 ```el-signature
 class CsvFileCursor
@@ -33322,7 +33544,7 @@ class CsvFileCursor
 
 ## CsvReadError · formats/delimited-text/stream.el {#api-17dde26f21ce364800da}
 
-[源码 formats/delimited-text/stream.el:21](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/delimited-text/stream.el#L21)
+[源码 formats/delimited-text/stream.el:19](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/delimited-text/stream.el#L19)
 
 ```el-signature
 class CsvReadError extends Error
@@ -33330,7 +33552,7 @@ class CsvReadError extends Error
 
 ## CsvReadPosition · formats/delimited-text/stream.el {#api-a30a6cdf7c45ab82d57e}
 
-[源码 formats/delimited-text/stream.el:33](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/delimited-text/stream.el#L33)
+[源码 formats/delimited-text/stream.el:31](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/delimited-text/stream.el#L31)
 
 ```el-signature
 class CsvReadPosition
@@ -33338,7 +33560,7 @@ class CsvReadPosition
 
 ## CsvRowBatch · formats/delimited-text/stream.el {#api-1b09d9c5227762bd78c8}
 
-[源码 formats/delimited-text/stream.el:60](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/delimited-text/stream.el#L60)
+[源码 formats/delimited-text/stream.el:58](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/delimited-text/stream.el#L58)
 
 ```el-signature
 class CsvRowBatch
@@ -33346,7 +33568,7 @@ class CsvRowBatch
 
 ## CsvRowCursor · formats/delimited-text/stream.el {#api-da0db4e4a78f727fc7b0}
 
-[源码 formats/delimited-text/stream.el:168](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/delimited-text/stream.el#L168)
+[源码 formats/delimited-text/stream.el:166](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/delimited-text/stream.el#L166)
 
 ```el-signature
 class CsvRowCursor
@@ -33354,7 +33576,7 @@ class CsvRowCursor
 
 ## CsvRowPosition · formats/delimited-text/stream.el {#api-11620e91f1d04de2ffdd}
 
-[源码 formats/delimited-text/stream.el:50](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/delimited-text/stream.el#L50)
+[源码 formats/delimited-text/stream.el:48](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/delimited-text/stream.el#L48)
 
 ```el-signature
 class CsvRowPosition
@@ -33362,7 +33584,7 @@ class CsvRowPosition
 
 ## CsvRowReader · formats/delimited-text/stream.el {#api-d1a32b0db6f02835cc7e}
 
-[源码 formats/delimited-text/stream.el:196](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/delimited-text/stream.el#L196)
+[源码 formats/delimited-text/stream.el:194](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/delimited-text/stream.el#L194)
 
 ```el-signature
 class CsvRowReader
@@ -33414,7 +33636,7 @@ fn FileCodec(value: type, options: type): type
 
 ## FormatReader · formats/internal/reader.el {#api-6294acf3e2019c5687f5}
 
-[源码 formats/internal/reader.el:23](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/internal/reader.el#L23)
+[源码 formats/internal/reader.el:22](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/internal/reader.el#L22)
 
 ```el-signature
 class FormatReader
@@ -33450,7 +33672,7 @@ enum StringEscapes
 
 ## JsonReader · formats/json/internal/reader.el {#api-bc0fa6b4fc53d285a90e}
 
-[源码 formats/json/internal/reader.el:10](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/json/internal/reader.el#L10)
+[源码 formats/json/internal/reader.el:9](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/json/internal/reader.el#L9)
 
 ```el-signature
 class JsonReader extends FormatReader
@@ -33492,7 +33714,7 @@ class JsonLinesReader extends JsonReader
 
 ## JsonWriteError · formats/json/writer.el {#api-0ee1f211d0dc68033812}
 
-[源码 formats/json/writer.el:14](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/json/writer.el#L14)
+[源码 formats/json/writer.el:13](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/json/writer.el#L13)
 
 ```el-signature
 class JsonWriteError extends Error
@@ -33500,7 +33722,7 @@ class JsonWriteError extends Error
 
 ## JsonWriter · formats/json/writer.el {#api-069420894daebd5858b8}
 
-[源码 formats/json/writer.el:18](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/json/writer.el#L18)
+[源码 formats/json/writer.el:17](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/json/writer.el#L17)
 
 ```el-signature
 class JsonWriter extends FormatWriter
@@ -33596,7 +33818,7 @@ class PeResourceReader
 
 ## RadixRecordError · formats/radix-record.el {#api-7314927d2fdb4f10dd37}
 
-[源码 formats/radix-record.el:15](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/radix-record.el#L15)
+[源码 formats/radix-record.el:14](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/radix-record.el#L14)
 
 ```el-signature
 class RadixRecordError extends Error
@@ -33604,7 +33826,7 @@ class RadixRecordError extends Error
 
 ## RadixRecordReader · formats/radix-record.el {#api-58d671ee8e5b7e3f279a}
 
-[源码 formats/radix-record.el:187](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/radix-record.el#L187)
+[源码 formats/radix-record.el:185](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/radix-record.el#L185)
 
 ```el-signature
 class RadixRecordReader
@@ -33612,7 +33834,7 @@ class RadixRecordReader
 
 ## RadixRecordWriter · formats/radix-record.el {#api-68d62957d6d4ccdf48e6}
 
-[源码 formats/radix-record.el:87](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/radix-record.el#L87)
+[源码 formats/radix-record.el:86](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/radix-record.el#L86)
 
 ```el-signature
 class RadixRecordWriter
@@ -33620,7 +33842,7 @@ class RadixRecordWriter
 
 ## RadixReadStatus · formats/radix-units.el {#api-c71cb5f9ce551b59a73b}
 
-[源码 formats/radix-units.el:103](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/radix-units.el#L103)
+[源码 formats/radix-units.el:104](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/radix-units.el#L104)
 
 ```el-signature
 enum RadixReadStatus
@@ -33776,7 +33998,7 @@ class EncodingBudget
 
 ## RestoreStaticEod · formats/serialization/graph.el {#api-d6a79e5a0e43c9697dda}
 
-[源码 formats/serialization/graph.el:971](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/serialization/graph.el#L971)
+[源码 formats/serialization/graph.el:978](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/serialization/graph.el#L978)
 
 ```el-signature
 fn RestoreStaticEod(expected: type): type
@@ -33784,7 +34006,7 @@ fn RestoreStaticEod(expected: type): type
 
 ## StaticEodByte · formats/serialization/graph.el {#api-89c8cf147e332d1d4bfa}
 
-[源码 formats/serialization/graph.el:947](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/serialization/graph.el#L947)
+[源码 formats/serialization/graph.el:954](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/serialization/graph.el#L954)
 
 ```el-signature
 class StaticEodByte
@@ -33792,7 +34014,7 @@ class StaticEodByte
 
 ## SerializationLimits · formats/serialization/model.el {#api-9e64c7c8ad9143097069}
 
-[源码 formats/serialization/model.el:40](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/serialization/model.el#L40)
+[源码 formats/serialization/model.el:38](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/serialization/model.el#L38)
 
 ```el-signature
 class SerializationLimits
@@ -33800,7 +34022,7 @@ class SerializationLimits
 
 ## SerializationReader · formats/serialization/model.el {#api-2e47d25a6fd811da18e3}
 
-[源码 formats/serialization/model.el:60](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/serialization/model.el#L60)
+[源码 formats/serialization/model.el:59](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/serialization/model.el#L59)
 
 ```el-signature
 class SerializationReader
@@ -33808,7 +34030,7 @@ class SerializationReader
 
 ## SerializationWriter · formats/serialization/model.el {#api-52901841691b0057edac}
 
-[源码 formats/serialization/model.el:109](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/serialization/model.el#L109)
+[源码 formats/serialization/model.el:108](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/serialization/model.el#L108)
 
 ```el-signature
 class SerializationWriter
@@ -33816,7 +34038,7 @@ class SerializationWriter
 
 ## SerializedKind · formats/serialization/model.el {#api-0d435ebdb4b7e673fe4c}
 
-[源码 formats/serialization/model.el:14](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/serialization/model.el#L14)
+[源码 formats/serialization/model.el:12](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/serialization/model.el#L12)
 
 ```el-signature
 enum SerializedKind
@@ -33824,7 +34046,7 @@ enum SerializedKind
 
 ## SerializedNode · formats/serialization/model.el {#api-e857fdd5818cbfa6cbca}
 
-[源码 formats/serialization/model.el:17](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/serialization/model.el#L17)
+[源码 formats/serialization/model.el:15](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/serialization/model.el#L15)
 
 ```el-signature
 class SerializedNode
@@ -33840,7 +34062,7 @@ class PlainData
 
 ## PlainDataEntry · formats/serialization/plain-data.el {#api-d06a6123b436bbc7f411}
 
-[源码 formats/serialization/plain-data.el:95](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/serialization/plain-data.el#L95)
+[源码 formats/serialization/plain-data.el:40](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/serialization/plain-data.el#L40)
 
 ```el-signature
 class PlainDataEntry
@@ -33848,7 +34070,7 @@ class PlainDataEntry
 
 ## PlainEodWriteBudget · formats/serialization/plain-data.el {#api-3132af3067f4ad9f9e88}
 
-[源码 formats/serialization/plain-data.el:268](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/serialization/plain-data.el#L268)
+[源码 formats/serialization/plain-data.el:277](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/serialization/plain-data.el#L277)
 
 ```el-signature
 class PlainEodWriteBudget
@@ -33856,7 +34078,7 @@ class PlainEodWriteBudget
 
 ## PlainEolFormat · formats/serialization/plain-data.el {#api-82f6256de1dd1a482b8c}
 
-[源码 formats/serialization/plain-data.el:305](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/serialization/plain-data.el#L305)
+[源码 formats/serialization/plain-data.el:314](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/serialization/plain-data.el#L314)
 
 ```el-signature
 class PlainEolFormat
@@ -34894,6 +35116,14 @@ class SurfaceBounds
 class Contact
 ```
 
+## ContactSearch · game/deformable-contact.el {#api-9dc158cc263b6124a7b7}
+
+[源码 game/deformable-contact.el:366](https://github.com/steve02081504/el/blob/master/src/stdlib/game/deformable-contact.el#L366)
+
+```el-signature
+class ContactSearch
+```
+
 ## ContactSupport · game/deformable-contact.el {#api-85d39062863a208007f4}
 
 [源码 game/deformable-contact.el:138](https://github.com/steve02081504/el/blob/master/src/stdlib/game/deformable-contact.el#L138)
@@ -34902,9 +35132,17 @@ class Contact
 class ContactSupport
 ```
 
+## ContactSurface · game/deformable-contact.el {#api-cd6a02b4d57990485b52}
+
+[源码 game/deformable-contact.el:348](https://github.com/steve02081504/el/blob/master/src/stdlib/game/deformable-contact.el#L348)
+
+```el-signature
+class ContactSurface
+```
+
 ## ContactSweep · game/deformable-contact.el {#api-d4b9f3fc050f124a21da}
 
-[源码 game/deformable-contact.el:942](https://github.com/steve02081504/el/blob/master/src/stdlib/game/deformable-contact.el#L942)
+[源码 game/deformable-contact.el:980](https://github.com/steve02081504/el/blob/master/src/stdlib/game/deformable-contact.el#L980)
 
 ```el-signature
 enum ContactSweep
@@ -34912,7 +35150,7 @@ enum ContactSweep
 
 ## DeformableContactOptions · game/deformable-contact.el {#api-ed90a3b983265e3c1f9b}
 
-[源码 game/deformable-contact.el:944](https://github.com/steve02081504/el/blob/master/src/stdlib/game/deformable-contact.el#L944)
+[源码 game/deformable-contact.el:982](https://github.com/steve02081504/el/blob/master/src/stdlib/game/deformable-contact.el#L982)
 
 ```el-signature
 class DeformableContactOptions
@@ -34920,7 +35158,7 @@ class DeformableContactOptions
 
 ## DeformableContactResult · game/deformable-contact.el {#api-4b3665ea9030b88a20de}
 
-[源码 game/deformable-contact.el:637](https://github.com/steve02081504/el/blob/master/src/stdlib/game/deformable-contact.el#L637)
+[源码 game/deformable-contact.el:676](https://github.com/steve02081504/el/blob/master/src/stdlib/game/deformable-contact.el#L676)
 
 ```el-signature
 class DeformableContactResult
@@ -34928,7 +35166,7 @@ class DeformableContactResult
 
 ## DeformableContactState · game/deformable-contact.el {#api-4c7966c659195c31dc9b}
 
-[源码 game/deformable-contact.el:928](https://github.com/steve02081504/el/blob/master/src/stdlib/game/deformable-contact.el#L928)
+[源码 game/deformable-contact.el:966](https://github.com/steve02081504/el/blob/master/src/stdlib/game/deformable-contact.el#L966)
 
 ```el-signature
 class DeformableContactState
@@ -34938,7 +35176,7 @@ class DeformableContactState
 
 ## DeformableImpact · game/deformable-contact.el {#api-4e959c6d229ee586b649}
 
-[源码 game/deformable-contact.el:841](https://github.com/steve02081504/el/blob/master/src/stdlib/game/deformable-contact.el#L841)
+[源码 game/deformable-contact.el:874](https://github.com/steve02081504/el/blob/master/src/stdlib/game/deformable-contact.el#L874)
 
 ```el-signature
 class DeformableImpact
@@ -34956,7 +35194,7 @@ class Face
 
 ## MotionSegment · game/deformable-contact.el {#api-906c07cb92fc2ef14b28}
 
-[源码 game/deformable-contact.el:770](https://github.com/steve02081504/el/blob/master/src/stdlib/game/deformable-contact.el#L770)
+[源码 game/deformable-contact.el:807](https://github.com/steve02081504/el/blob/master/src/stdlib/game/deformable-contact.el#L807)
 
 ```el-signature
 class MotionSegment
@@ -34964,7 +35202,7 @@ class MotionSegment
 
 ## PairContacts · game/deformable-contact.el {#api-07b876d4f378d6fd648e}
 
-[源码 game/deformable-contact.el:805](https://github.com/steve02081504/el/blob/master/src/stdlib/game/deformable-contact.el#L805)
+[源码 game/deformable-contact.el:842](https://github.com/steve02081504/el/blob/master/src/stdlib/game/deformable-contact.el#L842)
 
 ```el-signature
 class PairContacts
@@ -34980,18 +35218,10 @@ class Sample
 
 ## SurfaceEdge · game/deformable-contact.el {#api-5c31a74ef52d9a16ddd7}
 
-[源码 game/deformable-contact.el:410](https://github.com/steve02081504/el/blob/master/src/stdlib/game/deformable-contact.el#L410)
+[源码 game/deformable-contact.el:454](https://github.com/steve02081504/el/blob/master/src/stdlib/game/deformable-contact.el#L454)
 
 ```el-signature
 class SurfaceEdge
-```
-
-## SweepPath · game/deformable-contact.el {#api-16101c36b9365d93aa07}
-
-[源码 game/deformable-contact.el:447](https://github.com/steve02081504/el/blob/master/src/stdlib/game/deformable-contact.el#L447)
-
-```el-signature
-class SweepPath
 ```
 
 ## DeformableEdgeCrossing · game/deformable-edge-sweep.el {#api-84b7a258d93798f8efa6}
@@ -37764,9 +37994,39 @@ class Vec3
 
 [API 文档](modules/geometry/vector-3d.md#api-eeac39eabda6a59469ff)
 
+## DisplayColorTarget · graphics/color-representation-plan.el {#api-a158c479f581642fde2e}
+
+[源码 graphics/color-representation-plan.el:46](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/color-representation-plan.el#L46)
+
+```el-signature
+class DisplayColorTarget
+```
+
+[API 文档](modules/graphics/color-representation-plan.md#api-a158c479f581642fde2e)
+
+## DitColor · graphics/color-representation-plan.el {#api-d8282b7002523bbfd138}
+
+[源码 graphics/color-representation-plan.el:82](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/color-representation-plan.el#L82)
+
+```el-signature
+fn DitColor(channel_dits: Number, channels: Number = 3, radix: Number | nil_t = nil): type
+```
+
+[API 文档](modules/graphics/color-representation-plan.md#api-d8282b7002523bbfd138)
+
+## Color · graphics/color.el {#api-c1d5a56b16eff8d185ac}
+
+[源码 graphics/color.el:40](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/color.el#L40)
+
+```el-signature
+class Color
+```
+
+[API 文档](modules/graphics/color.md#api-c1d5a56b16eff8d185ac)
+
 ## LinearColor · graphics/color.el {#api-dde21a7439d65bc0647e}
 
-[源码 graphics/color.el:8](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/color.el#L8)
+[源码 graphics/color.el:22](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/color.el#L22)
 
 ```el-signature
 class LinearColor
@@ -41050,7 +41310,7 @@ class NativeLayoutProfile
 
 ## ProcedureCode · intermediate-representation/native/procedure/code.el {#api-75b25fe92ae26c9e5ab8}
 
-[源码 intermediate-representation/native/procedure/code.el:20](https://github.com/steve02081504/el/blob/master/src/stdlib/intermediate-representation/native/procedure/code.el#L20)
+[源码 intermediate-representation/native/procedure/code.el:30](https://github.com/steve02081504/el/blob/master/src/stdlib/intermediate-representation/native/procedure/code.el#L30)
 
 ```el-signature
 class ProcedureCode
@@ -41066,7 +41326,7 @@ enum ProcedureMode
 
 ## ProcedureUnwindEvent · intermediate-representation/native/procedure/code.el {#api-fc9e2b1bd03e033f29fb}
 
-[源码 intermediate-representation/native/procedure/code.el:9](https://github.com/steve02081504/el/blob/master/src/stdlib/intermediate-representation/native/procedure/code.el#L9)
+[源码 intermediate-representation/native/procedure/code.el:19](https://github.com/steve02081504/el/blob/master/src/stdlib/intermediate-representation/native/procedure/code.el#L19)
 
 ```el-signature
 class ProcedureUnwindEvent
@@ -41250,7 +41510,7 @@ class Fixup
 
 ## R10Retention · intermediate-representation/native/x64.el {#api-8b0ba9b0a7f29806dd06}
 
-[源码 intermediate-representation/native/x64.el:1308](https://github.com/steve02081504/el/blob/master/src/stdlib/intermediate-representation/native/x64.el#L1308)
+[源码 intermediate-representation/native/x64.el:1322](https://github.com/steve02081504/el/blob/master/src/stdlib/intermediate-representation/native/x64.el#L1322)
 
 ```el-signature
 enum R10Retention
@@ -41266,7 +41526,7 @@ class Rax
 
 ## X64CallPlan · intermediate-representation/native/x64.el {#api-2b4ef39ae517f133077a}
 
-[源码 intermediate-representation/native/x64.el:1396](https://github.com/steve02081504/el/blob/master/src/stdlib/intermediate-representation/native/x64.el#L1396)
+[源码 intermediate-representation/native/x64.el:1410](https://github.com/steve02081504/el/blob/master/src/stdlib/intermediate-representation/native/x64.el#L1410)
 
 ```el-signature
 class X64CallPlan
@@ -42756,6 +43016,140 @@ class ClassFacts
 class fn reconstruction_class(handle): RawWord
 ```
 
+## AffineDecomposition · language/representation-plan.el {#api-2aae7e99506eb13603d5}
+
+[源码 language/representation-plan.el:175](https://github.com/steve02081504/el/blob/master/src/stdlib/language/representation-plan.el#L175)
+
+```el-signature
+class AffineDecomposition
+```
+
+[API 文档](modules/language/representation-plan.md#api-2aae7e99506eb13603d5)
+
+## BoundsResult · language/representation-plan.el {#api-3fe77999c181c86548be}
+
+[源码 language/representation-plan.el:145](https://github.com/steve02081504/el/blob/master/src/stdlib/language/representation-plan.el#L145)
+
+```el-signature
+class BoundsResult
+```
+
+[API 文档](modules/language/representation-plan.md#api-3fe77999c181c86548be)
+
+## BoundsStatus · language/representation-plan.el {#api-de155c05933179717989}
+
+[源码 language/representation-plan.el:31](https://github.com/steve02081504/el/blob/master/src/stdlib/language/representation-plan.el#L31)
+
+```el-signature
+enum BoundsStatus
+```
+
+[API 文档](modules/language/representation-plan.md#api-de155c05933179717989)
+
+## BridgeOperation · language/representation-plan.el {#api-5a45bb824160801048f8}
+
+[源码 language/representation-plan.el:271](https://github.com/steve02081504/el/blob/master/src/stdlib/language/representation-plan.el#L271)
+
+```el-signature
+enum BridgeOperation
+```
+
+## FactKind · language/representation-plan.el {#api-1372a59e87c688e05b9d}
+
+[源码 language/representation-plan.el:196](https://github.com/steve02081504/el/blob/master/src/stdlib/language/representation-plan.el#L196)
+
+```el-signature
+enum FactKind
+```
+
+[API 文档](modules/language/representation-plan.md#api-1372a59e87c688e05b9d)
+
+## FactLayer · language/representation-plan.el {#api-0aab48c883fa7bf922ad}
+
+[源码 language/representation-plan.el:46](https://github.com/steve02081504/el/blob/master/src/stdlib/language/representation-plan.el#L46)
+
+```el-signature
+enum FactLayer
+```
+
+[API 文档](modules/language/representation-plan.md#api-0aab48c883fa7bf922ad)
+
+## FactQuery · language/representation-plan.el {#api-599fae30004a46f844cd}
+
+[源码 language/representation-plan.el:246](https://github.com/steve02081504/el/blob/master/src/stdlib/language/representation-plan.el#L246)
+
+```el-signature
+interface FactQuery
+```
+
+[API 文档](modules/language/representation-plan.md#api-599fae30004a46f844cd)
+
+## FactRequest · language/representation-plan.el {#api-23c0a8a1b183d51ffefe}
+
+[源码 language/representation-plan.el:210](https://github.com/steve02081504/el/blob/master/src/stdlib/language/representation-plan.el#L210)
+
+```el-signature
+class FactRequest
+```
+
+## IntegerLayout · language/representation-plan.el {#api-568239c711e6b20123d9}
+
+[源码 language/representation-plan.el:257](https://github.com/steve02081504/el/blob/master/src/stdlib/language/representation-plan.el#L257)
+
+```el-signature
+class IntegerLayout
+```
+
+## ProofResult · language/representation-plan.el {#api-60926dc68b521b1ebfb4}
+
+[源码 language/representation-plan.el:121](https://github.com/steve02081504/el/blob/master/src/stdlib/language/representation-plan.el#L121)
+
+```el-signature
+class ProofResult
+```
+
+[API 文档](modules/language/representation-plan.md#api-60926dc68b521b1ebfb4)
+
+## ProofStatus · language/representation-plan.el {#api-c4cfd14fbc7d22834f63}
+
+[源码 language/representation-plan.el:14](https://github.com/steve02081504/el/blob/master/src/stdlib/language/representation-plan.el#L14)
+
+```el-signature
+enum ProofStatus
+```
+
+[API 文档](modules/language/representation-plan.md#api-c4cfd14fbc7d22834f63)
+
+## RepresentationPlan · language/representation-plan.el {#api-fa6457ad3cb2a816995f}
+
+[源码 language/representation-plan.el:290](https://github.com/steve02081504/el/blob/master/src/stdlib/language/representation-plan.el#L290)
+
+```el-signature
+class RepresentationPlan
+```
+
+[API 文档](modules/language/representation-plan.md#api-fa6457ad3cb2a816995f)
+
+## UsageContext · language/representation-plan.el {#api-139c26b7767bc544f586}
+
+[源码 language/representation-plan.el:76](https://github.com/steve02081504/el/blob/master/src/stdlib/language/representation-plan.el#L76)
+
+```el-signature
+class UsageContext
+```
+
+[API 文档](modules/language/representation-plan.md#api-139c26b7767bc544f586)
+
+## UsageLocation · language/representation-plan.el {#api-f707bf72cdce69a0aac7}
+
+[源码 language/representation-plan.el:59](https://github.com/steve02081504/el/blob/master/src/stdlib/language/representation-plan.el#L59)
+
+```el-signature
+enum UsageLocation
+```
+
+[API 文档](modules/language/representation-plan.md#api-f707bf72cdce69a0aac7)
+
 ## ReceiverCategory · language/static-query.el {#api-4eba7a5c44f15bafc331}
 
 [源码 language/static-query.el:30](https://github.com/steve02081504/el/blob/master/src/stdlib/language/static-query.el#L30)
@@ -43936,7 +44330,7 @@ class SearchPlan
 
 ## PriorityEmitter · logic/priority-source.el {#api-7e4a99c6ea3d4b5cc798}
 
-[源码 logic/priority-source.el:23](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/priority-source.el#L23)
+[源码 logic/priority-source.el:22](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/priority-source.el#L22)
 
 ```el-signature
 class PriorityEmitter
@@ -44830,7 +45224,7 @@ class Portion
 
 ## ParticleShape · materials/particles.el {#api-f89b76f47a16f694052e}
 
-[源码 materials/particles.el:9](https://github.com/steve02081504/el/blob/master/src/stdlib/materials/particles.el#L9)
+[源码 materials/particles.el:11](https://github.com/steve02081504/el/blob/master/src/stdlib/materials/particles.el#L11)
 
 ```el-signature
 enum ParticleShape
@@ -44846,7 +45240,7 @@ class Particles
 
 ## SizeBin · materials/particles.el {#api-204d81181e5bb6192748}
 
-[源码 materials/particles.el:13](https://github.com/steve02081504/el/blob/master/src/stdlib/materials/particles.el#L13)
+[源码 materials/particles.el:15](https://github.com/steve02081504/el/blob/master/src/stdlib/materials/particles.el#L15)
 
 ```el-signature
 class SizeBin
@@ -44854,7 +45248,7 @@ class SizeBin
 
 ## Sizing · materials/particles.el {#api-dedd1684cc76f0d9ec8d}
 
-[源码 materials/particles.el:11](https://github.com/steve02081504/el/blob/master/src/stdlib/materials/particles.el#L11)
+[源码 materials/particles.el:13](https://github.com/steve02081504/el/blob/master/src/stdlib/materials/particles.el#L13)
 
 ```el-signature
 enum Sizing
@@ -44862,7 +45256,7 @@ enum Sizing
 
 ## Weighting · materials/particles.el {#api-7f329476b9c4e5ecc0b3}
 
-[源码 materials/particles.el:10](https://github.com/steve02081504/el/blob/master/src/stdlib/materials/particles.el#L10)
+[源码 materials/particles.el:12](https://github.com/steve02081504/el/blob/master/src/stdlib/materials/particles.el#L12)
 
 ```el-signature
 enum Weighting
@@ -44870,7 +45264,7 @@ enum Weighting
 
 ## OilGrade · materials/petroleum/mineral-oil.el {#api-11dc5b3dd76a0a0bc64a}
 
-[源码 materials/petroleum/mineral-oil.el:30](https://github.com/steve02081504/el/blob/master/src/stdlib/materials/petroleum/mineral-oil.el#L30)
+[源码 materials/petroleum/mineral-oil.el:28](https://github.com/steve02081504/el/blob/master/src/stdlib/materials/petroleum/mineral-oil.el#L28)
 
 ```el-signature
 class OilGrade
@@ -44894,7 +45288,7 @@ let Viscosity: type
 
 ## MassRange · materials/sample.el {#api-fe08180d2a2867870725}
 
-[源码 materials/sample.el:23](https://github.com/steve02081504/el/blob/master/src/stdlib/materials/sample.el#L23)
+[源码 materials/sample.el:22](https://github.com/steve02081504/el/blob/master/src/stdlib/materials/sample.el#L22)
 
 ```el-signature
 class MassRange
@@ -44902,7 +45296,7 @@ class MassRange
 
 ## Measure · materials/sample.el {#api-cf4d85deb79e60ecb0d7}
 
-[源码 materials/sample.el:17](https://github.com/steve02081504/el/blob/master/src/stdlib/materials/sample.el#L17)
+[源码 materials/sample.el:16](https://github.com/steve02081504/el/blob/master/src/stdlib/materials/sample.el#L16)
 
 ```el-signature
 let Measure: type
@@ -44910,7 +45304,7 @@ let Measure: type
 
 ## Sample · materials/sample.el {#api-b8f2ecbb0872f0b1e818}
 
-[源码 materials/sample.el:54](https://github.com/steve02081504/el/blob/master/src/stdlib/materials/sample.el#L54)
+[源码 materials/sample.el:53](https://github.com/steve02081504/el/blob/master/src/stdlib/materials/sample.el#L53)
 
 ```el-signature
 class Sample
@@ -45098,6 +45492,30 @@ data AdditiveCommGroup<M: Type(0)>: Type(0)
 
 ```el-signature
 data AdditiveCommMonoid<M: Type(0)>: Type(0)
+```
+
+## GroupAction · mathematics/algebra/groups/finite-groups/action.el {#api-c0591b0cca89189b8de0}
+
+[源码 mathematics/algebra/groups/finite-groups/action.el:20](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/algebra/groups/finite-groups/action.el#L20)
+
+```el-signature
+data GroupAction<A: Type(0), X: Type(0), G: Group(A)>: Type(0)
+```
+
+## GroupIso · mathematics/algebra/groups/finite-groups/isomorphism.el {#api-f6fa578ad64d21668ba0}
+
+[源码 mathematics/algebra/groups/finite-groups/isomorphism.el:42](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/algebra/groups/finite-groups/isomorphism.el#L42)
+
+```el-signature
+data GroupIso<A: Type(0), B: Type(0), G: Group(A), K: Group(B)>: Type(0)
+```
+
+## IsSylowSubgroup · mathematics/algebra/groups/finite-groups/sylow-subgroups.el {#api-595dfc228945c292daea}
+
+[源码 mathematics/algebra/groups/finite-groups/sylow-subgroups.el:32](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/algebra/groups/finite-groups/sylow-subgroups.el#L32)
+
+```el-signature
+data IsSylowSubgroup<A: Type(0), G: Group(A), F: FiniteIndex(A), p: Natural, P: Subgroup(A, G)>: Prop
 ```
 
 ## GroupHom · mathematics/algebra/groups/group-hom.el {#api-6d56b4298ba12ca999cf}
@@ -45516,6 +45934,14 @@ data Module<R: Type(0), M: Type(0), scalar: Semiring(R), additive: AdditiveCommM
 data SemilinearEquiv<R: Type(0), S: Type(0), M: Type(0), N: Type(0), source: Semiring(R), target: Semiring(S), sourceAdd: AdditiveCommMonoid(M), targetAdd: AdditiveCommMonoid(N), sourceModule: Module(R, M, source, sourceAdd), targetModule: Module(S, N, target, targetAdd), scalars: SemiringEquiv(R, S, source, target)>: Type(0)
 ```
 
+## MatrixRankFactors · mathematics/algebra/linear-algebra/matrices/matrix-rank-factors.el {#api-903bae7ff2e3a957b4be}
+
+[源码 mathematics/algebra/linear-algebra/matrices/matrix-rank-factors.el:14](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/algebra/linear-algebra/matrices/matrix-rank-factors.el#L14)
+
+```el-signature
+data MatrixRankFactors<I: Type(0), J: Type(0), H: Type(0), R: Type(0), scalar: Semiring(R),
+```
+
 ## LinearModuleObject · mathematics/algebra/linear-algebra/modules/module-object.el {#api-555f10a47ad1e15905df}
 
 [源码 mathematics/algebra/linear-algebra/modules/module-object.el:8](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/algebra/linear-algebra/modules/module-object.el#L8)
@@ -45558,7 +45984,7 @@ data BinaryScalar: Type(0)
 
 ## LinearOrderedField · mathematics/algebra/ordered-algebra/linear-ordered-field.el {#api-da28ec8907c10e9d97f5}
 
-[源码 mathematics/algebra/ordered-algebra/linear-ordered-field.el:11](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/algebra/ordered-algebra/linear-ordered-field.el#L11)
+[源码 mathematics/algebra/ordered-algebra/linear-ordered-field.el:13](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/algebra/ordered-algebra/linear-ordered-field.el#L13)
 
 ```el-signature
 data LinearOrderedField<A: Type(0)>: Type(0)
@@ -45580,6 +46006,22 @@ data LinearOrderedCommRing<A: Type(0)>: Type(0)
 data OrderedAdditiveCommGroup<A: Type(0)>: Type(0)
 ```
 
+## DegreeWitness · mathematics/algebra/polynomials/polynomial-degree.el {#api-dc169b7096d731f82b7b}
+
+[源码 mathematics/algebra/polynomials/polynomial-degree.el:77](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/algebra/polynomials/polynomial-degree.el#L77)
+
+```el-signature
+data DegreeWitness<bound: Natural -> Prop>: Type(0)
+```
+
+## PolynomialDivisionAt · mathematics/algebra/polynomials/polynomial-division.el {#api-3b3ddaf3c4d048e2a331}
+
+[源码 mathematics/algebra/polynomials/polynomial-division.el:35](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/algebra/polynomials/polynomial-division.el#L35)
+
+```el-signature
+data PolynomialDivisionAt<A: Type(0), s: Semiring(A), p: FormalPolynomial(A, s), q: FormalPolynomial(A, s), m: Natural>: Prop
+```
+
 ## PolynomialMotion · mathematics/algebra/polynomials/trajectory-horner.el {#api-32add452393baf0ca0b7}
 
 [源码 mathematics/algebra/polynomials/trajectory-horner.el:9](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/algebra/polynomials/trajectory-horner.el#L9)
@@ -45594,6 +46036,118 @@ data PolynomialMotion<R: Type(0)>: Type(0)
 
 ```el-signature
 data CommRing<A: Type(0)>: Type(0)
+```
+
+## IntegralDomain · mathematics/algebra/rings-and-fields/commutative/divisibility.el {#api-51fe29cb26f23419ed3f}
+
+[源码 mathematics/algebra/rings-and-fields/commutative/divisibility.el:12](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/algebra/rings-and-fields/commutative/divisibility.el#L12)
+
+```el-signature
+data IntegralDomain<A: Type(0), R: CommRing(A)>: Prop
+```
+
+## IsIrreducible · mathematics/algebra/rings-and-fields/commutative/divisibility.el {#api-0733a04fd4c34cab02a4}
+
+[源码 mathematics/algebra/rings-and-fields/commutative/divisibility.el:29](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/algebra/rings-and-fields/commutative/divisibility.el#L29)
+
+```el-signature
+data IsIrreducible<A: Type(0), R: CommRing(A), p: A>: Prop
+```
+
+## IsPrimeElement · mathematics/algebra/rings-and-fields/commutative/divisibility.el {#api-5ceb9db0c8c554b25a4c}
+
+[源码 mathematics/algebra/rings-and-fields/commutative/divisibility.el:37](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/algebra/rings-and-fields/commutative/divisibility.el#L37)
+
+```el-signature
+data IsPrimeElement<A: Type(0), R: CommRing(A), p: A>: Prop
+```
+
+## EuclideanDivision · mathematics/algebra/rings-and-fields/commutative/euclidean-domain.el {#api-68d52f5ac60893336328}
+
+[源码 mathematics/algebra/rings-and-fields/commutative/euclidean-domain.el:18](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/algebra/rings-and-fields/commutative/euclidean-domain.el#L18)
+
+```el-signature
+data EuclideanDivision<A: Type(0), R: CommRing(A), norm: fn(x: A): Natural, a: A, b: A>: Prop
+```
+
+## EuclideanDomain · mathematics/algebra/rings-and-fields/commutative/euclidean-domain.el {#api-eba1243b183b56c44944}
+
+[源码 mathematics/algebra/rings-and-fields/commutative/euclidean-domain.el:23](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/algebra/rings-and-fields/commutative/euclidean-domain.el#L23)
+
+```el-signature
+data EuclideanDomain<A: Type(0), R: CommRing(A)>: Type(0)
+```
+
+## ExtractedAssociate · mathematics/algebra/rings-and-fields/commutative/factor-permutation.el {#api-380f89e543372df24c22}
+
+[源码 mathematics/algebra/rings-and-fields/commutative/factor-permutation.el:45](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/algebra/rings-and-fields/commutative/factor-permutation.el#L45)
+
+```el-signature
+data ExtractedAssociate<A: Type(0), R: CommRing(A), p: A, factors: List(A)>: Prop
+```
+
+## PairwiseAssociated · mathematics/algebra/rings-and-fields/commutative/factor-permutation.el {#api-a069a8268c6358f5b75c}
+
+[源码 mathematics/algebra/rings-and-fields/commutative/factor-permutation.el:15](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/algebra/rings-and-fields/commutative/factor-permutation.el#L15)
+
+```el-signature
+data PairwiseAssociated<A: Type(0), R: CommRing(A)>(left: List(A), right: List(A)): Prop
+```
+
+## IdealSumMember · mathematics/algebra/rings-and-fields/commutative/ideals.el {#api-0ec577747533190b25a8}
+
+[源码 mathematics/algebra/rings-and-fields/commutative/ideals.el:90](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/algebra/rings-and-fields/commutative/ideals.el#L90)
+
+```el-signature
+data IdealSumMember<A: Type(0), R: CommRing(A), I: TwoSidedIdeal(A, R.ring), J: TwoSidedIdeal(A, R.ring), value: A>: Prop
+```
+
+## IsMaximalIdeal · mathematics/algebra/rings-and-fields/commutative/ideals.el {#api-3945ebdae1025ea00048}
+
+[源码 mathematics/algebra/rings-and-fields/commutative/ideals.el:22](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/algebra/rings-and-fields/commutative/ideals.el#L22)
+
+```el-signature
+data IsMaximalIdeal<A: Type(0), R: CommRing(A), I: TwoSidedIdeal(A, R.ring)>: Prop
+```
+
+## IsPrimeIdeal · mathematics/algebra/rings-and-fields/commutative/ideals.el {#api-686b748051ec8d0d8eae}
+
+[源码 mathematics/algebra/rings-and-fields/commutative/ideals.el:14](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/algebra/rings-and-fields/commutative/ideals.el#L14)
+
+```el-signature
+data IsPrimeIdeal<A: Type(0), R: CommRing(A), I: TwoSidedIdeal(A, R.ring)>: Prop
+```
+
+## MultiplicativeSubmonoid · mathematics/algebra/rings-and-fields/commutative/localization-relation.el {#api-b4be28f2c10473f12f45}
+
+[源码 mathematics/algebra/rings-and-fields/commutative/localization-relation.el:13](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/algebra/rings-and-fields/commutative/localization-relation.el#L13)
+
+```el-signature
+data MultiplicativeSubmonoid<A: Type(0), R: CommRing(A), S: A -> Prop>: Prop
+```
+
+## ProperExtension · mathematics/algebra/rings-and-fields/commutative/maximal-ideal.el {#api-27dc8dfbe868edb31e63}
+
+[源码 mathematics/algebra/rings-and-fields/commutative/maximal-ideal.el:18](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/algebra/rings-and-fields/commutative/maximal-ideal.el#L18)
+
+```el-signature
+data ProperExtension<A: Type(0), R: CommRing(A), I: TwoSidedIdeal(A, R.ring), P: A -> Prop>: Prop
+```
+
+## PrincipalIdealDomain · mathematics/algebra/rings-and-fields/commutative/principal-domain.el {#api-c239a977319a28568b33}
+
+[源码 mathematics/algebra/rings-and-fields/commutative/principal-domain.el:17](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/algebra/rings-and-fields/commutative/principal-domain.el#L17)
+
+```el-signature
+data PrincipalIdealDomain<A: Type(0), R: CommRing(A)>: Prop
+```
+
+## RingGcd · mathematics/algebra/rings-and-fields/commutative/principal-domain.el {#api-9f6fb61a1fb1d3258351}
+
+[源码 mathematics/algebra/rings-and-fields/commutative/principal-domain.el:24](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/algebra/rings-and-fields/commutative/principal-domain.el#L24)
+
+```el-signature
+data RingGcd<A: Type(0), R: CommRing(A), a: A, b: A, d: A>: Prop
 ```
 
 ## TotalInverseWitness · mathematics/algebra/rings-and-fields/field-from-inverses.el {#api-aa461d8be4931d07b104}
@@ -45814,7 +46368,7 @@ class RationalRootSet
 
 ## FormulaKind · mathematics/algebra/symbolic/rational-expression.el {#api-32672f761cb0268f1a35}
 
-[源码 mathematics/algebra/symbolic/rational-expression.el:6](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/algebra/symbolic/rational-expression.el#L6)
+[源码 mathematics/algebra/symbolic/rational-expression.el:7](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/algebra/symbolic/rational-expression.el#L7)
 
 ```el-signature
 enum FormulaKind
@@ -45822,7 +46376,7 @@ enum FormulaKind
 
 ## RationalEquation · mathematics/algebra/symbolic/rational-expression.el {#api-092dfb0c0c51c62228af}
 
-[源码 mathematics/algebra/symbolic/rational-expression.el:148](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/algebra/symbolic/rational-expression.el#L148)
+[源码 mathematics/algebra/symbolic/rational-expression.el:207](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/algebra/symbolic/rational-expression.el#L207)
 
 ```el-signature
 class RationalEquation
@@ -45830,7 +46384,7 @@ class RationalEquation
 
 ## RationalExpression · mathematics/algebra/symbolic/rational-expression.el {#api-c38837bbcf399d092bb4}
 
-[源码 mathematics/algebra/symbolic/rational-expression.el:34](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/algebra/symbolic/rational-expression.el#L34)
+[源码 mathematics/algebra/symbolic/rational-expression.el:83](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/algebra/symbolic/rational-expression.el#L83)
 
 ```el-signature
 class RationalExpression
@@ -45838,7 +46392,7 @@ class RationalExpression
 
 ## RationalFunction · mathematics/algebra/symbolic/rational-expression.el {#api-6224e35dbec10683e1d2}
 
-[源码 mathematics/algebra/symbolic/rational-expression.el:96](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/algebra/symbolic/rational-expression.el#L96)
+[源码 mathematics/algebra/symbolic/rational-expression.el:155](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/algebra/symbolic/rational-expression.el#L155)
 
 ```el-signature
 class RationalFunction
@@ -45846,7 +46400,7 @@ class RationalFunction
 
 ## RationalSymbol · mathematics/algebra/symbolic/rational-expression.el {#api-62515687edac34056569}
 
-[源码 mathematics/algebra/symbolic/rational-expression.el:27](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/algebra/symbolic/rational-expression.el#L27)
+[源码 mathematics/algebra/symbolic/rational-expression.el:28](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/algebra/symbolic/rational-expression.el#L28)
 
 ```el-signature
 class RationalSymbol
@@ -46166,26 +46720,18 @@ data RealLipschitzInitialValueProblem<first: CauchyReal(), last: CauchyReal(), i
 
 ## ExtendedNonnegativeReal · mathematics/analysis/extended-nonnegative-reals/extended-nonnegative-real.el {#api-10cab9392e96e8c965e9}
 
-[源码 mathematics/analysis/extended-nonnegative-reals/extended-nonnegative-real.el:16](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/analysis/extended-nonnegative-reals/extended-nonnegative-real.el#L16)
+[源码 mathematics/analysis/extended-nonnegative-reals/extended-nonnegative-real.el:17](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/analysis/extended-nonnegative-reals/extended-nonnegative-real.el#L17)
 
 ```el-signature
 data ExtendedNonnegativeReal: Type(0)
 ```
 
-## TailInfWitness · mathematics/analysis/extended-nonnegative-reals/extended-nonnegative-sequence-liminf.el {#api-a768c78bb7ecd00db0e3}
-
-[源码 mathematics/analysis/extended-nonnegative-reals/extended-nonnegative-sequence-liminf.el:42](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/analysis/extended-nonnegative-reals/extended-nonnegative-sequence-liminf.el#L42)
-
-```el-signature
-data TailInfWitness<sequence: fn(index: Natural): ExtendedNonnegativeReal, start: Natural>: Type(0)
-```
-
-## SequenceSupWitness · mathematics/analysis/extended-nonnegative-reals/extended-nonnegative-sequence-supremum-choice.el {#api-b4ee9c303d04698cc439}
+## ExtendedNonnegativeWitness · mathematics/analysis/extended-nonnegative-reals/extended-nonnegative-sequence-supremum-choice.el {#api-3c07480d0b4143ebbb5f}
 
 [源码 mathematics/analysis/extended-nonnegative-reals/extended-nonnegative-sequence-supremum-choice.el:12](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/analysis/extended-nonnegative-reals/extended-nonnegative-sequence-supremum-choice.el#L12)
 
 ```el-signature
-data SequenceSupWitness<sequence: fn(index: Natural): ExtendedNonnegativeReal>: Type(0)
+data ExtendedNonnegativeWitness<predicate: fn(value: ExtendedNonnegativeReal): Prop>: Type(0)
 ```
 
 ## ExtendedNonnegativeSeriesSum · mathematics/analysis/extended-nonnegative-reals/extended-nonnegative-series.el {#api-0a024cad7f424425239c}
@@ -46306,6 +46852,30 @@ data RealL1Representative<A: Type(0), space: MeasurableSpace(A), measure: Measur
 
 ```el-signature
 data RealL2Representative<A: Type(0), space: MeasurableSpace(A), measure: Measure(A, space)>: Type(0)
+```
+
+## DominatedLinearGraph · mathematics/analysis/functional-analysis/sublinear-functional.el {#api-e3568a476d0b25c927b3}
+
+[源码 mathematics/analysis/functional-analysis/sublinear-functional.el:45](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/analysis/functional-analysis/sublinear-functional.el#L45)
+
+```el-signature
+data DominatedLinearGraph<V: Type(0), additive: AdditiveCommMonoid(V), module: Module(Real(), V, scalars(), additive),
+```
+
+## SublinearFunctional · mathematics/analysis/functional-analysis/sublinear-functional.el {#api-06d730735f3c012055cb}
+
+[源码 mathematics/analysis/functional-analysis/sublinear-functional.el:26](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/analysis/functional-analysis/sublinear-functional.el#L26)
+
+```el-signature
+data SublinearFunctional<V: Type(0), additive: AdditiveCommMonoid(V),
+```
+
+## Approximation · mathematics/analysis/functional-analysis/successive-approximation.el {#api-a904980ae21b4bba057b}
+
+[源码 mathematics/analysis/functional-analysis/successive-approximation.el:117](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/analysis/functional-analysis/successive-approximation.el#L117)
+
+```el-signature
+data Approximation<X: Type(0), Y: Type(0), source: MetricSpace(X), target: MetricSpace(Y), map: X -> Y, y: Y, n: Natural>: Type(0)
 ```
 
 ## SubintervalIntegral · mathematics/analysis/integration/cauchy-real-fundamental-theorem.el {#api-fde196f6597c61e3af62}
@@ -46582,6 +47152,166 @@ data CoequalizerEdge<A: Sort(u), B: Sort(v), f: A -> B, g: A -> B>(left: B, righ
 data Functor<O: Sort(u), H: fn(x: O, y: O): Sort(v), P: Sort(w), K: fn(x: P, y: P): Sort(t), C: Category(O, H), D: Category(P, K)>: Sort(max(1, max(u, max(v, max(w, t)))))
 ```
 
+## AbGroup · mathematics/category-theory/homological/abelian-groups.el {#api-8feafa3ce9222045c86c}
+
+[源码 mathematics/category-theory/homological/abelian-groups.el:11](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/category-theory/homological/abelian-groups.el#L11)
+
+```el-signature
+data AbGroup: Type(1)
+```
+
+## AdditiveCategory · mathematics/category-theory/homological/biproduct.el {#api-35752aef6fb9907d8df4}
+
+[源码 mathematics/category-theory/homological/biproduct.el:83](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/category-theory/homological/biproduct.el#L83)
+
+```el-signature
+data AdditiveCategory<O: Sort(u), H: fn(x: O, y: O): Type(0), C: Category(O, H)>: Sort(max(1, u))
+```
+
+## Biproduct · mathematics/category-theory/homological/biproduct.el {#api-147e6789d0bfc2a0af5e}
+
+[源码 mathematics/category-theory/homological/biproduct.el:14](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/category-theory/homological/biproduct.el#L14)
+
+```el-signature
+data Biproduct<O: Sort(u), H: fn(x: O, y: O): Type(0), C: Category(O, H), P: PreadditiveCategory(O, H, C), a: O, b: O>: Sort(max(1, u))
+```
+
+## ChainComplex · mathematics/category-theory/homological/chain.el {#api-27cf6f50908f4b3d3d61}
+
+[源码 mathematics/category-theory/homological/chain.el:14](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/category-theory/homological/chain.el#L14)
+
+```el-signature
+data ChainComplex<O: Sort(u), H: fn(x: O, y: O): Sort(v), C: Category(O, H), Z: ZeroMorphisms(O, H, C)>: Sort(max(1, max(u, v)))
+```
+
+## AbelianCategory · mathematics/category-theory/homological/exact.el {#api-76c39c355a0ff24d6394}
+
+[源码 mathematics/category-theory/homological/exact.el:52](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/category-theory/homological/exact.el#L52)
+
+```el-signature
+data AbelianCategory<O: Sort(u), H: fn(x: O, y: O): Type(0), C: Category(O, H)>: Sort(max(1, u))
+```
+
+## ExactPair · mathematics/category-theory/homological/exact.el {#api-b6c56bce2eb1c1c85388}
+
+[源码 mathematics/category-theory/homological/exact.el:15](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/category-theory/homological/exact.el#L15)
+
+```el-signature
+data ExactPair<O: Sort(u), H: fn(x: O, y: O): Sort(v), C: Category(O, H), Z: ZeroMorphisms(O, H, C), a: O, b: O, c: O, f: H(a, b), g: H(b, c)>: Sort(max(1, max(u, v)))
+```
+
+## ShortExactSequence · mathematics/category-theory/homological/exact.el {#api-96c7e3041bcbf036438d}
+
+[源码 mathematics/category-theory/homological/exact.el:39](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/category-theory/homological/exact.el#L39)
+
+```el-signature
+data ShortExactSequence<O: Sort(u), H: fn(x: O, y: O): Sort(v), C: Category(O, H), Z: ZeroMorphisms(O, H, C), a: O, b: O, c: O, f: H(a, b), g: H(b, c)>: Sort(max(1, max(u, v)))
+```
+
+## AbExactRow · mathematics/category-theory/homological/five-lemma.el {#api-2e80771c75a7cec39c31}
+
+[源码 mathematics/category-theory/homological/five-lemma.el:27](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/category-theory/homological/five-lemma.el#L27)
+
+```el-signature
+data AbExactRow: Type(1)
+```
+
+## AbFiveDiagram · mathematics/category-theory/homological/five-lemma.el {#api-fc70944acdc41cbcb280}
+
+[源码 mathematics/category-theory/homological/five-lemma.el:35](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/category-theory/homological/five-lemma.el#L35)
+
+```el-signature
+data AbFiveDiagram<X: AbExactRow, Y: AbExactRow>: Type(0)
+```
+
+## AbShortExact · mathematics/category-theory/homological/five-lemma.el {#api-da40b1d81be3e8dc44ed}
+
+[源码 mathematics/category-theory/homological/five-lemma.el:19](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/category-theory/homological/five-lemma.el#L19)
+
+```el-signature
+data AbShortExact<A: AbGroup, B: AbGroup, C: AbGroup, f: AbHom(A, B), g: AbHom(B, C)>: Prop
+```
+
+## ChainHomotopy · mathematics/category-theory/homological/homotopy.el {#api-c7f85a36e63320580e1e}
+
+[源码 mathematics/category-theory/homological/homotopy.el:34](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/category-theory/homological/homotopy.el#L34)
+
+```el-signature
+data ChainHomotopy<O: Sort(u), H: fn(x: O, y: O): Type(0), C: Category(O, H), P: PreadditiveCategory(O, H, C),
+```
+
+## KernelAt · mathematics/category-theory/homological/kernel.el {#api-444237079c2bdf64865e}
+
+[源码 mathematics/category-theory/homological/kernel.el:83](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/category-theory/homological/kernel.el#L83)
+
+```el-signature
+data KernelAt<O: Sort(u), H: fn(x: O, y: O): Sort(v), C: Category(O, H), Z: ZeroMorphisms(O, H, C), a: O, b: O, f: H(a, b), k: O, i: H(k, a)>: Sort(max(1, max(u, v)))
+```
+
+## AbHomologyExact · mathematics/category-theory/homological/long-exact-homology.el {#api-f51dbbe12009a2b41043}
+
+[源码 mathematics/category-theory/homological/long-exact-homology.el:143](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/category-theory/homological/long-exact-homology.el#L143)
+
+```el-signature
+data AbHomologyExact<A: AbComplex(), B: AbComplex(), C: AbComplex(), i: AbChainMap(A, B), p: AbChainMap(B, C),
+```
+
+## AdditiveFunctor · mathematics/category-theory/homological/preadditive.el {#api-517b9967985d1d528fda}
+
+[源码 mathematics/category-theory/homological/preadditive.el:35](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/category-theory/homological/preadditive.el#L35)
+
+```el-signature
+data AdditiveFunctor<O: Sort(u), H: fn(x: O, y: O): Type(0), A: Sort(w), K: fn(x: A, y: A): Type(0),
+```
+
+## PreadditiveCategory · mathematics/category-theory/homological/preadditive.el {#api-2a2a3c022afd0c199e5f}
+
+[源码 mathematics/category-theory/homological/preadditive.el:12](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/category-theory/homological/preadditive.el#L12)
+
+```el-signature
+data PreadditiveCategory<O: Sort(u), H: fn(x: O, y: O): Type(0), C: Category(O, H)>: Sort(max(1, u))
+```
+
+## AbSnakeDiagram · mathematics/category-theory/homological/snake-connecting.el {#api-4564d642f21b73cdccc9}
+
+[源码 mathematics/category-theory/homological/snake-connecting.el:18](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/category-theory/homological/snake-connecting.el#L18)
+
+```el-signature
+data AbSnakeDiagram: Type(1)
+```
+
+## AbSnakeLift · mathematics/category-theory/homological/snake-connecting.el {#api-9fabe97bf3aff7007fbd}
+
+[源码 mathematics/category-theory/homological/snake-connecting.el:30](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/category-theory/homological/snake-connecting.el#L30)
+
+```el-signature
+data AbSnakeLift<D: AbSnakeDiagram, x: AbKernel(D.c, D.w, D.h).carrier>: Type(0)
+```
+
+## AbSnakeExact · mathematics/category-theory/homological/snake-lemma.el {#api-01fade8baeefc3376731}
+
+[源码 mathematics/category-theory/homological/snake-lemma.el:190](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/category-theory/homological/snake-lemma.el#L190)
+
+```el-signature
+data AbSnakeExact<D: AbSnakeDiagram>: Prop
+```
+
+## ZeroMorphisms · mathematics/category-theory/homological/zero.el {#api-d7fa985a0b67d245db94}
+
+[源码 mathematics/category-theory/homological/zero.el:36](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/category-theory/homological/zero.el#L36)
+
+```el-signature
+data ZeroMorphisms<O: Sort(u), H: fn(x: O, y: O): Sort(v), C: Category(O, H)>: Sort(max(1, max(u, v)))
+```
+
+## ZeroObject · mathematics/category-theory/homological/zero.el {#api-88fdb0ce30418234362c}
+
+[源码 mathematics/category-theory/homological/zero.el:12](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/category-theory/homological/zero.el#L12)
+
+```el-signature
+data ZeroObject<O: Sort(u), H: fn(x: O, y: O): Sort(v), C: Category(O, H)>: Sort(max(1, max(u, v)))
+```
+
 ## BinaryDiagramIndex · mathematics/category-theory/limits/binary-diagram.el {#api-b1b00ddfc56595572cc3}
 
 [源码 mathematics/category-theory/limits/binary-diagram.el:16](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/category-theory/limits/binary-diagram.el#L16)
@@ -46670,62 +47400,317 @@ data MonadAlgebra<
 data NatTrans<O: Sort(u), H: fn(x: O, y: O): Sort(v), P: Sort(w), K: fn(x: P, y: P): Sort(t), C: Category(O, H), D: Category(P, K), F: Functor(O, H, P, K, C, D), G: Functor(O, H, P, K, C, D)>: Sort(max(1, max(u, max(v, max(w, t)))))
 ```
 
-## DomainError · mathematics/functions/context.el {#api-d49f051ec2b25f74ab71}
+## SeriesInterval · mathematics/functions/series-interval.el {#api-0a0b559128acc6abe54b}
 
-[源码 mathematics/functions/context.el:16](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/functions/context.el#L16)
-
-```el-signature
-class DomainError extends Error
-```
-
-## Interval · mathematics/functions/context.el {#api-81621389da122a3c87cb}
-
-[源码 mathematics/functions/context.el:75](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/functions/context.el#L75)
+[源码 mathematics/functions/series-interval.el:39](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/functions/series-interval.el#L39)
 
 ```el-signature
-fn Interval(element: type): type
-```
-
-## PrecisionError · mathematics/functions/context.el {#api-a09c8b850aaa2672c036}
-
-[源码 mathematics/functions/context.el:19](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/functions/context.el#L19)
-
-```el-signature
-class PrecisionError extends Error
-```
-
-## PiRefinement · mathematics/functions/pi.el {#api-a9592d2c7bbb5a79c551}
-
-[源码 mathematics/functions/pi.el:87](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/functions/pi.el#L87)
-
-```el-signature
-class PiRefinement
-```
-
-[API 文档](modules/mathematics/functions/pi.md#api-a9592d2c7bbb5a79c551)
-
-## PiRootBracket · mathematics/functions/pi.el {#api-92ab96d61a17dad96ad6}
-
-[源码 mathematics/functions/pi.el:58](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/functions/pi.el#L58)
-
-```el-signature
-class PiRootBracket
-```
-
-## PiSeriesBlock · mathematics/functions/pi.el {#api-dbbc14c13b7742cb0b4b}
-
-[源码 mathematics/functions/pi.el:18](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/functions/pi.el#L18)
-
-```el-signature
-class PiSeriesBlock
+fn SeriesInterval(element: type): type
 ```
 
 ## Series · mathematics/functions/series.el {#api-dbf9b4e2614f051eac50}
 
-[源码 mathematics/functions/series.el:16](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/functions/series.el#L16)
+[源码 mathematics/functions/series.el:17](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/functions/series.el#L17)
 
 ```el-signature
 fn Series(result: type, element: type, targetAccuracy = nil): type
+```
+
+## TensorApproximation · mathematics/geometry/tensors/approximation.el {#api-96c89ce91e29858245d7}
+
+[源码 mathematics/geometry/tensors/approximation.el:16](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/approximation.el#L16)
+
+```el-signature
+data TensorApproximation<X: Type(0), estimate: X -> Rational(), goal: X -> Rational(),
+```
+
+## TensorComparison · mathematics/geometry/tensors/comparison.el {#api-3597bf215bb9e2ad5c41}
+
+[源码 mathematics/geometry/tensors/comparison.el:173](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/comparison.el#L173)
+
+```el-signature
+class TensorComparison
+```
+
+[API 文档](modules/mathematics/geometry/tensors/comparison.md#api-3597bf215bb9e2ad5c41)
+
+## TensorErrorReport · mathematics/geometry/tensors/comparison.el {#api-30de968cae20fae77c94}
+
+[源码 mathematics/geometry/tensors/comparison.el:24](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/comparison.el#L24)
+
+```el-signature
+class TensorErrorReport
+```
+
+[API 文档](modules/mathematics/geometry/tensors/comparison.md#api-30de968cae20fae77c94)
+
+## TensorRestrictionLift · mathematics/geometry/tensors/comparison.el {#api-d94baba61c35ca0969b9}
+
+[源码 mathematics/geometry/tensors/comparison.el:132](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/comparison.el#L132)
+
+```el-signature
+class TensorRestrictionLift
+```
+
+[API 文档](modules/mathematics/geometry/tensors/comparison.md#api-d94baba61c35ca0969b9)
+
+## TensorCopyBudget · mathematics/geometry/tensors/copy-budget.el {#api-573e60e8640509012a39}
+
+[源码 mathematics/geometry/tensors/copy-budget.el:14](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/copy-budget.el#L14)
+
+```el-signature
+data TensorCopyBudget<copies: Natural, power: Natural, numerator: Natural, denominator: Natural>: Prop
+```
+
+## TensorCopyImage · mathematics/geometry/tensors/copy-image.el {#api-e543d80772de18a2de61}
+
+[源码 mathematics/geometry/tensors/copy-image.el:21](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/copy-image.el#L21)
+
+```el-signature
+data TensorCopyImage<S: Type(0), a: TensorSpace(S), b: TensorSpace(S), x: TensorVector(S, a)>(m: Natural, y: TensorVector(S, b)): Prop
+```
+
+## CutColumnProjection · mathematics/geometry/tensors/cut-column-projection.el {#api-e1cf829b57a390f7e99f}
+
+[源码 mathematics/geometry/tensors/cut-column-projection.el:109](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/cut-column-projection.el#L109)
+
+```el-signature
+data CutColumnProjection<I: Type(0), J: Type(0), rows: FiniteIndex(I), columns: FiniteIndex(J),
+```
+
+## FiniteCutRestriction · mathematics/geometry/tensors/cut-copies.el {#api-4242411f792dd027b878}
+
+[源码 mathematics/geometry/tensors/cut-copies.el:25](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/cut-copies.el#L25)
+
+```el-signature
+data FiniteCutRestriction<S: Type(0), R: Type(0), field: Field(R), input: FiniteCutMatrix(R), output: FiniteCutMatrix(R)>: Prop
+```
+
+## FiniteCutMatrix · mathematics/geometry/tensors/cut-powers.el {#api-467a2b725ab193bcdacd}
+
+[源码 mathematics/geometry/tensors/cut-powers.el:28](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/cut-powers.el#L28)
+
+```el-signature
+data FiniteCutMatrix<R: Type(0)>: Type(1)
+```
+
+## CutMatrixRank · mathematics/geometry/tensors/cut-rank-bound.el {#api-2c4aae8381e9dad56175}
+
+[源码 mathematics/geometry/tensors/cut-rank-bound.el:18](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/cut-rank-bound.el#L18)
+
+```el-signature
+data CutMatrixRank<I: Type(0), J: Type(0), R: Type(0), field: Field(R), columns: FiniteIndex(J),
+```
+
+## CutLinearImage · mathematics/geometry/tensors/cut-row-projection.el {#api-acc83f903f0fc2b85e09}
+
+[源码 mathematics/geometry/tensors/cut-row-projection.el:43](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/cut-row-projection.el#L43)
+
+```el-signature
+data CutLinearImage<I: Type(0), J: Type(0), columns: FiniteIndex(J), z: matrix(I, J, Q()), s: Natural>: Prop
+```
+
+## CutRowProjection · mathematics/geometry/tensors/cut-row-projection.el {#api-c4307b5e4322062e7634}
+
+[源码 mathematics/geometry/tensors/cut-row-projection.el:140](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/cut-row-projection.el#L140)
+
+```el-signature
+data CutRowProjection<I: Type(0), J: Type(0), columns: FiniteIndex(J), z: matrix(I, J, Q()), s: Natural>: Prop
+```
+
+## DetectsZero · mathematics/geometry/tensors/cut-row-projection.el {#api-fdd3efb52adebcb9f44b}
+
+[源码 mathematics/geometry/tensors/cut-row-projection.el:69](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/cut-row-projection.el#L69)
+
+```el-signature
+data DetectsZero<I: Type(0), V: LinearModuleObject(Q(), ring()), read: I -> CutReading(V), n: Natural>: Prop
+```
+
+## DyadicTensorMap · mathematics/geometry/tensors/dyadic-maps.el {#api-539ad5659acdba87f6ca}
+
+[源码 mathematics/geometry/tensors/dyadic-maps.el:22](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/dyadic-maps.el#L22)
+
+```el-signature
+data DyadicTensorMap<S: Type(0)>(source: TensorSpace(S), target: TensorSpace(S), copies: Natural, cost: Natural,
+	action: TensorVector(S, source) -> TensorVector(S, target)): Prop
+```
+
+## DyadicScale · mathematics/geometry/tensors/dyadic.el {#api-baabd9ea4f97505e670d}
+
+[源码 mathematics/geometry/tensors/dyadic.el:51](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/dyadic.el#L51)
+
+```el-signature
+class DyadicScale
+```
+
+[API 文档](modules/mathematics/geometry/tensors/dyadic.md#api-baabd9ea4f97505e670d)
+
+## ModularSplit · mathematics/geometry/tensors/dyadic.el {#api-1d3f26c5c2f0d916ecad}
+
+[源码 mathematics/geometry/tensors/dyadic.el:32](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/dyadic.el#L32)
+
+```el-signature
+class ModularSplit
+```
+
+## TensorFactors · mathematics/geometry/tensors/factors.el {#api-64c367c9f12cae26d5d6}
+
+[源码 mathematics/geometry/tensors/factors.el:10](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/factors.el#L10)
+
+```el-signature
+data TensorFactors<S: Type(0), X: Type(0), K: Type(0), layout: TensorLayout(S, X)>: Type(0)
+```
+
+## TensorFloorBounds · mathematics/geometry/tensors/floor-estimates.el {#api-da895685d4c505360917}
+
+[源码 mathematics/geometry/tensors/floor-estimates.el:29](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/floor-estimates.el#L29)
+
+```el-signature
+data TensorFloorBounds<S: Type(0), I: Type(0), layout: TensorLayout(S, I), factors: TensorFactors(S, I, Q(), layout), size: Natural>: Prop
+```
+
+## TensorLayout · mathematics/geometry/tensors/layout.el {#api-bab4de9b005ab34a7931}
+
+[源码 mathematics/geometry/tensors/layout.el:12](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/layout.el#L12)
+
+```el-signature
+data TensorLayout<S: Type(0), X: Type(0)>: Type(0)
+```
+
+## ModularCut · mathematics/geometry/tensors/modular-cut.el {#api-be3be8a177dc91e9ef99}
+
+[源码 mathematics/geometry/tensors/modular-cut.el:31](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/modular-cut.el#L31)
+
+```el-signature
+data ModularCut<S: Type(0), group: S -> Natural, a: TensorSpace(S), b: TensorSpace(S), x: TensorVector(S, a), y: TensorVector(S, b),
+```
+
+## TensorModularError · mathematics/geometry/tensors/modular-error.el {#api-0d0cb59c602d2641081a}
+
+[源码 mathematics/geometry/tensors/modular-error.el:27](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/modular-error.el#L27)
+
+```el-signature
+data TensorModularError<step: Rational(), bound: Rational(), error: Rational()>: Prop
+```
+
+## ModularTensorWitness · mathematics/geometry/tensors/modular-preorder.el {#api-5803bc0a109992c1bcc3}
+
+[源码 mathematics/geometry/tensors/modular-preorder.el:19](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/modular-preorder.el#L19)
+
+```el-signature
+data ModularTensorWitness<S: Type(0), owner: S, a: TensorSpace(S), b: TensorSpace(S), x: TensorVector(S, a), y: TensorVector(S, b),
+```
+
+## CutEnergyProjection · mathematics/geometry/tensors/robust-cut.el {#api-d8af0a9fe399a28a189d}
+
+[源码 mathematics/geometry/tensors/robust-cut.el:34](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/robust-cut.el#L34)
+
+```el-signature
+data CutEnergyProjection<I: Type(0), J: Type(0), rows: FiniteIndex(I), columns: FiniteIndex(J),
+```
+
+## SharedIndexRankEstimate · mathematics/geometry/tensors/robust-rank.el {#api-8c38e7528c7e553578ad}
+
+[源码 mathematics/geometry/tensors/robust-rank.el:47](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/robust-rank.el#L47)
+
+```el-signature
+class SharedIndexRankEstimate
+```
+
+[API 文档](modules/mathematics/geometry/tensors/robust-rank.md#api-8c38e7528c7e553578ad)
+
+## SharedIndex · mathematics/geometry/tensors/shared-indices.el {#api-4d79ad1b34eac309b13e}
+
+[源码 mathematics/geometry/tensors/shared-indices.el:28](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/shared-indices.el#L28)
+
+```el-signature
+class SharedIndex
+```
+
+[API 文档](modules/mathematics/geometry/tensors/shared-indices.md#api-4d79ad1b34eac309b13e)
+
+## SharedIndexCut · mathematics/geometry/tensors/shared-indices.el {#api-087e8cf3eb56e4f55cbd}
+
+[源码 mathematics/geometry/tensors/shared-indices.el:47](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/shared-indices.el#L47)
+
+```el-signature
+class SharedIndexCut
+```
+
+[API 文档](modules/mathematics/geometry/tensors/shared-indices.md#api-087e8cf3eb56e4f55cbd)
+
+## SharedIndexProduct · mathematics/geometry/tensors/shared-indices.el {#api-f9f4e2fe9a1bd9606928}
+
+[源码 mathematics/geometry/tensors/shared-indices.el:72](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/shared-indices.el#L72)
+
+```el-signature
+class SharedIndexProduct
+```
+
+[API 文档](modules/mathematics/geometry/tensors/shared-indices.md#api-f9f4e2fe9a1bd9606928)
+
+## TensorLogValue · mathematics/geometry/tensors/spectral-geometry.el {#api-f8a6a2d2b0ab416ffcc1}
+
+[源码 mathematics/geometry/tensors/spectral-geometry.el:15](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/spectral-geometry.el#L15)
+
+```el-signature
+data TensorLogValue<A: Type(0), R: Type(0), product: Monoid(A), restriction: Preorder(A), scalar: OrderedAdditiveCommGroup(R)>: Type(0)
+```
+
+## TensorSharedLabels · mathematics/geometry/tensors/spectral-geometry.el {#api-e20e26bc1dbed32be7df}
+
+[源码 mathematics/geometry/tensors/spectral-geometry.el:50](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/spectral-geometry.el#L50)
+
+```el-signature
+data TensorSharedLabels<P: Type(0), A: Type(0), product: Monoid(A), restriction: Preorder(A)>: Type(0)
+```
+
+## RestrictionSemiring · mathematics/geometry/tensors/spectral-point.el {#api-9f855f6b5f8f5bfba5cf}
+
+[源码 mathematics/geometry/tensors/spectral-point.el:13](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/spectral-point.el#L13)
+
+```el-signature
+data RestrictionSemiring<A: Type(0)>: Type(0)
+```
+
+## SpectralPoint · mathematics/geometry/tensors/spectral-point.el {#api-6258f21563d46afcf604}
+
+[源码 mathematics/geometry/tensors/spectral-point.el:27](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/spectral-point.el#L27)
+
+```el-signature
+data SpectralPoint<A: Type(0), R: Type(0), tensors: RestrictionSemiring(A), scalar: Semiring(R), order: PartialOrder(R)>: Type(0)
+```
+
+## TensorPowerUnit · mathematics/geometry/tensors/tensor-powers.el {#api-cbb4ab7fb8aaebd019e0}
+
+[源码 mathematics/geometry/tensors/tensor-powers.el:41](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/tensor-powers.el#L41)
+
+```el-signature
+data TensorPowerUnit: Type(0)
+```
+
+## TensorSpace · mathematics/geometry/tensors/tensor-powers.el {#api-ae866905f26e65d4f200}
+
+[源码 mathematics/geometry/tensors/tensor-powers.el:35](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/tensor-powers.el#L35)
+
+```el-signature
+data TensorSpace<S: Type(0)>: Type(1)
+```
+
+## MinimumTensorWireTree · mathematics/geometry/tensors/wire-tree.el {#api-20298efcb78a3cdeec2e}
+
+[源码 mathematics/geometry/tensors/wire-tree.el:25](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/wire-tree.el#L25)
+
+```el-signature
+class MinimumTensorWireTree
+```
+
+## TensorWireEdge · mathematics/geometry/tensors/wire-tree.el {#api-b3e08fba8fdcd598d283}
+
+[源码 mathematics/geometry/tensors/wire-tree.el:13](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/wire-tree.el#L13)
+
+```el-signature
+class TensorWireEdge
 ```
 
 ## NullCover · mathematics/measure/almost-everywhere-countable.el {#api-90c8fb2aae5304e14f67}
@@ -46734,6 +47719,14 @@ fn Series(result: type, element: type, targetAccuracy = nil): type
 
 ```el-signature
 data NullCover<A: Type(0), space: MeasurableSpace(A), measure: Measure(A, space), predicate: A -> Prop>: Type(0)
+```
+
+## NonnegativeDensity · mathematics/measure/dominated-density.el {#api-f10361ef3c6f774b1d46}
+
+[源码 mathematics/measure/dominated-density.el:40](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/measure/dominated-density.el#L40)
+
+```el-signature
+data NonnegativeDensity<A: Type(0), space: MeasurableSpace(A)>: Type(0)
 ```
 
 ## DynkinSystem · mathematics/measure/dynkin-system.el {#api-9f474a94c77178c0a5f9}
@@ -46750,6 +47743,30 @@ data DynkinSystem<A: Type(0)>: Type(0)
 
 ```el-signature
 data ExtendedNonnegativeRayGenerator<set: fn(value: ExtendedNonnegativeReal): Prop>: Prop
+```
+
+## IsJordanDecomposition · mathematics/measure/jordan-decomposition.el {#api-ccfecd8f33f80484a9c5}
+
+[源码 mathematics/measure/jordan-decomposition.el:31](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/measure/jordan-decomposition.el#L31)
+
+```el-signature
+data IsJordanDecomposition<A: Type(0), space: MeasurableSpace(A), s: FiniteSignedMeasure(A, space), plus: Measure(A, space), minus: Measure(A, space)>: Prop
+```
+
+## FiniteLebesgueDecomposition · mathematics/measure/lebesgue-decomposition.el {#api-496b2671f30f4c226625}
+
+[源码 mathematics/measure/lebesgue-decomposition.el:36](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/measure/lebesgue-decomposition.el#L36)
+
+```el-signature
+data FiniteLebesgueDecomposition<A: Type(0), space: MeasurableSpace(A), mu: Measure(A, space), nu: Measure(A, space), regular: Measure(A, space), singular: Measure(A, space), f: NonnegativeDensity(A, space)>: Prop
+```
+
+## IsLebesgueDecomposition · mathematics/measure/lebesgue-decomposition.el {#api-9745017d30c52a90332d}
+
+[源码 mathematics/measure/lebesgue-decomposition.el:30](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/measure/lebesgue-decomposition.el#L30)
+
+```el-signature
+data IsLebesgueDecomposition<A: Type(0), space: MeasurableSpace(A), mu: Measure(A, space), nu: Measure(A, space), regular: Measure(A, space), singular: Measure(A, space)>: Prop
 ```
 
 ## MeasurableSpace · mathematics/measure/measurable-space.el {#api-75fd770108da60c3fe26}
@@ -46776,12 +47793,36 @@ data Measure<A: Type(0), space: MeasurableSpace(A)>: Type(0)
 data LowerIntegralWitness<A: Type(0), space: MeasurableSpace(A), measure: Measure(A, space), f: A -> ExtendedNonnegativeReal>: Type(0)
 ```
 
+## FiniteSignedMeasure · mathematics/measure/signed-measure.el {#api-9b5561fc189952dfb757}
+
+[源码 mathematics/measure/signed-measure.el:28](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/measure/signed-measure.el#L28)
+
+```el-signature
+data FiniteSignedMeasure<A: Type(0), space: MeasurableSpace(A)>: Type(0)
+```
+
 ## SimpleFunction · mathematics/measure/simple-function.el {#api-2fcb3d8bec970f4434cd}
 
 [源码 mathematics/measure/simple-function.el:12](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/measure/simple-function.el#L12)
 
 ```el-signature
 data SimpleFunction<A: Type(0), B: Type(0), space: MeasurableSpace(A)>: Type(0)
+```
+
+## ClosureOperator · mathematics/order/closure-operator.el {#api-24715941be3a17143ee7}
+
+[源码 mathematics/order/closure-operator.el:11](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/order/closure-operator.el#L11)
+
+```el-signature
+data ClosureOperator<A: Type(0), order: PartialOrder(A)>: Type(0)
+```
+
+## CompleteLattice · mathematics/order/complete-lattice.el {#api-53f7697426c7f2562971}
+
+[源码 mathematics/order/complete-lattice.el:10](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/order/complete-lattice.el#L10)
+
+```el-signature
+data CompleteLattice<A: Type(0)>: Type(0)
 ```
 
 ## ConditionallyCompleteOrder · mathematics/order/conditionally-complete-order.el {#api-3016a2b7a0e00c2919bc}
@@ -46878,6 +47919,30 @@ data TotalOrder<A: Type(0)>: Type(0)
 
 ```el-signature
 data FiniteProbability<I: Type(0), R: Type(0), ordered: LinearOrderedField(R), indices: FiniteIndex(I)>: Type(0)
+```
+
+## CenteredFourthMoments · mathematics/probability/fourth-moments.el {#api-e06902844639f8225dfa}
+
+[源码 mathematics/probability/fourth-moments.el:41](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/probability/fourth-moments.el#L41)
+
+```el-signature
+data CenteredFourthMoments<A: Type(0), space: MeasurableSpace(A), measure: Measure(A, space), Y: fn(i: Natural): A -> R(), C: R()>: Prop
+```
+
+## ExpectationBound · mathematics/probability/moment-markov.el {#api-1ffab31135aef3886f6f}
+
+[源码 mathematics/probability/moment-markov.el:41](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/probability/moment-markov.el#L41)
+
+```el-signature
+data ExpectationBound<A: Type(0), space: MeasurableSpace(A), measure: Measure(A, space), f: A -> R(), upper: R()>: Prop
+```
+
+## OpenLift · mathematics/probability/real-law-topology.el {#api-095c6ca05bd7319867c3}
+
+[源码 mathematics/probability/real-law-topology.el:48](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/probability/real-law-topology.el#L48)
+
+```el-signature
+data OpenLift<A: Type(0), B: Type(0), target: TopologicalSpace(B), map: A -> B, set: fn(x: A): Prop>: Type(0)
 ```
 
 ## TwoPointOutcome · mathematics/probability/two-point-probability.el {#api-5cfd288d36ddc7cc66a1}
@@ -47046,7 +48111,7 @@ data Equiv<A: Sort(u), B: Sort(v)>: Sort(max(1, max(u, v)))
 
 ## FiniteIndex · mathematics/set-theory/finite-index.el {#api-0c7271cfdf3cdb560227}
 
-[源码 mathematics/set-theory/finite-index.el:11](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/set-theory/finite-index.el#L11)
+[源码 mathematics/set-theory/finite-index.el:12](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/set-theory/finite-index.el#L12)
 
 ```el-signature
 data FiniteIndex<I: Type(0)>: Type(0)
@@ -47132,6 +48197,38 @@ data TopologicalField<A: Type(0)>: Type(0)
 data TopologicalRing<A: Type(0)>: Type(0)
 ```
 
+## Ball · mathematics/topology/baire-category.el {#api-4ff1edc55374e3c82474}
+
+[源码 mathematics/topology/baire-category.el:26](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/topology/baire-category.el#L26)
+
+```el-signature
+data Ball<A: Type(0)>: Type(0)
+```
+
+## Refinement · mathematics/topology/baire-category.el {#api-2043437fb4bedceaa78c}
+
+[源码 mathematics/topology/baire-category.el:36](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/topology/baire-category.el#L36)
+
+```el-signature
+data Refinement<A: Type(0), metric: MetricSpace(A), index: Natural, set: A -> Prop>: Type(0)
+```
+
+## DisjointOpenSupersets · mathematics/topology/compact-hausdorff.el {#api-91e68953c05755e87dc9}
+
+[源码 mathematics/topology/compact-hausdorff.el:16](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/topology/compact-hausdorff.el#L16)
+
+```el-signature
+data DisjointOpenSupersets<A: Type(0), topology: TopologicalSpace(A), first: A -> Prop, second: A -> Prop>: Prop
+```
+
+## OpenPair · mathematics/topology/compact-hausdorff.el {#api-a452f546d6cb44b014be}
+
+[源码 mathematics/topology/compact-hausdorff.el:23](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/topology/compact-hausdorff.el#L23)
+
+```el-signature
+data OpenPair<A: Type(0), topology: TopologicalSpace(A), second: A -> Prop>: Type(0)
+```
+
 ## CoverRectangle · mathematics/topology/compact-product.el {#api-273b96597c0bbe40657b}
 
 [源码 mathematics/topology/compact-product.el:38](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/topology/compact-product.el#L38)
@@ -47166,7 +48263,7 @@ data Homeomorph<A: Type(0), B: Type(0), source: TopologicalSpace(A), target: Top
 
 ## CompleteMetricSpace · mathematics/topology/metric-completeness.el {#api-cd080da5bb425436e0d4}
 
-[源码 mathematics/topology/metric-completeness.el:7](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/topology/metric-completeness.el#L7)
+[源码 mathematics/topology/metric-completeness.el:16](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/topology/metric-completeness.el#L16)
 
 ```el-signature
 data CompleteMetricSpace<A: Type(0)>: Type(0)
@@ -47174,7 +48271,7 @@ data CompleteMetricSpace<A: Type(0)>: Type(0)
 
 ## MetricDistance · mathematics/topology/metric-from-distance.el {#api-f2dfdd6c9f52385d081a}
 
-[源码 mathematics/topology/metric-from-distance.el:24](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/topology/metric-from-distance.el#L24)
+[源码 mathematics/topology/metric-from-distance.el:23](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/topology/metric-from-distance.el#L23)
 
 ```el-signature
 data MetricDistance<A: Type(0)>: Type(0)
@@ -47212,6 +48309,22 @@ data RationalRadiusSpace<A: Type(0)>: Type(0)
 data RationalUniformBasis<A: Type(0)>: Type(0)
 ```
 
+## Improvement · mathematics/topology/tietze-extension.el {#api-ed79cbaebaa60116589b}
+
+[源码 mathematics/topology/tietze-extension.el:44](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/topology/tietze-extension.el#L44)
+
+```el-signature
+data Improvement<X: Type(0), T: TopologicalSpace(X), A: X -> Prop, f: X -> R(), M: R(), n: Natural,
+```
+
+## Stage · mathematics/topology/tietze-extension.el {#api-36dedf17e42b4c1dde7d}
+
+[源码 mathematics/topology/tietze-extension.el:39](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/topology/tietze-extension.el#L39)
+
+```el-signature
+data Stage<X: Type(0), T: TopologicalSpace(X), A: X -> Prop, f: X -> R(), M: R(), n: Natural>: Type(0)
+```
+
 ## TopologicalSpace · mathematics/topology/topology.el {#api-53afb28516198912f8a8}
 
 [源码 mathematics/topology/topology.el:13](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/topology/topology.el#L13)
@@ -47234,6 +48347,38 @@ data UniformSequenceLimit<A: Type(0), space: UniformSpace(A), sequence: fn(index
 
 ```el-signature
 data UniformSpace<A: Type(0)>: Type(0)
+```
+
+## Insertion · mathematics/topology/urysohn-chain.el {#api-722a69262b4462e394fe}
+
+[源码 mathematics/topology/urysohn-chain.el:65](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/topology/urysohn-chain.el#L65)
+
+```el-signature
+data Insertion<X: Type(0), T: TopologicalSpace(X), row: Row(X, T), k: Natural>: Type(0)
+```
+
+## Row · mathematics/topology/urysohn-chain.el {#api-34cee89d6cb152d5738a}
+
+[源码 mathematics/topology/urysohn-chain.el:34](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/topology/urysohn-chain.el#L34)
+
+```el-signature
+data Row<X: Type(0), T: TopologicalSpace(X)>: Type(0)
+```
+
+## Slot · mathematics/topology/urysohn-chain.el {#api-7fae20a6d5d8b178d4d5}
+
+[源码 mathematics/topology/urysohn-chain.el:85](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/topology/urysohn-chain.el#L85)
+
+```el-signature
+data Slot: Type(0)
+```
+
+## UrysohnChain · mathematics/topology/urysohn-chain.el {#api-9dbe2f78c50fd0e560b2}
+
+[源码 mathematics/topology/urysohn-chain.el:24](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/topology/urysohn-chain.el#L24)
+
+```el-signature
+data UrysohnChain<X: Type(0), T: TopologicalSpace(X), A: X -> Prop, B: X -> Prop>: Type(0)
 ```
 
 ## AllocationResourceError · memory/allocation/context.el {#api-e79d20438debb0dadfd1}
@@ -47722,7 +48867,7 @@ enum MmioAccess
 
 ## NativePtr · memory/native/pointer.el {#api-a9b435214e7829572be7}
 
-[源码 memory/native/pointer.el:41](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/native/pointer.el#L41)
+[源码 memory/native/pointer.el:38](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/native/pointer.el#L38)
 
 ```el-signature
 fn NativePtr(element: type): type
@@ -48094,7 +49239,7 @@ class UInt
 
 ## MusicPlayer · multimedia/audio/music.el {#api-dd93e8dfc04fdbadfcb9}
 
-[源码 multimedia/audio/music.el:77](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/audio/music.el#L77)
+[源码 multimedia/audio/music.el:76](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/audio/music.el#L76)
 
 ```el-signature
 class MusicPlayer
@@ -54040,7 +55185,7 @@ class AdaptiveRadixProfile
 
 ## ChatExpression · neural-networks/text/chat-template-expressions.el {#api-e432bf8fcc1e4373ce0f}
 
-[源码 neural-networks/text/chat-template-expressions.el:93](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/text/chat-template-expressions.el#L93)
+[源码 neural-networks/text/chat-template-expressions.el:92](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/text/chat-template-expressions.el#L92)
 
 ```el-signature
 class ChatExpression
@@ -54048,7 +55193,7 @@ class ChatExpression
 
 ## Expr · neural-networks/text/chat-template-expressions.el {#api-95807c832f537086fb02}
 
-[源码 neural-networks/text/chat-template-expressions.el:85](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/text/chat-template-expressions.el#L85)
+[源码 neural-networks/text/chat-template-expressions.el:84](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/text/chat-template-expressions.el#L84)
 
 ```el-signature
 class Expr
@@ -54056,7 +55201,7 @@ class Expr
 
 ## ExprKind · neural-networks/text/chat-template-expressions.el {#api-a6b4ce76bb48ca639de8}
 
-[源码 neural-networks/text/chat-template-expressions.el:83](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/text/chat-template-expressions.el#L83)
+[源码 neural-networks/text/chat-template-expressions.el:82](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/text/chat-template-expressions.el#L82)
 
 ```el-signature
 enum ExprKind
@@ -54064,7 +55209,7 @@ enum ExprKind
 
 ## Token · neural-networks/text/chat-template-expressions.el {#api-9454a512169f9a2c9fd4}
 
-[源码 neural-networks/text/chat-template-expressions.el:12](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/text/chat-template-expressions.el#L12)
+[源码 neural-networks/text/chat-template-expressions.el:11](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/text/chat-template-expressions.el#L11)
 
 ```el-signature
 class Token
@@ -54072,7 +55217,7 @@ class Token
 
 ## TokenKind · neural-networks/text/chat-template-expressions.el {#api-18625b31de33d4e84107}
 
-[源码 neural-networks/text/chat-template-expressions.el:10](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/text/chat-template-expressions.el#L10)
+[源码 neural-networks/text/chat-template-expressions.el:9](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/text/chat-template-expressions.el#L9)
 
 ```el-signature
 enum TokenKind
@@ -54904,17 +56049,17 @@ class InverseSqrtStatus
 
 ## DitFloat · number/dit-float.el {#api-3bf2f5b6b8ccdfc86851}
 
-[源码 number/dit-float.el:287](https://github.com/steve02081504/el/blob/master/src/stdlib/number/dit-float.el#L287)
+[源码 number/dit-float.el:266](https://github.com/steve02081504/el/blob/master/src/stdlib/number/dit-float.el#L266)
 
 ```el-signature
-fn DitFloat(sign_dits = 1, fraction_dits = 0, exponent_dits = 0, exponent_bias = 0, min = nil, max = nil, overflow = "ub"): type
+fn DitFloat(sign_dits = 1, fraction_dits = 0, exponent_dits = 0, exponent_bias = 0, epsilon = nil, overflow = "ub"): type
 ```
 
 [API 文档](modules/number/dit-float.md#api-3bf2f5b6b8ccdfc86851)
 
 ## DitFloatValue · number/dit-float.el {#api-6542920313161ccaeff7}
 
-[源码 number/dit-float.el:22](https://github.com/steve02081504/el/blob/master/src/stdlib/number/dit-float.el#L22)
+[源码 number/dit-float.el:24](https://github.com/steve02081504/el/blob/master/src/stdlib/number/dit-float.el#L24)
 
 ```el-signature
 class DitFloatValue extends Number
@@ -54922,10 +56067,10 @@ class DitFloatValue extends Number
 
 ## ditFloatType · number/dit-float.el {#api-da3f4b2e3806f69fe34d}
 
-[源码 number/dit-float.el:116](https://github.com/steve02081504/el/blob/master/src/stdlib/number/dit-float.el#L116)
+[源码 number/dit-float.el:109](https://github.com/steve02081504/el/blob/master/src/stdlib/number/dit-float.el#L109)
 
 ```el-signature
-fn ditFloatType(radix: Number, signDits, fractionDits, exponentDits, exponentBias, min, max, overflow): type
+fn ditFloatType(radix: Number, signDits, fractionDits, exponentDits, exponentBias, epsilon, overflow): type
 ```
 
 ## DitInt · number/dit-int.el {#api-f257d1fae552cc435b0b}
@@ -54933,7 +56078,7 @@ fn ditFloatType(radix: Number, signDits, fractionDits, exponentDits, exponentBia
 [源码 number/dit-int.el:43](https://github.com/steve02081504/el/blob/master/src/stdlib/number/dit-int.el#L43)
 
 ```el-signature
-fn DitInt(digits = 0, signed = f, min = nil, max = nil, overflow = "ub"): type
+fn DitInt(digits = 0, signed = f, epsilon = nil, overflow = "ub"): type
 ```
 
 [API 文档](modules/number/dit-int.md#api-f257d1fae552cc435b0b)
@@ -54959,32 +56104,62 @@ class NumberDomain
 [源码 number/formats.el:4](https://github.com/steve02081504/el/blob/master/src/stdlib/number/formats.el#L4)
 
 ```el-signature
-let U128: type
+let U128: type = Natural where { it <= 2 ^ 128 - 1 }
 ```
+
+## Even · number/integer-types.el {#api-0e507d179fd3201c0967}
+
+[源码 number/integer-types.el:45](https://github.com/steve02081504/el/blob/master/src/stdlib/number/integer-types.el#L45)
+
+```el-signature
+let Even: type = Integer where { it % 2 == 0 }
+```
+
+[API 文档](modules/number/integer-types.md#api-0e507d179fd3201c0967)
 
 ## Integer · number/integer-types.el {#api-9379b280cab4d17da9b8}
 
-[源码 number/integer-types.el:15](https://github.com/steve02081504/el/blob/master/src/stdlib/number/integer-types.el#L15)
+[源码 number/integer-types.el:13](https://github.com/steve02081504/el/blob/master/src/stdlib/number/integer-types.el#L13)
 
 ```el-signature
-let Integer: type
+let Integer: type = Number where { it % 1 == 0 }
 ```
 
-[API 文档](modules/number/integer-types.md#api-9379b280cab4d17da9b8)
+[API 文档](modules/number/integer-types.md#api-e6464852a41e557da275)
 
 ## Natural · number/integer-types.el {#api-8ac361966b3f4b035f56}
 
-[源码 number/integer-types.el:24](https://github.com/steve02081504/el/blob/master/src/stdlib/number/integer-types.el#L24)
+[源码 number/integer-types.el:21](https://github.com/steve02081504/el/blob/master/src/stdlib/number/integer-types.el#L21)
 
 ```el-signature
-let Natural: type
+let Natural: type = Integer where { it >= 0 }
 ```
 
-[API 文档](modules/number/integer-types.md#api-8ac361966b3f4b035f56)
+[API 文档](modules/number/integer-types.md#api-463502a3ebd53d95a880)
+
+## Positive · number/integer-types.el {#api-e86e2d2f721c8b8b5c25}
+
+[源码 number/integer-types.el:29](https://github.com/steve02081504/el/blob/master/src/stdlib/number/integer-types.el#L29)
+
+```el-signature
+let Positive: type = Number where { it > 0 }
+```
+
+[API 文档](modules/number/integer-types.md#api-e86e2d2f721c8b8b5c25)
+
+## PositiveInteger · number/integer-types.el {#api-5985f4087d6c9dc406e8}
+
+[源码 number/integer-types.el:37](https://github.com/steve02081504/el/blob/master/src/stdlib/number/integer-types.el#L37)
+
+```el-signature
+let PositiveInteger: type = Integer where { it > 0 }
+```
+
+[API 文档](modules/number/integer-types.md#api-5985f4087d6c9dc406e8)
 
 ## IntegerInterval · number/integer-value-domain.el {#api-f2dd15f1e163712ed80a}
 
-[源码 number/integer-value-domain.el:17](https://github.com/steve02081504/el/blob/master/src/stdlib/number/integer-value-domain.el#L17)
+[源码 number/integer-value-domain.el:18](https://github.com/steve02081504/el/blob/master/src/stdlib/number/integer-value-domain.el#L18)
 
 ```el-signature
 class IntegerInterval
@@ -54992,7 +56167,7 @@ class IntegerInterval
 
 ## IntegerValueDomain · number/integer-value-domain.el {#api-e8af87d0d7085b033514}
 
-[源码 number/integer-value-domain.el:39](https://github.com/steve02081504/el/blob/master/src/stdlib/number/integer-value-domain.el#L39)
+[源码 number/integer-value-domain.el:40](https://github.com/steve02081504/el/blob/master/src/stdlib/number/integer-value-domain.el#L40)
 
 ```el-signature
 class IntegerValueDomain
@@ -55000,9 +56175,113 @@ class IntegerValueDomain
 
 [API 文档](modules/number/integer-value-domain.md#api-e8af87d0d7085b033514)
 
+## DecimalCursor · number/internal/display.el {#api-5f98c413ad5e7027fe1e}
+
+[源码 number/internal/display.el:138](https://github.com/steve02081504/el/blob/master/src/stdlib/number/internal/display.el#L138)
+
+```el-signature
+class DecimalCursor
+```
+
+## DecimalDigits · number/internal/display.el {#api-e44598a5dcbf395ab089}
+
+[源码 number/internal/display.el:230](https://github.com/steve02081504/el/blob/master/src/stdlib/number/internal/display.el#L230)
+
+```el-signature
+class DecimalDigits
+```
+
+## DigitStep · number/internal/display.el {#api-c86020deefa4f87fea6a}
+
+[源码 number/internal/display.el:135](https://github.com/steve02081504/el/blob/master/src/stdlib/number/internal/display.el#L135)
+
+```el-signature
+let DigitStep: type
+```
+
+## DitIntegerStorage · number/internal/dit-integer-storage.el {#api-21d63ebe74098c7c363b}
+
+[源码 number/internal/dit-integer-storage.el:32](https://github.com/steve02081504/el/blob/master/src/stdlib/number/internal/dit-integer-storage.el#L32)
+
+```el-signature
+fn DitIntegerStorage(maximum: NumericInt): type
+```
+
+## LargePattern · number/internal/dit-integer-storage.el {#api-25012018df6d51ad13cb}
+
+[源码 number/internal/dit-integer-storage.el:26](https://github.com/steve02081504/el/blob/master/src/stdlib/number/internal/dit-integer-storage.el#L26)
+
+```el-signature
+class LargePattern
+```
+
+## ScalarPattern · number/internal/dit-integer-storage.el {#api-e6e50d97f49b5107e7ab}
+
+[源码 number/internal/dit-integer-storage.el:21](https://github.com/steve02081504/el/blob/master/src/stdlib/number/internal/dit-integer-storage.el#L21)
+
+```el-signature
+class ScalarPattern
+```
+
+## WordPattern · number/internal/dit-integer-storage.el {#api-1a46f79e7af5da489c0b}
+
+[源码 number/internal/dit-integer-storage.el:13](https://github.com/steve02081504/el/blob/master/src/stdlib/number/internal/dit-integer-storage.el#L13)
+
+```el-signature
+fn WordPattern(carrier: type): type
+```
+
+## Entry · number/internal/exact-expression.el {#api-77fd095ed310d4f7f832}
+
+[源码 number/internal/exact-expression.el:147](https://github.com/steve02081504/el/blob/master/src/stdlib/number/internal/exact-expression.el#L147)
+
+```el-signature
+class Entry
+```
+
+## Evidence · number/internal/exact-expression.el {#api-7e790fef3debcdc03a23}
+
+[源码 number/internal/exact-expression.el:171](https://github.com/steve02081504/el/blob/master/src/stdlib/number/internal/exact-expression.el#L171)
+
+```el-signature
+class Evidence
+```
+
+## ExactExpression · number/internal/exact-expression.el {#api-51ffa66d7b91a7c89ef7}
+
+[源码 number/internal/exact-expression.el:75](https://github.com/steve02081504/el/blob/master/src/stdlib/number/internal/exact-expression.el#L75)
+
+```el-signature
+class ExactExpression
+```
+
+## ExpressionKind · number/internal/exact-expression.el {#api-4571e084c660c0e58205}
+
+[源码 number/internal/exact-expression.el:15](https://github.com/steve02081504/el/blob/master/src/stdlib/number/internal/exact-expression.el#L15)
+
+```el-signature
+enum ExpressionKind
+```
+
+## Relation · number/internal/exact-relation.el {#api-67c3721ebdec8e57735d}
+
+[源码 number/internal/exact-relation.el:27](https://github.com/steve02081504/el/blob/master/src/stdlib/number/internal/exact-relation.el#L27)
+
+```el-signature
+class Relation
+```
+
+## Term · number/internal/exact-relation.el {#api-a4d27bd2209b3c6463a7}
+
+[源码 number/internal/exact-relation.el:14](https://github.com/steve02081504/el/blob/master/src/stdlib/number/internal/exact-relation.el#L14)
+
+```el-signature
+class Term
+```
+
 ## NumberParameterError · number/internal/exact.el {#api-af9ba2a30adcf77df558}
 
-[源码 number/internal/exact.el:113](https://github.com/steve02081504/el/blob/master/src/stdlib/number/internal/exact.el#L113)
+[源码 number/internal/exact.el:114](https://github.com/steve02081504/el/blob/master/src/stdlib/number/internal/exact.el#L114)
 
 ```el-signature
 class NumberParameterError extends Error
@@ -55023,6 +56302,32 @@ class TransformBuffer
 ```el-signature
 enum OverflowMode
 ```
+
+## ArcSeries · number/internal/pi-bounds.el {#api-3465fc8e92bca7c0db8f}
+
+[源码 number/internal/pi-bounds.el:23](https://github.com/steve02081504/el/blob/master/src/stdlib/number/internal/pi-bounds.el#L23)
+
+```el-signature
+class ArcSeries
+```
+
+## PiBounds · number/internal/pi-bounds.el {#api-27c26b674635382f638c}
+
+[源码 number/internal/pi-bounds.el:10](https://github.com/steve02081504/el/blob/master/src/stdlib/number/internal/pi-bounds.el#L10)
+
+```el-signature
+class PiBounds
+```
+
+## PiRefinement · number/internal/pi-bounds.el {#api-fdfc8e4fd28b8ecca985}
+
+[源码 number/internal/pi-bounds.el:55](https://github.com/steve02081504/el/blob/master/src/stdlib/number/internal/pi-bounds.el#L55)
+
+```el-signature
+class PiRefinement
+```
+
+[API 文档](modules/number/internal/pi-bounds.md#api-fdfc8e4fd28b8ecca985)
 
 ## RatioDigits · number/internal/ratio-scanner.el {#api-23439e91c6c97a6984ae}
 
@@ -55064,6 +56369,22 @@ enum RatioScanErrorKind
 class NumberState
 ```
 
+## Endpoint · number/interval.el {#api-be39fb2a283303ce66eb}
+
+[源码 number/interval.el:19](https://github.com/steve02081504/el/blob/master/src/stdlib/number/interval.el#L19)
+
+```el-signature
+class Endpoint
+```
+
+## Interval · number/interval.el {#api-885ddd4df060d6fa20e9}
+
+[源码 number/interval.el:25](https://github.com/steve02081504/el/blob/master/src/stdlib/number/interval.el#L25)
+
+```el-signature
+class Interval
+```
+
 ## NativeFloatCodecUnavailable · number/native-float.el {#api-a956263d0cc5d707b8e8}
 
 [源码 number/native-float.el:14](https://github.com/steve02081504/el/blob/master/src/stdlib/number/native-float.el#L14)
@@ -55072,49 +56393,17 @@ class NumberState
 class NativeFloatCodecUnavailable extends Error
 ```
 
-## BigIntegerValue · number/number.el {#api-4e532962dece588ca7f3}
+## LargeRatio · number/number.el {#api-117b546daa0bf649396d}
 
-[源码 number/number.el:264](https://github.com/steve02081504/el/blob/master/src/stdlib/number/number.el#L264)
-
-```el-signature
-class BigIntegerValue extends Number
-```
-
-## BoundedNativeInteger · number/number.el {#api-07c82b53f5f85eb425da}
-
-[源码 number/number.el:442](https://github.com/steve02081504/el/blob/master/src/stdlib/number/number.el#L442)
+[源码 number/number.el:44](https://github.com/steve02081504/el/blob/master/src/stdlib/number/number.el#L44)
 
 ```el-signature
-fn BoundedNativeInteger(carrier: type, minimum, maximum, membership_epsilon, storage_epsilon, overflow, mode: OverflowMode, unsigned: Bool): type
-```
-
-## ConstrainedInteger · number/number.el {#api-a2e22f885fbfc5c15fe0}
-
-[源码 number/number.el:468](https://github.com/steve02081504/el/blob/master/src/stdlib/number/number.el#L468)
-
-```el-signature
-fn ConstrainedInteger(minimum, maximum, membership_epsilon, storage_epsilon, overflow): type
-```
-
-## NativeFractionValue · number/number.el {#api-7634a968696369b0f95d}
-
-[源码 number/number.el:251](https://github.com/steve02081504/el/blob/master/src/stdlib/number/number.el#L251)
-
-```el-signature
-fn NativeFractionValue(carrier: type): type
-```
-
-## NativeIntegerValue · number/number.el {#api-6b0ced35941fe6c7f0c1}
-
-[源码 number/number.el:209](https://github.com/steve02081504/el/blob/master/src/stdlib/number/number.el#L209)
-
-```el-signature
-fn NativeIntegerValue(carrier: type): type
+class LargeRatio
 ```
 
 ## Number · number/number.el {#api-c6e654c3ea9412c954c8}
 
-[源码 number/number.el:89](https://github.com/steve02081504/el/blob/master/src/stdlib/number/number.el#L89)
+[源码 number/number.el:75](https://github.com/steve02081504/el/blob/master/src/stdlib/number/number.el#L75)
 
 ```el-signature
 class Number
@@ -55122,100 +56411,36 @@ class Number
 
 [API 文档](modules/number/number.md#api-3cc24d3ef702e8652fb4)
 
-[源码 number/number.el:574](https://github.com/steve02081504/el/blob/master/src/stdlib/number/number.el#L574)
+[源码 number/number.el:515](https://github.com/steve02081504/el/blob/master/src/stdlib/number/number.el#L515)
 
 ```el-signature
-fn Number(min = nil, max = nil, epsilon = nil, integer = f, overflow = nil, period = nil, step = nil): type
+fn Number(epsilon = nil, overflow = "ub"): type
 ```
 
 [API 文档](modules/number/number.md#api-ad6f905ba12a9a7c223e)
 
 ## NumberConstruction · number/number.el {#api-2fdec416a14a7f51264f}
 
-[源码 number/number.el:424](https://github.com/steve02081504/el/blob/master/src/stdlib/number/number.el#L424)
+[源码 number/number.el:473](https://github.com/steve02081504/el/blob/master/src/stdlib/number/number.el#L473)
 
 ```el-signature
 class NumberConstruction extends TypeCompanion
 ```
 
-## PartialNumber · number/number.el {#api-d859e628eab6f8f85a6c}
+## Payload · number/number.el {#api-e354fb19ef07f70bb126}
 
-[源码 number/number.el:511](https://github.com/steve02081504/el/blob/master/src/stdlib/number/number.el#L511)
+[源码 number/number.el:53](https://github.com/steve02081504/el/blob/master/src/stdlib/number/number.el#L53)
 
 ```el-signature
-fn PartialNumber(minimum, maximum, epsilon, integer: Bool): type
+let Payload: type = Integer | UnsignedInteger | NativeComputeFloat | NativeAccumulationFloat | LargeRatio | ExactExpression | nil_t
 ```
 
-## RatioValue · number/number.el {#api-47d2611cb941fd4d6f3f}
+## StoredNumber · number/number.el {#api-87310643657181ea3559}
 
-[源码 number/number.el:273](https://github.com/steve02081504/el/blob/master/src/stdlib/number/number.el#L273)
-
-```el-signature
-class RatioValue extends Number
-```
-
-## StorageSignedLarge · number/number.el {#api-4b4814034490131d70ed}
-
-[源码 number/number.el:207](https://github.com/steve02081504/el/blob/master/src/stdlib/number/number.el#L207)
+[源码 number/number.el:56](https://github.com/steve02081504/el/blob/master/src/stdlib/number/number.el#L56)
 
 ```el-signature
-class StorageSignedLarge
-```
-
-## StorageSignedMedium · number/number.el {#api-46561ec155626f012873}
-
-[源码 number/number.el:205](https://github.com/steve02081504/el/blob/master/src/stdlib/number/number.el#L205)
-
-```el-signature
-class StorageSignedMedium
-```
-
-## StorageSignedSmall · number/number.el {#api-e0691dce94ca4703b77a}
-
-[源码 number/number.el:203](https://github.com/steve02081504/el/blob/master/src/stdlib/number/number.el#L203)
-
-```el-signature
-class StorageSignedSmall
-```
-
-## StorageUnsignedLarge · number/number.el {#api-e43513bf868f8a7a3375}
-
-[源码 number/number.el:206](https://github.com/steve02081504/el/blob/master/src/stdlib/number/number.el#L206)
-
-```el-signature
-class StorageUnsignedLarge
-```
-
-## StorageUnsignedMedium · number/number.el {#api-8653b4bfa53bdf07623e}
-
-[源码 number/number.el:204](https://github.com/steve02081504/el/blob/master/src/stdlib/number/number.el#L204)
-
-```el-signature
-class StorageUnsignedMedium
-```
-
-## StorageUnsignedUnit · number/number.el {#api-47f75125e47c747d6fa1}
-
-[源码 number/number.el:202](https://github.com/steve02081504/el/blob/master/src/stdlib/number/number.el#L202)
-
-```el-signature
-class StorageUnsignedUnit
-```
-
-## UnboundedNumberLimit · number/number.el {#api-c6880ef3c466bd9621c5}
-
-[源码 number/number.el:36](https://github.com/steve02081504/el/blob/master/src/stdlib/number/number.el#L36)
-
-```el-signature
-class UnboundedNumberLimit
-```
-
-## UnorderedValue · number/number.el {#api-9ea3cafeaeaf34093d78}
-
-[源码 number/number.el:284](https://github.com/steve02081504/el/blob/master/src/stdlib/number/number.el#L284)
-
-```el-signature
-class UnorderedValue extends Number
+class StoredNumber
 ```
 
 ## NumericTextDigits · number/numeric-text-format.el {#api-928923590d6e7dfd0eff}
@@ -55260,11 +56485,89 @@ class Boundary
 
 ## RationalValueDomain · number/rational-value-domain.el {#api-ed1e35c3c6223d94e867}
 
-[源码 number/rational-value-domain.el:33](https://github.com/steve02081504/el/blob/master/src/stdlib/number/rational-value-domain.el#L33)
+[源码 number/rational-value-domain.el:34](https://github.com/steve02081504/el/blob/master/src/stdlib/number/rational-value-domain.el#L34)
 
 ```el-signature
 class RationalValueDomain
 ```
+
+## AffineDitInt · number/representation-plan.el {#api-4966060dff613be68be9}
+
+[源码 number/representation-plan.el:240](https://github.com/steve02081504/el/blob/master/src/stdlib/number/representation-plan.el#L240)
+
+```el-signature
+class AffineDitInt extends Number
+```
+
+[API 文档](modules/number/representation-plan.md#api-4966060dff613be68be9)
+
+## AffineDitIntCarrier · number/representation-plan.el {#api-44423906369c42c56b94}
+
+[源码 number/representation-plan.el:353](https://github.com/steve02081504/el/blob/master/src/stdlib/number/representation-plan.el#L353)
+
+```el-signature
+fn AffineDitIntCarrier(
+	scale: Number,
+	bias: Number,
+	digits: Number,
+	signed: Bool = f,
+	radix: Number = Number(dit_radix()),
+	epsilon: Number | nil_t = nil,
+	overflow: Text = "ub"
+): type
+```
+
+[API 文档](modules/number/representation-plan.md#api-44423906369c42c56b94)
+
+## AffineQuotientBounds · number/representation-plan.el {#api-2399f71681b8a9e78a87}
+
+[源码 number/representation-plan.el:210](https://github.com/steve02081504/el/blob/master/src/stdlib/number/representation-plan.el#L210)
+
+```el-signature
+class AffineQuotientBounds
+```
+
+[API 文档](modules/number/representation-plan.md#api-2399f71681b8a9e78a87)
+
+## BigInt · number/representation-plan.el {#api-f5dc034daf8452b731a1}
+
+[源码 number/representation-plan.el:389](https://github.com/steve02081504/el/blob/master/src/stdlib/number/representation-plan.el#L389)
+
+```el-signature
+fn BigInt(epsilon = nil, overflow = "ub"): type
+```
+
+[API 文档](modules/number/representation-plan.md#api-f5dc034daf8452b731a1)
+
+## DitIntWidthSpec · number/representation-plan.el {#api-9685988b54e4cf00f3dc}
+
+[源码 number/representation-plan.el:130](https://github.com/steve02081504/el/blob/master/src/stdlib/number/representation-plan.el#L130)
+
+```el-signature
+class DitIntWidthSpec
+```
+
+[API 文档](modules/number/representation-plan.md#api-9685988b54e4cf00f3dc)
+
+## ExactRational · number/representation-plan.el {#api-ca795d8781d6a04f515d}
+
+[源码 number/representation-plan.el:416](https://github.com/steve02081504/el/blob/master/src/stdlib/number/representation-plan.el#L416)
+
+```el-signature
+fn ExactRational(epsilon = nil, overflow = "ub"): type
+```
+
+[API 文档](modules/number/representation-plan.md#api-ca795d8781d6a04f515d)
+
+## TargetNumericInfo · number/representation-plan.el {#api-f3fdb5b919ee53bf9917}
+
+[源码 number/representation-plan.el:83](https://github.com/steve02081504/el/blob/master/src/stdlib/number/representation-plan.el#L83)
+
+```el-signature
+class TargetNumericInfo
+```
+
+[API 文档](modules/number/representation-plan.md#api-f3fdb5b919ee53bf9917)
 
 ## RadixFormat · number/representation.el {#api-c3dc4be6fe8e46565e66}
 
@@ -55291,6 +56594,16 @@ const WorkingFloat: type
 ```
 
 [API 文档](modules/number/working-float.md#api-c2c00a6f77d95afbdb5e)
+
+## WrappingInteger · number/wrapping-integer.el {#api-7e1905617a66a765e2ab}
+
+[源码 number/wrapping-integer.el:44](https://github.com/steve02081504/el/blob/master/src/stdlib/number/wrapping-integer.el#L44)
+
+```el-signature
+fn WrappingInteger(period, origin = 0, step = 1): type
+```
+
+[API 文档](modules/number/wrapping-integer.md#api-7e1905617a66a765e2ab)
 
 ## AccumulationPolicy · numerical-computing/accumulation-policy.el {#api-425f44791ce954662af6}
 
@@ -56111,7 +57424,7 @@ enum MatrixBoundStatus
 [源码 numerical-computing/matrix-error-bound.el:9](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/matrix-error-bound.el#L9)
 
 ```el-signature
-let RationalEnclosure: type
+let RationalEnclosure: type = Interval where { !it.empty & it.lowerClosed & it.upperClosed & it.lower.tryFraction() isnot nil_t & it.upper.tryFraction() isnot nil_t }
 ```
 
 ## VerifiedMatrixBound · numerical-computing/matrix-error-bound.el {#api-ce2c074ddd91cf7dd6c0}
@@ -56132,7 +57445,7 @@ class MatrixLiteral
 
 ## MatrixNumber · numerical-computing/matrix-number.el {#api-bc8b4641a447a41ff756}
 
-[源码 numerical-computing/matrix-number.el:8](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/matrix-number.el#L8)
+[源码 numerical-computing/matrix-number.el:7](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/matrix-number.el#L7)
 
 ```el-signature
 class MatrixNumber
@@ -57922,7 +59235,7 @@ data PolicyText: Type(0)
 
 ## DivisionUse · optimization/number.el {#api-07020a0529ee498af018}
 
-[源码 optimization/number.el:347](https://github.com/steve02081504/el/blob/master/src/stdlib/optimization/number.el#L347)
+[源码 optimization/number.el:346](https://github.com/steve02081504/el/blob/master/src/stdlib/optimization/number.el#L346)
 
 ```el-signature
 class DivisionUse
@@ -57930,7 +59243,7 @@ class DivisionUse
 
 ## NumberBinding · optimization/number.el {#api-cd11da32fc35dd42e9fe}
 
-[源码 optimization/number.el:159](https://github.com/steve02081504/el/blob/master/src/stdlib/optimization/number.el#L159)
+[源码 optimization/number.el:158](https://github.com/steve02081504/el/blob/master/src/stdlib/optimization/number.el#L158)
 
 ```el-signature
 class NumberBinding
@@ -57938,7 +59251,7 @@ class NumberBinding
 
 ## NumberEvidence · optimization/number.el {#api-1aad673763345bc6cdde}
 
-[源码 optimization/number.el:18](https://github.com/steve02081504/el/blob/master/src/stdlib/optimization/number.el#L18)
+[源码 optimization/number.el:17](https://github.com/steve02081504/el/blob/master/src/stdlib/optimization/number.el#L17)
 
 ```el-signature
 class NumberEvidence
@@ -57946,7 +59259,7 @@ class NumberEvidence
 
 ## NumberPlan · optimization/number.el {#api-fe8ddda151a9da5ef49c}
 
-[源码 optimization/number.el:363](https://github.com/steve02081504/el/blob/master/src/stdlib/optimization/number.el#L363)
+[源码 optimization/number.el:362](https://github.com/steve02081504/el/blob/master/src/stdlib/optimization/number.el#L362)
 
 ```el-signature
 class NumberPlan
@@ -57954,7 +59267,7 @@ class NumberPlan
 
 ## NumberRewrite · optimization/number.el {#api-7dfec487a7fe261ba778}
 
-[源码 optimization/number.el:47](https://github.com/steve02081504/el/blob/master/src/stdlib/optimization/number.el#L47)
+[源码 optimization/number.el:46](https://github.com/steve02081504/el/blob/master/src/stdlib/optimization/number.el#L46)
 
 ```el-signature
 class NumberRewrite
@@ -57962,7 +59275,7 @@ class NumberRewrite
 
 ## NumberSnapshots · optimization/number.el {#api-cad43a2d6efc18d7f310}
 
-[源码 optimization/number.el:181](https://github.com/steve02081504/el/blob/master/src/stdlib/optimization/number.el#L181)
+[源码 optimization/number.el:180](https://github.com/steve02081504/el/blob/master/src/stdlib/optimization/number.el#L180)
 
 ```el-signature
 class NumberSnapshots
@@ -57970,7 +59283,7 @@ class NumberSnapshots
 
 ## Term · optimization/number.el {#api-066d03dc3fec8cd51c94}
 
-[源码 optimization/number.el:54](https://github.com/steve02081504/el/blob/master/src/stdlib/optimization/number.el#L54)
+[源码 optimization/number.el:53](https://github.com/steve02081504/el/blob/master/src/stdlib/optimization/number.el#L53)
 
 ```el-signature
 class Term
@@ -58130,7 +59443,7 @@ class Utf8ChunkInput
 
 ## ContactStatus · physics/encounter.el {#api-97b287aedba65d8e0dbb}
 
-[源码 physics/encounter.el:7](https://github.com/steve02081504/el/blob/master/src/stdlib/physics/encounter.el#L7)
+[源码 physics/encounter.el:8](https://github.com/steve02081504/el/blob/master/src/stdlib/physics/encounter.el#L8)
 
 ```el-signature
 enum ContactStatus
@@ -58138,7 +59451,7 @@ enum ContactStatus
 
 ## Encounter · physics/encounter.el {#api-5893da34a1178ce987a0}
 
-[源码 physics/encounter.el:55](https://github.com/steve02081504/el/blob/master/src/stdlib/physics/encounter.el#L55)
+[源码 physics/encounter.el:56](https://github.com/steve02081504/el/blob/master/src/stdlib/physics/encounter.el#L56)
 
 ```el-signature
 class Encounter
@@ -58146,7 +59459,7 @@ class Encounter
 
 ## EncounterReport · physics/encounter.el {#api-ce9b85b83b88a677944e}
 
-[源码 physics/encounter.el:34](https://github.com/steve02081504/el/blob/master/src/stdlib/physics/encounter.el#L34)
+[源码 physics/encounter.el:35](https://github.com/steve02081504/el/blob/master/src/stdlib/physics/encounter.el#L35)
 
 ```el-signature
 class EncounterReport
@@ -58154,7 +59467,7 @@ class EncounterReport
 
 ## Instrument · physics/encounter.el {#api-4b5442d04b286237e19d}
 
-[源码 physics/encounter.el:19](https://github.com/steve02081504/el/blob/master/src/stdlib/physics/encounter.el#L19)
+[源码 physics/encounter.el:20](https://github.com/steve02081504/el/blob/master/src/stdlib/physics/encounter.el#L20)
 
 ```el-signature
 class Instrument
@@ -58162,7 +59475,7 @@ class Instrument
 
 ## Projectile · physics/encounter.el {#api-951968d8e3aa759fcea0}
 
-[源码 physics/encounter.el:10](https://github.com/steve02081504/el/blob/master/src/stdlib/physics/encounter.el#L10)
+[源码 physics/encounter.el:11](https://github.com/steve02081504/el/blob/master/src/stdlib/physics/encounter.el#L11)
 
 ```el-signature
 class Projectile
@@ -58170,7 +59483,7 @@ class Projectile
 
 ## TargetGeometry · physics/encounter.el {#api-fbd719272446f1b21795}
 
-[源码 physics/encounter.el:8](https://github.com/steve02081504/el/blob/master/src/stdlib/physics/encounter.el#L8)
+[源码 physics/encounter.el:9](https://github.com/steve02081504/el/blob/master/src/stdlib/physics/encounter.el#L9)
 
 ```el-signature
 enum TargetGeometry
@@ -58194,7 +59507,7 @@ class Chamber
 
 ## Delivery · physics/flow-request.el {#api-96e2bb1f033a20bede7b}
 
-[源码 physics/flow-request.el:62](https://github.com/steve02081504/el/blob/master/src/stdlib/physics/flow-request.el#L62)
+[源码 physics/flow-request.el:64](https://github.com/steve02081504/el/blob/master/src/stdlib/physics/flow-request.el#L64)
 
 ```el-signature
 class Delivery
@@ -58202,7 +59515,7 @@ class Delivery
 
 ## FlowRequest · physics/flow-request.el {#api-2f0a25f6f0f718acba3b}
 
-[源码 physics/flow-request.el:12](https://github.com/steve02081504/el/blob/master/src/stdlib/physics/flow-request.el#L12)
+[源码 physics/flow-request.el:13](https://github.com/steve02081504/el/blob/master/src/stdlib/physics/flow-request.el#L13)
 
 ```el-signature
 class FlowRequest
@@ -58210,7 +59523,7 @@ class FlowRequest
 
 ## FlowStatus · physics/flow-request.el {#api-3051474cb003ee6d7956}
 
-[源码 physics/flow-request.el:9](https://github.com/steve02081504/el/blob/master/src/stdlib/physics/flow-request.el#L9)
+[源码 physics/flow-request.el:10](https://github.com/steve02081504/el/blob/master/src/stdlib/physics/flow-request.el#L10)
 
 ```el-signature
 enum FlowStatus
@@ -58218,7 +59531,7 @@ enum FlowStatus
 
 ## Flux · physics/flow-request.el {#api-25253cd01c5f956a54a4}
 
-[源码 physics/flow-request.el:43](https://github.com/steve02081504/el/blob/master/src/stdlib/physics/flow-request.el#L43)
+[源码 physics/flow-request.el:45](https://github.com/steve02081504/el/blob/master/src/stdlib/physics/flow-request.el#L45)
 
 ```el-signature
 class Flux
@@ -58226,7 +59539,7 @@ class Flux
 
 ## FluxSource · physics/flow-request.el {#api-199460ddf65e8805f997}
 
-[源码 physics/flow-request.el:10](https://github.com/steve02081504/el/blob/master/src/stdlib/physics/flow-request.el#L10)
+[源码 physics/flow-request.el:11](https://github.com/steve02081504/el/blob/master/src/stdlib/physics/flow-request.el#L11)
 
 ```el-signature
 enum FluxSource
@@ -58234,7 +59547,7 @@ enum FluxSource
 
 ## Body2D · physics/two-dimensional/bodies.el {#api-691b334bcc2de187a52c}
 
-[源码 physics/two-dimensional/bodies.el:7](https://github.com/steve02081504/el/blob/master/src/stdlib/physics/two-dimensional/bodies.el#L7)
+[源码 physics/two-dimensional/bodies.el:6](https://github.com/steve02081504/el/blob/master/src/stdlib/physics/two-dimensional/bodies.el#L6)
 
 ```el-signature
 class Body2D
@@ -58242,7 +59555,7 @@ class Body2D
 
 ## Rotor2D · physics/two-dimensional/bodies.el {#api-43efe1f43a3dcdef35cf}
 
-[源码 physics/two-dimensional/bodies.el:39](https://github.com/steve02081504/el/blob/master/src/stdlib/physics/two-dimensional/bodies.el#L39)
+[源码 physics/two-dimensional/bodies.el:38](https://github.com/steve02081504/el/blob/master/src/stdlib/physics/two-dimensional/bodies.el#L38)
 
 ```el-signature
 class Rotor2D
@@ -58421,7 +59734,7 @@ class DeviceRequirement
 [源码 platform/embedded/register.el:28](https://github.com/steve02081504/el/blob/master/src/stdlib/platform/embedded/register.el#L28)
 
 ```el-signature
-fn Register(bits: Integer<min: 1>, effect: RegisterEffect): type
+fn Register(bits: PositiveInteger, effect: RegisterEffect): type
 ```
 
 ## U16 · platform/embedded/register.el {#api-c3603dd10e097df5ab34}
@@ -58429,7 +59742,7 @@ fn Register(bits: Integer<min: 1>, effect: RegisterEffect): type
 [源码 platform/embedded/register.el:15](https://github.com/steve02081504/el/blob/master/src/stdlib/platform/embedded/register.el#L15)
 
 ```el-signature
-let U16: type
+let U16: type = Natural where { it <= 65535 }
 ```
 
 ## U32 · platform/embedded/register.el {#api-7426cc317fee3bd30c57}
@@ -58437,7 +59750,7 @@ let U16: type
 [源码 platform/embedded/register.el:22](https://github.com/steve02081504/el/blob/master/src/stdlib/platform/embedded/register.el#L22)
 
 ```el-signature
-let U32: type
+let U32: type = Natural where { it <= 4294967295 }
 ```
 
 [API 文档](modules/platform/embedded/register.md#api-7426cc317fee3bd30c57)
@@ -58447,7 +59760,7 @@ let U32: type
 [源码 platform/embedded/register.el:24](https://github.com/steve02081504/el/blob/master/src/stdlib/platform/embedded/register.el#L24)
 
 ```el-signature
-let U64: type
+let U64: type = Natural where { it <= 18446744073709551615 }
 ```
 
 ## U8 · platform/embedded/register.el {#api-86e8d3e236ed444e4ebc}
@@ -58455,7 +59768,7 @@ let U64: type
 [源码 platform/embedded/register.el:14](https://github.com/steve02081504/el/blob/master/src/stdlib/platform/embedded/register.el#L14)
 
 ```el-signature
-let U8: type
+let U8: type = Natural where { it <= 255 }
 ```
 
 [API 文档](modules/platform/embedded/register.md#api-86e8d3e236ed444e4ebc)
@@ -60996,7 +62309,7 @@ enum ValueTag
 
 ## Handler · runtime/protocols.el {#api-7ac055bd250cacbdb895}
 
-[源码 runtime/protocols.el:108](https://github.com/steve02081504/el/blob/master/src/stdlib/runtime/protocols.el#L108)
+[源码 runtime/protocols.el:104](https://github.com/steve02081504/el/blob/master/src/stdlib/runtime/protocols.el#L104)
 
 ```el-signature
 class Handler
@@ -61004,7 +62317,7 @@ class Handler
 
 ## Invocation · runtime/protocols.el {#api-55fb23628b0440f7e19d}
 
-[源码 runtime/protocols.el:129](https://github.com/steve02081504/el/blob/master/src/stdlib/runtime/protocols.el#L129)
+[源码 runtime/protocols.el:125](https://github.com/steve02081504/el/blob/master/src/stdlib/runtime/protocols.el#L125)
 
 ```el-signature
 class Invocation
@@ -61012,7 +62325,7 @@ class Invocation
 
 ## InvocationState · runtime/protocols.el {#api-76b86877c3f6fe1b78f5}
 
-[源码 runtime/protocols.el:114](https://github.com/steve02081504/el/blob/master/src/stdlib/runtime/protocols.el#L114)
+[源码 runtime/protocols.el:110](https://github.com/steve02081504/el/blob/master/src/stdlib/runtime/protocols.el#L110)
 
 ```el-signature
 enum InvocationState
@@ -61028,7 +62341,7 @@ class ProtocolDeclaration
 
 ## ProtocolDelivery · runtime/protocols.el {#api-ad5925650d1cdd82aea4}
 
-[源码 runtime/protocols.el:147](https://github.com/steve02081504/el/blob/master/src/stdlib/runtime/protocols.el#L147)
+[源码 runtime/protocols.el:143](https://github.com/steve02081504/el/blob/master/src/stdlib/runtime/protocols.el#L143)
 
 ```el-signature
 class ProtocolDelivery
@@ -61036,7 +62349,7 @@ class ProtocolDelivery
 
 ## ProtocolIntent · runtime/protocols.el {#api-061711bd0796109e6732}
 
-[源码 runtime/protocols.el:54](https://github.com/steve02081504/el/blob/master/src/stdlib/runtime/protocols.el#L54)
+[源码 runtime/protocols.el:52](https://github.com/steve02081504/el/blob/master/src/stdlib/runtime/protocols.el#L52)
 
 ```el-signature
 class ProtocolIntent
@@ -61044,7 +62357,7 @@ class ProtocolIntent
 
 ## ProtocolPlatform · runtime/protocols.el {#api-0c108e4e5344cf09c173}
 
-[源码 runtime/protocols.el:82](https://github.com/steve02081504/el/blob/master/src/stdlib/runtime/protocols.el#L82)
+[源码 runtime/protocols.el:78](https://github.com/steve02081504/el/blob/master/src/stdlib/runtime/protocols.el#L78)
 
 ```el-signature
 class ProtocolPlatform
@@ -61052,7 +62365,7 @@ class ProtocolPlatform
 
 ## ProtocolSession · runtime/protocols.el {#api-022f8a9dce67cb14fb3e}
 
-[源码 runtime/protocols.el:35](https://github.com/steve02081504/el/blob/master/src/stdlib/runtime/protocols.el#L35)
+[源码 runtime/protocols.el:33](https://github.com/steve02081504/el/blob/master/src/stdlib/runtime/protocols.el#L33)
 
 ```el-signature
 class ProtocolSession
@@ -61068,7 +62381,7 @@ enum ProtocolUse
 
 ## RuntimeProtocols · runtime/protocols.el {#api-ff01036a232a5372cef7}
 
-[源码 runtime/protocols.el:171](https://github.com/steve02081504/el/blob/master/src/stdlib/runtime/protocols.el#L171)
+[源码 runtime/protocols.el:167](https://github.com/steve02081504/el/blob/master/src/stdlib/runtime/protocols.el#L167)
 
 ```el-signature
 class RuntimeProtocols
@@ -62190,7 +63503,7 @@ class ShellTerm
 
 ## HistorySlot · shell/history.el {#api-dfda4065648bef2ce1a9}
 
-[源码 shell/history.el:87](https://github.com/steve02081504/el/blob/master/src/stdlib/shell/history.el#L87)
+[源码 shell/history.el:90](https://github.com/steve02081504/el/blob/master/src/stdlib/shell/history.el#L90)
 
 ```el-signature
 class HistorySlot
@@ -62198,15 +63511,23 @@ class HistorySlot
 
 ## ShellHistory · shell/history.el {#api-7eb9605fe042a5c61e4e}
 
-[源码 shell/history.el:94](https://github.com/steve02081504/el/blob/master/src/stdlib/shell/history.el#L94)
+[源码 shell/history.el:118](https://github.com/steve02081504/el/blob/master/src/stdlib/shell/history.el#L118)
 
 ```el-signature
 class ShellHistory
 ```
 
+## ShellHistoryContext · shell/history.el {#api-719a885d79dc6a360a8c}
+
+[源码 shell/history.el:98](https://github.com/steve02081504/el/blob/master/src/stdlib/shell/history.el#L98)
+
+```el-signature
+class ShellHistoryContext
+```
+
 ## ShellHistoryPage · shell/history.el {#api-f19b83b89dee63ff90f4}
 
-[源码 shell/history.el:75](https://github.com/steve02081504/el/blob/master/src/stdlib/shell/history.el#L75)
+[源码 shell/history.el:78](https://github.com/steve02081504/el/blob/master/src/stdlib/shell/history.el#L78)
 
 ```el-signature
 class ShellHistoryPage
@@ -62222,7 +63543,7 @@ class ShellHistoryRecord
 
 ## ShellHistorySubscription · shell/history.el {#api-3a1a6a10a6050e8fa8dc}
 
-[源码 shell/history.el:196](https://github.com/steve02081504/el/blob/master/src/stdlib/shell/history.el#L196)
+[源码 shell/history.el:223](https://github.com/steve02081504/el/blob/master/src/stdlib/shell/history.el#L223)
 
 ```el-signature
 class ShellHistorySubscription
@@ -62390,7 +63711,7 @@ class ShellWord
 
 ## ShellPersistentHistory · shell/persistent-history.el {#api-7bd031005531c73d1df9}
 
-[源码 shell/persistent-history.el:228](https://github.com/steve02081504/el/blob/master/src/stdlib/shell/persistent-history.el#L228)
+[源码 shell/persistent-history.el:274](https://github.com/steve02081504/el/blob/master/src/stdlib/shell/persistent-history.el#L274)
 
 ```el-signature
 class ShellPersistentHistory
@@ -62398,7 +63719,7 @@ class ShellPersistentHistory
 
 ## ShellPersistentHistoryCursor · shell/persistent-history.el {#api-7f9537c652d04d055ed3}
 
-[源码 shell/persistent-history.el:130](https://github.com/steve02081504/el/blob/master/src/stdlib/shell/persistent-history.el#L130)
+[源码 shell/persistent-history.el:169](https://github.com/steve02081504/el/blob/master/src/stdlib/shell/persistent-history.el#L169)
 
 ```el-signature
 class ShellPersistentHistoryCursor
@@ -62406,7 +63727,7 @@ class ShellPersistentHistoryCursor
 
 ## ShellPersistentHistoryDocument · shell/persistent-history.el {#api-df0b2729745efb5a94d6}
 
-[源码 shell/persistent-history.el:156](https://github.com/steve02081504/el/blob/master/src/stdlib/shell/persistent-history.el#L156)
+[源码 shell/persistent-history.el:195](https://github.com/steve02081504/el/blob/master/src/stdlib/shell/persistent-history.el#L195)
 
 ```el-signature
 class ShellPersistentHistoryDocument
@@ -62414,7 +63735,7 @@ class ShellPersistentHistoryDocument
 
 ## ShellPersistentHistoryFilter · shell/persistent-history.el {#api-93dc00c8feb887115041}
 
-[源码 shell/persistent-history.el:188](https://github.com/steve02081504/el/blob/master/src/stdlib/shell/persistent-history.el#L188)
+[源码 shell/persistent-history.el:234](https://github.com/steve02081504/el/blob/master/src/stdlib/shell/persistent-history.el#L234)
 
 ```el-signature
 class ShellPersistentHistoryFilter
@@ -62422,7 +63743,7 @@ class ShellPersistentHistoryFilter
 
 ## ShellPersistentHistoryPage · shell/persistent-history.el {#api-b057adaccb2fc477ef70}
 
-[源码 shell/persistent-history.el:144](https://github.com/steve02081504/el/blob/master/src/stdlib/shell/persistent-history.el#L144)
+[源码 shell/persistent-history.el:183](https://github.com/steve02081504/el/blob/master/src/stdlib/shell/persistent-history.el#L183)
 
 ```el-signature
 class ShellPersistentHistoryPage
@@ -62430,7 +63751,7 @@ class ShellPersistentHistoryPage
 
 ## ShellPersistentHistorySubscription · shell/persistent-history.el {#api-cf3c0cbb26ebc779e759}
 
-[源码 shell/persistent-history.el:320](https://github.com/steve02081504/el/blob/master/src/stdlib/shell/persistent-history.el#L320)
+[源码 shell/persistent-history.el:366](https://github.com/steve02081504/el/blob/master/src/stdlib/shell/persistent-history.el#L366)
 
 ```el-signature
 class ShellPersistentHistorySubscription
@@ -62606,7 +63927,7 @@ class ObserverDispatch
 
 ## ShellCommandLease · shell/session.el {#api-f4c0e69676821b87ede3}
 
-[源码 shell/session.el:1064](https://github.com/steve02081504/el/blob/master/src/stdlib/shell/session.el#L1064)
+[源码 shell/session.el:1063](https://github.com/steve02081504/el/blob/master/src/stdlib/shell/session.el#L1063)
 
 ```el-signature
 class ShellCommandLease
@@ -62936,7 +64257,7 @@ class Session
 
 ## Case · simulation/sweep.el {#api-e8d3599987ab12b53141}
 
-[源码 simulation/sweep.el:7](https://github.com/steve02081504/el/blob/master/src/stdlib/simulation/sweep.el#L7)
+[源码 simulation/sweep.el:8](https://github.com/steve02081504/el/blob/master/src/stdlib/simulation/sweep.el#L8)
 
 ```el-signature
 class Case
@@ -62944,7 +64265,7 @@ class Case
 
 ## Row · simulation/sweep.el {#api-c1a088380a5bbebe5912}
 
-[源码 simulation/sweep.el:24](https://github.com/steve02081504/el/blob/master/src/stdlib/simulation/sweep.el#L24)
+[源码 simulation/sweep.el:27](https://github.com/steve02081504/el/blob/master/src/stdlib/simulation/sweep.el#L27)
 
 ```el-signature
 class Row
@@ -62952,7 +64273,7 @@ class Row
 
 ## Sweep · simulation/sweep.el {#api-04e34048be1f85af662e}
 
-[源码 simulation/sweep.el:38](https://github.com/steve02081504/el/blob/master/src/stdlib/simulation/sweep.el#L38)
+[源码 simulation/sweep.el:41](https://github.com/steve02081504/el/blob/master/src/stdlib/simulation/sweep.el#L41)
 
 ```el-signature
 class Sweep
@@ -63024,7 +64345,7 @@ class SocialView
 
 ## Buffer · streams/buffer.el {#api-80af2b4a017fc9c8d506}
 
-[源码 streams/buffer.el:181](https://github.com/steve02081504/el/blob/master/src/stdlib/streams/buffer.el#L181)
+[源码 streams/buffer.el:186](https://github.com/steve02081504/el/blob/master/src/stdlib/streams/buffer.el#L186)
 
 ```el-signature
 class Buffer
@@ -63034,7 +64355,7 @@ class Buffer
 
 ## BufferSlice · streams/buffer.el {#api-3a5c51873eb669d73ddf}
 
-[源码 streams/buffer.el:94](https://github.com/steve02081504/el/blob/master/src/stdlib/streams/buffer.el#L94)
+[源码 streams/buffer.el:99](https://github.com/steve02081504/el/blob/master/src/stdlib/streams/buffer.el#L99)
 
 ```el-signature
 class BufferSlice
@@ -63578,17 +64899,9 @@ class ParserInput
 class PatternLimitError extends Error
 ```
 
-## DecimalBound · text/patterns/integer-projection.el {#api-8602f1636e73e9a2180a}
-
-[源码 text/patterns/integer-projection.el:32](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/integer-projection.el#L32)
-
-```el-signature
-class DecimalBound
-```
-
 ## IntegerSummary · text/patterns/integer-projection.el {#api-30df6fb8b02fc3f90902}
 
-[源码 text/patterns/integer-projection.el:11](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/integer-projection.el#L11)
+[源码 text/patterns/integer-projection.el:13](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/integer-projection.el#L13)
 
 ```el-signature
 class IntegerSummary
@@ -63596,7 +64909,7 @@ class IntegerSummary
 
 ## DecimalFormat · text/patterns/lexical.el {#api-1ae61cd461d616f87a53}
 
-[源码 text/patterns/lexical.el:16](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/lexical.el#L16)
+[源码 text/patterns/lexical.el:18](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/lexical.el#L18)
 
 ```el-signature
 enum DecimalFormat
@@ -63604,7 +64917,7 @@ enum DecimalFormat
 
 ## QuotedTextFormat · text/patterns/lexical.el {#api-d4090e730f31669b825d}
 
-[源码 text/patterns/lexical.el:17](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/lexical.el#L17)
+[源码 text/patterns/lexical.el:19](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/lexical.el#L19)
 
 ```el-signature
 enum QuotedTextFormat
@@ -63682,7 +64995,7 @@ fn Rule(output: type): type
 
 ## ParserConstructors · text/patterns/parsers.el {#api-4bb2a777f1220c56d3f7}
 
-[源码 text/patterns/parsers.el:21](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/parsers.el#L21)
+[源码 text/patterns/parsers.el:22](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/parsers.el#L22)
 
 ```el-signature
 class ParserConstructors
@@ -63814,7 +65127,7 @@ class RopeSplit
 
 ## DataTextView · text/text.el {#api-876275f9f62d8f9e5710}
 
-[源码 text/text.el:1538](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L1538)
+[源码 text/text.el:1576](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L1576)
 
 ```el-signature
 class DataTextView extends TextView
@@ -63830,7 +65143,7 @@ class Text extends ResizableArray<element: Char>
 
 [API 文档](modules/text/text.md#api-6116e54b075df026a90a)
 
-[源码 text/text.el:1664](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L1664)
+[源码 text/text.el:1702](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L1702)
 
 ```el-signature
 fn Text(ditWidth = 0, size = nil): type
@@ -63854,7 +65167,7 @@ fn TextArea(ditWidth): type
 
 ## TextArrayBorrow · text/text.el {#api-7bf8ab2e92888afe94f9}
 
-[源码 text/text.el:1468](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L1468)
+[源码 text/text.el:1506](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L1506)
 
 ```el-signature
 fn TextArrayBorrow(element: type): type
@@ -63862,7 +65175,7 @@ fn TextArrayBorrow(element: type): type
 
 ## TextBase · text/text.el {#api-b68ff01b78c61022469f}
 
-[源码 text/text.el:1562](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L1562)
+[源码 text/text.el:1600](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L1600)
 
 ```el-signature
 let TextBase: type = Text
@@ -63878,7 +65191,7 @@ class TextCells
 
 ## TextCursor · text/text.el {#api-75ceb470331839830dc7}
 
-[源码 text/text.el:1218](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L1218)
+[源码 text/text.el:1256](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L1256)
 
 ```el-signature
 class TextCursor
@@ -63894,7 +65207,7 @@ class TextEditSlot
 
 ## TextIndexWriteUpdate · text/text.el {#api-10375fdc7207c5494819}
 
-[源码 text/text.el:1865](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L1865)
+[源码 text/text.el:1903](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L1903)
 
 ```el-signature
 fn TextIndexWriteUpdate(ditWidth = 0, size = nil, index: type, value: type, index_ditWidth = 0, value_ditWidth = 0): type
@@ -63902,7 +65215,7 @@ fn TextIndexWriteUpdate(ditWidth = 0, size = nil, index: type, value: type, inde
 
 ## TextPushUpdate · text/text.el {#api-9dcddc94fc17f31c7ca8}
 
-[源码 text/text.el:1858](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L1858)
+[源码 text/text.el:1896](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L1896)
 
 ```el-signature
 fn TextPushUpdate(ditWidth = 0, size: nil_t = nil, value: type, value_ditWidth = 0): type
@@ -63910,7 +65223,7 @@ fn TextPushUpdate(ditWidth = 0, size: nil_t = nil, value: type, value_ditWidth =
 
 ## TextRangeBorrow · text/text.el {#api-ecd0de33d7486eaabde1}
 
-[源码 text/text.el:1441](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L1441)
+[源码 text/text.el:1479](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L1479)
 
 ```el-signature
 class TextRangeBorrow
@@ -63918,7 +65231,7 @@ class TextRangeBorrow
 
 ## TextRangeView · text/text.el {#api-ea0b39b574895c30c0b7}
 
-[源码 text/text.el:1493](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L1493)
+[源码 text/text.el:1531](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L1531)
 
 ```el-signature
 class TextRangeView extends TextView
@@ -63928,7 +65241,7 @@ class TextRangeView extends TextView
 
 ## TextRangeViewBase · text/text.el {#api-182272bf982bd7ce64f3}
 
-[源码 text/text.el:1563](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L1563)
+[源码 text/text.el:1601](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L1601)
 
 ```el-signature
 let TextRangeViewBase: type = TextRangeView
@@ -63952,7 +65265,7 @@ class TextSliceBounds
 
 ## TextView · text/text.el {#api-5684c75000d17c66817d}
 
-[源码 text/text.el:1389](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L1389)
+[源码 text/text.el:1427](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L1427)
 
 ```el-signature
 class TextView
@@ -63960,7 +65273,7 @@ class TextView
 
 [API 文档](modules/text/text.md#api-5684c75000d17c66817d)
 
-[源码 text/text.el:1605](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L1605)
+[源码 text/text.el:1643](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L1643)
 
 ```el-signature
 fn TextView(ditWidth = 0, size = nil): type
@@ -63984,7 +65297,7 @@ fn TextViewArea(ditWidth): type
 
 ## TextViewCursor · text/text.el {#api-2f98d3442687bc2a9fea}
 
-[源码 text/text.el:1348](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L1348)
+[源码 text/text.el:1386](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L1386)
 
 ```el-signature
 fn TextViewCursor(element: type): type
@@ -63992,7 +65305,7 @@ fn TextViewCursor(element: type): type
 
 ## TextViewSource · text/text.el {#api-2bfc2557ef1be5b6e5de}
 
-[源码 text/text.el:1432](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L1432)
+[源码 text/text.el:1470](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L1470)
 
 ```el-signature
 class TextViewSource
@@ -65054,7 +66367,7 @@ class ScopeEntry
 
 ## ImplementationClassLookup · tools/formatter/implements.el {#api-aa94fab0a016a7b73ae4}
 
-[源码 tools/formatter/implements.el:835](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/formatter/implements.el#L835)
+[源码 tools/formatter/implements.el:1027](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/formatter/implements.el#L1027)
 
 ```el-signature
 data ImplementationClassLookup
@@ -65222,15 +66535,23 @@ class OptionalMembers
 
 ## ArgumentObservation · tools/formatter/parameter-constraints.el {#api-bb76a62d0bc83f0a92b4}
 
-[源码 tools/formatter/parameter-constraints.el:136](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/formatter/parameter-constraints.el#L136)
+[源码 tools/formatter/parameter-constraints.el:144](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/formatter/parameter-constraints.el#L144)
 
 ```el-signature
 class ArgumentObservation
 ```
 
+## ContractRedundancyTier · tools/formatter/parameter-constraints.el {#api-00cb9f3d9634e1165acb}
+
+[源码 tools/formatter/parameter-constraints.el:826](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/formatter/parameter-constraints.el#L826)
+
+```el-signature
+enum ContractRedundancyTier
+```
+
 ## DependentCall · tools/formatter/parameter-constraints.el {#api-9d67f54867b2414aa7bb}
 
-[源码 tools/formatter/parameter-constraints.el:149](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/formatter/parameter-constraints.el#L149)
+[源码 tools/formatter/parameter-constraints.el:158](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/formatter/parameter-constraints.el#L158)
 
 ```el-signature
 class DependentCall
@@ -65238,7 +66559,7 @@ class DependentCall
 
 ## DependentCalls · tools/formatter/parameter-constraints.el {#api-487be609a52a519ae91f}
 
-[源码 tools/formatter/parameter-constraints.el:505](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/formatter/parameter-constraints.el#L505)
+[源码 tools/formatter/parameter-constraints.el:1030](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/formatter/parameter-constraints.el#L1030)
 
 ```el-signature
 class DependentCalls
@@ -65246,7 +66567,7 @@ class DependentCalls
 
 ## DependentCheck · tools/formatter/parameter-constraints.el {#api-1cd858f672a7db7856e3}
 
-[源码 tools/formatter/parameter-constraints.el:459](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/formatter/parameter-constraints.el#L459)
+[源码 tools/formatter/parameter-constraints.el:781](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/formatter/parameter-constraints.el#L781)
 
 ```el-signature
 class DependentCheck
@@ -65254,7 +66575,7 @@ class DependentCheck
 
 ## NumericInterval · tools/formatter/parameter-constraints.el {#api-19b0fa6e495d9d092c85}
 
-[源码 tools/formatter/parameter-constraints.el:31](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/formatter/parameter-constraints.el#L31)
+[源码 tools/formatter/parameter-constraints.el:38](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/formatter/parameter-constraints.el#L38)
 
 ```el-signature
 class NumericInterval
@@ -65262,7 +66583,7 @@ class NumericInterval
 
 ## OpaqueMembership · tools/formatter/parameter-constraints.el {#api-705abb25eaf7277b821b}
 
-[源码 tools/formatter/parameter-constraints.el:92](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/formatter/parameter-constraints.el#L92)
+[源码 tools/formatter/parameter-constraints.el:99](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/formatter/parameter-constraints.el#L99)
 
 ```el-signature
 class OpaqueMembership
@@ -65270,10 +66591,18 @@ class OpaqueMembership
 
 ## OrderedRequirement · tools/formatter/parameter-constraints.el {#api-900230ff4624bbb9fc7a}
 
-[源码 tools/formatter/parameter-constraints.el:122](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/formatter/parameter-constraints.el#L122)
+[源码 tools/formatter/parameter-constraints.el:129](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/formatter/parameter-constraints.el#L129)
 
 ```el-signature
 class OrderedRequirement
+```
+
+## RedundancyMatch · tools/formatter/parameter-constraints.el {#api-feedb6fd6a3fbeaf7b0e}
+
+[源码 tools/formatter/parameter-constraints.el:834](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/formatter/parameter-constraints.el#L834)
+
+```el-signature
+class RedundancyMatch
 ```
 
 ## ExternalEffect · tools/formatter/pure-effects.el {#api-f7541f1a9217e2528ca9}
@@ -66076,6 +67405,14 @@ class ResourceObserver
 class AssertionState
 ```
 
+## BrowserDocumentTag · tools/wiki/browser-document.el {#api-5eafe73181e6f09347f0}
+
+[源码 tools/wiki/browser-document.el:15](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/browser-document.el#L15)
+
+```el-signature
+enum BrowserDocumentTag
+```
+
 ## PublishedExportLookup · tools/wiki/code-context.el {#api-4fede8f5ce5d44a0a710}
 
 [源码 tools/wiki/code-context.el:39](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/code-context.el#L39)
@@ -66196,33 +67533,49 @@ class WikiLegacyRoute
 class WikiLegacyRoutes
 ```
 
-## MarkdownCharacterReference · tools/wiki/markdown-character-references.el {#api-abfd8893955d882cae02}
-
-[源码 tools/wiki/markdown-character-references.el:30](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/markdown-character-references.el#L30)
-
-```el-signature
-class MarkdownCharacterReference
-```
-
 ## InlineDisplayFrame · tools/wiki/markdown-presentation.el {#api-7bf13042c5b785ae1609}
 
-[源码 tools/wiki/markdown-presentation.el:27](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/markdown-presentation.el#L27)
+[源码 tools/wiki/markdown-presentation.el:49](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/markdown-presentation.el#L49)
 
 ```el-signature
 class InlineDisplayFrame
 ```
 
+## MarkdownStyleRole · tools/wiki/markdown-presentation.el {#api-0b4924dab0feaed14986}
+
+[源码 tools/wiki/markdown-presentation.el:10](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/markdown-presentation.el#L10)
+
+```el-signature
+enum MarkdownStyleRole
+```
+
 ## WikiMarkdownDisplayPart · tools/wiki/markdown-presentation.el {#api-d81282fb69ffc2c88af4}
 
-[源码 tools/wiki/markdown-presentation.el:50](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/markdown-presentation.el#L50)
+[源码 tools/wiki/markdown-presentation.el:72](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/markdown-presentation.el#L72)
 
 ```el-signature
 class WikiMarkdownDisplayPart
 ```
 
+## ParsedBlockPrefix · tools/wiki/markdown/blocks.el {#api-8b9628417ecc1491486e}
+
+[源码 tools/wiki/markdown/blocks.el:17](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/markdown/blocks.el#L17)
+
+```el-signature
+class ParsedBlockPrefix
+```
+
+## MarkdownCharacterReference · tools/wiki/markdown/character-references.el {#api-c0861443cd4bd2cf756f}
+
+[源码 tools/wiki/markdown/character-references.el:31](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/markdown/character-references.el#L31)
+
+```el-signature
+class MarkdownCharacterReference
+```
+
 ## MarkdownBracket · tools/wiki/markdown/links.el {#api-f0aa4c7cd40c02a0de23}
 
-[源码 tools/wiki/markdown/links.el:68](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/markdown/links.el#L68)
+[源码 tools/wiki/markdown/links.el:66](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/markdown/links.el#L66)
 
 ```el-signature
 class MarkdownBracket
@@ -66230,7 +67583,7 @@ class MarkdownBracket
 
 ## MarkdownDefinitions · tools/wiki/markdown/links.el {#api-14e41017b93d5cceccc2}
 
-[源码 tools/wiki/markdown/links.el:40](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/markdown/links.el#L40)
+[源码 tools/wiki/markdown/links.el:38](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/markdown/links.el#L38)
 
 ```el-signature
 class MarkdownDefinitions
@@ -66238,7 +67591,7 @@ class MarkdownDefinitions
 
 ## MarkdownDestination · tools/wiki/markdown/links.el {#api-2eee189810b2a517a9da}
 
-[源码 tools/wiki/markdown/links.el:14](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/markdown/links.el#L14)
+[源码 tools/wiki/markdown/links.el:12](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/markdown/links.el#L12)
 
 ```el-signature
 class MarkdownDestination
@@ -66246,7 +67599,7 @@ class MarkdownDestination
 
 ## MarkdownScan · tools/wiki/markdown/links.el {#api-ee894a3e59b39271768a}
 
-[源码 tools/wiki/markdown/links.el:53](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/markdown/links.el#L53)
+[源码 tools/wiki/markdown/links.el:51](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/markdown/links.el#L51)
 
 ```el-signature
 class MarkdownScan
@@ -66254,7 +67607,7 @@ class MarkdownScan
 
 ## ParsedMarkdownDefinition · tools/wiki/markdown/links.el {#api-ee673eb0c531baf56a28}
 
-[源码 tools/wiki/markdown/links.el:28](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/markdown/links.el#L28)
+[源码 tools/wiki/markdown/links.el:26](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/markdown/links.el#L26)
 
 ```el-signature
 class ParsedMarkdownDefinition
@@ -66262,7 +67615,7 @@ class ParsedMarkdownDefinition
 
 ## WikiMarkdownBlockLine · tools/wiki/markdown/model.el {#api-5fc2a42159b15568d888}
 
-[源码 tools/wiki/markdown/model.el:126](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/markdown/model.el#L126)
+[源码 tools/wiki/markdown/model.el:137](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/markdown/model.el#L137)
 
 ```el-signature
 class WikiMarkdownBlockLine
@@ -66270,7 +67623,7 @@ class WikiMarkdownBlockLine
 
 ## WikiMarkdownBlockLineKind · tools/wiki/markdown/model.el {#api-31881df412b76b2f4210}
 
-[源码 tools/wiki/markdown/model.el:63](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/markdown/model.el#L63)
+[源码 tools/wiki/markdown/model.el:74](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/markdown/model.el#L74)
 
 ```el-signature
 enum WikiMarkdownBlockLineKind
@@ -66278,7 +67631,7 @@ enum WikiMarkdownBlockLineKind
 
 ## WikiMarkdownCodeBlock · tools/wiki/markdown/model.el {#api-5474f3c43147226a7517}
 
-[源码 tools/wiki/markdown/model.el:230](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/markdown/model.el#L230)
+[源码 tools/wiki/markdown/model.el:238](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/markdown/model.el#L238)
 
 ```el-signature
 class WikiMarkdownCodeBlock
@@ -66286,7 +67639,7 @@ class WikiMarkdownCodeBlock
 
 ## WikiMarkdownContainer · tools/wiki/markdown/model.el {#api-ecf49d51a894ec40b454}
 
-[源码 tools/wiki/markdown/model.el:266](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/markdown/model.el#L266)
+[源码 tools/wiki/markdown/model.el:274](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/markdown/model.el#L274)
 
 ```el-signature
 class WikiMarkdownContainer
@@ -66294,7 +67647,7 @@ class WikiMarkdownContainer
 
 ## WikiMarkdownContainerKind · tools/wiki/markdown/model.el {#api-d4dc8fbcd6d4a66f533b}
 
-[源码 tools/wiki/markdown/model.el:39](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/markdown/model.el#L39)
+[源码 tools/wiki/markdown/model.el:40](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/markdown/model.el#L40)
 
 ```el-signature
 enum WikiMarkdownContainerKind
@@ -66302,7 +67655,7 @@ enum WikiMarkdownContainerKind
 
 ## WikiMarkdownHeading · tools/wiki/markdown/model.el {#api-381d95a449116713c391}
 
-[源码 tools/wiki/markdown/model.el:151](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/markdown/model.el#L151)
+[源码 tools/wiki/markdown/model.el:157](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/markdown/model.el#L157)
 
 ```el-signature
 class WikiMarkdownHeading
@@ -66310,7 +67663,7 @@ class WikiMarkdownHeading
 
 ## WikiMarkdownImage · tools/wiki/markdown/model.el {#api-6d3643d2371aad138f7f}
 
-[源码 tools/wiki/markdown/model.el:216](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/markdown/model.el#L216)
+[源码 tools/wiki/markdown/model.el:224](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/markdown/model.el#L224)
 
 ```el-signature
 class WikiMarkdownImage
@@ -66318,7 +67671,7 @@ class WikiMarkdownImage
 
 ## WikiMarkdownInline · tools/wiki/markdown/model.el {#api-bf365e891562b69d643c}
 
-[源码 tools/wiki/markdown/model.el:112](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/markdown/model.el#L112)
+[源码 tools/wiki/markdown/model.el:123](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/markdown/model.el#L123)
 
 ```el-signature
 class WikiMarkdownInline
@@ -66326,7 +67679,7 @@ class WikiMarkdownInline
 
 ## WikiMarkdownInlineRole · tools/wiki/markdown/model.el {#api-6efec0e9814595bc3f83}
 
-[源码 tools/wiki/markdown/model.el:8](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/markdown/model.el#L8)
+[源码 tools/wiki/markdown/model.el:9](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/markdown/model.el#L9)
 
 ```el-signature
 enum WikiMarkdownInlineRole
@@ -66334,7 +67687,7 @@ enum WikiMarkdownInlineRole
 
 ## WikiMarkdownLine · tools/wiki/markdown/model.el {#api-4d2a63efb200e57984ef}
 
-[源码 tools/wiki/markdown/model.el:98](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/markdown/model.el#L98)
+[源码 tools/wiki/markdown/model.el:109](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/markdown/model.el#L109)
 
 ```el-signature
 class WikiMarkdownLine
@@ -66342,7 +67695,7 @@ class WikiMarkdownLine
 
 ## WikiMarkdownReferences · tools/wiki/markdown/model.el {#api-df94583767191eb669bc}
 
-[源码 tools/wiki/markdown/model.el:290](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/markdown/model.el#L290)
+[源码 tools/wiki/markdown/model.el:298](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/markdown/model.el#L298)
 
 ```el-signature
 class WikiMarkdownReferences
@@ -66350,7 +67703,7 @@ class WikiMarkdownReferences
 
 ## WikiMarkdownSpan · tools/wiki/markdown/model.el {#api-6635c74fc295931e7b95}
 
-[源码 tools/wiki/markdown/model.el:77](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/markdown/model.el#L77)
+[源码 tools/wiki/markdown/model.el:88](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/markdown/model.el#L88)
 
 ```el-signature
 class WikiMarkdownSpan
@@ -66358,7 +67711,7 @@ class WikiMarkdownSpan
 
 ## WikiMarkdownTable · tools/wiki/markdown/model.el {#api-6c8e1d7341b7d6e7ff74}
 
-[源码 tools/wiki/markdown/model.el:181](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/markdown/model.el#L181)
+[源码 tools/wiki/markdown/model.el:187](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/markdown/model.el#L187)
 
 ```el-signature
 class WikiMarkdownTable
@@ -66366,7 +67719,7 @@ class WikiMarkdownTable
 
 ## WikiMarkdownTableAlignment · tools/wiki/markdown/model.el {#api-2489d274660c5d6167d6}
 
-[源码 tools/wiki/markdown/model.el:15](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/markdown/model.el#L15)
+[源码 tools/wiki/markdown/model.el:16](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/markdown/model.el#L16)
 
 ```el-signature
 enum WikiMarkdownTableAlignment
@@ -66374,7 +67727,7 @@ enum WikiMarkdownTableAlignment
 
 ## WikiMarkdownTableRow · tools/wiki/markdown/model.el {#api-9d5a2d889acb41d936c3}
 
-[源码 tools/wiki/markdown/model.el:169](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/markdown/model.el#L169)
+[源码 tools/wiki/markdown/model.el:175](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/markdown/model.el#L175)
 
 ```el-signature
 class WikiMarkdownTableRow
@@ -66382,7 +67735,7 @@ class WikiMarkdownTableRow
 
 ## WikiMarkdownTaskItem · tools/wiki/markdown/model.el {#api-b8a6fdfd44441884fc28}
 
-[源码 tools/wiki/markdown/model.el:198](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/markdown/model.el#L198)
+[源码 tools/wiki/markdown/model.el:204](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/markdown/model.el#L204)
 
 ```el-signature
 class WikiMarkdownTaskItem
@@ -66390,7 +67743,7 @@ class WikiMarkdownTaskItem
 
 ## AnchorLookup · tools/wiki/markdown/resolver.el {#api-54b884c6b41868904359}
 
-[源码 tools/wiki/markdown/resolver.el:13](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/markdown/resolver.el#L13)
+[源码 tools/wiki/markdown/resolver.el:12](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/markdown/resolver.el#L12)
 
 ```el-signature
 data AnchorLookup
@@ -66398,7 +67751,7 @@ data AnchorLookup
 
 ## MarkdownAnchorIndex · tools/wiki/markdown/resolver.el {#api-11018f3307553b9a14ab}
 
-[源码 tools/wiki/markdown/resolver.el:19](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/markdown/resolver.el#L19)
+[源码 tools/wiki/markdown/resolver.el:18](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/markdown/resolver.el#L18)
 
 ```el-signature
 class MarkdownAnchorIndex
@@ -66406,15 +67759,39 @@ class MarkdownAnchorIndex
 
 ## WikiMarkdownLinkResolver · tools/wiki/markdown/resolver.el {#api-131d78dc6c9d07dd528f}
 
-[源码 tools/wiki/markdown/resolver.el:52](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/markdown/resolver.el#L52)
+[源码 tools/wiki/markdown/resolver.el:50](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/markdown/resolver.el#L50)
 
 ```el-signature
 class WikiMarkdownLinkResolver
 ```
 
+## LineContext · tools/wiki/markdown/scanner.el {#api-219938ca73c54050e1d8}
+
+[源码 tools/wiki/markdown/scanner.el:66](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/markdown/scanner.el#L66)
+
+```el-signature
+class LineContext
+```
+
+## LineMargins · tools/wiki/markdown/scanner.el {#api-b630afc8fd14a51d3753}
+
+[源码 tools/wiki/markdown/scanner.el:28](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/markdown/scanner.el#L28)
+
+```el-signature
+class LineMargins
+```
+
+## ListMarkerInfo · tools/wiki/markdown/scanner.el {#api-1f51bfd3ba6dbc4d8126}
+
+[源码 tools/wiki/markdown/scanner.el:46](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/markdown/scanner.el#L46)
+
+```el-signature
+class ListMarkerInfo
+```
+
 ## MarkdownParagraphContext · tools/wiki/markdown/scanner.el {#api-7c33358d51a2bba2c282}
 
-[源码 tools/wiki/markdown/scanner.el:156](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/markdown/scanner.el#L156)
+[源码 tools/wiki/markdown/scanner.el:14](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/markdown/scanner.el#L14)
 
 ```el-signature
 class MarkdownParagraphContext
@@ -66422,15 +67799,23 @@ class MarkdownParagraphContext
 
 ## WikiMarkdownScanner · tools/wiki/markdown/scanner.el {#api-d60a7ccf0369deeaa9c5}
 
-[源码 tools/wiki/markdown/scanner.el:169](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/markdown/scanner.el#L169)
+[源码 tools/wiki/markdown/scanner.el:90](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/markdown/scanner.el#L90)
 
 ```el-signature
 class WikiMarkdownScanner
 ```
 
+## TableScanState · tools/wiki/markdown/table.el {#api-f33f2f921e2855f95a4f}
+
+[源码 tools/wiki/markdown/table.el:9](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/markdown/table.el#L9)
+
+```el-signature
+data TableScanState
+```
+
 ## WikiTableScan · tools/wiki/markdown/table.el {#api-2a7d1120b39d935a985d}
 
-[源码 tools/wiki/markdown/table.el:57](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/markdown/table.el#L57)
+[源码 tools/wiki/markdown/table.el:84](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/markdown/table.el#L84)
 
 ```el-signature
 class WikiTableScan
@@ -66532,20 +67917,36 @@ class NativeWikiView
 class WikiInlineEmitter
 ```
 
-## MarkdownPageRenderer · tools/wiki/native-reader/markdown-renderer.el {#api-5fd5c50e735c6f812377}
+## MarkdownBlockWidgetBuilder · tools/wiki/native-reader/markdown-blocks.el {#api-35ae8b747eec57d6bf44}
 
-[源码 tools/wiki/native-reader/markdown-renderer.el:55](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/native-reader/markdown-renderer.el#L55)
+[源码 tools/wiki/native-reader/markdown-blocks.el:51](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/native-reader/markdown-blocks.el#L51)
 
 ```el-signature
-class MarkdownPageRenderer
+class MarkdownBlockWidgetBuilder
 ```
 
-## MarkdownRenderCallbacks · tools/wiki/native-reader/markdown-renderer.el {#api-9a89976ff07b90f3248e}
+## MarkdownRenderCallbacks · tools/wiki/native-reader/markdown-blocks.el {#api-4477338806e6a0965958}
 
-[源码 tools/wiki/native-reader/markdown-renderer.el:23](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/native-reader/markdown-renderer.el#L23)
+[源码 tools/wiki/native-reader/markdown-blocks.el:19](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/native-reader/markdown-blocks.el#L19)
 
 ```el-signature
 class MarkdownRenderCallbacks
+```
+
+## MarkdownPageRenderPass · tools/wiki/native-reader/markdown-renderer.el {#api-96d21b006309bf2b7d41}
+
+[源码 tools/wiki/native-reader/markdown-renderer.el:26](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/native-reader/markdown-renderer.el#L26)
+
+```el-signature
+class MarkdownPageRenderPass
+```
+
+## MarkdownPageRenderer · tools/wiki/native-reader/markdown-renderer.el {#api-5fd5c50e735c6f812377}
+
+[源码 tools/wiki/native-reader/markdown-renderer.el:349](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/native-reader/markdown-renderer.el#L349)
+
+```el-signature
+class MarkdownPageRenderer
 ```
 
 ## PendingProgressAction · tools/wiki/native-reader/state.el {#api-3936d13fb53b1453162d}
@@ -66670,7 +68071,7 @@ class WikiReadingProgress
 
 ## WikiSearchDocument · tools/wiki/search.el {#api-3fcdbf73736e0541540e}
 
-[源码 tools/wiki/search.el:48](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/search.el#L48)
+[源码 tools/wiki/search.el:46](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/search.el#L46)
 
 ```el-signature
 class WikiSearchDocument
@@ -66678,7 +68079,7 @@ class WikiSearchDocument
 
 ## WikiSearchIndex · tools/wiki/search.el {#api-f674caa754c10b683d23}
 
-[源码 tools/wiki/search.el:93](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/search.el#L93)
+[源码 tools/wiki/search.el:91](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/search.el#L91)
 
 ```el-signature
 class WikiSearchIndex
@@ -66686,7 +68087,7 @@ class WikiSearchIndex
 
 ## WikiSearchRank · tools/wiki/search.el {#api-25668840b11c1f5ad1b5}
 
-[源码 tools/wiki/search.el:19](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/search.el#L19)
+[源码 tools/wiki/search.el:16](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/search.el#L16)
 
 ```el-signature
 enum WikiSearchRank
@@ -66694,7 +68095,7 @@ enum WikiSearchRank
 
 ## AffineUnit · units/affine.el {#api-bfdea206e463970b350c}
 
-[源码 units/affine.el:9](https://github.com/steve02081504/el/blob/master/src/stdlib/units/affine.el#L9)
+[源码 units/affine.el:10](https://github.com/steve02081504/el/blob/master/src/stdlib/units/affine.el#L10)
 
 ```el-signature
 class AffineUnit
@@ -66702,7 +68103,7 @@ class AffineUnit
 
 ## Difference · units/affine.el {#api-0554a461cdac3246e8d1}
 
-[源码 units/affine.el:6](https://github.com/steve02081504/el/blob/master/src/stdlib/units/affine.el#L6)
+[源码 units/affine.el:7](https://github.com/steve02081504/el/blob/master/src/stdlib/units/affine.el#L7)
 
 ```el-signature
 let Difference: type
@@ -66710,7 +68111,7 @@ let Difference: type
 
 ## QuantityPoint · units/affine.el {#api-948bcf877964dd55ba09}
 
-[源码 units/affine.el:19](https://github.com/steve02081504/el/blob/master/src/stdlib/units/affine.el#L19)
+[源码 units/affine.el:29](https://github.com/steve02081504/el/blob/master/src/stdlib/units/affine.el#L29)
 
 ```el-signature
 class QuantityPoint
@@ -66790,7 +68191,7 @@ class TemperatureDifferenceDimension
 
 ## Point · units/coordinates.el {#api-c617af855a9b9137e2b0}
 
-[源码 units/coordinates.el:9](https://github.com/steve02081504/el/blob/master/src/stdlib/units/coordinates.el#L9)
+[源码 units/coordinates.el:10](https://github.com/steve02081504/el/blob/master/src/stdlib/units/coordinates.el#L10)
 
 ```el-signature
 fn Point(frame: type, dimensions): type
@@ -66798,7 +68199,7 @@ fn Point(frame: type, dimensions): type
 
 ## RigidTransform · units/coordinates.el {#api-4f8e476717ce50df8f98}
 
-[源码 units/coordinates.el:27](https://github.com/steve02081504/el/blob/master/src/stdlib/units/coordinates.el#L27)
+[源码 units/coordinates.el:28](https://github.com/steve02081504/el/blob/master/src/stdlib/units/coordinates.el#L28)
 
 ```el-signature
 fn RigidTransform(source: type, target: type, dimensions): type
@@ -66806,7 +68207,7 @@ fn RigidTransform(source: type, target: type, dimensions): type
 
 ## Amount · units/core.el {#api-5cbdf34d003a1f5f346e}
 
-[源码 units/core.el:406](https://github.com/steve02081504/el/blob/master/src/stdlib/units/core.el#L406)
+[源码 units/core.el:603](https://github.com/steve02081504/el/blob/master/src/stdlib/units/core.el#L603)
 
 ```el-signature
 let Amount: type
@@ -66814,7 +68215,7 @@ let Amount: type
 
 ## Duration · units/core.el {#api-01c58e1b4b49833159f7}
 
-[源码 units/core.el:405](https://github.com/steve02081504/el/blob/master/src/stdlib/units/core.el#L405)
+[源码 units/core.el:602](https://github.com/steve02081504/el/blob/master/src/stdlib/units/core.el#L602)
 
 ```el-signature
 let Duration: type
@@ -66822,49 +68223,65 @@ let Duration: type
 
 ## ElectricCurrent · units/core.el {#api-bdc4aaff21ccf4d13710}
 
-[源码 units/core.el:408](https://github.com/steve02081504/el/blob/master/src/stdlib/units/core.el#L408)
+[源码 units/core.el:605](https://github.com/steve02081504/el/blob/master/src/stdlib/units/core.el#L605)
 
 ```el-signature
 let ElectricCurrent: type
 ```
 
-## FixedDimensionQuantity · units/core.el {#api-7be96b2124fec92c2c59}
-
-[源码 units/core.el:92](https://github.com/steve02081504/el/blob/master/src/stdlib/units/core.el#L92)
-
-```el-signature
-class FixedDimensionQuantity
-```
-
 ## Length · units/core.el {#api-1f6b05ab96b2bcb45f3b}
 
-[源码 units/core.el:138](https://github.com/steve02081504/el/blob/master/src/stdlib/units/core.el#L138)
+[源码 units/core.el:182](https://github.com/steve02081504/el/blob/master/src/stdlib/units/core.el#L182)
 
 ```el-signature
-class Length extends FixedDimensionQuantity
+class Length extends Quantity<dimension: lengthDimension()>
 ```
 
 ## Mass · units/core.el {#api-41760ea6a81ede4d968e}
 
-[源码 units/core.el:404](https://github.com/steve02081504/el/blob/master/src/stdlib/units/core.el#L404)
+[源码 units/core.el:601](https://github.com/steve02081504/el/blob/master/src/stdlib/units/core.el#L601)
 
 ```el-signature
 let Mass: type
 ```
 
-## Quantity · units/core.el {#api-e3b39160772294c021c5}
+## Projection · units/core.el {#api-61697d46a71bf290fbb0}
 
-[源码 units/core.el:174](https://github.com/steve02081504/el/blob/master/src/stdlib/units/core.el#L174)
+[源码 units/core.el:154](https://github.com/steve02081504/el/blob/master/src/stdlib/units/core.el#L154)
 
 ```el-signature
-fn Quantity(element: type = Number, dimension: type = Dimension, contract: PrecisionKind | nil_t = nil): type
+class Projection
+```
+
+## ProjectionKey · units/core.el {#api-498ec1fdd0eec257b038}
+
+[源码 units/core.el:151](https://github.com/steve02081504/el/blob/master/src/stdlib/units/core.el#L151)
+
+```el-signature
+class ProjectionKey
+```
+
+## Quantity · units/core.el {#api-e3b39160772294c021c5}
+
+[源码 units/core.el:218](https://github.com/steve02081504/el/blob/master/src/stdlib/units/core.el#L218)
+
+```el-signature
+fn Quantity(element: type = Number, dimension: type | Dimension = Dimension, contract: PrecisionKind | nil_t = nil): type
 ```
 
 [API 文档](modules/units/core.md#api-e3b39160772294c021c5)
 
+## QuantityBounds · units/core.el {#api-1494ef34396dcbf8c8b0}
+
+[源码 units/core.el:138](https://github.com/steve02081504/el/blob/master/src/stdlib/units/core.el#L138)
+
+```el-signature
+fn QuantityBounds(element: type): type
+```
+
 ## QuantitySource · units/core.el {#api-ddf7bb93c3241e75250a}
 
-[源码 units/core.el:86](https://github.com/steve02081504/el/blob/master/src/stdlib/units/core.el#L86)
+[源码 units/core.el:167](https://github.com/steve02081504/el/blob/master/src/stdlib/units/core.el#L167)
 
 ```el-signature
 class QuantitySource
@@ -66872,15 +68289,15 @@ class QuantitySource
 
 ## Speed · units/core.el {#api-6c33d5c649c22c6cbb1b}
 
-[源码 units/core.el:154](https://github.com/steve02081504/el/blob/master/src/stdlib/units/core.el#L154)
+[源码 units/core.el:198](https://github.com/steve02081504/el/blob/master/src/stdlib/units/core.el#L198)
 
 ```el-signature
-class Speed extends FixedDimensionQuantity
+class Speed extends Quantity<dimension: speedDimension()>
 ```
 
 ## TemperatureDifference · units/core.el {#api-7b1443eef39d72d7482d}
 
-[源码 units/core.el:407](https://github.com/steve02081504/el/blob/master/src/stdlib/units/core.el#L407)
+[源码 units/core.el:604](https://github.com/steve02081504/el/blob/master/src/stdlib/units/core.el#L604)
 
 ```el-signature
 let TemperatureDifference: type
@@ -66888,7 +68305,7 @@ let TemperatureDifference: type
 
 ## Unit · units/core.el {#api-59cfa52bcbc40973a040}
 
-[源码 units/core.el:47](https://github.com/steve02081504/el/blob/master/src/stdlib/units/core.el#L47)
+[源码 units/core.el:100](https://github.com/steve02081504/el/blob/master/src/stdlib/units/core.el#L100)
 
 ```el-signature
 class Unit
@@ -66896,9 +68313,9 @@ class Unit
 
 [API 文档](modules/units/core.md#api-59cfa52bcbc40973a040)
 
-## Value · units/core.el {#api-67af252af05c170040db}
+## Value · units/core.el {#api-5b4943063adb14dc546e}
 
-[源码 units/core.el:175](https://github.com/steve02081504/el/blob/master/src/stdlib/units/core.el#L175)
+[源码 units/core.el:220](https://github.com/steve02081504/el/blob/master/src/stdlib/units/core.el#L220)
 
 ```el-signature
 let Value = @assign(mode: "copy") class extends QuantitySource {
@@ -66906,15 +68323,15 @@ let Value = @assign(mode: "copy") class extends QuantitySource {
 
 ## CorrelatedQuantity · units/correlated.el {#api-32ef6ef6903cb3a03c81}
 
-[源码 units/correlated.el:126](https://github.com/steve02081504/el/blob/master/src/stdlib/units/correlated.el#L126)
+[源码 units/correlated.el:195](https://github.com/steve02081504/el/blob/master/src/stdlib/units/correlated.el#L195)
 
 ```el-signature
-class CorrelatedQuantity
+let CorrelatedQuantity: type
 ```
 
 ## CovarianceEntry · units/correlated.el {#api-6ce2d2b213d0dbea3486}
 
-[源码 units/correlated.el:29](https://github.com/steve02081504/el/blob/master/src/stdlib/units/correlated.el#L29)
+[源码 units/correlated.el:37](https://github.com/steve02081504/el/blob/master/src/stdlib/units/correlated.el#L37)
 
 ```el-signature
 class CovarianceEntry
@@ -66922,7 +68339,7 @@ class CovarianceEntry
 
 ## CovarianceModel · units/correlated.el {#api-a25ec5912737e6525b23}
 
-[源码 units/correlated.el:61](https://github.com/steve02081504/el/blob/master/src/stdlib/units/correlated.el#L61)
+[源码 units/correlated.el:69](https://github.com/steve02081504/el/blob/master/src/stdlib/units/correlated.el#L69)
 
 ```el-signature
 class CovarianceModel
@@ -66930,7 +68347,7 @@ class CovarianceModel
 
 ## CovarianceWeight · units/correlated.el {#api-4e5812264b24a6957214}
 
-[源码 units/correlated.el:119](https://github.com/steve02081504/el/blob/master/src/stdlib/units/correlated.el#L119)
+[源码 units/correlated.el:127](https://github.com/steve02081504/el/blob/master/src/stdlib/units/correlated.el#L127)
 
 ```el-signature
 class CovarianceWeight
@@ -66946,7 +68363,7 @@ let ExactQuantity: type
 
 ## LinearSensitivity · units/correlated.el {#api-4ba8f338e563d3c5142e}
 
-[源码 units/correlated.el:111](https://github.com/steve02081504/el/blob/master/src/stdlib/units/correlated.el#L111)
+[源码 units/correlated.el:119](https://github.com/steve02081504/el/blob/master/src/stdlib/units/correlated.el#L119)
 
 ```el-signature
 class LinearSensitivity
@@ -66954,10 +68371,18 @@ class LinearSensitivity
 
 ## MissingCovariance · units/correlated.el {#api-a4032ccfe41b94da7419}
 
-[源码 units/correlated.el:20](https://github.com/steve02081504/el/blob/master/src/stdlib/units/correlated.el#L20)
+[源码 units/correlated.el:28](https://github.com/steve02081504/el/blob/master/src/stdlib/units/correlated.el#L28)
 
 ```el-signature
 class MissingCovariance extends UnitError
+```
+
+## Sensitivities · units/correlated.el {#api-48f6987581ef98af7e86}
+
+[源码 units/correlated.el:134](https://github.com/steve02081504/el/blob/master/src/stdlib/units/correlated.el#L134)
+
+```el-signature
+class Sensitivities
 ```
 
 ## UncertaintySource · units/correlated.el {#api-7f86614562336adc196e}
@@ -66970,90 +68395,90 @@ class UncertaintySource
 
 ## Acceleration · units/derived-quantities.el {#api-d6680c428619b22d43ef}
 
-[源码 units/derived-quantities.el:63](https://github.com/steve02081504/el/blob/master/src/stdlib/units/derived-quantities.el#L63)
+[源码 units/derived-quantities.el:64](https://github.com/steve02081504/el/blob/master/src/stdlib/units/derived-quantities.el#L64)
 
 ```el-signature
-class Acceleration extends FixedDimensionQuantity
+class Acceleration extends Quantity<dimension: accelerationDimension()>
 ```
 
 ## Area · units/derived-quantities.el {#api-95651b9395dd69c5c8b2}
 
-[源码 units/derived-quantities.el:24](https://github.com/steve02081504/el/blob/master/src/stdlib/units/derived-quantities.el#L24)
+[源码 units/derived-quantities.el:25](https://github.com/steve02081504/el/blob/master/src/stdlib/units/derived-quantities.el#L25)
 
 ```el-signature
-class Area extends FixedDimensionQuantity
+class Area extends Quantity<dimension: areaDimension()>
 ```
 
 ## Concentration · units/derived-quantities.el {#api-e2bc7ccde5ff2b3644ff}
 
-[源码 units/derived-quantities.el:154](https://github.com/steve02081504/el/blob/master/src/stdlib/units/derived-quantities.el#L154)
+[源码 units/derived-quantities.el:155](https://github.com/steve02081504/el/blob/master/src/stdlib/units/derived-quantities.el#L155)
 
 ```el-signature
-class Concentration extends FixedDimensionQuantity
+class Concentration extends Quantity<dimension: concentrationDimension()>
 ```
 
 ## Density · units/derived-quantities.el {#api-e8623e8c686262536167}
 
-[源码 units/derived-quantities.el:128](https://github.com/steve02081504/el/blob/master/src/stdlib/units/derived-quantities.el#L128)
+[源码 units/derived-quantities.el:129](https://github.com/steve02081504/el/blob/master/src/stdlib/units/derived-quantities.el#L129)
 
 ```el-signature
-class Density extends FixedDimensionQuantity
+class Density extends Quantity<dimension: densityDimension()>
 ```
 
 ## Energy · units/derived-quantities.el {#api-cfcb2c058428276153e6}
 
-[源码 units/derived-quantities.el:102](https://github.com/steve02081504/el/blob/master/src/stdlib/units/derived-quantities.el#L102)
+[源码 units/derived-quantities.el:103](https://github.com/steve02081504/el/blob/master/src/stdlib/units/derived-quantities.el#L103)
 
 ```el-signature
-class Energy extends FixedDimensionQuantity
+class Energy extends Quantity<dimension: energyDimension()>
 ```
 
 ## Force · units/derived-quantities.el {#api-00c0fdd0925185a43139}
 
-[源码 units/derived-quantities.el:76](https://github.com/steve02081504/el/blob/master/src/stdlib/units/derived-quantities.el#L76)
+[源码 units/derived-quantities.el:77](https://github.com/steve02081504/el/blob/master/src/stdlib/units/derived-quantities.el#L77)
 
 ```el-signature
-class Force extends FixedDimensionQuantity
+class Force extends Quantity<dimension: forceDimension()>
 ```
 
 ## Frequency · units/derived-quantities.el {#api-c69f065e47a4e421b371}
 
-[源码 units/derived-quantities.el:50](https://github.com/steve02081504/el/blob/master/src/stdlib/units/derived-quantities.el#L50)
+[源码 units/derived-quantities.el:51](https://github.com/steve02081504/el/blob/master/src/stdlib/units/derived-quantities.el#L51)
 
 ```el-signature
-class Frequency extends FixedDimensionQuantity
+class Frequency extends Quantity<dimension: frequencyDimension()>
 ```
 
 ## Power · units/derived-quantities.el {#api-5b084c3eb306eb164ab1}
 
-[源码 units/derived-quantities.el:115](https://github.com/steve02081504/el/blob/master/src/stdlib/units/derived-quantities.el#L115)
+[源码 units/derived-quantities.el:116](https://github.com/steve02081504/el/blob/master/src/stdlib/units/derived-quantities.el#L116)
 
 ```el-signature
-class Power extends FixedDimensionQuantity
+class Power extends Quantity<dimension: powerDimension()>
 ```
 
 ## Pressure · units/derived-quantities.el {#api-6bd51293cd4ff01d8529}
 
-[源码 units/derived-quantities.el:89](https://github.com/steve02081504/el/blob/master/src/stdlib/units/derived-quantities.el#L89)
+[源码 units/derived-quantities.el:90](https://github.com/steve02081504/el/blob/master/src/stdlib/units/derived-quantities.el#L90)
 
 ```el-signature
-class Pressure extends FixedDimensionQuantity
+class Pressure extends Quantity<dimension: pressureDimension()>
 ```
 
 ## Volume · units/derived-quantities.el {#api-360564e0cf7c73962c70}
 
-[源码 units/derived-quantities.el:37](https://github.com/steve02081504/el/blob/master/src/stdlib/units/derived-quantities.el#L37)
+[源码 units/derived-quantities.el:38](https://github.com/steve02081504/el/blob/master/src/stdlib/units/derived-quantities.el#L38)
 
 ```el-signature
-class Volume extends FixedDimensionQuantity
+class Volume extends Quantity<dimension: volumeDimension()>
 ```
 
 ## VolumetricFlowRate · units/derived-quantities.el {#api-040c25f99d2f33f2d60e}
 
-[源码 units/derived-quantities.el:141](https://github.com/steve02081504/el/blob/master/src/stdlib/units/derived-quantities.el#L141)
+[源码 units/derived-quantities.el:142](https://github.com/steve02081504/el/blob/master/src/stdlib/units/derived-quantities.el#L142)
 
 ```el-signature
-class VolumetricFlowRate extends FixedDimensionQuantity
+class VolumetricFlowRate extends Quantity<dimension: volumetricFlowRateDimension()>
 ```
 
 ## Dimension · units/dimension.el {#api-2d9c49a733dd746f3a08}
@@ -67074,7 +68499,7 @@ class UnitError extends Error
 
 ## QuantityCodec · units/exchange.el {#api-264a509511af36699352}
 
-[源码 units/exchange.el:18](https://github.com/steve02081504/el/blob/master/src/stdlib/units/exchange.el#L18)
+[源码 units/exchange.el:37](https://github.com/steve02081504/el/blob/master/src/stdlib/units/exchange.el#L37)
 
 ```el-signature
 class QuantityCodec
@@ -67104,41 +68529,17 @@ class DimensionPower
 class QuantityShape
 ```
 
-## Endpoint · units/interval.el {#api-42b44b649290424a7de2}
-
-[源码 units/interval.el:6](https://github.com/steve02081504/el/blob/master/src/stdlib/units/interval.el#L6)
-
-```el-signature
-class Endpoint
-```
-
-## Interval · units/interval.el {#api-d5f62fdaccc2ca00d460}
-
-[源码 units/interval.el:12](https://github.com/steve02081504/el/blob/master/src/stdlib/units/interval.el#L12)
-
-```el-signature
-class Interval
-```
-
 ## Measured · units/measured.el {#api-335238c6ee39130cf70b}
 
-[源码 units/measured.el:19](https://github.com/steve02081504/el/blob/master/src/stdlib/units/measured.el#L19)
+[源码 units/measured.el:3](https://github.com/steve02081504/el/blob/master/src/stdlib/units/measured.el#L3)
 
 ```el-signature
-class Measured
-```
-
-## ExactQuantity · units/natural.el {#api-837ed1cbbc567a710c4a}
-
-[源码 units/natural.el:9](https://github.com/steve02081504/el/blob/master/src/stdlib/units/natural.el#L9)
-
-```el-signature
-let ExactQuantity: type
+let Measured: type
 ```
 
 ## NaturalAxis · units/natural.el {#api-8d4552b8005ef1a6881f}
 
-[源码 units/natural.el:16](https://github.com/steve02081504/el/blob/master/src/stdlib/units/natural.el#L16)
+[源码 units/natural.el:10](https://github.com/steve02081504/el/blob/master/src/stdlib/units/natural.el#L10)
 
 ```el-signature
 class NaturalAxis
@@ -67146,7 +68547,7 @@ class NaturalAxis
 
 ## NaturalCoordinate · units/natural.el {#api-a8cba89ea46517222492}
 
-[源码 units/natural.el:81](https://github.com/steve02081504/el/blob/master/src/stdlib/units/natural.el#L81)
+[源码 units/natural.el:53](https://github.com/steve02081504/el/blob/master/src/stdlib/units/natural.el#L53)
 
 ```el-signature
 class NaturalCoordinate
@@ -67154,26 +68555,34 @@ class NaturalCoordinate
 
 ## NaturalCorrelatedCoordinate · units/natural.el {#api-406c9e55ebebbddea353}
 
-[源码 units/natural.el:118](https://github.com/steve02081504/el/blob/master/src/stdlib/units/natural.el#L118)
+[源码 units/natural.el:77](https://github.com/steve02081504/el/blob/master/src/stdlib/units/natural.el#L77)
 
 ```el-signature
-class NaturalCorrelatedCoordinate
+let NaturalCorrelatedCoordinate: type = NaturalCoordinate
 ```
 
 ## NaturalMeasuredCoordinate · units/natural.el {#api-274d98ab587632226560}
 
-[源码 units/natural.el:103](https://github.com/steve02081504/el/blob/master/src/stdlib/units/natural.el#L103)
+[源码 units/natural.el:76](https://github.com/steve02081504/el/blob/master/src/stdlib/units/natural.el#L76)
 
 ```el-signature
-class NaturalMeasuredCoordinate
+let NaturalMeasuredCoordinate: type = NaturalCoordinate
 ```
 
 ## NaturalUnitModel · units/natural.el {#api-38367ec9a2c3c38340e3}
 
-[源码 units/natural.el:43](https://github.com/steve02081504/el/blob/master/src/stdlib/units/natural.el#L43)
+[源码 units/natural.el:31](https://github.com/steve02081504/el/blob/master/src/stdlib/units/natural.el#L31)
 
 ```el-signature
 class NaturalUnitModel
+```
+
+## ScalarQuantity · units/natural.el {#api-e0a90f5fbd2f043b2abf}
+
+[源码 units/natural.el:7](https://github.com/steve02081504/el/blob/master/src/stdlib/units/natural.el#L7)
+
+```el-signature
+let ScalarQuantity: type
 ```
 
 ## Illuminance · units/photometry.el {#api-5cb1e8d1bb54c14bbd75}
@@ -67198,7 +68607,7 @@ class LuminousFlux
 
 ## PrecisionKind · units/precision.el {#api-190b4fd0fe80ef9c16cb}
 
-[源码 units/precision.el:7](https://github.com/steve02081504/el/blob/master/src/stdlib/units/precision.el#L7)
+[源码 units/precision.el:8](https://github.com/steve02081504/el/blob/master/src/stdlib/units/precision.el#L8)
 
 ```el-signature
 enum PrecisionKind
@@ -67206,15 +68615,23 @@ enum PrecisionKind
 
 ## QuantityPrecision · units/precision.el {#api-c18371590270519faa0c}
 
-[源码 units/precision.el:10](https://github.com/steve02081504/el/blob/master/src/stdlib/units/precision.el#L10)
+[源码 units/precision.el:25](https://github.com/steve02081504/el/blob/master/src/stdlib/units/precision.el#L25)
 
 ```el-signature
 class QuantityPrecision
 ```
 
+## Reading · units/precision.el {#api-c8625f0ccdaf874039b0}
+
+[源码 units/precision.el:10](https://github.com/steve02081504/el/blob/master/src/stdlib/units/precision.el#L10)
+
+```el-signature
+class Reading
+```
+
 ## ScalarAdapter · units/scalar.el {#api-f68395ce263a0ac96bf9}
 
-[源码 units/scalar.el:34](https://github.com/steve02081504/el/blob/master/src/stdlib/units/scalar.el#L34)
+[源码 units/scalar.el:41](https://github.com/steve02081504/el/blob/master/src/stdlib/units/scalar.el#L41)
 
 ```el-signature
 fn ScalarAdapter(element: type): type
@@ -67228,9 +68645,17 @@ fn ScalarAdapter(element: type): type
 enum ScalarClass
 ```
 
+## Component · units/vector.el {#api-f774286e8f856c53650d}
+
+[源码 units/vector.el:21](https://github.com/steve02081504/el/blob/master/src/stdlib/units/vector.el#L21)
+
+```el-signature
+let Component: type
+```
+
 ## QuantityVector · units/vector.el {#api-41d14bd1ae7596d5412d}
 
-[源码 units/vector.el:37](https://github.com/steve02081504/el/blob/master/src/stdlib/units/vector.el#L37)
+[源码 units/vector.el:40](https://github.com/steve02081504/el/blob/master/src/stdlib/units/vector.el#L40)
 
 ```el-signature
 fn QuantityVector(frame: type, dimensions): type
@@ -67760,7 +69185,7 @@ class Migration
 
 ## ComponentCanvas · user-interface/drawing.el {#api-ebb35fbd79c0a19dbc18}
 
-[源码 user-interface/drawing.el:271](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/drawing.el#L271)
+[源码 user-interface/drawing.el:273](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/drawing.el#L273)
 
 ```el-signature
 class ComponentCanvas
@@ -67768,7 +69193,7 @@ class ComponentCanvas
 
 ## PaintCommand · user-interface/drawing.el {#api-9da7036dd8bc45c5a0d0}
 
-[源码 user-interface/drawing.el:152](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/drawing.el#L152)
+[源码 user-interface/drawing.el:154](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/drawing.el#L154)
 
 ```el-signature
 class PaintCommand
@@ -67776,7 +69201,7 @@ class PaintCommand
 
 ## PaintKind · user-interface/drawing.el {#api-73706b66c86b18bb6797}
 
-[源码 user-interface/drawing.el:135](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/drawing.el#L135)
+[源码 user-interface/drawing.el:137](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/drawing.el#L137)
 
 ```el-signature
 enum PaintKind
@@ -67784,7 +69209,7 @@ enum PaintKind
 
 ## PaintPart · user-interface/drawing.el {#api-1f0bc44a3b9abd0b8b72}
 
-[源码 user-interface/drawing.el:550](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/drawing.el#L550)
+[源码 user-interface/drawing.el:552](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/drawing.el#L552)
 
 ```el-signature
 class PaintPart
@@ -67792,7 +69217,7 @@ class PaintPart
 
 ## PaintReason · user-interface/drawing.el {#api-2ad830fdaac22c8c4bb5}
 
-[源码 user-interface/drawing.el:609](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/drawing.el#L609)
+[源码 user-interface/drawing.el:611](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/drawing.el#L611)
 
 ```el-signature
 enum PaintReason
@@ -67800,7 +69225,7 @@ enum PaintReason
 
 ## PaintTheme · user-interface/drawing.el {#api-4be1353cf98b66267dcf}
 
-[源码 user-interface/drawing.el:46](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/drawing.el#L46)
+[源码 user-interface/drawing.el:48](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/drawing.el#L48)
 
 ```el-signature
 class PaintTheme
@@ -67810,7 +69235,7 @@ class PaintTheme
 
 ## WindowDrawing · user-interface/drawing.el {#api-dd0724ff302a3dc3e1ca}
 
-[源码 user-interface/drawing.el:611](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/drawing.el#L611)
+[源码 user-interface/drawing.el:613](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/drawing.el#L613)
 
 ```el-signature
 class WindowDrawing
@@ -69674,7 +71099,7 @@ class MacosSystemAppearanceObservation
 
 ## AppearanceWake · user-interface/theme/appearance-model.el {#api-570a1d7beb679ef30c9b}
 
-[源码 user-interface/theme/appearance-model.el:7](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/theme/appearance-model.el#L7)
+[源码 user-interface/theme/appearance-model.el:8](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/theme/appearance-model.el#L8)
 
 ```el-signature
 class AppearanceWake
@@ -69682,7 +71107,7 @@ class AppearanceWake
 
 ## SystemAppearance · user-interface/theme/appearance-model.el {#api-e802abfdd9388b1bea65}
 
-[源码 user-interface/theme/appearance-model.el:63](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/theme/appearance-model.el#L63)
+[源码 user-interface/theme/appearance-model.el:65](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/theme/appearance-model.el#L65)
 
 ```el-signature
 class SystemAppearance
@@ -69690,7 +71115,7 @@ class SystemAppearance
 
 ## SystemAppearanceIssue · user-interface/theme/appearance-model.el {#api-fa63f340a0f66c78c940}
 
-[源码 user-interface/theme/appearance-model.el:48](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/theme/appearance-model.el#L48)
+[源码 user-interface/theme/appearance-model.el:50](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/theme/appearance-model.el#L50)
 
 ```el-signature
 class SystemAppearanceIssue
@@ -69698,7 +71123,7 @@ class SystemAppearanceIssue
 
 ## SystemColor · user-interface/theme/appearance-model.el {#api-46027bce514647554e92}
 
-[源码 user-interface/theme/appearance-model.el:34](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/theme/appearance-model.el#L34)
+[源码 user-interface/theme/appearance-model.el:35](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/theme/appearance-model.el#L35)
 
 ```el-signature
 class SystemColor
@@ -69754,7 +71179,7 @@ class ThemeBinding
 
 ## OklabColor · user-interface/theme/color.el {#api-b636e0b59ed8bc7d0e75}
 
-[源码 user-interface/theme/color.el:6](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/theme/color.el#L6)
+[源码 user-interface/theme/color.el:5](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/theme/color.el#L5)
 
 ```el-signature
 class OklabColor
@@ -69794,7 +71219,7 @@ class ThemeSettingsObservation
 
 ## ResolvedTheme · user-interface/theme/model.el {#api-a84f3265be6bf92451a0}
 
-[源码 user-interface/theme/model.el:80](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/theme/model.el#L80)
+[源码 user-interface/theme/model.el:87](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/theme/model.el#L87)
 
 ```el-signature
 class ResolvedTheme
@@ -69802,7 +71227,7 @@ class ResolvedTheme
 
 ## Theme · user-interface/theme/model.el {#api-4939dff60d04f5b1808b}
 
-[源码 user-interface/theme/model.el:119](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/theme/model.el#L119)
+[源码 user-interface/theme/model.el:127](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/theme/model.el#L127)
 
 ```el-signature
 class Theme
@@ -69812,7 +71237,7 @@ class Theme
 
 ## ThemeContext · user-interface/theme/model.el {#api-8520b71d1519a25639d1}
 
-[源码 user-interface/theme/model.el:106](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/theme/model.el#L106)
+[源码 user-interface/theme/model.el:114](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/theme/model.el#L114)
 
 ```el-signature
 class ThemeContext
@@ -69822,7 +71247,7 @@ class ThemeContext
 
 ## ThemeContrastIssue · user-interface/theme/model.el {#api-25799597342ae40192eb}
 
-[源码 user-interface/theme/model.el:72](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/theme/model.el#L72)
+[源码 user-interface/theme/model.el:79](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/theme/model.el#L79)
 
 ```el-signature
 class ThemeContrastIssue
@@ -69830,7 +71255,7 @@ class ThemeContrastIssue
 
 ## ThemeEntry · user-interface/theme/model.el {#api-d5e5fe122ac66ac3fabe}
 
-[源码 user-interface/theme/model.el:31](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/theme/model.el#L31)
+[源码 user-interface/theme/model.el:32](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/theme/model.el#L32)
 
 ```el-signature
 class ThemeEntry
@@ -69838,7 +71263,7 @@ class ThemeEntry
 
 ## ThemeError · user-interface/theme/model.el {#api-70a607a147a1325482cf}
 
-[源码 user-interface/theme/model.el:10](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/theme/model.el#L10)
+[源码 user-interface/theme/model.el:11](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/theme/model.el#L11)
 
 ```el-signature
 class ThemeError extends Error
@@ -69846,7 +71271,7 @@ class ThemeError extends Error
 
 ## ThemeOrigin · user-interface/theme/model.el {#api-15047518238454ad65de}
 
-[源码 user-interface/theme/model.el:9](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/theme/model.el#L9)
+[源码 user-interface/theme/model.el:10](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/theme/model.el#L10)
 
 ```el-signature
 enum ThemeOrigin
@@ -69854,7 +71279,7 @@ enum ThemeOrigin
 
 ## ThemeValues · user-interface/theme/model.el {#api-d713fa6bade9b9210ec4}
 
-[源码 user-interface/theme/model.el:52](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/theme/model.el#L52)
+[源码 user-interface/theme/model.el:53](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/theme/model.el#L53)
 
 ```el-signature
 class ThemeValues
@@ -70386,17 +71811,17 @@ class WindowCelebration
 fn ChunkedTable(value: type): type
 ```
 
-## element · collections/arrays/dynamic.el {#api-48d16c4271088d1a10fd}
+## element · collections/arrays/dynamic.el {#api-9d0aa9e95434ce9db4dc}
 
-类型参数，位于 `collections/arrays/dynamic.el:160`。
+类型参数，位于 `collections/arrays/dynamic.el:163`。
 
 ```el-signature
 fn Array(element: type): type
 ```
 
-## element · collections/arrays/dynamic.el {#api-1f668622e8e58160a716}
+## element · collections/arrays/dynamic.el {#api-4d22547d0e1f95a5c645}
 
-类型参数，位于 `collections/arrays/dynamic.el:472`。
+类型参数，位于 `collections/arrays/dynamic.el:475`。
 
 ```el-signature
 fn ResizableArray(element: type): type
@@ -70530,14 +71955,6 @@ fn WorkStealingDeque(element: type): type
 fn WorkStealingPool(element: type): type
 ```
 
-## Result · mathematics/functions/elementary.el {#api-fdd3b910ee3f30b2e8ec}
-
-类型参数，位于 `mathematics/functions/elementary.el:267`。
-
-```el-signature
-fn pi(Result: type): Result
-```
-
 ## sample · neural-networks/data/index.el {#api-b1bbf8baf77a74214891}
 
 类型参数，位于 `neural-networks/data/index.el:153`。
@@ -70554,6 +71971,14 @@ fn DataLoader(sample: type): type
 fn Tensor(element: type): type
 ```
 
+## target · text/patterns/lexical.el {#api-4625012c9cc53f7bee0b}
+
+类型参数，位于 `text/patterns/lexical.el:62`。
+
+```el-signature
+fn decimal(target: type = Number, format: DecimalFormat = DecimalFormat.General): Pattern<output: target>
+```
+
 ## output · text/patterns/parser.el {#api-01c398cedfd9b3fedb86}
 
 类型参数，位于 `text/patterns/parser.el:111`。
@@ -70568,12 +71993,4 @@ fn ParseReply(output: type): type
 
 ```el-signature
 fn Parser(output: type): type
-```
-
-## element · units/core.el {#api-0c6fd2bf319fb614d8bf}
-
-类型参数，位于 `units/core.el:174`。
-
-```el-signature
-fn Quantity(element: type = Number, dimension: type = Dimension, contract: PrecisionKind | nil_t = nil): type
 ```

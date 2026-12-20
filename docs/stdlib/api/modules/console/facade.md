@@ -120,7 +120,7 @@ let ansi = console.stdin.supportsAnsi
 
 ```el
 import { decimal } from "el:parsing/tokens.el"
-let value = console.stdin.readAs(decimal(min: unbounded, max: unbounded, epsilon: 0))
+let value = console.stdin.readAs(decimal(Number where { it >= 0 & it <= 100 }))
 ```
 
 ## ConsoleInputPort.readAs~key {#api-f5d10a20aab0e4d0f5d6}
@@ -185,7 +185,7 @@ fn readLineAs(parser)
 ### 示例：读取 80 到 560 的整数
 
 ```el
-let value = console.stdin.readLineAs(parsers.integer(min: 80, max: 560))
+let value = console.stdin.readLineAs(parsers.decimal(Integer where { it >= 80 & it <= 560 }))
 ```
 
 ## ConsoleInputPort.readLineAs~key {#api-0da505a7e456a47368b9}

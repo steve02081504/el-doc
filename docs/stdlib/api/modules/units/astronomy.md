@@ -12,7 +12,7 @@
 
 ## astronomicalUnit {#api-ecf65166a6a640d3ade9}
 
-源码：`src/stdlib/units/astronomy.el:23` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L23)
+源码：`src/stdlib/units/astronomy.el:21` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L21)
 
 天文单位 au，精确等于 149597870700 米。
 
@@ -26,12 +26,12 @@ export let astronomicalUnit = defineUnit("astronomicalUnit", metre, 149597870700
 ```el
 import { astronomicalUnit, metre } from "el:units/"
 import /^operator / from "el:units/"
-let metresPerAu = (1 * astronomicalUnit).valueIn(metre, Number)
+let metresPerAu = astronomicalUnit.ratioTo(metre)
 ```
 
 ## julianYear {#api-c7391f3d722372356bd8}
 
-源码：`src/stdlib/units/astronomy.el:34` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L34)
+源码：`src/stdlib/units/astronomy.el:32` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L32)
 
 儒略年 a，精确等于 365.25 天，适用于天文历时。
 
@@ -45,12 +45,12 @@ export let julianYear = defineUnit("julianYear", day, 365.25, "a")
 ```el
 import { julianYear, second } from "el:units/"
 import /^operator / from "el:units/"
-let secondsPerJulianYear = (1 * julianYear).valueIn(second, Number)
+let secondsPerJulianYear = julianYear.ratioTo(second)
 ```
 
 ## julianCentury {#api-31b2c7797d04945cfc8d}
 
-源码：`src/stdlib/units/astronomy.el:45` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L45)
+源码：`src/stdlib/units/astronomy.el:43` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L43)
 
 儒略世纪，精确等于 100 儒略年。
 
@@ -64,18 +64,18 @@ export let julianCentury = defineUnit("julianCentury", julianYear, 100, "cy")
 ```el
 import { julianCentury, day } from "el:units/"
 import /^operator / from "el:units/"
-let daysPerCentury = (1 * julianCentury).valueIn(day, Number)
+let daysPerCentury = julianCentury.ratioTo(day)
 ```
 
 ## lightYear {#api-9bfaf34f4ad32d610d08}
 
-源码：`src/stdlib/units/astronomy.el:56` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L56)
+源码：`src/stdlib/units/astronomy.el:54` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L54)
 
 光年 ly，是真空中的光在一个儒略年内走过的精确距离。
 
 ```el-signature
 @quantityDimension(numerator: @[LengthDimension])
-export let lightYear = defineUnit("lightYear", metre, speedOfLight.exactMagnitude() * julianYear.scale, "ly")
+export let lightYear = defineUnit("lightYear", metre, exactDimensionlessNumber(speedOfLight * (1 * julianYear) / metre), "ly")
 ```
 
 ### 示例：用法
@@ -83,29 +83,30 @@ export let lightYear = defineUnit("lightYear", metre, speedOfLight.exactMagnitud
 ```el
 import { lightYear, kilometre } from "el:units/"
 import /^operator / from "el:units/"
-let kilometresPerLightYear = (1 * lightYear).valueIn(kilometre, Number)
+let kilometresPerLightYear = lightYear.ratioTo(kilometre)
 ```
 
 ## parsec {#api-81dd97c7f76adbbe8704}
 
-源码：`src/stdlib/units/astronomy.el:66` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L66)
+源码：`src/stdlib/units/astronomy.el:64` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L64)
 
-计算 1 秒差距 (648000/π) au。epsilon 是以米计的有限正最大绝对误差。
+秒差距，精确等于 (648000/π) au。
 
 ```el-signature
-export fn parsec(epsilon: Number)
+@quantityDimension(numerator: @[LengthDimension])
+export let parsec = defineUnit("parsec", astronomicalUnit, 648000 / pi, "pc")
 ```
 
-### 示例：将 1 秒差距换算为米
+### 示例：表示相距三个秒差距的距离
 
 ```el
-import { parsec, metre } from "el:units/"
-let metresPerParsec = parsec(0.001).valueIn(metre, Number)
+import { parsec } from "el:units/astronomy.el"
+let distance = 3 * parsec
 ```
 
 ## nominalSolarRadius {#api-5b3a589d24b1f173956b}
 
-源码：`src/stdlib/units/astronomy.el:86` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L86)
+源码：`src/stdlib/units/astronomy.el:76` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L76)
 
 太阳名义半径 R☉ᴺ。
 
@@ -117,12 +118,12 @@ export let nominalSolarRadius = 695700000 * metre
 
 ```el
 import { nominalSolarRadius, metre } from "el:units/"
-let reference = nominalSolarRadius.valueIn(metre, Number)
+let reference = nominalSolarRadius.inUnit(metre)
 ```
 
 ## nominalSolarIrradiance {#api-3dc912d23570e7b1f48e}
 
-源码：`src/stdlib/units/astronomy.el:96` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L96)
+源码：`src/stdlib/units/astronomy.el:86` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L86)
 
 在 1 au 处的太阳名义总辐照度。
 
@@ -135,12 +136,12 @@ export let nominalSolarIrradiance = 1361 * (watt / (metre ^ 2))
 ```el
 import { nominalSolarIrradiance, watt, metre } from "el:units/"
 import /^operator / from "el:units/"
-let reference = nominalSolarIrradiance.valueIn(watt / (metre ^ 2), Number)
+let reference = nominalSolarIrradiance.inUnit(watt / (metre ^ 2))
 ```
 
 ## nominalSolarLuminosity {#api-20356bc4ea5dfcb9288b}
 
-源码：`src/stdlib/units/astronomy.el:105` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L105)
+源码：`src/stdlib/units/astronomy.el:95` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L95)
 
 太阳名义光度 L☉ᴺ。
 
@@ -152,12 +153,12 @@ export let nominalSolarLuminosity = 3.828e26 * watt
 
 ```el
 import { nominalSolarLuminosity, watt } from "el:units/"
-let reference = nominalSolarLuminosity.valueIn(watt, Number)
+let reference = nominalSolarLuminosity.inUnit(watt)
 ```
 
 ## nominalSolarEffectiveTemperature {#api-905f3d5fbb7d96414f20}
 
-源码：`src/stdlib/units/astronomy.el:114` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L114)
+源码：`src/stdlib/units/astronomy.el:104` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L104)
 
 太阳名义有效温度，坐标从绝对零度起算。
 
@@ -169,12 +170,12 @@ export let nominalSolarEffectiveTemperature = 5772 * kelvinDifference
 
 ```el
 import { nominalSolarEffectiveTemperature, kelvinDifference } from "el:units/"
-let reference = nominalSolarEffectiveTemperature.valueIn(kelvinDifference, Number)
+let reference = nominalSolarEffectiveTemperature.inUnit(kelvinDifference)
 ```
 
 ## nominalSolarMassParameter {#api-a36cd1e8d01d8af948c3}
 
-源码：`src/stdlib/units/astronomy.el:124` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L124)
+源码：`src/stdlib/units/astronomy.el:114` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L114)
 
 太阳名义引力参数 (GM)☉ᴺ。
 
@@ -187,12 +188,12 @@ export let nominalSolarMassParameter = 1.3271244e20 * gravityParameterUnit
 ```el
 import { nominalSolarMassParameter, metre, second } from "el:units/"
 import /^operator / from "el:units/"
-let reference = nominalSolarMassParameter.valueIn((metre ^ 3) / (second ^ 2), Number)
+let reference = nominalSolarMassParameter.inUnit((metre ^ 3) / (second ^ 2))
 ```
 
 ## nominalEarthEquatorialRadius {#api-189649c915219452bf75}
 
-源码：`src/stdlib/units/astronomy.el:133` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L133)
+源码：`src/stdlib/units/astronomy.el:123` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L123)
 
 地球名义赤道半径，用于天文换算。
 
@@ -204,12 +205,12 @@ export let nominalEarthEquatorialRadius = 6378100 * metre
 
 ```el
 import { nominalEarthEquatorialRadius, metre } from "el:units/"
-let reference = nominalEarthEquatorialRadius.valueIn(metre, Number)
+let reference = nominalEarthEquatorialRadius.inUnit(metre)
 ```
 
 ## nominalEarthPolarRadius {#api-2932367a5907a98ddff9}
 
-源码：`src/stdlib/units/astronomy.el:142` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L142)
+源码：`src/stdlib/units/astronomy.el:132` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L132)
 
 地球名义极半径，用于天文换算。
 
@@ -221,12 +222,12 @@ export let nominalEarthPolarRadius = 6356800 * metre
 
 ```el
 import { nominalEarthPolarRadius, metre } from "el:units/"
-let reference = nominalEarthPolarRadius.valueIn(metre, Number)
+let reference = nominalEarthPolarRadius.inUnit(metre)
 ```
 
 ## nominalEarthMassParameter {#api-2b34bf54d377b8a4c754}
 
-源码：`src/stdlib/units/astronomy.el:152` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L152)
+源码：`src/stdlib/units/astronomy.el:142` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L142)
 
 地球名义引力参数 (GM)⊕ᴺ。
 
@@ -239,12 +240,12 @@ export let nominalEarthMassParameter = 3.986004e14 * gravityParameterUnit
 ```el
 import { nominalEarthMassParameter, metre, second } from "el:units/"
 import /^operator / from "el:units/"
-let reference = nominalEarthMassParameter.valueIn((metre ^ 3) / (second ^ 2), Number)
+let reference = nominalEarthMassParameter.inUnit((metre ^ 3) / (second ^ 2))
 ```
 
 ## nominalJupiterEquatorialRadius {#api-4bef0f8978efd7cba2ec}
 
-源码：`src/stdlib/units/astronomy.el:161` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L161)
+源码：`src/stdlib/units/astronomy.el:151` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L151)
 
 木星名义赤道半径。
 
@@ -256,12 +257,12 @@ export let nominalJupiterEquatorialRadius = 71492000 * metre
 
 ```el
 import { nominalJupiterEquatorialRadius, metre } from "el:units/"
-let reference = nominalJupiterEquatorialRadius.valueIn(metre, Number)
+let reference = nominalJupiterEquatorialRadius.inUnit(metre)
 ```
 
 ## nominalJupiterPolarRadius {#api-e4b5a3042d6296cfaec8}
 
-源码：`src/stdlib/units/astronomy.el:170` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L170)
+源码：`src/stdlib/units/astronomy.el:160` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L160)
 
 木星名义极半径。
 
@@ -273,12 +274,12 @@ export let nominalJupiterPolarRadius = 66854000 * metre
 
 ```el
 import { nominalJupiterPolarRadius, metre } from "el:units/"
-let reference = nominalJupiterPolarRadius.valueIn(metre, Number)
+let reference = nominalJupiterPolarRadius.inUnit(metre)
 ```
 
 ## nominalJupiterMassParameter {#api-699977f62b0496a4baab}
 
-源码：`src/stdlib/units/astronomy.el:180` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L180)
+源码：`src/stdlib/units/astronomy.el:170` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L170)
 
 木星名义引力参数 (GM)♃ᴺ。
 
@@ -291,12 +292,12 @@ export let nominalJupiterMassParameter = 1.2668653e17 * gravityParameterUnit
 ```el
 import { nominalJupiterMassParameter, metre, second } from "el:units/"
 import /^operator / from "el:units/"
-let reference = nominalJupiterMassParameter.valueIn((metre ^ 3) / (second ^ 2), Number)
+let reference = nominalJupiterMassParameter.inUnit((metre ^ 3) / (second ^ 2))
 ```
 
 ## wgs84InverseFlattening {#api-3cefda7b18326ac9f493}
 
-源码：`src/stdlib/units/astronomy.el:189` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L189)
+源码：`src/stdlib/units/astronomy.el:179` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L179)
 
 WGS 84 参考椭球的逆扁率 1/f，精确等于 298.257223563。
 
@@ -313,7 +314,7 @@ let flattening = 1 / wgs84InverseFlattening
 
 ## wgs84Flattening {#api-db3e67a2b4e09e6c4bce}
 
-源码：`src/stdlib/units/astronomy.el:198` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L198)
+源码：`src/stdlib/units/astronomy.el:188` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L188)
 
 WGS 84 参考椭球的扁率 f = (a − b)/a。
 
@@ -330,7 +331,7 @@ let axisRatio = 1 - wgs84Flattening
 
 ## wgs84SemiMajorAxis {#api-3bb7bb6ab6977046e204}
 
-源码：`src/stdlib/units/astronomy.el:207` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L207)
+源码：`src/stdlib/units/astronomy.el:197` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L197)
 
 WGS 84 参考椭球的长半轴，也即赤道半径。
 
@@ -342,29 +343,29 @@ export let wgs84SemiMajorAxis = 6378137 * metre
 
 ```el
 import { wgs84SemiMajorAxis, metre } from "el:units/"
-let reference = wgs84SemiMajorAxis.valueIn(metre, Number)
+let reference = wgs84SemiMajorAxis.inUnit(metre)
 ```
 
 ## wgs84SemiMinorAxis {#api-7ab9071d414471d91370}
 
-源码：`src/stdlib/units/astronomy.el:216` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L216)
+源码：`src/stdlib/units/astronomy.el:206` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L206)
 
 由长半轴和扁率推导的 WGS 84 参考椭球短半轴。
 
 ```el-signature
-export let wgs84SemiMinorAxis = (wgs84SemiMajorAxis.exactMagnitude() * (1 - wgs84Flattening)) * metre
+export let wgs84SemiMinorAxis = wgs84SemiMajorAxis * (1 - wgs84Flattening)
 ```
 
 ### 示例：用法
 
 ```el
 import { wgs84SemiMinorAxis, metre } from "el:units/"
-let reference = wgs84SemiMinorAxis.valueIn(metre, Number)
+let reference = wgs84SemiMinorAxis.inUnit(metre)
 ```
 
 ## wgs84AngularVelocity {#api-b918e48eba0a5bc2f969}
 
-源码：`src/stdlib/units/astronomy.el:226` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L226)
+源码：`src/stdlib/units/astronomy.el:216` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L216)
 
 WGS 84 规定的地球名义平均角速度，以弧度每秒计。
 
@@ -377,12 +378,12 @@ export let wgs84AngularVelocity = 7.292115e-5 * (one / second)
 ```el
 import { wgs84AngularVelocity, one, second } from "el:units/"
 import /^operator / from "el:units/"
-let reference = wgs84AngularVelocity.valueIn(one / second, Number)
+let reference = wgs84AngularVelocity.inUnit(one / second)
 ```
 
 ## wgs84MassParameter {#api-2b11fd986f89f1344e63}
 
-源码：`src/stdlib/units/astronomy.el:236` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L236)
+源码：`src/stdlib/units/astronomy.el:226` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L226)
 
 WGS 84 定义的地球引力参数，包含大气的质量贡献。
 
@@ -395,5 +396,5 @@ export let wgs84MassParameter = 3.986004418e14 * gravityParameterUnit
 ```el
 import { wgs84MassParameter, metre, second } from "el:units/"
 import /^operator / from "el:units/"
-let reference = wgs84MassParameter.valueIn((metre ^ 3) / (second ^ 2), Number)
+let reference = wgs84MassParameter.inUnit((metre ^ 3) / (second ^ 2))
 ```

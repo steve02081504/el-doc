@@ -17,10 +17,12 @@
 读取协议缓冲区中指定位置的八位组。
 
 ```el-signature
-export @unsafeCall fn octet_load(base: ptr, index: NativeStorageSize): Natural<max: 255>
+export @unsafeCall fn octet_load(base: ptr, index: NativeStorageSize): Natural where
 ```
 
-**返回类型**：[`Natural`](../../number/integer-types.md#api-8ac361966b3f4b035f56)<max: 255>
+**返回类型**：[`Natural`](../../number/integer-types.md#api-463502a3ebd53d95a880) `where`
+
+未解析：`where`
 
 **参数**：base 有效且符合八位组布局的缓冲区首地址。
 

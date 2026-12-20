@@ -825,13 +825,17 @@ def declared_bounds(sig):
 def extract(source, path):
 	if "///" not in source and "//!" not in source:
 		return []
-	stream = list(tokens(source))
+	try:
+		stream = list(tokens(source))
+	except DocumentationError as error:
+		raise DocumentationError(f"{path}: {error}") from error
 	if not any(token[0] == "doc" for token in stream):
 		return []
 	# Preprocessing needs target/compiler context; never publish inactive branches as APIs.
 	if any(kind == "code" and text == "#" and not source[source.rfind("\n", 0, start) + 1:start].strip() for kind, text, start, _ in stream):
 		raise DocumentationError(f"{path}: preprocessed files require the future compiler-backed extractor")
 	entries = []
+	errors = []
 	index = 0
 	while index < len(stream):
 		kind, text, start, _ = stream[index]
@@ -847,7 +851,7 @@ def extract(source, path):
 			continuation = stream[index + 1][2]
 			prefix = source[source.rfind("\n", 0, continuation) + 1:continuation]
 			if prefix != indent:
-				raise DocumentationError(f"{path}:{line + len(lines)}: {marker} indentation must match the documentation block")
+				errors.append(f"{path}:{line + len(lines)}: {marker} indentation must match the documentation block")
 			lines.append(stream[index + 1][1][3:].removeprefix(" "))
 			index += 2
 		# Only explicitly tagged groups publish API entries. Plain declaration
@@ -880,7 +884,10 @@ def extract(source, path):
 				section["id"] = f"{entry['id']}#example-{number}"
 			entries.append(entry)
 		except DocumentationError as error:
-			raise DocumentationError(f"{path}:{line}: {error}") from error
+			# The next comment starts at a known token boundary even if this one failed.
+			errors.append(f"{path}:{line}: {error} ({lines[0]})")
+	if errors:
+		raise DocumentationError("\n".join(errors))
 	return entries
 
 
@@ -1257,12 +1264,18 @@ def collect(root):
 	entries = []
 	files = []
 	sources = {}
+	errors = []
 	for path in sorted(stdlib.rglob("*.el")):
 		data = path.read_bytes()
 		relative = path.relative_to(stdlib).as_posix()
 		files.append({"path": relative, "sha256": hashlib.sha256(data).hexdigest()})
 		sources[relative] = data.decode("utf-8-sig").replace("\r\n", "\n")
-		entries.extend(extract(sources[relative], relative))
+		try:
+			entries.extend(extract(sources[relative], relative))
+		except DocumentationError as error:
+			errors.append(str(error))
+	if errors:
+		raise DocumentationError("\n".join(errors))
 	validate_module_docs(entries)
 	identities = set()
 	for entry in entries:

@@ -8,4 +8,4 @@
 
 源码：`src/stdlib/tools/wiki/markdown/lexer.el:1` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/markdown/lexer.el#L1)
 
-提供行定位、零分配前缀匹配、空白跳过、转义/代码跨度、HTML 锚点与 `<br>` 识别及目的地反转义。
+提供行定位、零分配区间匹配、空白跳过、转义/代码跨度、HTML 锚点与 `<br>` 识别及目的地反转义。

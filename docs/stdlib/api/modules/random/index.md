@@ -64,7 +64,7 @@ let value = random(1..|6)
 get seed(): Natural
 ```
 
-**返回类型**：[`Natural`](../number/integer-types.md#api-8ac361966b3f4b035f56)
+**返回类型**：[`Natural`](../number/integer-types.md#api-463502a3ebd53d95a880)
 
 **返回值**：当前流记录的种子值。
 
@@ -104,7 +104,7 @@ random.reseed(72)
 	fn nextWord(width: Natural): Natural
 ```
 
-**返回类型**：[`Natural`](../number/integer-types.md#api-8ac361966b3f4b035f56)
+**返回类型**：[`Natural`](../number/integer-types.md#api-463502a3ebd53d95a880)
 
 ### 示例：抽取一个 16 位无符号字
 
@@ -123,7 +123,7 @@ const word = Random(72).nextWord(16)
 	fn nextBits(bitCount: Natural): Natural
 ```
 
-**返回类型**：[`Natural`](../number/integer-types.md#api-8ac361966b3f4b035f56)
+**返回类型**：[`Natural`](../number/integer-types.md#api-463502a3ebd53d95a880)
 
 ### 示例：抽取 0 到 7 的整数
 
@@ -142,7 +142,7 @@ const bits = Random(72).nextBits(3)
 	fn nextDits(ditCount: Natural): Natural
 ```
 
-**返回类型**：[`Natural`](../number/integer-types.md#api-8ac361966b3f4b035f56)
+**返回类型**：[`Natural`](../number/integer-types.md#api-463502a3ebd53d95a880)
 
 ### 示例：抽取一个目标数位
 
@@ -158,10 +158,10 @@ const digit = Random(72).nextDits(1)
 
 ```el-signature
 @optimize(data: @{ sortingScalar: "finiteInteger" })
-	fn integer(limit: ExactInteger<min: 1>): Natural
+	fn integer(limit: ExactInteger where { it >= 1 }): Natural
 ```
 
-**返回类型**：[`Natural`](../number/integer-types.md#api-8ac361966b3f4b035f56)
+**返回类型**：[`Natural`](../number/integer-types.md#api-463502a3ebd53d95a880)
 
 **失败与异常**：RangeError 上界不是正整数。
 
@@ -183,7 +183,7 @@ let index = random.integer(6)
 	fn integer(bounds: NumericRange): ExactInteger
 ```
 
-**返回类型**：[`ExactInteger`](../number/integer-types.md#api-9379b280cab4d17da9b8)
+**返回类型**：[`ExactInteger`](../number/integer-types.md#api-e6464852a41e557da275)
 
 ### 示例：掷一个六面骰
 
@@ -198,7 +198,7 @@ let die = Random(72).integer(1..|6)
 在 [0, limit) 上的目标基数网格抽样，默认上界为 1。
 
 ```el-signature
-fn real(limit: Number = 1, ditCount: ExactInteger<min: 1> = default_unit_dits()): Number
+fn real(limit: Number = 1, ditCount: ExactInteger where { it >= 1 } = default_unit_dits()): Number
 ```
 
 **返回类型**：[`Number`](../number/number.md#api-3cc24d3ef702e8652fb4)
@@ -217,7 +217,7 @@ let fraction = random.real()
 开闭性由范围决定，ditCount 指定网格精度。
 
 ```el-signature
-fn real(bounds: NumericRange, ditCount: ExactInteger<min: 1> = default_unit_dits()): Number
+fn real(bounds: NumericRange, ditCount: ExactInteger where { it >= 1 } = default_unit_dits()): Number
 ```
 
 **返回类型**：[`Number`](../number/number.md#api-3cc24d3ef702e8652fb4)

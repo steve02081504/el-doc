@@ -43,6 +43,7 @@
 | [cryptography/rand.el](../modules/cryptography/rand.md) | [secure_random_bytes](../modules/cryptography/rand.md#api-419282ad372a03627bc4)、[secure_random_hex](../modules/cryptography/rand.md#api-c454f904317622bce76d) |
 | [cryptography/schnorr-secp256k1-signing.el](../modules/cryptography/schnorr-secp256k1-signing.md) | 模块说明 |
 | [cryptography/schnorr-secp256k1.el](../modules/cryptography/schnorr-secp256k1.md) | 模块说明 |
+| [cryptography/sha2.el](../modules/cryptography/sha2.md) | 模块说明 |
 | [cryptography/sha256.el](../modules/cryptography/sha256.md) | [sha256_digest](../modules/cryptography/sha256.md#api-8e0b6ba8fd37e211e167)、[sha256_hex](../modules/cryptography/sha256.md#api-784b322e57111fb35e2a) |
 | [cryptography/sha512.el](../modules/cryptography/sha512.md) | 模块说明 |
 | [cryptography/tokens.el](../modules/cryptography/tokens.md) | 模块说明 |

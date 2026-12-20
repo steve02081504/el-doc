@@ -9,6 +9,7 @@
 | 字段选择、默认值、嵌套与剩余项 | [解构绑定](destructuring.md) |
 | 类型 | [类型](types.md) |
 | 类型参数、值参数与候选约束 | [泛型与约束](generics.md) |
+| 隐式传参、可选证据与关联类型 | [能力参数与关联类型](type-evidence.md) |
 | 位置、消费与移动后的状态 | [左值、右值与亡值](value-categories.md) |
 | 值对象、共享对象与引用参数 | [赋值、复制与共享](assignment-semantics.md) |
 | 直接交付、临时对象与必要的复制 | [复制消除](copy-elision.md) |

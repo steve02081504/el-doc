@@ -23,8 +23,8 @@ export fn nat_arithmetic_rules(): And(naturalAffineLaws(),
 ```
 
 **返回类型**：[`And`](../proof/logic.md#api-9556cb62a74531299a24)(`naturalAffineLaws`(),
-	[`And`](../proof/logic.md#api-9556cb62a74531299a24)(`forall`(a: [`Natural`](../../number/integer-types.md#api-8ac361966b3f4b035f56), b: [`Natural`](../../number/integer-types.md#api-8ac361966b3f4b035f56)) => [`Eq`](../../language/proofs.md#api-d323fe4b5742a94294fc)([`Natural`](../../number/integer-types.md#api-8ac361966b3f4b035f56), `mul`(`a`, `b`), `mul`(`b`, `a`)),
-	[`And`](../proof/logic.md#api-9556cb62a74531299a24)(`divisionLaws`(), [`And`](../proof/logic.md#api-9556cb62a74531299a24)(`forall`(a: [`Natural`](../../number/integer-types.md#api-8ac361966b3f4b035f56), b: [`Natural`](../../number/integer-types.md#api-8ac361966b3f4b035f56), h: `Le`(`b`, `a`)) => [`Eq`](../../language/proofs.md#api-d323fe4b5742a94294fc)([`Natural`](../../number/integer-types.md#api-8ac361966b3f4b035f56), `add`(`sub`(`a`, `b`), `b`), `a`), `subtractionCases`()))))
+	[`And`](../proof/logic.md#api-9556cb62a74531299a24)(`forall`(a: [`Natural`](../../number/integer-types.md#api-463502a3ebd53d95a880), b: [`Natural`](../../number/integer-types.md#api-463502a3ebd53d95a880)) => [`Eq`](../../language/proofs.md#api-d323fe4b5742a94294fc)([`Natural`](../../number/integer-types.md#api-463502a3ebd53d95a880), `mul`(`a`, `b`), `mul`(`b`, `a`)),
+	[`And`](../proof/logic.md#api-9556cb62a74531299a24)(`divisionLaws`(), [`And`](../proof/logic.md#api-9556cb62a74531299a24)(`forall`(a: [`Natural`](../../number/integer-types.md#api-463502a3ebd53d95a880), b: [`Natural`](../../number/integer-types.md#api-463502a3ebd53d95a880), h: `Le`(`b`, `a`)) => [`Eq`](../../language/proofs.md#api-d323fe4b5742a94294fc)([`Natural`](../../number/integer-types.md#api-463502a3ebd53d95a880), `add`(`sub`(`a`, `b`), `b`), `a`), `subtractionCases`()))))
 
 未解析：`naturalAffineLaws`、`forall`、`mul`、`a`、`b`、`divisionLaws`、`Le`、`add`、`sub`、`subtractionCases`
 

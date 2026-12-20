@@ -30,27 +30,23 @@ let maybeText: Text | nil_t = nil
 ### 数值范围如何随写入变化 { #numeric-range-updates }
 
 ```el
-let a: Number = 3
-let b = console.stdin.readAs(parsers.integer(min: 0, max: 60, epsilon: 0))
-a = a + b
-b = '3'
+let Minute: type = Natural where { it <= 60 }
+fn shift(input: Minute) {
+	let total: Number = 3
+	total = total + input
+	return total
+}
 ```
 
-| 位置 | 当前值的类型 |
+| 位置 | 可推导的范围 |
 | --- | --- |
-| `a` 初始化后 | `Number<min: 3, max: 3, epsilon: 0, integer: t>` |
-| `b` 读入后 | `Number<min: 0, max: 60, epsilon: 0, integer: t>` |
-| `a` 写入和之后 | `Number<min: 3, max: 63, epsilon: 0, integer: t>` |
-| `b` 写入文本之后 | `Text<ditWidth: 8, size: 1>` |
+| `total` 初始化后 | 单个整数 3 |
+| 函数入口的 `input` | 0 到 60 的整数，含两端 |
+| 加法写回后的 `total` | 3 到 63 的整数，含两端 |
 
-读取时，解析器使用调用者提供的上下界、精度和整数要求校验输入。它的声明决定静态范围，因此输入恰好是 12 也仍按 `[0, 60]` 参与静态重载。加法把两个最小值相加、两个最大值相加。两个输入保证为整数，所以和也是整数。这里 `epsilon: 0` 表示精确。
+把两个下界相加得到 3，把两个上界相加得到 63。`total` 的声明允许写入普通数值，所以 63 可以写回。若把同一个结果写入 `Minute` 位置，还须检查它是否超过 60。范围描述当前值的可能性，精化条件限制目标能接收的值。
 
-数值实参可匹配覆盖其范围、误差和整数合同的形参。例如初始的 `a` 同时匹配 `[0, 60]` 和 `[0, 100]` 的精确整数形参时，先选 `[0, 60]`。直接调用也可以从当前位置的显式目标接收具名实参，例如把注解的 `epsilon` 交给初始化器中的 `sqrt`。
-
-对声明了环绕策略的绑定，`a++` 和 `a += 1` 按声明更新目标。`a + 1` 单独计算一个新结果，函数返回值携带的策略也不会传给下一次运算。普通除法可以产生分数，例如 `Integer(7) / Integer(2)` 得到 `7/2`。
-
-!!! note "实现状态"
-    数值库会保留并计算值域。两套编译器的 `typeof`、范围重载和受约束更新仍待接通。上表描述语言合同。
+精确算术、近似区间与显式环绕的选择见[数值与位类型](../../language/numeric-types.md)。这里描述规范合同，未验证编译器对本例的范围推导。
 
 ### 容器的构造推断 { #container-construction-inference }
 

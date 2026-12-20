@@ -12,7 +12,7 @@
 
 ## dit_add_mod {#api-d0505a59ece12ababdb0}
 
-源码：`src/stdlib/number/dit-operations.el:67` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/number/dit-operations.el#L67)
+源码：`src/stdlib/number/dit-operations.el:64` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/number/dit-operations.el#L64)
 
 每个目标数码独立进行模加，不把进位传给高位。
 
@@ -39,7 +39,7 @@ console.stdout.writeLine(dit_add_mod(0, 1))
 
 ## dit_sub_mod {#api-463e78a922d32514490c}
 
-源码：`src/stdlib/number/dit-operations.el:80` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/number/dit-operations.el#L80)
+源码：`src/stdlib/number/dit-operations.el:77` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/number/dit-operations.el#L77)
 
 每个目标数码独立进行模减，不向高位借位。
 
@@ -66,7 +66,7 @@ console.stdout.writeLine(dit_sub_mod(1, 1))
 
 ## dit_min {#api-adba7312cea79def5989}
 
-源码：`src/stdlib/number/dit-operations.el:96` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/number/dit-operations.el#L96)
+源码：`src/stdlib/number/dit-operations.el:93` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/number/dit-operations.el#L93)
 
 逐位取两个整数目标数码的较小值。
 
@@ -93,7 +93,7 @@ console.stdout.writeLine(dit_min(0, 1))
 
 ## dit_max {#api-ef7ccd1de40f01781213}
 
-源码：`src/stdlib/number/dit-operations.el:109` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/number/dit-operations.el#L109)
+源码：`src/stdlib/number/dit-operations.el:106` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/number/dit-operations.el#L106)
 
 逐位取两个整数目标数码的较大值。
 

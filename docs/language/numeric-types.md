@@ -4,7 +4,7 @@
 
 !!! abstract "🎯 读完这页，你能"
     - 说出 `Number` 与 `DitFloat` 各自保证什么，什么时候必须换类型
-    - 给 `Number` 加上范围、整数、精度与溢出约束，并知道越界时看到什么
+    - 为数值限定范围，选择近似精度和环绕规则
     - 用 `DitInt`、`DitFloat`、`DitSet` 区分目标数位布局和固定外部编码
     - 判断什么时候该用精确数、目标数位和外部编码
 
@@ -14,49 +14,44 @@
 
 ==日常计算一律用 `Number`；只有需要固定位宽、固定布局、目标机器浮点或位集合时，才换成别的类型。==
 
-`Number` 的参考值是精确有理数：需要时用分子与分母保存，`1 / 3` 不会被舍入成二进制近似值，整数运算也不按机器字长环绕。近似计算由 `epsilon` 表达误差上限，而不是由底层机器格式决定。
+普通有限 `Number` 可以精确表示有理数、圆周率以及定义域内由四则运算和有理次幂得到的值。比如 `1 / 3` 不会被舍入成有限小数，`sqrt(2)` 也可以保留精确值。参见[数值合同](https://github.com/steve02081504/el/blob/master/docs/spec/04-numbers.md)。
 
-`F64`、`U128` 这类名字不是语言内建类型，而是标准库或用户源码里的普通绑定，通常写成某个工厂结果的透明别名；类型身份来自工厂参数，不来自拼写。
-
-具名实参顺序不影响类型身份。值域参与类型查询与重载选择，更新策略由目标声明决定。参见[类型](../reference/language/types.md#numeric-range-updates)。
-
-## 约束是类型的一部分：`Number<...>` 的五个参数
+## 用 where 限制允许写入的值
 
 ```el
-let bounded: Number<min: 0, max: 100, epsilon: 0> = 72
-let whole: Number<min: unbounded, max: unbounded, epsilon: 0, integer: t> = 7
-let approximate: Number<min: unbounded, max: unbounded, epsilon: 0.001> = 1 / 3
-
-let wrapped: Number<min: 0, max: 5, epsilon: 0, integer: t, overflow: "wrap"> = 4
-wrapped += 3
+let Score: type = Natural where { it <= 100 }
+let score: Score = 99
+let next = score + 2
 ```
 
-`min` 与 `max` 构成闭区间。初始化和赋值检查目标约束。给 `bounded` 写入 72 合法，写入 101 越界。
+`Natural` 已经要求非负整数，`where` 再用 `it` 指代待检查的值，把上限设为 100。`next` 可以是 101。如果把它写回 `score`，编译时能确定越界就拒绝，运行时才发现越界则抛出 `RangeError`。参见[类型与写入](../reference/language/types.md#numeric-range-updates)。
 
-`epsilon` 是该类型运算结果允许的最大绝对误差；`epsilon: 0` 表示要求精确，`sqrt` 一类可能产生无理数的入口会拒绝零误差目标。
+??? question "先猜：把 1.5 写进 score 会怎样？"
+    它满足上限，却不满足 `Natural` 的整数条件。两层条件都要通过。
 
-??? question "先猜：要求 `epsilon: 0.001`，`1 / 3` 会被舍入成 `0.333` 吗？"
-    不会。`epsilon` 是后续运算允许的误差上限，不是小数位数，也不是必须踩的数值网格；值本身仍按精确有理数保存（语言规范第 4 章 NUM-9、NUM-10）。想限制小数位数得自己舍入。
+## 何时需要近似
 
-`integer: t` 是独立的整数约束，不能由 `epsilon` 推出来：`whole` 拒绝 1.5，而 `epsilon: 1` 本身不禁止小数。
+```el
+import { sqrt } from "el:mathematics/"
+let diagonal = sqrt(2)
+let bounds = sqrt(2, epsilon: 0.001)
+```
 
-`overflow` 决定复合赋值和自增、自减写回时如何处理越界。省略时为 `"ub"`。下表描述写回行为：
+对普通数值，第一行计算保留精确的根号二。第二行计算给出包含根号二的闭区间，宽度至多为 0.002。取中点时，最大绝对误差为 0.001。详见[用区间检查精度](../practice/constants.md)。
 
-| 策略 | 越界结果 |
-| --- | --- |
-| `"error"` | 抛 `RangeError` |
-| `"nan"` | 把结果变成无序 NaN |
-| `"wrap"` | 在区间内按周期环绕 |
-| `"ub"` | 不提供可依赖的恢复行为 |
+## 让时钟在十二点后回到一点
 
-按规范，上面的 `wrapped += 3` 写入 1，单独计算 `4 + 3` 得到 7。
+```el
+let Clock = WrappingInteger<period: 12, origin: 1>
+let hour: Clock = 11
+console.stdout.writeLine(hour + 3)
+```
 
-!!! note "实现状态"
-    普通算术已在库源码中改为生成新域。按目标应用写回策略仍待接通。
+按[环绕整数](../stdlib/api/modules/number/wrapping-integer.md)的规则，预期输出为 `2`。直接构造时仍须选用 1 到 12 之间的整数。普通加法 `11 + 3` 得到 14。
 
 ## 要纯整数，就别自己取整：`Integer` 与 `UnsignedInteger`
 
-`Integer` 是无界精确整数约束，`UnsignedInteger` 另外要求 `min: 0`。需要机器整数或地址偏移时，使用相应的显式原生类型。
+`Integer` 是无界精确整数约束，`UnsignedInteger` 另外要求值非负。需要机器整数或地址偏移时，使用相应的显式原生类型。
 
 ```el
 import { Integer, UnsignedInteger } from "el:number/index.el"
@@ -73,7 +68,7 @@ let negative = UnsignedInteger(5) - UnsignedInteger(6)  // -1
 
 “dit” 是目标表示中的一位。二进制的 dit 是 bit，三进制的一位能放 0、1、2。普通类型工厂不接受覆盖目标基数的参数。
 
-`DitInt(digits, signed, min, max, overflow)` 的宽度按 dit 计，包含符号所需的容量。设 N 是宽度，R 是目标基数，M = R^N。无符号范围是 0 到 M−1，有符号范围是 −floor(M/2) 到 ceil(M/2)−1。`min` 和 `max` 只能收窄范围。移位与旋转也按目标数位，而不是固定二进制位。
+`DitInt(digits, signed, epsilon, overflow)` 的宽度按 dit 计，包含符号所需的容量。设 N 是宽度，R 是目标基数，M = R^N。无符号范围是 0 到 M−1，有符号范围是 −floor(M/2) 到 ceil(M/2)−1。需要更小的值域时可以另加精化条件。移位与旋转也按目标数位，而不是固定二进制位。
 
 ```el
 let Small = DitInt<digits: 8, signed: f, overflow: "error">
@@ -85,7 +80,7 @@ console.stdout.writeLine(value.digitWidth())  // 8
 
 ## 用 DitFloat 选择浮点布局
 
-`DitFloat(sign_dits, fraction_dits, exponent_dits, exponent_bias, min, max, overflow)` 同样使用目标基数。`sign_dits` 为 0 或 1；`fraction_dits` 不含正规有效数的首位；`exponent_dits` 至少为 2；`exponent_bias` 是从指数编码中减去的偏置。`min`、`max` 与 `overflow` 约束值，不改变布局。
+`DitFloat(sign_dits, fraction_dits, exponent_dits, exponent_bias, epsilon, overflow)` 同样使用目标基数。`sign_dits` 为 0 或 1；`fraction_dits` 不含正规有效数的首位；`exponent_dits` 至少为 2；`exponent_bias` 是从指数编码中减去的偏置。`epsilon` 与 `overflow` 约束运算，不改变布局。
 
 ```el
 let Small = DitFloat<sign_dits: 1, fraction_dits: 3, exponent_dits: 4, exponent_bias: 7>

@@ -21,7 +21,7 @@
 
 ## RansModel {#api-98661fdbc158867d2ee5}
 
-源码：`src/stdlib/archives/rans.el:145` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/archives/rans.el#L145)
+源码：`src/stdlib/archives/rans.el:144` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/archives/rans.el#L144)
 
 rANS 符号频次与累积分布模型。
 维护归一化频次（每个活跃符号至少为 1，总和精确等于 `scale`）以及正向/逆向查表结构。
@@ -40,7 +40,7 @@ console.stdout.writeLine(model.scale)
 
 ## RansModel.fromFrequencies {#api-4326ff501aaee75399bd}
 
-源码：`src/stdlib/archives/rans.el:233` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/archives/rans.el#L233)
+源码：`src/stdlib/archives/rans.el:232` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/archives/rans.el#L232)
 
 从原始频次数组构造归一化 rANS 模型；若请求缩放总量小于活跃符号数，则自动向上对齐至活跃符号数。
 
@@ -60,7 +60,7 @@ console.stdout.writeLine(model.frequency(0))
 
 ## RansModel.fromBuffer {#api-433055c02c88845c9496}
 
-源码：`src/stdlib/archives/rans.el:266` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/archives/rans.el#L266)
+源码：`src/stdlib/archives/rans.el:265` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/archives/rans.el#L265)
 
 统计输入 `Buffer` 中各目标地址单元（`Dyte`）的出现频次并构造归一化 rANS 模型。
 
@@ -82,7 +82,7 @@ console.stdout.writeLine(model.scale)
 
 ## RansModel.frequency {#api-ff946f7dba9e62b483cd}
 
-源码：`src/stdlib/archives/rans.el:321` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/archives/rans.el#L321)
+源码：`src/stdlib/archives/rans.el:320` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/archives/rans.el#L320)
 
 返回指定符号的归一化频次（未出现符号为 0）。
 
@@ -102,7 +102,7 @@ console.stdout.writeLine(model.frequency(0))
 
 ## RansModel.cumulative {#api-c7df8d46190950e22ce7}
 
-源码：`src/stdlib/archives/rans.el:336` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/archives/rans.el#L336)
+源码：`src/stdlib/archives/rans.el:335` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/archives/rans.el#L335)
 
 返回指定符号之前的归一化累积频次。
 
@@ -122,7 +122,7 @@ console.stdout.writeLine(model.cumulative(1))
 
 ## RansModel.lookup {#api-e9bad493cedcfbeee600}
 
-源码：`src/stdlib/archives/rans.el:352` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/archives/rans.el#L352)
+源码：`src/stdlib/archives/rans.el:351` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/archives/rans.el#L351)
 
 根据 `[0, scale)` 内的槽位值反查对应的符号。
 
@@ -142,7 +142,7 @@ console.stdout.writeLine(model.lookup(3))
 
 ## ransEncode {#api-e1da328427e2b0a0fac5}
 
-源码：`src/stdlib/archives/rans.el:378` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/archives/rans.el#L378)
+源码：`src/stdlib/archives/rans.el:377` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/archives/rans.el#L377)
 
 使用给定的 `RansModel` 对输入 `Buffer` 执行进制原生 rANS 熵编码。
 逆序编码符号并在超界前刷出 `Dyte`，最终反转码流使解码端可正序流式解码。
@@ -166,7 +166,7 @@ console.stdout.writeLine(encoded.count)
 
 ## ransDecode {#api-66476808b2cf17aa7d65}
 
-源码：`src/stdlib/archives/rans.el:434` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/archives/rans.el#L434)
+源码：`src/stdlib/archives/rans.el:433` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/archives/rans.el#L433)
 
 使用给定的 `RansModel` 从 rANS 码流正序解码 `outputLength` 个目标地址单元并还原为 `Buffer`。
 
@@ -190,7 +190,7 @@ console.stdout.writeLine(decoded.count)
 
 ## ransCompress {#api-14a3c7e7f4edbfda9037}
 
-源码：`src/stdlib/archives/rans.el:509` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/archives/rans.el#L509)
+源码：`src/stdlib/archives/rans.el:508` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/archives/rans.el#L508)
 
 将任意 `Buffer` 压缩为自包含的进制原生 rANS 格式（含头部、稀疏归一化频次表与 rANS 码流）。
 
@@ -212,7 +212,7 @@ console.stdout.writeLine(compressed.count)
 
 ## ransDecompress {#api-5a5d398c98d3dd992e7b}
 
-源码：`src/stdlib/archives/rans.el:566` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/archives/rans.el#L566)
+源码：`src/stdlib/archives/rans.el:564` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/archives/rans.el#L564)
 
 解压由 `ransCompress` 生成的自包含进制原生 rANS 数据流，精确还原原始 `Buffer`。
 

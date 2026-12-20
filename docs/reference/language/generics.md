@@ -92,5 +92,5 @@ let Same: type = Slot<width: 8, element: Number>
 - [属性合同](https://github.com/steve02081504/el/blob/master/docs/spec/attribute-contracts.md)：属性的导入身份、静态准入与运行期校验边界。
 - [真实属性声明](https://github.com/steve02081504/el/blob/master/src/stdlib/language/contracts.el)、[数组类型工厂](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el)、[类型实参回归用例](https://github.com/steve02081504/el/blob/master/tests/cases-control-and-types.el)：分别核对 `requires` 导出、`element: type` 与单项省名／多项具名规则。
 
-相关条目：[类型](types.md)、[函数](functions.md)、[重载解析](overload-resolution.md)、[声明与绑定](declarations.md)。
+相关条目：[能力参数与关联类型](type-evidence.md)、[类型](types.md)、[函数](functions.md)、[重载解析](overload-resolution.md)、[声明与绑定](declarations.md)。
 

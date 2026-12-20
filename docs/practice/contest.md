@@ -87,9 +87,9 @@ fn piDigit(position: Number): Number {
 	let tolerance = 1 / (10 * scale)
 	let pi = PiRefinement()
 	while (t) {
-		let bounds = pi.bounds(tolerance)
-		let lower = floor(bounds.low * scale)
-		let upper = floor(bounds.high * scale)
+		let bounds = pi.bounds(Number(tolerance).fraction())
+		let lower = floor(Number(bounds.low) * scale)
+		let upper = floor(Number(bounds.high) * scale)
 		if (lower == upper) return lower % 10
 		tolerance /= 10
 	}

@@ -79,6 +79,24 @@ spec.loader.exec_module(module)
 	def names(self, code):
 		return {code[offset:offset + length]: target for offset, (length, target) in code_targets(code, self.catalog).items()}
 
+	def test_given_links_only_in_parameter_position(self):
+		targets = self.names("fn pick(given order: Order, a, b) { return a }")
+		self.assertEqual(targets["given"].path, "reference/language/type-evidence.md")
+		self.assertNotIn("given", self.names("let given = 1"))
+
+	def test_refinement_where_links_without_claiming_ordinary_names(self):
+		self.assertEqual(self.names("let Score: type = Natural where { it <= 100 }")["where"].path,
+			"reference/language/types.md")
+		self.assertNotIn("where", self.names("let where = 1"))
+
+	def test_given_binding_and_interface_type_scope(self):
+		code = ("interface Box {\n type Item\n fn get(): Self.Item\n}\n"
+			"fn read(given box: Box) { return box.get() }\nSelf.Item")
+		problems = []
+		targets = code_targets(code, self.catalog, report=lambda offset, message: problems.append(offset))
+		self.assertEqual(problems, [code.rindex("Self")])
+		self.assertEqual(targets[code.index("Item")][1].path, "reference/language/type-evidence.md")
+
 	def test_highlighting_reports_missing_and_undocumented_exports(self):
 		code = ('import { absent, silent as quiet } from "el:console/"\n'
 			'import /.*/ as outputs from "el:console/"\n'

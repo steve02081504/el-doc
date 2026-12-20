@@ -12,7 +12,7 @@
 
 ## FileReference {#api-16fe87d98247ac831ace}
 
-源码：`src/stdlib/filesystem/model.el:111` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/model.el#L111)
+源码：`src/stdlib/filesystem/model.el:112` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/model.el#L112)
 
 保存传给文件系统的引用文本。相对引用在解析时使用所选上下文。
 

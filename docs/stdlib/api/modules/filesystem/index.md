@@ -12,7 +12,7 @@
 
 ## readFileAs {#api-cff0ea6ed476cb036085}
 
-源码：`src/stdlib/filesystem/index.el:40` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/index.el#L40)
+源码：`src/stdlib/filesystem/index.el:41` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/index.el#L41)
 
 读取文件字节并使用指定格式解码。
 
@@ -50,7 +50,7 @@ let notes = readFileAs(formats.Text, "file:./notes.txt", maximumSize: 32kd)
 
 ## readOptionalFileAs {#api-1e9c0261ade2b51546c3}
 
-源码：`src/stdlib/filesystem/index.el:59` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/index.el#L59)
+源码：`src/stdlib/filesystem/index.el:60` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/index.el#L60)
 
 读取文件并使用指定格式解码。目标缺失时跳过解码并执行 onMissing，空文件照常解码。
 
@@ -82,7 +82,7 @@ let config = readOptionalFileAs(formats.JSON, "file:./config.json")
 
 ## writeFileAs {#api-5ea2e001353e67ba555f}
 
-源码：`src/stdlib/filesystem/index.el:76` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/index.el#L76)
+源码：`src/stdlib/filesystem/index.el:77` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/index.el#L77)
 
 使用指定格式编码完整内容。provider 能安全比较时，只写变化的区间，必要时调整文件长度。
 
@@ -112,7 +112,7 @@ writeFileAs(formats.Text, "file:./copy.txt", "already text")
 
 ## exists {#api-d5557a390b8cdcda4bc0}
 
-源码：`src/stdlib/filesystem/index.el:94` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/index.el#L94)
+源码：`src/stdlib/filesystem/index.el:95` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/index.el#L95)
 
 查询逻辑位置当前是否存在。与同一路径的单条 writeFileAs 搭配时，条件由只打开已有文件的结果决定。
 
@@ -140,7 +140,7 @@ if (exists(path)) { discard(writeFileAs(formats.Text, path, "updated")) }
 
 ## removeFile {#api-9fe2fe3278290a7205a1}
 
-源码：`src/stdlib/filesystem/index.el:107` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/index.el#L107)
+源码：`src/stdlib/filesystem/index.el:108` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/index.el#L108)
 
 删除指定文件。
 
@@ -165,7 +165,7 @@ removeFile("file:./temporary.txt")
 
 ## replaceFile {#api-801d5c08c7f9a46b97dd}
 
-源码：`src/stdlib/filesystem/index.el:118` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/index.el#L118)
+源码：`src/stdlib/filesystem/index.el:119` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/index.el#L119)
 
 将源文件原子替换到目标位置。
 
@@ -190,7 +190,7 @@ replaceFile("file:./report.tmp", "file:./report.txt")
 
 ## copyFile {#api-3600e50270be961b4bb9}
 
-源码：`src/stdlib/filesystem/index.el:135` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/index.el#L135)
+源码：`src/stdlib/filesystem/index.el:136` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/index.el#L136)
 
 将源文件内容复制到目标位置。同一 provider 支持 `copy-file` 时可分块复制。
 
@@ -218,7 +218,7 @@ console.stdout.writeLine(copied)
 
 ## publishFileAs {#api-9ade59f34a4d7ffcf8cd}
 
-源码：`src/stdlib/filesystem/index.el:182` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/index.el#L182)
+源码：`src/stdlib/filesystem/index.el:183` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/index.el#L183)
 
 编码并完整写入暂存文件，关闭成功后原子替换目标。
 

@@ -17,7 +17,7 @@
 取值范围为 0 到 255 的无符号整数类型；越界运算报错。
 
 ```el-signature
-export let U8: type
+export let U8: type = Natural where { it <= 255 }
 ```
 
 **类型**：[`type`](../../../../../reference/language/types.md)
@@ -25,7 +25,7 @@ export let U8: type
 ### 示例：声明一个字节值
 
 ```el
-let byte: U8 = U8(255)
+let byte: U8 = 255
 ```
 
 ## U32 {#api-7426cc317fee3bd30c57}
@@ -35,7 +35,7 @@ let byte: U8 = U8(255)
 取值范围为 0 到 4294967295 的无符号整数类型；越界运算报错。
 
 ```el-signature
-export let U32: type
+export let U32: type = Natural where { it <= 4294967295 }
 ```
 
 **类型**：[`type`](../../../../../reference/language/types.md)
@@ -43,5 +43,5 @@ export let U32: type
 ### 示例：声明一个 32 位无符号值
 
 ```el
-let word: U32 = U32(4294967295)
+let word: U32 = 4294967295
 ```

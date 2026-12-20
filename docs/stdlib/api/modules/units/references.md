@@ -24,7 +24,7 @@ export let standardTuningA4 = 440 * hertz
 
 ```el
 import { standardTuningA4, hertz } from "el:units/"
-let reference = standardTuningA4.valueIn(hertz, Number)
+let reference = standardTuningA4.inUnit(hertz, element: Number)
 ```
 
 ## airSoundPressureReference {#api-142aa44ec682e05b422a}
@@ -41,7 +41,7 @@ export let airSoundPressureReference = 2e-5 * pascal
 
 ```el
 import { airSoundPressureReference, pascal } from "el:units/"
-let reference = airSoundPressureReference.valueIn(pascal, Number)
+let reference = airSoundPressureReference.inUnit(pascal, element: Number)
 ```
 
 ## soundIntensityReference {#api-1fa3c816a13ffbd9292b}
@@ -59,7 +59,7 @@ export let soundIntensityReference = 1e-12 * (watt / (metre ^ 2))
 ```el
 import { soundIntensityReference, watt, metre } from "el:units/"
 import /^operator / from "el:units/"
-let reference = soundIntensityReference.valueIn(watt / (metre ^ 2), Number)
+let reference = soundIntensityReference.inUnit(watt / (metre ^ 2), element: Number)
 ```
 
 ## celsiusZeroOffset {#api-b54ce17ee1430a075a01}
@@ -76,5 +76,5 @@ export let celsiusZeroOffset = 273.15 * kelvinDifference
 
 ```el
 import { celsiusZeroOffset, kelvinDifference } from "el:units/"
-let reference = celsiusZeroOffset.valueIn(kelvinDifference, Number)
+let reference = celsiusZeroOffset.inUnit(kelvinDifference, element: Number)
 ```

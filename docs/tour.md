@@ -28,7 +28,7 @@ console.stdout.writeLine(item, " ", quantity, " 本")
 ```
 
 - `let` 声明可写绑定，不写类型注解时可以换类型。
-- `quantity` 记录数量。EL 的日常数字是精确有理数，不是固定位宽整数。
+- `quantity` 记录数量。普通 `Number` 能精确表示整数和分数，数值大小不受固定机器字长限制。
 - `writeLine` 接受多个参数，逐个做 `Text` 转换后写出，不自动加空格；上面的空格是显式写出来的。
 - 没有 `main`，模块顶层代码就是入口。
 

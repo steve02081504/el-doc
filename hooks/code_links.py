@@ -30,7 +30,7 @@ def anchor(identity):
 
 
 LANGUAGE = {
-	"fn": "functions", "return": "functions", "class": "classes",
+	"where": "types", "given": "type-evidence", "fn": "functions", "return": "functions", "class": "classes",
 	"constructor": "classes", "destructor": "lifetimes", "extends": "classes",
 	"implements": "classes", "interface": "types", "let": "declarations",
 	"const": "declarations", "del": "declarations", "import": "modules", "export": "modules",
@@ -389,6 +389,8 @@ def binding_indices(tokens, pairs, start, end, *, object_pattern=False):
 	while index < end:
 		while index < end and tokens[index][2] in BINDING_MODIFIERS | {"..", ".", ",", ";"}:
 			index += 1
+		if index < end and tokens[index][1] in Keyword and tokens[index][2] == "given":
+			index += 1
 		if index >= end:
 			break
 		if tokens[index][1] in Name or tokens[index][1] in Keyword.Constant:
@@ -409,6 +411,24 @@ def binding_indices(tokens, pairs, start, end, *, object_pattern=False):
 			yield index
 		while index < end and tokens[index][2] not in (",", ";"):
 			index = max(index, pairs.get(index, index)) + 1
+
+
+def interface_type_positions(tokens, pairs):
+	"""Keep associated declarations and Self projections local to the interface body."""
+	for index, (_, kind, value) in enumerate(tokens):
+		if value != "interface" or kind not in Keyword.Declaration:
+			continue
+		opening = index + 2
+		if opening in pairs and tokens[opening][2] == "(":
+			opening = pairs[opening] + 1
+		if opening not in pairs or tokens[opening][2] != "{":
+			continue
+		for position in range(opening + 1, pairs[opening]):
+			_, kind, name = tokens[position]
+			if name == "Self" and tokens[position + 1][2] == ".":
+				yield position
+			elif kind in Name and tokens[position - 1][2] == "type":
+				yield position
 
 
 def local_declarations(code, tokens, ignored, pairs):
@@ -808,6 +828,7 @@ def code_targets(code, catalog, source=None, *, report=None, setup="", check_mar
 			bindings[definition[1]] = None
 	pairs = paired_tokens(tokens, ignored)
 	ignored.update(import_target_key_offsets(tokens, pairs, ignored))
+	interface_types = set(interface_type_positions(tokens, pairs))
 	for position, type_name in local_declarations(code, tokens, ignored, pairs):
 		offset, _, name = tokens[position]
 		bindings[name] = None
@@ -865,7 +886,9 @@ def code_targets(code, catalog, source=None, *, report=None, setup="", check_mar
 			report(offset, f"{value!r} requires a binding before '='")
 		target = None
 		is_introducer = value in ("get", "set", "syntax") and index + 1 < len(tokens) and tokens[index + 1][1] in Name
-		if (kind in Keyword or kind in Name.Decorator or is_introducer) and value in LANGUAGE:
+		if index in interface_types:
+			target = Target("reference/language/type-evidence.md", label=value)
+		elif (kind in Keyword or kind in Name.Decorator or is_introducer) and value in LANGUAGE:
 			path = COMPREHENSION_REFERENCE if offset in comprehensions else "reference/language/" + LANGUAGE[value] + ".md"
 			target = Target(path, label=value)
 		elif kind in Operator and value == ":>":

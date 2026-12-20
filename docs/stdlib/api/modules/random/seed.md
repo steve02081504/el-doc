@@ -20,7 +20,7 @@
 export fn generateSeed(): Natural
 ```
 
-**返回类型**：[`Natural`](../number/integer-types.md#api-8ac361966b3f4b035f56)
+**返回类型**：[`Natural`](../number/integer-types.md#api-463502a3ebd53d95a880)
 
 ### 示例：读取系统随机种子
 
@@ -42,7 +42,7 @@ let seed = generateSeed()
 export fn automaticSeed(): Natural
 ```
 
-**返回类型**：[`Natural`](../number/integer-types.md#api-8ac361966b3f4b035f56)
+**返回类型**：[`Natural`](../number/integer-types.md#api-463502a3ebd53d95a880)
 
 ### 示例：取得自动种子
 

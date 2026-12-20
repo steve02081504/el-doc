@@ -6,13 +6,13 @@
 
 ## 离散数学函数 {#api-f2c13b25cd31a256e9f9}
 
-源码：`src/stdlib/mathematics/functions/discrete.el:11` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/functions/discrete.el#L11)
+源码：`src/stdlib/mathematics/functions/discrete.el:12` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/functions/discrete.el#L12)
 
 提供整数、取整、数论与插值等常用离散数值操作。
 
 ## min {#api-f3ff61e2646083d63650}
 
-源码：`src/stdlib/mathematics/functions/discrete.el:24` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/functions/discrete.el#L24)
+源码：`src/stdlib/mathematics/functions/discrete.el:25` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/functions/discrete.el#L25)
 
 返回一个或多个可比较值中的最小值。
 
@@ -31,7 +31,7 @@ let result = min(3, 1, 2)
 
 ## max {#api-041f3b472602a39a94ee}
 
-源码：`src/stdlib/mathematics/functions/discrete.el:33` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/functions/discrete.el#L33)
+源码：`src/stdlib/mathematics/functions/discrete.el:34` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/functions/discrete.el#L34)
 
 返回一个或多个可比较值中的最大值。
 
@@ -50,7 +50,7 @@ let result = max(3, 1, 2)
 
 ## floor {#api-bd10102e4c50e2f82d0e}
 
-源码：`src/stdlib/mathematics/functions/discrete.el:50` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/functions/discrete.el#L50)
+源码：`src/stdlib/mathematics/functions/discrete.el:51` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/functions/discrete.el#L51)
 
 返回不大于输入值的最大整数，并保留输入数值类型。
 

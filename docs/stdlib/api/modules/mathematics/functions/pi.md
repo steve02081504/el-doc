@@ -4,26 +4,27 @@
 
 [库分类](../../../categories/mathematics.md) · [模块索引](../../../modules.md) · [符号索引](../../../symbols.md)
 
-## 圆周率细化 {#api-1ab317cb5e6aec57e43a}
+## 圆周率 {#api-1ab317cb5e6aec57e43a}
 
 源码：`src/stdlib/mathematics/functions/pi.el:1` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/functions/pi.el#L1)
 
-圆周率细化相关接口。
 
-## PiRefinement {#api-a9592d2c7bbb5a79c551}
 
-源码：`src/stdlib/mathematics/functions/pi.el:87` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/functions/pi.el#L87)
+## pi {#api-115d01e6779e5e638a66}
 
-持有圆周率级数与已证明区间的细化状态；bounds 按给定精度收紧区间，refine 返回近似值。零精度会抛出 PrecisionError。
+源码：`src/stdlib/mathematics/functions/pi.el:14` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/functions/pi.el#L14)
+
+圆周率的精确数值，直接参与运算。需要有理上下界时可使用 PiRefinement。
 
 ```el-signature
-export @assign(mode: "copy") class PiRefinement
+export let pi: Number = exactPi()
 ```
 
-### 示例：用法
+**类型**：[`Number`](../../number/number.md#api-3cc24d3ef702e8652fb4)
+
+### 示例：求半径为三的圆的周长
 
 ```el
-import { PiRefinement } from "el:mathematics/functions/pi.el"
-let refinement = PiRefinement()
-let bounds = refinement.bounds(0.001)
+import { pi } from "el:mathematics/functions/pi.el"
+let circumference = 2 * pi * 3
 ```

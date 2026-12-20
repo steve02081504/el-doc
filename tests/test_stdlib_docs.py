@@ -27,6 +27,23 @@ export fn increment(value: Number): Number => value + 1
 
 
 class ExtractionTests(unittest.TestCase):
+	def test_collect_reports_independent_errors_in_source_order(self):
+		with tempfile.TemporaryDirectory() as directory:
+			root = Path(directory)
+			stdlib = root / "src/stdlib"
+			stdlib.mkdir(parents=True)
+			(stdlib / "b.el").write_text("/// @api bad\n/*", encoding="utf8")
+			(stdlib / "a.el").write_text(
+				"/// @api first\n/// Missing example.\nexport fn first() {}\n"
+				+ DOCUMENT.replace("@api increment", "@api second"), encoding="utf8")
+			with self.assertRaises(DocumentationError) as caught:
+				collect(root)
+			self.assertEqual(str(caught.exception).splitlines(), [
+				"a.el:1: each API requires a concrete @example (@api first)",
+				"a.el:4: @api name does not match the following declaration (@api second)",
+				"b.el: unterminated block comment",
+			])
+
 	def test_lexical_type_and_owner_metadata(self):
 		variable = DOCUMENT.replace("@api increment", "@api console").replace("export fn increment(value: Number): Number => value + 1", "export const console = ConsoleFacade()")
 		entry, = extract(variable, "console.el")
@@ -145,6 +162,15 @@ class ExtractionTests(unittest.TestCase):
 		source = source.replace("\t/// console.stdout", "/// // @external window: Window\n\t/// console.stdout")
 		with self.assertRaisesRegex(DocumentationError, r"window.el:8: /// indentation"):
 			extract(source, "window.el")
+
+	def test_misaligned_comment_preserves_earlier_diagnostics(self):
+		source = "/// @api first\n/// Missing example.\nexport fn first() {}\n"
+		source += DOCUMENT.replace("/// Add one.", "\t/// Add one.")
+		with self.assertRaises(DocumentationError) as caught:
+			extract(source, "sample.el")
+		first, second = str(caught.exception).splitlines()
+		self.assertIn("sample.el:1: each API", first)
+		self.assertIn("sample.el:5: /// indentation", second)
 
 	def test_preprocessing_is_rejected(self):
 		with self.assertRaisesRegex(DocumentationError, "preprocessed"):

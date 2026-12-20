@@ -39,9 +39,10 @@
 | [tools/wiki/embedded.el](../modules/tools/wiki/embedded.md) | [encodeEmbeddedWiki](../modules/tools/wiki/embedded.md#api-4cd73e900d123e02d923)、[decodeEmbeddedWiki](../modules/tools/wiki/embedded.md#api-ba985cf2b3f6af22a459) |
 | [tools/wiki/export-facts.el](../modules/tools/wiki/export-facts.md) | 模块说明 |
 | [tools/wiki/legacy-routes.el](../modules/tools/wiki/legacy-routes.md) | 模块说明 |
-| [tools/wiki/markdown-character-references.el](../modules/tools/wiki/markdown-character-references.md) | 模块说明 |
 | [tools/wiki/markdown-presentation.el](../modules/tools/wiki/markdown-presentation.md) | [styledMarkdownParts](../modules/tools/wiki/markdown-presentation.md#api-fd59299fcd02ceb0b305)、[styledMarkdownText](../modules/tools/wiki/markdown-presentation.md#api-57d6f1ee13088c13e79c) |
 | [tools/wiki/markdown.el](../modules/tools/wiki/markdown.md) | 模块说明 |
+| [tools/wiki/markdown/blocks.el](../modules/tools/wiki/markdown/blocks.md) | 模块说明 |
+| [tools/wiki/markdown/character-references.el](../modules/tools/wiki/markdown/character-references.md) | 模块说明 |
 | [tools/wiki/markdown/headings.el](../modules/tools/wiki/markdown/headings.md) | 模块说明 |
 | [tools/wiki/markdown/inline.el](../modules/tools/wiki/markdown/inline.md) | 模块说明 |
 | [tools/wiki/markdown/lexer.el](../modules/tools/wiki/markdown/lexer.md) | 模块说明 |
@@ -56,6 +57,7 @@
 | [tools/wiki/native-main.el](../modules/tools/wiki/native-main.md) | 模块说明 |
 | [tools/wiki/native-reader.el](../modules/tools/wiki/native-reader.md) | 模块说明 |
 | [tools/wiki/native-reader/inline-flow.el](../modules/tools/wiki/native-reader/inline-flow.md) | 模块说明 |
+| [tools/wiki/native-reader/markdown-blocks.el](../modules/tools/wiki/native-reader/markdown-blocks.md) | 模块说明 |
 | [tools/wiki/native-reader/markdown-renderer.el](../modules/tools/wiki/native-reader/markdown-renderer.md) | 模块说明 |
 | [tools/wiki/native-reader/state.el](../modules/tools/wiki/native-reader/state.md) | 模块说明 |
 | [tools/wiki/native-reader/widgets.el](../modules/tools/wiki/native-reader/widgets.md) | 模块说明 |

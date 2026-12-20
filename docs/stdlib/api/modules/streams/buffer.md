@@ -13,7 +13,7 @@
 
 ## BufferSlice {#api-3a5c51873eb669d73ddf}
 
-源码：`src/stdlib/streams/buffer.el:94` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/streams/buffer.el#L94)
+源码：`src/stdlib/streams/buffer.el:99` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/streams/buffer.el#L99)
 
 `Buffer` 上的零拷贝只读视图，按目标 `StorageUnit` 偏移与长度借用底层连续内存。
 
@@ -34,7 +34,7 @@ buffer.close()
 
 ## Buffer {#api-80af2b4a017fc9c8d506}
 
-源码：`src/stdlib/streams/buffer.el:181` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/streams/buffer.el#L181)
+源码：`src/stdlib/streams/buffer.el:186` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/streams/buffer.el#L186)
 
 以连续原生 `StorageRegion` 紧凑保存目标寻址单元的可增长缓冲区。
 

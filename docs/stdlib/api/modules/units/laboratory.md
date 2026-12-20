@@ -12,7 +12,7 @@
 
 ## electronvolt {#api-63dc6f1929648a03c447}
 
-源码：`src/stdlib/units/laboratory.el:22` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/laboratory.el#L22)
+源码：`src/stdlib/units/laboratory.el:21` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/laboratory.el#L21)
 
 电子伏特，精确等于 1.602176634 × 10⁻¹⁹ 焦耳。
 
@@ -28,31 +28,14 @@ import { electronvolt } from "el:units/"
 let value = electronvolt
 ```
 
-## electronMass {#api-1fee048d090370a89429}
-
-源码：`src/stdlib/units/laboratory.el:32` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/laboratory.el#L32)
-
-电子质量的 中心参考值。
-
-```el-signature
-export let electronMass = 9.1093837139e-31 * (kilogram)
-```
-
-### 示例：使用示例
-
-```el
-import { electronMass } from "el:units/"
-let value = electronMass
-```
-
 ## electronMassStandardUncertainty {#api-a530a4a8619a509374b2}
 
-源码：`src/stdlib/units/laboratory.el:41` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/laboratory.el#L41)
+源码：`src/stdlib/units/laboratory.el:31` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/laboratory.el#L31)
 
-电子质量的 标准不确定度，以一个标准差表示。
+电子质量的标准不确定度，以一个标准差表示。
 
 ```el-signature
-export let electronMassStandardUncertainty = 2.8e-40 * (kilogram)
+export let electronMassStandardUncertainty = 2.8e-40 * kilogram
 ```
 
 ### 示例：使用示例
@@ -62,31 +45,31 @@ import { electronMassStandardUncertainty } from "el:units/"
 let value = electronMassStandardUncertainty
 ```
 
-## protonMass {#api-b0867cfddf3df0f25be3}
+## electronMass {#api-1fee048d090370a89429}
 
-源码：`src/stdlib/units/laboratory.el:50` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/laboratory.el#L50)
+源码：`src/stdlib/units/laboratory.el:40` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/laboratory.el#L40)
 
-质子质量的 中心参考值。
+电子质量的中心参考值。
 
 ```el-signature
-export let protonMass = 1.67262192595e-27 * (kilogram)
+export let electronMass = correlatedMeasurement(9.1093837139e-31 * kilogram, UncertaintySource("electronMass", kilogram, electronMassStandardUncertainty))
 ```
 
 ### 示例：使用示例
 
 ```el
-import { protonMass } from "el:units/"
-let value = protonMass
+import { electronMass } from "el:units/"
+let value = electronMass
 ```
 
 ## protonMassStandardUncertainty {#api-c38af6c5a892a7c553a5}
 
-源码：`src/stdlib/units/laboratory.el:59` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/laboratory.el#L59)
+源码：`src/stdlib/units/laboratory.el:49` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/laboratory.el#L49)
 
-质子质量的 标准不确定度，以一个标准差表示。
+质子质量的标准不确定度，以一个标准差表示。
 
 ```el-signature
-export let protonMassStandardUncertainty = 5.2e-37 * (kilogram)
+export let protonMassStandardUncertainty = 5.2e-37 * kilogram
 ```
 
 ### 示例：使用示例
@@ -96,31 +79,31 @@ import { protonMassStandardUncertainty } from "el:units/"
 let value = protonMassStandardUncertainty
 ```
 
-## neutronMass {#api-9b86ac228b02bb5897e4}
+## protonMass {#api-b0867cfddf3df0f25be3}
 
-源码：`src/stdlib/units/laboratory.el:68` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/laboratory.el#L68)
+源码：`src/stdlib/units/laboratory.el:58` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/laboratory.el#L58)
 
-中子质量的 中心参考值。
+质子质量的中心参考值。
 
 ```el-signature
-export let neutronMass = 1.67492750056e-27 * (kilogram)
+export let protonMass = correlatedMeasurement(1.67262192595e-27 * kilogram, UncertaintySource("protonMass", kilogram, protonMassStandardUncertainty))
 ```
 
 ### 示例：使用示例
 
 ```el
-import { neutronMass } from "el:units/"
-let value = neutronMass
+import { protonMass } from "el:units/"
+let value = protonMass
 ```
 
 ## neutronMassStandardUncertainty {#api-e9b32e31057aa5ac7e7c}
 
-源码：`src/stdlib/units/laboratory.el:77` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/laboratory.el#L77)
+源码：`src/stdlib/units/laboratory.el:67` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/laboratory.el#L67)
 
-中子质量的 标准不确定度，以一个标准差表示。
+中子质量的标准不确定度，以一个标准差表示。
 
 ```el-signature
-export let neutronMassStandardUncertainty = 8.5e-37 * (kilogram)
+export let neutronMassStandardUncertainty = 8.5e-37 * kilogram
 ```
 
 ### 示例：使用示例
@@ -130,31 +113,31 @@ import { neutronMassStandardUncertainty } from "el:units/"
 let value = neutronMassStandardUncertainty
 ```
 
-## atomicMassConstant {#api-218575b2b2590a31e0f1}
+## neutronMass {#api-9b86ac228b02bb5897e4}
 
-源码：`src/stdlib/units/laboratory.el:86` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/laboratory.el#L86)
+源码：`src/stdlib/units/laboratory.el:76` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/laboratory.el#L76)
 
-原子质量常量的 中心参考值。
+中子质量的中心参考值。
 
 ```el-signature
-export let atomicMassConstant = 1.66053906892e-27 * (kilogram)
+export let neutronMass = correlatedMeasurement(1.67492750056e-27 * kilogram, UncertaintySource("neutronMass", kilogram, neutronMassStandardUncertainty))
 ```
 
 ### 示例：使用示例
 
 ```el
-import { atomicMassConstant } from "el:units/"
-let value = atomicMassConstant
+import { neutronMass } from "el:units/"
+let value = neutronMass
 ```
 
 ## atomicMassConstantStandardUncertainty {#api-fb432911d058df37bd02}
 
-源码：`src/stdlib/units/laboratory.el:95` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/laboratory.el#L95)
+源码：`src/stdlib/units/laboratory.el:85` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/laboratory.el#L85)
 
-原子质量常量的 标准不确定度，以一个标准差表示。
+原子质量常量的标准不确定度，以一个标准差表示。
 
 ```el-signature
-export let atomicMassConstantStandardUncertainty = 5.2e-37 * (kilogram)
+export let atomicMassConstantStandardUncertainty = 5.2e-37 * kilogram
 ```
 
 ### 示例：使用示例
@@ -164,31 +147,31 @@ import { atomicMassConstantStandardUncertainty } from "el:units/"
 let value = atomicMassConstantStandardUncertainty
 ```
 
-## fineStructureConstant {#api-c4a3ef28c891d7519bcf}
+## atomicMassConstant {#api-218575b2b2590a31e0f1}
 
-源码：`src/stdlib/units/laboratory.el:104` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/laboratory.el#L104)
+源码：`src/stdlib/units/laboratory.el:94` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/laboratory.el#L94)
 
-精细结构常量的 中心参考值。
+原子质量常量的中心参考值。
 
 ```el-signature
-export let fineStructureConstant = 7.2973525643e-3 * (one)
+export let atomicMassConstant = correlatedMeasurement(1.66053906892e-27 * kilogram, UncertaintySource("atomicMassConstant", kilogram, atomicMassConstantStandardUncertainty))
 ```
 
 ### 示例：使用示例
 
 ```el
-import { fineStructureConstant } from "el:units/"
-let value = fineStructureConstant
+import { atomicMassConstant } from "el:units/"
+let value = atomicMassConstant
 ```
 
 ## fineStructureConstantStandardUncertainty {#api-46b18134f230bb649f54}
 
-源码：`src/stdlib/units/laboratory.el:113` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/laboratory.el#L113)
+源码：`src/stdlib/units/laboratory.el:103` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/laboratory.el#L103)
 
-精细结构常量的 标准不确定度，以一个标准差表示。
+精细结构常量的标准不确定度，以一个标准差表示。
 
 ```el-signature
-export let fineStructureConstantStandardUncertainty = 1.1e-12 * (one)
+export let fineStructureConstantStandardUncertainty = 1.1e-12 * one
 ```
 
 ### 示例：使用示例
@@ -198,31 +181,31 @@ import { fineStructureConstantStandardUncertainty } from "el:units/"
 let value = fineStructureConstantStandardUncertainty
 ```
 
-## bohrRadius {#api-09dae4f6ba8de23d2053}
+## fineStructureConstant {#api-c4a3ef28c891d7519bcf}
 
-源码：`src/stdlib/units/laboratory.el:122` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/laboratory.el#L122)
+源码：`src/stdlib/units/laboratory.el:112` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/laboratory.el#L112)
 
-玻尔半径的 中心参考值。
+精细结构常量的中心参考值。
 
 ```el-signature
-export let bohrRadius = 5.29177210544e-11 * (metre)
+export let fineStructureConstant = correlatedMeasurement(7.2973525643e-3 * one, UncertaintySource("fineStructureConstant", one, fineStructureConstantStandardUncertainty))
 ```
 
 ### 示例：使用示例
 
 ```el
-import { bohrRadius } from "el:units/"
-let value = bohrRadius
+import { fineStructureConstant } from "el:units/"
+let value = fineStructureConstant
 ```
 
 ## bohrRadiusStandardUncertainty {#api-042ecf59a3fbe0274f1d}
 
-源码：`src/stdlib/units/laboratory.el:131` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/laboratory.el#L131)
+源码：`src/stdlib/units/laboratory.el:121` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/laboratory.el#L121)
 
-玻尔半径的 标准不确定度，以一个标准差表示。
+玻尔半径的标准不确定度，以一个标准差表示。
 
 ```el-signature
-export let bohrRadiusStandardUncertainty = 8.2e-21 * (metre)
+export let bohrRadiusStandardUncertainty = 8.2e-21 * metre
 ```
 
 ### 示例：使用示例
@@ -232,28 +215,28 @@ import { bohrRadiusStandardUncertainty } from "el:units/"
 let value = bohrRadiusStandardUncertainty
 ```
 
-## rydbergConstant {#api-8395f7b805f70a4109bb}
+## bohrRadius {#api-09dae4f6ba8de23d2053}
 
-源码：`src/stdlib/units/laboratory.el:140` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/laboratory.el#L140)
+源码：`src/stdlib/units/laboratory.el:130` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/laboratory.el#L130)
 
-里德伯常量的 中心参考值。
+玻尔半径的中心参考值。
 
 ```el-signature
-export let rydbergConstant = 10973731.568157 * (one / metre)
+export let bohrRadius = correlatedMeasurement(5.29177210544e-11 * metre, UncertaintySource("bohrRadius", metre, bohrRadiusStandardUncertainty))
 ```
 
 ### 示例：使用示例
 
 ```el
-import { rydbergConstant } from "el:units/"
-let value = rydbergConstant
+import { bohrRadius } from "el:units/"
+let value = bohrRadius
 ```
 
 ## rydbergConstantStandardUncertainty {#api-5132990bb0667abf6b43}
 
-源码：`src/stdlib/units/laboratory.el:149` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/laboratory.el#L149)
+源码：`src/stdlib/units/laboratory.el:139` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/laboratory.el#L139)
 
-里德伯常量的 标准不确定度，以一个标准差表示。
+里德伯常量的标准不确定度，以一个标准差表示。
 
 ```el-signature
 export let rydbergConstantStandardUncertainty = 0.000012 * (one / metre)
@@ -266,31 +249,31 @@ import { rydbergConstantStandardUncertainty } from "el:units/"
 let value = rydbergConstantStandardUncertainty
 ```
 
-## hartreeEnergy {#api-b60b00e3aa7560740590}
+## rydbergConstant {#api-8395f7b805f70a4109bb}
 
-源码：`src/stdlib/units/laboratory.el:158` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/laboratory.el#L158)
+源码：`src/stdlib/units/laboratory.el:148` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/laboratory.el#L148)
 
-哈特里能量的 中心参考值。
+里德伯常量的中心参考值。
 
 ```el-signature
-export let hartreeEnergy = 4.3597447222060e-18 * (joule)
+export let rydbergConstant = correlatedMeasurement(10973731.568157 * (one / metre), UncertaintySource("rydbergConstant", (one / metre), rydbergConstantStandardUncertainty))
 ```
 
 ### 示例：使用示例
 
 ```el
-import { hartreeEnergy } from "el:units/"
-let value = hartreeEnergy
+import { rydbergConstant } from "el:units/"
+let value = rydbergConstant
 ```
 
 ## hartreeEnergyStandardUncertainty {#api-cd04838e72dbb6e1f68c}
 
-源码：`src/stdlib/units/laboratory.el:167` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/laboratory.el#L167)
+源码：`src/stdlib/units/laboratory.el:157` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/laboratory.el#L157)
 
-哈特里能量的 标准不确定度，以一个标准差表示。
+哈特里能量的标准不确定度，以一个标准差表示。
 
 ```el-signature
-export let hartreeEnergyStandardUncertainty = 4.8e-30 * (joule)
+export let hartreeEnergyStandardUncertainty = 4.8e-30 * joule
 ```
 
 ### 示例：使用示例
@@ -300,28 +283,28 @@ import { hartreeEnergyStandardUncertainty } from "el:units/"
 let value = hartreeEnergyStandardUncertainty
 ```
 
-## vacuumElectricPermittivity {#api-cc727ed99670de84eff1}
+## hartreeEnergy {#api-b60b00e3aa7560740590}
 
-源码：`src/stdlib/units/laboratory.el:176` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/laboratory.el#L176)
+源码：`src/stdlib/units/laboratory.el:166` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/laboratory.el#L166)
 
-真空介电常量的 中心参考值。
+哈特里能量的中心参考值。
 
 ```el-signature
-export let vacuumElectricPermittivity = 8.8541878188e-12 * (farad / metre)
+export let hartreeEnergy = correlatedMeasurement(4.3597447222060e-18 * joule, UncertaintySource("hartreeEnergy", joule, hartreeEnergyStandardUncertainty))
 ```
 
 ### 示例：使用示例
 
 ```el
-import { vacuumElectricPermittivity } from "el:units/"
-let value = vacuumElectricPermittivity
+import { hartreeEnergy } from "el:units/"
+let value = hartreeEnergy
 ```
 
 ## vacuumElectricPermittivityStandardUncertainty {#api-f928712dd7bf8ed5a3e5}
 
-源码：`src/stdlib/units/laboratory.el:185` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/laboratory.el#L185)
+源码：`src/stdlib/units/laboratory.el:175` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/laboratory.el#L175)
 
-真空介电常量的 标准不确定度，以一个标准差表示。
+真空介电常量的标准不确定度，以一个标准差表示。
 
 ```el-signature
 export let vacuumElectricPermittivityStandardUncertainty = 1.4e-21 * (farad / metre)
@@ -334,28 +317,28 @@ import { vacuumElectricPermittivityStandardUncertainty } from "el:units/"
 let value = vacuumElectricPermittivityStandardUncertainty
 ```
 
-## vacuumMagneticPermeability {#api-264fa10cf49093be2e97}
+## vacuumElectricPermittivity {#api-cc727ed99670de84eff1}
 
-源码：`src/stdlib/units/laboratory.el:194` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/laboratory.el#L194)
+源码：`src/stdlib/units/laboratory.el:184` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/laboratory.el#L184)
 
-真空磁导率的 中心参考值。
+真空介电常量的中心参考值。
 
 ```el-signature
-export let vacuumMagneticPermeability = 1.25663706127e-6 * (newton / (ampere ^ 2))
+export let vacuumElectricPermittivity = correlatedMeasurement(8.8541878188e-12 * (farad / metre), UncertaintySource("vacuumElectricPermittivity", (farad / metre), vacuumElectricPermittivityStandardUncertainty))
 ```
 
 ### 示例：使用示例
 
 ```el
-import { vacuumMagneticPermeability } from "el:units/"
-let value = vacuumMagneticPermeability
+import { vacuumElectricPermittivity } from "el:units/"
+let value = vacuumElectricPermittivity
 ```
 
 ## vacuumMagneticPermeabilityStandardUncertainty {#api-f859ae9181e98d23acb4}
 
-源码：`src/stdlib/units/laboratory.el:203` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/laboratory.el#L203)
+源码：`src/stdlib/units/laboratory.el:193` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/laboratory.el#L193)
 
-真空磁导率的 标准不确定度，以一个标准差表示。
+真空磁导率的标准不确定度，以一个标准差表示。
 
 ```el-signature
 export let vacuumMagneticPermeabilityStandardUncertainty = 2.0e-16 * (newton / (ampere ^ 2))
@@ -368,9 +351,26 @@ import { vacuumMagneticPermeabilityStandardUncertainty } from "el:units/"
 let value = vacuumMagneticPermeabilityStandardUncertainty
 ```
 
+## vacuumMagneticPermeability {#api-264fa10cf49093be2e97}
+
+源码：`src/stdlib/units/laboratory.el:202` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/laboratory.el#L202)
+
+真空磁导率的中心参考值。
+
+```el-signature
+export let vacuumMagneticPermeability = correlatedMeasurement(1.25663706127e-6 * (newton / (ampere ^ 2)), UncertaintySource("vacuumMagneticPermeability", (newton / (ampere ^ 2)), vacuumMagneticPermeabilityStandardUncertainty))
+```
+
+### 示例：使用示例
+
+```el
+import { vacuumMagneticPermeability } from "el:units/"
+let value = vacuumMagneticPermeability
+```
+
 ## vonKlitzingConstant {#api-15d26fb433a2e854eb6f}
 
-源码：`src/stdlib/units/laboratory.el:212` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/laboratory.el#L212)
+源码：`src/stdlib/units/laboratory.el:211` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/laboratory.el#L211)
 
 冯克利青常量 h/e²，精确导出值。
 
@@ -387,7 +387,7 @@ let value = vonKlitzingConstant
 
 ## magneticFluxQuantum {#api-eff093474e8a8e4445c8}
 
-源码：`src/stdlib/units/laboratory.el:221` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/laboratory.el#L221)
+源码：`src/stdlib/units/laboratory.el:220` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/laboratory.el#L220)
 
 磁通量子 h/(2e)，精确导出值。
 
@@ -404,7 +404,7 @@ let value = magneticFluxQuantum
 
 ## josephsonConstant {#api-710d931251ade76fabe6}
 
-源码：`src/stdlib/units/laboratory.el:230` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/laboratory.el#L230)
+源码：`src/stdlib/units/laboratory.el:229` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/laboratory.el#L229)
 
 约瑟夫森常量 2e/h，精确导出值。
 
@@ -421,7 +421,7 @@ let value = josephsonConstant
 
 ## conductanceQuantum {#api-cb48d3c373198c7d352c}
 
-源码：`src/stdlib/units/laboratory.el:239` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/laboratory.el#L239)
+源码：`src/stdlib/units/laboratory.el:238` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/laboratory.el#L238)
 
 电导量子 2e²/h，精确导出值。
 
@@ -438,7 +438,7 @@ let value = conductanceQuantum
 
 ## secondRadiationConstant {#api-959e015dfecfa7e7f86e}
 
-源码：`src/stdlib/units/laboratory.el:248` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/laboratory.el#L248)
+源码：`src/stdlib/units/laboratory.el:247` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/laboratory.el#L247)
 
 第二辐射常量 hc/k，精确导出值。
 
@@ -455,17 +455,17 @@ let value = secondRadiationConstant
 
 ## stefanBoltzmannConstant {#api-357002d8bd6fe84b3b34}
 
-源码：`src/stdlib/units/laboratory.el:257` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/laboratory.el#L257)
+源码：`src/stdlib/units/laboratory.el:256` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/laboratory.el#L256)
 
-计算 σ = 2π⁵k⁴/(15h³c²)。epsilon 是以 W·m⁻²·K⁻⁴ 计的有限正最大绝对计算误差。
+斯忒藩–玻尔兹曼常量，精确导出值。
 
 ```el-signature
-export fn stefanBoltzmannConstant(epsilon: Number)
+export let stefanBoltzmannConstant = 2 * (pi ^ 5) * (boltzmannConstant ^ 4) / (15 * (planckConstant ^ 3) * (speedOfLight ^ 2))
 ```
 
-### 示例：使用示例
+### 示例：合并两个相同辐射面的系数
 
 ```el
-import { stefanBoltzmannConstant } from "el:units/"
-let value = stefanBoltzmannConstant(1e-20)
+import { stefanBoltzmannConstant } from "el:units/laboratory.el"
+let combinedCoefficient = 2 * stefanBoltzmannConstant
 ```

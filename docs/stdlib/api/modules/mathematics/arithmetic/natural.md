@@ -20,7 +20,7 @@
 export fn nat_one(): Natural
 ```
 
-**返回类型**：[`Natural`](../../number/integer-types.md#api-8ac361966b3f4b035f56)
+**返回类型**：[`Natural`](../../number/integer-types.md#api-463502a3ebd53d95a880)
 
 ### 示例：使用 nat_one
 
@@ -39,7 +39,7 @@ let unit = nat_one()
 export fn nat_two(): Natural
 ```
 
-**返回类型**：[`Natural`](../../number/integer-types.md#api-8ac361966b3f4b035f56)
+**返回类型**：[`Natural`](../../number/integer-types.md#api-463502a3ebd53d95a880)
 
 ### 示例：使用 nat_two
 
@@ -58,7 +58,7 @@ let two = nat_two()
 export fn add(left: Natural, right: Natural): Natural
 ```
 
-**返回类型**：[`Natural`](../../number/integer-types.md#api-8ac361966b3f4b035f56)
+**返回类型**：[`Natural`](../../number/integer-types.md#api-463502a3ebd53d95a880)
 
 ### 示例：使用 add
 

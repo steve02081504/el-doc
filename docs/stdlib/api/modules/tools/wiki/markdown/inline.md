@@ -8,4 +8,4 @@
 
 源码：`src/stdlib/tools/wiki/markdown/inline.el:1` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/markdown/inline.el#L1)
 
-解析表格单元格 `<br>` 拆行、反转义后的纯显示文本以及行内代码/强调/加粗/链接的源码区间。
+解析行内 `<br>` 拆行、反转义后的纯显示文本以及行内代码/强调/加粗/链接的源码区间。

@@ -121,7 +121,7 @@ let jsonNumber = sequence(
 
 `many(digit).text()` 把字符序列还原成文本，`.map(Number)` 再做文本到数值的转换。把 `jsonNumber.map(Json.Numeric)` 接进 `firstOf`，数字就进入值规则。
 
-`01`、`1.`、`1e`、`+1` 都不会被完整匹配，因为对应形状在 `sequence` 里没有定义。`Number` 是精确有理数，所以 `0.1` 得到的是精确值，不经过二进制近似。
+`01`、`1.`、`1e`、`+1` 都不会被完整匹配，因为对应形状在 `sequence` 里没有定义。`Number` 能精确表示有理数，所以 `0.1` 得到的是精确值，不经过二进制近似。
 
 !!! success "检查点"
     - [ ] `jsonNumber("0")` 得到 `0`，`jsonNumber("-2.5e3")` 得到 `-2500`

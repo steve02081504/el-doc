@@ -17,7 +17,9 @@
 - [Text.indexOf](#api-c4985f768195ddc70afb)
 - [Text.lastIndexOf](#api-f86f9529c0d93a965eac)
 - [Text.contains](#api-60a702a27df0fb3b6913)
+- [Text.trimStartChars](#api-40bf6a75405790668ee3)
 - [Text.trimEndChars](#api-3f97c8338da803f449ff)
+- [Text.trimChars](#api-0d9def346f114d00852f)
 - [Text.slice](#api-79542d4a724d1d48d0f4)
 
 ## 文本与字符 {#api-df8646ac427828d0bbf5}
@@ -236,7 +238,7 @@ console.stdout.writeLine("summary.txt".endsWith(".txt"))
 fn indexOf(needle: Text, start: UnsignedInteger = 0): UnsignedInteger | nil_t
 ```
 
-**返回类型**：[`UnsignedInteger`](../number/integer-types.md#api-8ac361966b3f4b035f56) | [`nil_t`](../language/values.md#api-86357ad50ef0535f6333)
+**返回类型**：[`UnsignedInteger`](../number/integer-types.md#api-463502a3ebd53d95a880) | [`nil_t`](../language/values.md#api-86357ad50ef0535f6333)
 
 **参数**：needle 要查找的子串。
 
@@ -259,7 +261,7 @@ console.stdout.writeLine(text.indexOf("one", 1))
 fn lastIndexOf(needle: Text, end: UnsignedInteger | nil_t = nil): UnsignedInteger | nil_t
 ```
 
-**返回类型**：[`UnsignedInteger`](../number/integer-types.md#api-8ac361966b3f4b035f56) | [`nil_t`](../language/values.md#api-86357ad50ef0535f6333)
+**返回类型**：[`UnsignedInteger`](../number/integer-types.md#api-463502a3ebd53d95a880) | [`nil_t`](../language/values.md#api-86357ad50ef0535f6333)
 
 **参数**：needle 要查找的子串。
 
@@ -294,9 +296,37 @@ fn contains(needle: Text): Bool
 console.stdout.writeLine("reports/2026".contains("2026"))
 ```
 
-## Text.trimEndChars {#api-3f97c8338da803f449ff}
+## Text.trimStartChars {#api-40bf6a75405790668ee3}
 
 源码：`src/stdlib/text/text.el:1025` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L1025)
+
+从开头移除属于给定字符集合的连续标量，返回文本值，不修改接收者。
+
+```el-signature
+fn trimStartChars(characters: Text): Text
+```
+
+**返回类型**：[`Text`](text.md#api-6116e54b075df026a90a)
+
+**参数**：characters 要移除的字符集合；空文本不移除任何字符。
+
+**返回值**：去除开头匹配标量后的文本。
+
+### 示例：去除路径开头分隔符
+
+```el
+console.stdout.writeLine("///reports".trimStartChars("/"))
+console.stdout.writeLine("abc".trimStartChars(""))
+```
+预期标准输出：
+```text
+reports
+abc
+```
+
+## Text.trimEndChars {#api-3f97c8338da803f449ff}
+
+源码：`src/stdlib/text/text.el:1046` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L1046)
 
 从末尾移除属于给定字符集合的连续标量，返回文本值，不修改接收者。
 
@@ -322,9 +352,37 @@ reports
 abc
 ```
 
+## Text.trimChars {#api-0d9def346f114d00852f}
+
+源码：`src/stdlib/text/text.el:1067` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L1067)
+
+从两端移除属于给定字符集合的连续标量，返回文本值，不修改接收者。
+
+```el-signature
+fn trimChars(characters: Text): Text
+```
+
+**返回类型**：[`Text`](text.md#api-6116e54b075df026a90a)
+
+**参数**：characters 要移除的字符集合；空文本不移除任何字符。
+
+**返回值**：去除两端匹配标量后的文本。
+
+### 示例：去除路径两端分隔符
+
+```el
+console.stdout.writeLine("///reports///".trimChars("/"))
+console.stdout.writeLine("abc".trimChars(""))
+```
+预期标准输出：
+```text
+reports
+abc
+```
+
 ## Text.slice {#api-79542d4a724d1d48d0f4}
 
-源码：`src/stdlib/text/text.el:1117` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L1117)
+源码：`src/stdlib/text/text.el:1155` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L1155)
 
 复制指定标量下标区间。
 
@@ -348,7 +406,7 @@ console.stdout.writeLine("reports/2026".slice(0..7))
 
 ## text_scalar {#api-0d11d4c56187bc5fad70}
 
-源码：`src/stdlib/text/text.el:1282` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L1282)
+源码：`src/stdlib/text/text.el:1320` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L1320)
 
 将 Unicode 标量值转换为只含该标量的文本；拒绝代理项和超出 Unicode 范围的值。
 
@@ -376,7 +434,7 @@ console.stdout.writeLine(text_scalar(20013))
 
 ## TextView {#api-5684c75000d17c66817d}
 
-源码：`src/stdlib/text/text.el:1388` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L1388)
+源码：`src/stdlib/text/text.el:1426` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L1426)
 
 只读 Unicode 标量视图。可用 for 按标量遍历，enumerate、findEntry 和 findLastEntry 的下标从视图起点算起。
 固定宽度的视图产出相同宽度的 Char。
@@ -397,7 +455,7 @@ console.stdout.writeLine(view.toText())
 
 ## TextRangeView {#api-ea0b39b574895c30c0b7}
 
-源码：`src/stdlib/text/text.el:1492` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L1492)
+源码：`src/stdlib/text/text.el:1530` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L1530)
 
 Text 的只读标量范围视图。下标从视图起点算起，来源退役或区间被截断后拒绝读取。
 
@@ -417,7 +475,7 @@ console.stdout.writeLine(view.toText())
 
 ## TextView~constraints {#api-0c1cf6c54bcc86167e47}
 
-源码：`src/stdlib/text/text.el:1605` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L1605)
+源码：`src/stdlib/text/text.el:1643` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L1643)
 
 创建只读 TextView 类型；可固定元素统一宽度 ditWidth 和非负的标量数量 size。
 固定宽度要求来源宽度相同，固定长度要求请求的视图长度相同。
@@ -451,7 +509,7 @@ console.stdout.writeLine(view.count)
 
 ## Text~constraints {#api-82ffe95d03da0efc6fde}
 
-源码：`src/stdlib/text/text.el:1664` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L1664)
+源码：`src/stdlib/text/text.el:1702` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/text.el#L1702)
 
 创建受约束的 Text 类型。ditWidth 固定统一元素宽度，size 固定非负的 Unicode 标量数量。
 固定宽度构造和写入会检查字符声明宽度及标量值，固定长度文本不能改变长度。

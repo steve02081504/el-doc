@@ -13,13 +13,13 @@
 
 ## 音频合成与播放 {#api-e33a9bf98fb80b944c00}
 
-源码：`src/stdlib/multimedia/audio/music.el:11` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/audio/music.el#L11)
+源码：`src/stdlib/multimedia/audio/music.el:10` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/audio/music.el#L10)
 
 将单声道公式采样转换为 PCM16 音频，通过有界设备队列异步播放短提示音或较长片段。
 
 ## MusicPlayer {#api-dd93e8dfc04fdbadfcb9}
 
-源码：`src/stdlib/multimedia/audio/music.el:77` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/audio/music.el#L77)
+源码：`src/stdlib/multimedia/audio/music.el:76` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/audio/music.el#L76)
 
 管理短提示音使用的非等待播放队列；队列饱和时拒绝新提示音。
 
@@ -37,7 +37,7 @@ let accepted = player.play(440)
 
 ## MusicPlayer.formula {#api-baf68ca88eb889649eb3}
 
-源码：`src/stdlib/multimedia/audio/music.el:91` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/audio/music.el#L91)
+源码：`src/stdlib/multimedia/audio/music.el:90` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/audio/music.el#L90)
 
 将一段公式音频作为短提示音提交到非等待队列。
 
@@ -63,7 +63,7 @@ let accepted = player.formula(seconds => sin(seconds * 880 * 6.283185307179586),
 
 ## MusicPlayer.play {#api-acd751dc2f58267cd866}
 
-源码：`src/stdlib/multimedia/audio/music.el:113` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/audio/music.el#L113)
+源码：`src/stdlib/multimedia/audio/music.el:112` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/audio/music.el#L112)
 
 将三角波音调作为短提示音提交到非等待队列。
 
@@ -89,7 +89,7 @@ let accepted = player.play(660, 70)
 
 ## MusicPlayer.stop {#api-878b318a6d2c1a57a85e}
 
-源码：`src/stdlib/multimedia/audio/music.el:123` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/audio/music.el#L123)
+源码：`src/stdlib/multimedia/audio/music.el:122` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/audio/music.el#L122)
 
 清除当前排队的提示音，但保留播放器供后续复用。
 
@@ -105,7 +105,7 @@ player.stop()
 
 ## MusicPlayer.close {#api-74a7a57af495951c63ea}
 
-源码：`src/stdlib/multimedia/audio/music.el:130` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/audio/music.el#L130)
+源码：`src/stdlib/multimedia/audio/music.el:129` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/audio/music.el#L129)
 
 关闭底层设备并释放资源；重复调用安全。
 
@@ -121,7 +121,7 @@ player.close()
 
 ## playPitch {#api-14ec176406410644f42a}
 
-源码：`src/stdlib/multimedia/audio/music.el:151` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/audio/music.el#L151)
+源码：`src/stdlib/multimedia/audio/music.el:150` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/audio/music.el#L150)
 
 在独立任务中播放三角波音调，持续时间以毫秒计，频率以 Hz 计。
 
@@ -147,7 +147,7 @@ let task = playPitch(440, 250, 0.1)
 
 ## playFormula {#api-dd17e7a0384ee0e866a0}
 
-源码：`src/stdlib/multimedia/audio/music.el:166` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/audio/music.el#L166)
+源码：`src/stdlib/multimedia/audio/music.el:165` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/audio/music.el#L165)
 
 在独立任务中按公式逐样本合成音频，并以有界块队列提交给设备。
 

@@ -25,7 +25,7 @@ export syntax until
 
 ```el
 let value = until {
-	console.stdin.readLineAs(parsers.integer(min: 80, max: 560))
+	console.stdin.readLineAs(parsers.decimal(Integer where { it >= 80 & it <= 560 }))
 } catch (error: RangeError) {
 	console.stderr.writeLine("请输入 80 到 560 之间的整数")
 }

@@ -15,7 +15,7 @@
 
 ## Hash {#api-98f4e4ccf78448d089d8}
 
-源码：`src/stdlib/cryptography/hash.el:74` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/cryptography/hash.el#L74)
+源码：`src/stdlib/cryptography/hash.el:75` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/cryptography/hash.el#L75)
 
 基数原生海绵哈希类型工厂。默认 `exponent = 8`（二进制 256-bit，三进制 6561-trit）。
 

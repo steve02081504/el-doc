@@ -12,7 +12,7 @@
 
 ## wikiMarkdownTableAlignmentName {#api-08dc2898c8585336df86}
 
-源码：`src/stdlib/tools/wiki/markdown/model.el:30` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/markdown/model.el#L30)
+源码：`src/stdlib/tools/wiki/markdown/model.el:31` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/markdown/model.el#L31)
 
 返回表格对齐方式对应的 CSS / 协议字符串（默认对齐为空字符串）。
 
@@ -32,7 +32,7 @@ let name = wikiMarkdownTableAlignmentName(.Center)
 
 ## wikiMarkdownContainerMarker {#api-a13a06f14266ab3eaee6}
 
-源码：`src/stdlib/tools/wiki/markdown/model.el:54` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/markdown/model.el#L54)
+源码：`src/stdlib/tools/wiki/markdown/model.el:55` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/markdown/model.el#L55)
 
 返回教学容器类别对应的作者源码标记拼写。
 
