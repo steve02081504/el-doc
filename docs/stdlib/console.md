@@ -44,7 +44,7 @@ count: 3
 `write` 和 `writeLine` 接受任意多个参数，按顺序逐个做普通的 `Text(value)` 转换，不加分隔符。
 
 - `write` 不追加换行；`writeLine` 在所有参数写完后追加一个 LF。
-- 两者都返回成功写入的 UTF-8 字节数；`writeLine` 的返回值包含最后的 LF。
+- 两者都返回成功写入对象的底层 Dyte 数；`writeLine` 的返回值包含最后的 LF。
 - 零参 `write()` 不写任何东西并返回 0；零参 `writeLine()` 只写一个 LF。
 
 ```el

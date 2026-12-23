@@ -317,7 +317,7 @@ let ansi = console.stdout.supportsAnsi
 
 **参数**：text 要输出的文本。
 
-**返回值**：写入的 UTF-8 字节数。
+**返回值**：写入对象的底层 Dyte 数。
 
 ### 示例：输出已有文本
 
@@ -340,7 +340,7 @@ console.stdout.writeText("already text")
 
 **参数**：values 要按顺序输出的值。
 
-**返回值**：写入的 UTF-8 字节数。
+**返回值**：写入对象的底层 Dyte 数。
 
 ### 示例：写出不换行文本
 
@@ -363,7 +363,7 @@ console.stdout.write("ready")
 
 **参数**：values 要按顺序输出的值；参数之间不自动插入分隔符。
 
-**返回值**：写入的 UTF-8 字节数，包含末尾 LF。
+**返回值**：写入对象的底层 Dyte 数，包含末尾 LF。
 
 ### 示例：输出计数
 
@@ -386,7 +386,7 @@ console.stdout.writeLine("count: ", 3)
 
 **参数**：bytes 要输出的字节缓冲。
 
-**返回值**：写入的字节数。
+**返回值**：写入对象的底层 Dyte 数。
 
 ### 示例：写出字节缓冲
 

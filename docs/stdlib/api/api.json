@@ -643267,7 +643267,7 @@
 				},
 				{
 					"tag": "returns",
-					"value": "写入的 UTF-8 字节数。",
+					"value": "写入对象的底层 Dyte 数。",
 					"markdown": ""
 				},
 				{
@@ -643325,7 +643325,7 @@
 				},
 				{
 					"tag": "returns",
-					"value": "写入的 UTF-8 字节数。",
+					"value": "写入对象的底层 Dyte 数。",
 					"markdown": ""
 				},
 				{
@@ -643383,7 +643383,7 @@
 				},
 				{
 					"tag": "returns",
-					"value": "写入的 UTF-8 字节数，包含末尾 LF。",
+					"value": "写入对象的底层 Dyte 数，包含末尾 LF。",
 					"markdown": ""
 				},
 				{
@@ -643441,7 +643441,7 @@
 				},
 				{
 					"tag": "returns",
-					"value": "写入的字节数。",
+					"value": "写入对象的底层 Dyte 数。",
 					"markdown": ""
 				},
 				{
