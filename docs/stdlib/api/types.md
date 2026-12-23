@@ -55973,7 +55973,7 @@ class ModelWordStreams
 
 ## NumericInt · number/arithmetic.el {#api-185a41c160696f925b31}
 
-[源码 number/arithmetic.el:114](https://github.com/steve02081504/el/blob/master/src/stdlib/number/arithmetic.el#L114)
+[源码 number/arithmetic.el:113](https://github.com/steve02081504/el/blob/master/src/stdlib/number/arithmetic.el#L113)
 
 ```el-signature
 class NumericInt
@@ -55983,7 +55983,7 @@ class NumericInt
 
 ## NumericRatio · number/arithmetic.el {#api-5d824c7b2238be4ee74d}
 
-[源码 number/arithmetic.el:1050](https://github.com/steve02081504/el/blob/master/src/stdlib/number/arithmetic.el#L1050)
+[源码 number/arithmetic.el:1044](https://github.com/steve02081504/el/blob/master/src/stdlib/number/arithmetic.el#L1044)
 
 ```el-signature
 class NumericRatio

@@ -475,7 +475,7 @@
 				{
 					"id": null,
 					"source": "number/arithmetic.el",
-					"line": 381,
+					"line": 384,
 					"signatures": [
 						"export fn abs(value: NumericInt): NumericInt",
 						"export fn abs(value: NumericRatio): NumericRatio"
@@ -1020,7 +1020,7 @@
 			"name": "add",
 			"id": "number/arithmetic::add~integer",
 			"source": "number/arithmetic.el",
-			"line": 360,
+			"line": 363,
 			"signature": "@bounded(time: O((left.limbs.count + right.limbs.count)^2), memory: O(left.limbs.count + right.limbs.count))\nexport fn add(left: NumericInt, right: NumericInt): NumericInt",
 			"value_type": null
 		},
@@ -4726,7 +4726,7 @@
 			"name": "bit_at",
 			"id": null,
 			"source": "number/arithmetic.el",
-			"line": 937,
+			"line": 931,
 			"signature": "export fn bit_at(value: NumericInt, index: Integer): Bool",
 			"value_type": null
 		},
@@ -4734,7 +4734,7 @@
 			"name": "bit_length",
 			"id": null,
 			"source": "number/arithmetic.el",
-			"line": 905,
+			"line": 899,
 			"signature": "export fn bit_length(value: NumericInt): Integer",
 			"value_type": null
 		},
@@ -15036,7 +15036,7 @@
 			"name": "compare",
 			"id": null,
 			"source": "number/arithmetic.el",
-			"line": 300,
+			"line": 303,
 			"signature": "export fn compare(left: NumericInt, right: NumericInt): Integer\nexport fn compare(left: NumericRatio, right: NumericRatio): Integer",
 			"value_type": null
 		},
@@ -15052,7 +15052,7 @@
 			"name": "compare_magnitude_to_power",
 			"id": "number/arithmetic::compare_magnitude_to_power",
 			"source": "number/arithmetic.el",
-			"line": 872,
+			"line": 866,
 			"signature": "@bounded(sizes: {p: exponent.limbs.count}, time: O(p * n^3), memory: O(n))\nexport fn compare_magnitude_to_power(value: NumericInt, base: NumericInt, exponent: NumericInt): Integer",
 			"value_type": null
 		},
@@ -22135,7 +22135,7 @@
 			"name": "denominator",
 			"id": null,
 			"source": "number/arithmetic.el",
-			"line": 1128,
+			"line": 1135,
 			"signature": "export fn denominator(value: NumericRatio): NumericInt",
 			"value_type": null
 		},
@@ -24112,7 +24112,7 @@
 			"name": "div",
 			"id": null,
 			"source": "number/arithmetic.el",
-			"line": 701,
+			"line": 713,
 			"signature": "export fn div(left: NumericInt, right: NumericInt): NumericInt\nexport fn div(left: NumericRatio, right: NumericRatio): NumericRatio",
 			"value_type": null
 		},
@@ -24159,7 +24159,7 @@
 				{
 					"id": null,
 					"source": "number/arithmetic.el",
-					"line": 693,
+					"line": 705,
 					"signatures": [
 						"export fn divmod(left: NumericInt, right: NumericInt): NumericInt[]"
 					]
@@ -26573,7 +26573,7 @@
 				{
 					"id": null,
 					"source": "number/arithmetic.el",
-					"line": 312,
+					"line": 315,
 					"signatures": [
 						"export fn equal(left: NumericInt, right: NumericInt): Bool",
 						"export fn equal(left: NumericRatio, right: NumericRatio): Bool"
@@ -35044,7 +35044,7 @@
 				{
 					"id": null,
 					"source": "number/arithmetic.el",
-					"line": 810,
+					"line": 804,
 					"signatures": [
 						"export fn gcd(left: NumericInt, right: NumericInt): NumericInt"
 					]
@@ -47064,7 +47064,7 @@
 				{
 					"id": null,
 					"source": "number/arithmetic.el",
-					"line": 964,
+					"line": 958,
 					"signatures": [
 						"export fn is_even(value: NumericInt): Bool"
 					]
@@ -47076,7 +47076,7 @@
 			"name": "is_integer",
 			"id": null,
 			"source": "number/arithmetic.el",
-			"line": 1133,
+			"line": 1140,
 			"signature": "export fn is_integer(value: NumericRatio): Bool",
 			"value_type": null
 		},
@@ -47115,7 +47115,7 @@
 				{
 					"id": null,
 					"source": "number/arithmetic.el",
-					"line": 954,
+					"line": 948,
 					"signatures": [
 						"export fn is_odd(value: NumericInt): Bool"
 					]
@@ -53726,7 +53726,7 @@
 				{
 					"id": null,
 					"source": "number/arithmetic.el",
-					"line": 712,
+					"line": 724,
 					"signatures": [
 						"export fn mod(left: NumericInt, right: NumericInt): NumericInt"
 					]
@@ -54306,7 +54306,7 @@
 			"name": "mul",
 			"id": null,
 			"source": "number/arithmetic.el",
-			"line": 492,
+			"line": 502,
 			"signature": "export fn mul(left: NumericInt, right: NumericInt): NumericInt\nexport fn mul(left: NumericRatio, right: NumericRatio): NumericRatio",
 			"value_type": null
 		},
@@ -62789,7 +62789,7 @@
 			"name": "neg",
 			"id": null,
 			"source": "number/arithmetic.el",
-			"line": 376,
+			"line": 379,
 			"signature": "export fn neg(value: NumericInt): NumericInt\nexport fn neg(value: NumericRatio): NumericRatio",
 			"value_type": null
 		},
@@ -64653,7 +64653,7 @@
 			"name": "numerator",
 			"id": null,
 			"source": "number/arithmetic.el",
-			"line": 1118,
+			"line": 1125,
 			"signature": "export fn numerator(value: NumericRatio): NumericInt",
 			"value_type": null
 		},
@@ -64669,7 +64669,7 @@
 			"name": "NumericInt",
 			"id": "number/arithmetic::NumericInt",
 			"source": "number/arithmetic.el",
-			"line": 114,
+			"line": 113,
 			"signature": "export class NumericInt",
 			"value_type": null
 		},
@@ -64677,7 +64677,7 @@
 			"name": "numericInteger",
 			"id": null,
 			"source": "number/arithmetic.el",
-			"line": 191,
+			"line": 190,
 			"signature": "export fn integer(limbs: Integer[], sign: Integer): NumericInt\nexport fn integer(value: Integer): NumericInt",
 			"value_type": null
 		},
@@ -64693,7 +64693,7 @@
 			"name": "NumericRatio",
 			"id": "number/arithmetic::NumericRatio",
 			"source": "number/arithmetic.el",
-			"line": 1050,
+			"line": 1044,
 			"signature": "export class NumericRatio",
 			"value_type": null
 		},
@@ -69185,7 +69185,7 @@
 				{
 					"id": "number/arithmetic::pow",
 					"source": "number/arithmetic.el",
-					"line": 839,
+					"line": 833,
 					"signatures": [
 						"export fn pow(base: NumericInt, exponent: Integer): NumericInt",
 						"export fn pow(base: NumericInt, exponent: NumericInt): NumericInt",
@@ -73035,7 +73035,7 @@
 			"name": "rational",
 			"id": null,
 			"source": "number/arithmetic.el",
-			"line": 1102,
+			"line": 1104,
 			"signature": "export fn rational(numerator: NumericInt, denominator: NumericInt): NumericRatio\nexport fn rational(value: NumericInt): NumericRatio",
 			"value_type": null
 		},
@@ -85746,7 +85746,7 @@
 			"name": "shift_left",
 			"id": null,
 			"source": "number/arithmetic.el",
-			"line": 983,
+			"line": 977,
 			"signature": "export fn shift_left(value: NumericInt, bits: Integer): NumericInt",
 			"value_type": null
 		},
@@ -85754,7 +85754,7 @@
 			"name": "shift_right",
 			"id": null,
 			"source": "number/arithmetic.el",
-			"line": 1005,
+			"line": 999,
 			"signature": "export fn shift_right(value: NumericInt, bits: Integer): NumericInt",
 			"value_type": null
 		},
@@ -88630,7 +88630,7 @@
 			"name": "sub",
 			"id": null,
 			"source": "number/arithmetic.el",
-			"line": 371,
+			"line": 374,
 			"signature": "export fn sub(left: NumericInt, right: NumericInt): NumericInt\nexport fn sub(left: NumericRatio, right: NumericRatio): NumericRatio",
 			"value_type": null
 		},
@@ -91447,7 +91447,7 @@
 			"name": "to_integer",
 			"id": null,
 			"source": "number/arithmetic.el",
-			"line": 205,
+			"line": 208,
 			"signature": "export fn to_integer(value: NumericInt): Integer",
 			"value_type": null
 		},
@@ -91999,7 +91999,7 @@
 			"name": "trailing_zeros",
 			"id": null,
 			"source": "number/arithmetic.el",
-			"line": 919,
+			"line": 913,
 			"signature": "export fn trailing_zeros(value: NumericInt): Integer",
 			"value_type": null
 		},
@@ -209933,7 +209933,7 @@
 			"NumericInt": {
 				"id": "number/arithmetic::NumericInt",
 				"source": "number/arithmetic.el",
-				"line": 114,
+				"line": 113,
 				"value_type": null
 			},
 			"NumericRange": {
@@ -209945,7 +209945,7 @@
 			"NumericRatio": {
 				"id": "number/arithmetic::NumericRatio",
 				"source": "number/arithmetic.el",
-				"line": 1050,
+				"line": 1044,
 				"value_type": null
 			},
 			"NumericTextFormat": {
@@ -216692,7 +216692,7 @@
 			"add": {
 				"id": "number/arithmetic::add~integer",
 				"source": "number/arithmetic.el",
-				"line": 360,
+				"line": 363,
 				"value_type": null
 			},
 			"addEquivInverseAdd": {
@@ -218590,13 +218590,13 @@
 			"bit_at": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 937,
+				"line": 931,
 				"value_type": null
 			},
 			"bit_length": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 905,
+				"line": 899,
 				"value_type": null
 			},
 			"bitonic_sort": {
@@ -225176,7 +225176,7 @@
 			"compare": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 300,
+				"line": 303,
 				"value_type": null
 			},
 			"compare_bytes": {
@@ -225188,7 +225188,7 @@
 			"compare_magnitude_to_power": {
 				"id": "number/arithmetic::compare_magnitude_to_power",
 				"source": "number/arithmetic.el",
-				"line": 872,
+				"line": 866,
 				"value_type": null
 			},
 			"compileFixture": {
@@ -229233,7 +229233,7 @@
 			"denominator": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 1128,
+				"line": 1135,
 				"value_type": null
 			},
 			"denseNllLoss": {
@@ -229842,7 +229842,7 @@
 			"div": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 701,
+				"line": 713,
 				"value_type": null
 			},
 			"div_mul_cancel": {
@@ -243485,7 +243485,7 @@
 			"is_integer": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 1133,
+				"line": 1140,
 				"value_type": null
 			},
 			"is_invalid": {
@@ -247292,7 +247292,7 @@
 			"mul": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 492,
+				"line": 502,
 				"value_type": null
 			},
 			"mul_div_cancel": {
@@ -253329,7 +253329,7 @@
 			"neg": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 376,
+				"line": 379,
 				"value_type": null
 			},
 			"negate": {
@@ -254475,13 +254475,13 @@
 			"numerator": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 1118,
+				"line": 1125,
 				"value_type": null
 			},
 			"numericInteger": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 191,
+				"line": 190,
 				"value_type": null
 			},
 			"numericRepresentation": {
@@ -259098,7 +259098,7 @@
 			"rational": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 1102,
+				"line": 1104,
 				"value_type": null
 			},
 			"rationalAbs": {
@@ -266404,13 +266404,13 @@
 			"shift_left": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 983,
+				"line": 977,
 				"value_type": null
 			},
 			"shift_right": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 1005,
+				"line": 999,
 				"value_type": null
 			},
 			"shortComplexBoundaries": {
@@ -267827,7 +267827,7 @@
 			"sub": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 371,
+				"line": 374,
 				"value_type": null
 			},
 			"subEqSubOfAddEqAdd": {
@@ -268942,7 +268942,7 @@
 			"to_integer": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 205,
+				"line": 208,
 				"value_type": null
 			},
 			"token": {
@@ -269212,7 +269212,7 @@
 			"trailing_zeros": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 919,
+				"line": 913,
 				"value_type": null
 			},
 			"trainBytePairTokenizer": {
@@ -490340,43 +490340,43 @@
 			"NumericInt": {
 				"id": "number/arithmetic::NumericInt",
 				"source": "number/arithmetic.el",
-				"line": 114,
+				"line": 113,
 				"value_type": null
 			},
 			"NumericRatio": {
 				"id": "number/arithmetic::NumericRatio",
 				"source": "number/arithmetic.el",
-				"line": 1050,
+				"line": 1044,
 				"value_type": null
 			},
 			"abs": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 381,
+				"line": 384,
 				"value_type": null
 			},
 			"add": {
 				"id": "number/arithmetic::add~integer",
 				"source": "number/arithmetic.el",
-				"line": 360,
+				"line": 363,
 				"value_type": null
 			},
 			"bit_at": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 937,
+				"line": 931,
 				"value_type": null
 			},
 			"bit_length": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 905,
+				"line": 899,
 				"value_type": null
 			},
 			"compare": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 300,
+				"line": 303,
 				"value_type": null
 			},
 			"decimal_text": {
@@ -490388,79 +490388,79 @@
 			"denominator": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 1128,
+				"line": 1135,
 				"value_type": null
 			},
 			"div": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 701,
+				"line": 713,
 				"value_type": null
 			},
 			"divmod": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 693,
+				"line": 705,
 				"value_type": null
 			},
 			"equal": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 312,
+				"line": 315,
 				"value_type": null
 			},
 			"gcd": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 810,
+				"line": 804,
 				"value_type": null
 			},
 			"integer": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 191,
+				"line": 190,
 				"value_type": null
 			},
 			"is_even": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 964,
+				"line": 958,
 				"value_type": null
 			},
 			"is_integer": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 1133,
+				"line": 1140,
 				"value_type": null
 			},
 			"is_odd": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 954,
+				"line": 948,
 				"value_type": null
 			},
 			"mod": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 712,
+				"line": 724,
 				"value_type": null
 			},
 			"mul": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 492,
+				"line": 502,
 				"value_type": null
 			},
 			"neg": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 376,
+				"line": 379,
 				"value_type": null
 			},
 			"numerator": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 1118,
+				"line": 1125,
 				"value_type": null
 			},
 			"parse_integer": {
@@ -490478,31 +490478,31 @@
 			"pow": {
 				"id": "number/arithmetic::pow",
 				"source": "number/arithmetic.el",
-				"line": 838,
+				"line": 832,
 				"value_type": null
 			},
 			"rational": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 1102,
+				"line": 1104,
 				"value_type": null
 			},
 			"shift_left": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 983,
+				"line": 977,
 				"value_type": null
 			},
 			"shift_right": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 1005,
+				"line": 999,
 				"value_type": null
 			},
 			"sub": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 371,
+				"line": 374,
 				"value_type": null
 			},
 			"text": {
@@ -490514,13 +490514,13 @@
 			"to_integer": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 205,
+				"line": 208,
 				"value_type": null
 			},
 			"trailing_zeros": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 919,
+				"line": 913,
 				"value_type": null
 			}
 		},
@@ -490534,25 +490534,25 @@
 			"NumericInt": {
 				"id": "number/arithmetic::NumericInt",
 				"source": "number/arithmetic.el",
-				"line": 114,
+				"line": 113,
 				"value_type": null
 			},
 			"NumericRatio": {
 				"id": "number/arithmetic::NumericRatio",
 				"source": "number/arithmetic.el",
-				"line": 1050,
+				"line": 1044,
 				"value_type": null
 			},
 			"abs": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 381,
+				"line": 384,
 				"value_type": null
 			},
 			"add": {
 				"id": "number/arithmetic::add~integer",
 				"source": "number/arithmetic.el",
-				"line": 360,
+				"line": 363,
 				"value_type": null
 			},
 			"aggregate_cleanup_error": {
@@ -490564,223 +490564,223 @@
 			"bit_at": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 937,
+				"line": 931,
 				"value_type": null
 			},
 			"bit_length": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 905,
+				"line": 899,
 				"value_type": null
 			},
 			"compare": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 300,
+				"line": 303,
 				"value_type": null
 			},
 			"compare_magnitude_to_power": {
 				"id": "number/arithmetic::compare_magnitude_to_power",
 				"source": "number/arithmetic.el",
-				"line": 872,
+				"line": 866,
 				"value_type": null
 			},
 			"denominator": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 1128,
+				"line": 1135,
 				"value_type": null
 			},
 			"div": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 701,
+				"line": 713,
 				"value_type": null
 			},
 			"divmod": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 693,
+				"line": 705,
 				"value_type": null
 			},
 			"divmod_magnitude": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 653,
+				"line": 663,
 				"value_type": null
 			},
 			"equal": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 312,
+				"line": 315,
 				"value_type": null
 			},
 			"from_unsigned_integer": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 233,
+				"line": 236,
 				"value_type": null
 			},
 			"gcd": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 810,
+				"line": 804,
 				"value_type": null
 			},
 			"integer": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 191,
+				"line": 190,
 				"value_type": null
 			},
 			"is_even": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 964,
+				"line": 958,
 				"value_type": null
 			},
 			"is_integer": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 1133,
+				"line": 1140,
 				"value_type": null
 			},
 			"is_odd": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 954,
+				"line": 948,
 				"value_type": null
 			},
 			"is_zero": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 185,
+				"line": 184,
 				"value_type": null
 			},
 			"limb_bits": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 84,
+				"line": 83,
 				"value_type": "Integer"
 			},
 			"limb_radix": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 85,
+				"line": 84,
 				"value_type": "Integer"
 			},
 			"mod": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 712,
+				"line": 724,
 				"value_type": null
 			},
 			"mul": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 492,
+				"line": 502,
 				"value_type": null
 			},
 			"neg": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 376,
+				"line": 379,
 				"value_type": null
 			},
 			"numerator": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 1118,
+				"line": 1125,
 				"value_type": null
 			},
 			"pow": {
 				"id": "number/arithmetic::pow",
 				"source": "number/arithmetic.el",
-				"line": 838,
+				"line": 832,
 				"value_type": null
 			},
 			"quotient": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 665,
+				"line": 675,
 				"value_type": null
 			},
 			"rational": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 1102,
+				"line": 1104,
 				"value_type": null
 			},
 			"recursive_division_worthwhile": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 457,
+				"line": 460,
 				"value_type": null
 			},
 			"rem": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 1197,
+				"line": 1206,
 				"value_type": null
 			},
 			"shift_left": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 983,
+				"line": 977,
 				"value_type": null
 			},
 			"shift_right": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 1005,
+				"line": 999,
 				"value_type": null
 			},
 			"sub": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 371,
+				"line": 374,
 				"value_type": null
 			},
 			"to_integer": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 205,
+				"line": 208,
 				"value_type": null
 			},
 			"to_low_unsigned_word": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 266,
+				"line": 269,
 				"value_type": null
 			},
 			"to_low_word": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 279,
+				"line": 282,
 				"value_type": null
 			},
 			"to_unsigned_integer": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 248,
+				"line": 251,
 				"value_type": null
 			},
 			"trailing_zeros": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 919,
+				"line": 913,
 				"value_type": null
 			},
 			"trim": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 162,
+				"line": 161,
 				"value_type": null
 			},
 			"zero": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 180,
+				"line": 179,
 				"value_type": null
 			}
 		},
@@ -491078,13 +491078,13 @@
 			"NumericInt": {
 				"id": "number/arithmetic::NumericInt",
 				"source": "number/arithmetic.el",
-				"line": 114,
+				"line": 113,
 				"value_type": null
 			},
 			"NumericRatio": {
 				"id": "number/arithmetic::NumericRatio",
 				"source": "number/arithmetic.el",
-				"line": 1050,
+				"line": 1044,
 				"value_type": null
 			},
 			"NumericTextFormat": {
@@ -491132,25 +491132,25 @@
 			"abs": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 381,
+				"line": 384,
 				"value_type": null
 			},
 			"add": {
 				"id": "number/arithmetic::add~integer",
 				"source": "number/arithmetic.el",
-				"line": 360,
+				"line": 363,
 				"value_type": null
 			},
 			"bit_at": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 937,
+				"line": 931,
 				"value_type": null
 			},
 			"bit_length": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 905,
+				"line": 899,
 				"value_type": null
 			},
 			"canRepresentExactly": {
@@ -491162,7 +491162,7 @@
 			"compare": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 300,
+				"line": 303,
 				"value_type": null
 			},
 			"decimal_text": {
@@ -491174,25 +491174,25 @@
 			"denominator": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 1128,
+				"line": 1135,
 				"value_type": null
 			},
 			"div": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 701,
+				"line": 713,
 				"value_type": null
 			},
 			"divmod": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 693,
+				"line": 705,
 				"value_type": null
 			},
 			"equal": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 312,
+				"line": 315,
 				"value_type": null
 			},
 			"exactInvSqrt": {
@@ -491222,13 +491222,13 @@
 			"gcd": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 810,
+				"line": 804,
 				"value_type": null
 			},
 			"integer": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 191,
+				"line": 190,
 				"value_type": null
 			},
 			"integerValues": {
@@ -491240,43 +491240,43 @@
 			"is_even": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 964,
+				"line": 958,
 				"value_type": null
 			},
 			"is_integer": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 1133,
+				"line": 1140,
 				"value_type": null
 			},
 			"is_odd": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 954,
+				"line": 948,
 				"value_type": null
 			},
 			"mod": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 712,
+				"line": 724,
 				"value_type": null
 			},
 			"mul": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 492,
+				"line": 502,
 				"value_type": null
 			},
 			"neg": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 376,
+				"line": 379,
 				"value_type": null
 			},
 			"numerator": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 1118,
+				"line": 1125,
 				"value_type": null
 			},
 			"parse_integer": {
@@ -491294,13 +491294,13 @@
 			"pow": {
 				"id": "number/arithmetic::pow",
 				"source": "number/arithmetic.el",
-				"line": 838,
+				"line": 832,
 				"value_type": null
 			},
 			"rational": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 1102,
+				"line": 1104,
 				"value_type": null
 			},
 			"roundNumber": {
@@ -491312,19 +491312,19 @@
 			"shift_left": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 983,
+				"line": 977,
 				"value_type": null
 			},
 			"shift_right": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 1005,
+				"line": 999,
 				"value_type": null
 			},
 			"sub": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 371,
+				"line": 374,
 				"value_type": null
 			},
 			"text": {
@@ -491336,13 +491336,13 @@
 			"to_integer": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 205,
+				"line": 208,
 				"value_type": null
 			},
 			"trailing_zeros": {
 				"id": null,
 				"source": "number/arithmetic.el",
-				"line": 919,
+				"line": 913,
 				"value_type": null
 			}
 		},
@@ -595034,7 +595034,7 @@
 		{
 			"name": "NumericInt",
 			"source": "number/arithmetic.el",
-			"line": 114,
+			"line": 113,
 			"signature": "class NumericInt",
 			"id": "number/arithmetic::NumericInt",
 			"initializer": null
@@ -595042,7 +595042,7 @@
 		{
 			"name": "NumericRatio",
 			"source": "number/arithmetic.el",
-			"line": 1050,
+			"line": 1044,
 			"signature": "class NumericRatio",
 			"id": "number/arithmetic::NumericRatio",
 			"initializer": null
@@ -614402,7 +614402,7 @@
 			"anchor": "api-f654e0527b26c15a7d21"
 		}
 	],
-	"source_digest": "f92a391859821c1bea718787a1d35551025bdb5a3e82a191af903434a6cb0c84",
+	"source_digest": "60528eca165cf406f338e7563b1da8301ecbe69ac6a23523487eb8cb143e5d47",
 	"files": [
 		{
 			"path": "agent/shell.el",
@@ -617090,7 +617090,7 @@
 		},
 		{
 			"path": "number/arithmetic.el",
-			"sha256": "31babd6c5fa976c6c886d69b583123833c04e0538fdda8c35d08e88ccea77630"
+			"sha256": "b0c3903c6fcdbc89d9ee2287383b40f39ab447e0a530a1651712f89f734c2ee0"
 		},
 		{
 			"path": "number/decimal-counter.el",
@@ -688392,16 +688392,16 @@
 					"markdown": "```el\nimport { NumericInt, add } from \"el:number/arithmetic.el\"\nlet sum = add(NumericInt(2), NumericInt(3))\nconsole.stdout.writeLine(sum)\n```",
 					"code": "import { NumericInt, add } from \"el:number/arithmetic.el\"\nlet sum = add(NumericInt(2), NumericInt(3))\nconsole.stdout.writeLine(sum)\n",
 					"expected_stdout": null,
-					"source_line": 110,
+					"source_line": 109,
 					"external": [],
 					"verification": "not-run",
 					"id": "number/arithmetic::NumericInt#example-1"
 				}
 			],
 			"source": "number/arithmetic.el",
-			"line": 106,
+			"line": 105,
 			"signature": "export class NumericInt",
-			"declaration_line": 114,
+			"declaration_line": 113,
 			"id": "number/arithmetic::NumericInt",
 			"value_type": null,
 			"owner": null,
@@ -688424,16 +688424,16 @@
 					"markdown": "```el\nlet sum = add(NumericInt(2), NumericInt(3))\n```",
 					"code": "let sum = add(NumericInt(2), NumericInt(3))\n",
 					"expected_stdout": null,
-					"source_line": 358,
+					"source_line": 361,
 					"external": [],
 					"verification": "not-run",
 					"id": "number/arithmetic::add~integer#example-1"
 				}
 			],
 			"source": "number/arithmetic.el",
-			"line": 354,
+			"line": 357,
 			"signature": "@bounded(time: O((left.limbs.count + right.limbs.count)^2), memory: O(left.limbs.count + right.limbs.count))\nexport fn add(left: NumericInt, right: NumericInt): NumericInt",
-			"declaration_line": 360,
+			"declaration_line": 363,
 			"id": "number/arithmetic::add~integer",
 			"value_type": null,
 			"owner": null,
@@ -688491,16 +688491,16 @@
 					"markdown": "```el\nlet cube = pow(NumericInt(2), 3)\n```",
 					"code": "let cube = pow(NumericInt(2), 3)\n",
 					"expected_stdout": null,
-					"source_line": 836,
+					"source_line": 830,
 					"external": [],
 					"verification": "not-run",
 					"id": "number/arithmetic::pow#example-1"
 				}
 			],
 			"source": "number/arithmetic.el",
-			"line": 829,
+			"line": 823,
 			"signature": "@bounded(time: O((n * exponent)^3 * log(exponent)), memory: O(n * exponent))\nexport fn pow(base: NumericInt, exponent: Integer): NumericInt",
-			"declaration_line": 838,
+			"declaration_line": 832,
 			"id": "number/arithmetic::pow",
 			"value_type": null,
 			"owner": null,
@@ -688548,16 +688548,16 @@
 					"markdown": "```el\nimport { NumericInt, compare_magnitude_to_power } from \"el:number/arithmetic.el\"\nlet order = compare_magnitude_to_power(NumericInt(1000), NumericInt(2), NumericInt(10))\nconsole.stdout.writeLine(order)\n```",
 					"code": "import { NumericInt, compare_magnitude_to_power } from \"el:number/arithmetic.el\"\nlet order = compare_magnitude_to_power(NumericInt(1000), NumericInt(2), NumericInt(10))\nconsole.stdout.writeLine(order)\n",
 					"expected_stdout": null,
-					"source_line": 868,
+					"source_line": 862,
 					"external": [],
 					"verification": "not-run",
 					"id": "number/arithmetic::compare_magnitude_to_power#example-1"
 				}
 			],
 			"source": "number/arithmetic.el",
-			"line": 863,
+			"line": 857,
 			"signature": "@bounded(sizes: {p: exponent.limbs.count}, time: O(p * n^3), memory: O(n))\nexport fn compare_magnitude_to_power(value: NumericInt, base: NumericInt, exponent: NumericInt): Integer",
-			"declaration_line": 872,
+			"declaration_line": 866,
 			"id": "number/arithmetic::compare_magnitude_to_power",
 			"value_type": null,
 			"owner": null,
@@ -688608,16 +688608,16 @@
 					"markdown": "```el\nimport { NumericRatio, add } from \"el:number/arithmetic.el\"\nlet sum = add(NumericRatio(1, 2), NumericRatio(1, 3))\nconsole.stdout.writeLine(sum)\n```",
 					"code": "import { NumericRatio, add } from \"el:number/arithmetic.el\"\nlet sum = add(NumericRatio(1, 2), NumericRatio(1, 3))\nconsole.stdout.writeLine(sum)\n",
 					"expected_stdout": null,
-					"source_line": 1046,
+					"source_line": 1040,
 					"external": [],
 					"verification": "not-run",
 					"id": "number/arithmetic::NumericRatio#example-1"
 				}
 			],
 			"source": "number/arithmetic.el",
-			"line": 1041,
+			"line": 1035,
 			"signature": "export class NumericRatio",
-			"declaration_line": 1050,
+			"declaration_line": 1044,
 			"id": "number/arithmetic::NumericRatio",
 			"value_type": null,
 			"owner": null,
@@ -688640,16 +688640,16 @@
 					"markdown": "```el\nlet sum = add(NumericRatio(1, 2), NumericRatio(1, 3))\n```",
 					"code": "let sum = add(NumericRatio(1, 2), NumericRatio(1, 3))\n",
 					"expected_stdout": null,
-					"source_line": 1141,
+					"source_line": 1148,
 					"external": [],
 					"verification": "not-run",
 					"id": "number/arithmetic::add~ratio#example-1"
 				}
 			],
 			"source": "number/arithmetic.el",
-			"line": 1137,
+			"line": 1144,
 			"signature": "@bounded(time: O(n^4), memory: O(n))\nexport fn add(left: NumericRatio, right: NumericRatio): NumericRatio",
-			"declaration_line": 1143,
+			"declaration_line": 1150,
 			"id": "number/arithmetic::add~ratio",
 			"value_type": null,
 			"owner": null,
