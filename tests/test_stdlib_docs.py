@@ -11,17 +11,15 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 from stdlib_docs import DocumentationError, collect, declares_instance, extract, render, write_pages
 
 
-DOCUMENT = '''/// @api increment
+DOCUMENT = '''/// :api increment
 /// Add one.
-/// @param value Input number.
-/// @returns The incremented number.
-/// @example Increment a number
-/// ```el
-/// console.stdout.writeLine(increment(2))
-/// ```
-/// ```text
-/// 3
-/// ```
+/// :param value Input number.
+/// :returns The incremented number.
+/// :example Increment a number
+/// \t:el
+/// \t\tconsole.stdout.writeLine(increment(2))
+/// \t:text
+/// \t\t3
 export fn increment(value: Number): Number => value + 1
 '''
 
@@ -32,26 +30,26 @@ class ExtractionTests(unittest.TestCase):
 			root = Path(directory)
 			stdlib = root / "src/stdlib"
 			stdlib.mkdir(parents=True)
-			(stdlib / "b.el").write_text("/// @api bad\n/*", encoding="utf8")
+			(stdlib / "b.el").write_text("/// :api bad\n/*", encoding="utf8")
 			(stdlib / "a.el").write_text(
-				"/// @api first\n/// Missing example.\nexport fn first() {}\n"
-				+ DOCUMENT.replace("@api increment", "@api second"), encoding="utf8")
+				"/// :api first\n/// Missing example.\nexport fn first() {}\n"
+				+ DOCUMENT.replace(":api increment", ":api second"), encoding="utf8")
 			with self.assertRaises(DocumentationError) as caught:
 				collect(root)
 			self.assertEqual(str(caught.exception).splitlines(), [
-				"a.el:1: each API requires a concrete @example (@api first)",
-				"a.el:4: @api name does not match the following declaration (@api second)",
+				"a.el:1: each API requires a concrete :example (:api first)",
+				"a.el:4: :api name does not match the following declaration (:api second)",
 				"b.el: unterminated block comment",
 			])
 
 	def test_lexical_type_and_owner_metadata(self):
-		variable = DOCUMENT.replace("@api increment", "@api console").replace("export fn increment(value: Number): Number => value + 1", "export const console = ConsoleFacade()")
+		variable = DOCUMENT.replace(":api increment", ":api console").replace("export fn increment(value: Number): Number => value + 1", "export const console = ConsoleFacade()")
 		entry, = extract(variable, "console.el")
 		self.assertEqual(entry["value_type"], "ConsoleFacade")
 		self.assertIsNone(entry["owner"])
 		typed = variable.replace("console = ConsoleFacade()", "console: ConsoleFacade = makeConsole()")
 		self.assertEqual(extract(typed, "console.el")[0]["value_type"], "ConsoleFacade")
-		member = DOCUMENT.replace("@api increment", "@api ConsoleFacade.stdout").replace("export fn increment(value: Number): Number => value + 1", "get stdout(): ConsolePort { return this.output }")
+		member = DOCUMENT.replace(":api increment", ":api ConsoleFacade.stdout").replace("export fn increment(value: Number): Number => value + 1", "get stdout(): ConsolePort { return this.output }")
 		entry, = extract(member, "console.el")
 		self.assertEqual((entry["owner"], entry["return_type"]), ("ConsoleFacade", "ConsolePort"))
 		unknown = variable.replace("ConsoleFacade()", "makeConsole().value")
@@ -64,7 +62,7 @@ class ExtractionTests(unittest.TestCase):
 		self.assertEqual(extract(source, "math.el")[0]["return_type"], "Text")
 
 	def test_initializer_balanced_multiline_and_uncertain(self):
-		prefix = DOCUMENT.replace("@api increment", "@api value").replace("export fn increment(value: Number): Number => value + 1", "export const value = @{\n name: \"a; }\",\n nested: @[1, 2]\n}\n")
+		prefix = DOCUMENT.replace(":api increment", ":api value").replace("export fn increment(value: Number): Number => value + 1", "export const value = @{\n name: \"a; }\",\n nested: @[1, 2]\n}\n")
 		entry, = extract(prefix, "sample.el")
 		self.assertEqual(entry["initializer"], '@{\n name: "a; }",\n nested: @[1, 2]\n}')
 		entry, = extract(prefix.replace('@{\n name: "a; }",\n nested: @[1, 2]\n}', 'make(\n 1, 2\n)'), "sample.el")
@@ -73,14 +71,14 @@ class ExtractionTests(unittest.TestCase):
 		self.assertIsNone(entry["initializer"])
 
 	def test_module_documentation(self):
-		entry, = extract("//! @module Math\n//! Number utilities.\n", "math.el")
+		entry, = extract("//! :module Math\n//! Number utilities.\n", "math.el")
 		self.assertEqual(entry["kind"], "module")
 		self.assertEqual(entry["id"], "math")
 		with self.assertRaisesRegex(DocumentationError, "use //!"):
-			extract("/// @module Math\n/// Number utilities.\n", "math.el")
+			extract("/// :module Math\n/// Number utilities.\n", "math.el")
 
 	def test_module_title_can_stand_alone(self):
-		entry, = extract("//! @module Read text files\n", "reader.el")
+		entry, = extract("//! :module Read text files\n", "reader.el")
 		self.assertEqual(entry["name"], "Read text files")
 		self.assertEqual(entry["sections"][0]["markdown"], "")
 		with self.assertRaisesRegex(DocumentationError, "a description is required"):
@@ -90,18 +88,18 @@ class ExtractionTests(unittest.TestCase):
 		entry, = extract(DOCUMENT, "math.el")
 		self.assertEqual(entry["signature"], "export fn increment(value: Number): Number")
 		self.assertEqual(entry["id"], "math::increment")
-		self.assertEqual(entry["declaration_line"], 12)
+		self.assertEqual(entry["declaration_line"], 10)
 		self.assertEqual(entry["sections"][-1]["expected_stdout"], "3\n")
 		self.assertEqual(entry["sections"][-1]["verification"], "not-run")
 
 	def test_literals_and_ordinary_comments_are_not_documentation(self):
 		for source in [
-			'let text = "/// @api fake"',
-			'let text = ##"\n/// @api fake\n"##',
-			'/*\n/// @api fake\n*/',
-			'let text = `\n/// @api fake\n${`nested ${"text"}`}\n`',
+			'let text = "/// :api fake"',
+			'let text = ##"\n/// :api fake\n"##',
+			'/*\n/// :api fake\n*/',
+			'let text = `\n/// :api fake\n${`nested ${"text"}`}\n`',
 			'export /[///]+/ from "file:./other.el"',
-			'fn f() {} /// @api fake',
+			'fn f() {} /// :api fake',
 		]:
 			with self.subTest(source=source):
 				self.assertEqual(extract(source, "sample.el"), [])
@@ -133,8 +131,8 @@ class ExtractionTests(unittest.TestCase):
 		self.assertNotIn("bounds", entry)
 
 	def test_legacy_complexity_comment_is_no_longer_a_tag(self):
-		source = DOCUMENT.replace("/// Add one.", "/// Add one.\n/// @complexity O(1)")
-		with self.assertRaisesRegex(DocumentationError, "unknown documentation tag @complexity"):
+		source = DOCUMENT.replace("/// Add one.", "/// Add one.\n/// :complexity O(1)")
+		with self.assertRaisesRegex(DocumentationError, "unknown documentation tag :complexity"):
 			extract(source, "sample.el")
 
 	def test_invalid_budget_fields_fail(self):
@@ -153,18 +151,18 @@ class ExtractionTests(unittest.TestCase):
 		self.assertEqual(entry["signature"], "export syntax increment")
 
 	def test_bad_comments_fail_with_location(self):
-		for source in [DOCUMENT.replace("@returns", "@returnz"), DOCUMENT.replace("/// Add one.", "///"), DOCUMENT[:DOCUMENT.index("export fn")], DOCUMENT.replace("/// @api increment", "/// missing marker"), DOCUMENT.replace("/// ```text", "/// ```unknown")]:
+		for source in [DOCUMENT.replace(":returns", ":returnz"), DOCUMENT.replace("/// Add one.", "///"), DOCUMENT[:DOCUMENT.index("export fn")], DOCUMENT.replace("/// :api increment", "/// missing marker"), DOCUMENT.replace("/// \t:text", "/// \t:unknown")]:
 			with self.subTest(source=source), self.assertRaisesRegex(DocumentationError, "math.el:1:"):
 				extract(source, "math.el")
 
 	def test_rejects_misaligned_doc_comment_inside_an_example(self):
 		source = "class Window {\n" + "".join("\t" + line for line in DOCUMENT.splitlines(keepends=True)) + "}\n"
-		source = source.replace("\t/// console.stdout", "/// // @external window: Window\n\t/// console.stdout")
+		source = source.replace("\t/// \t\tconsole.stdout", "/// \t\t// @external window: Window\n\t/// \t\tconsole.stdout")
 		with self.assertRaisesRegex(DocumentationError, r"window.el:8: /// indentation"):
 			extract(source, "window.el")
 
 	def test_misaligned_comment_preserves_earlier_diagnostics(self):
-		source = "/// @api first\n/// Missing example.\nexport fn first() {}\n"
+		source = "/// :api first\n/// Missing example.\nexport fn first() {}\n"
 		source += DOCUMENT.replace("/// Add one.", "\t/// Add one.")
 		with self.assertRaises(DocumentationError) as caught:
 			extract(source, "sample.el")
@@ -178,7 +176,7 @@ class ExtractionTests(unittest.TestCase):
 
 	def test_mismatched_name_is_rejected(self):
 		with self.assertRaisesRegex(DocumentationError, "does not match"):
-			extract(DOCUMENT.replace("@api increment", "@api missing"), "math.el")
+			extract(DOCUMENT.replace(":api increment", ":api missing"), "math.el")
 
 	def test_cannot_bind_across_other_statements(self):
 		for prefix in ('export { x } from "x"\n', 'export x as y from "x"\n', 'other()\n'):
@@ -190,8 +188,8 @@ class ExtractionTests(unittest.TestCase):
 			extract("/*\n" + DOCUMENT, "math.el")
 
 	def test_example_tags_are_literal_inside_fences(self):
-		entry, = extract(DOCUMENT.replace("/// console.stdout", "/// @unknown\n/// console.stdout"), "math.el")
-		self.assertIn("@unknown", entry["sections"][-1]["code"])
+		entry, = extract(DOCUMENT.replace("/// \t\tconsole.stdout", "/// \t\t:unknown\n/// \t\tconsole.stdout"), "math.el")
+		self.assertIn(":unknown", entry["sections"][-1]["code"])
 
 
 class GenerationTests(unittest.TestCase):
@@ -205,7 +203,7 @@ class GenerationTests(unittest.TestCase):
 		self.output = self.root / "docs"
 
 	def write_document(self, name, source, encoding="utf-8"):
-		(self.stdlib / name).write_text(source.rstrip() + "\n\n//! @module Sample\n//! Sample utilities.\n", encoding=encoding)
+		(self.stdlib / name).write_text(source.rstrip() + "\n\n//! :module Sample\n//! Sample utilities.\n", encoding=encoding)
 
 	def test_budget_is_rendered_as_an_unverified_declaration(self):
 		source = DOCUMENT.replace("export fn", "@bounded(time: O(n), sizes: {n: value.count})\nexport fn")
@@ -220,12 +218,12 @@ class GenerationTests(unittest.TestCase):
 
 	def test_documented_members_require_module_documentation(self):
 		(self.stdlib / "math.el").write_text(DOCUMENT, encoding="utf-8")
-		with self.assertRaisesRegex(DocumentationError, r"math.el:1: .*//! @module"):
+		with self.assertRaisesRegex(DocumentationError, r"math.el:1: .*//! :module"):
 			collect(self.root)
 
 	def test_member_example_requires_its_own_instance(self):
-		source = DOCUMENT.replace("@api increment", "@api Window.every").replace("export fn increment(value: Number): Number => value + 1", "fn every() {}")
-		bad = source.replace("console.stdout.writeLine(increment(2))", "// @external window: Window\n/// window.every()")
+		source = DOCUMENT.replace(":api increment", ":api Window.every").replace("export fn increment(value: Number): Number => value + 1", "fn every() {}")
+		bad = source.replace("console.stdout.writeLine(increment(2))", "// @external window: Window\n/// \t\twindow.every()")
 		owner = "export class Window {\n"
 		make_class = lambda doc: owner + "".join("\t" + line for line in doc.splitlines(keepends=True)) + "}\n"
 		self.write_document("math.el", make_class(bad))
@@ -251,12 +249,12 @@ class GenerationTests(unittest.TestCase):
 		self.assertTrue(declares_instance('console.info("task.done")', "ConsoleLevelPort", hints, "operator"))
 
 	def test_member_inherits_class_example_with_inferred_factory_result(self):
-		owner = DOCUMENT.replace("@api increment", "@api Window")
+		owner = DOCUMENT.replace(":api increment", ":api Window")
 		owner = owner.replace("console.stdout.writeLine(increment(2))", "let setupWindow = openWindow()")
 		owner = owner[:owner.index("export fn")]
-		factory = DOCUMENT.replace("@api increment", "@api openWindow")
+		factory = DOCUMENT.replace(":api increment", ":api openWindow")
 		factory = factory.replace("export fn increment(value: Number): Number => value + 1", "export fn openWindow() => createWindow()")
-		member = DOCUMENT.replace("@api increment", "@api Window.every")
+		member = DOCUMENT.replace(":api increment", ":api Window.every")
 		member = member.replace("console.stdout.writeLine(increment(2))", "setupWindow.every()")
 		member = member.replace("export fn increment(value: Number): Number => value + 1", "fn every() {}")
 		indented = "".join("\t" + line for line in member.splitlines(keepends=True))
@@ -267,9 +265,9 @@ class GenerationTests(unittest.TestCase):
 		self.assertEqual(entry["return_type"], "Window")
 
 	def test_example_uses_local_export_return_and_specialized_constructor(self):
-		owner = DOCUMENT.replace("@api increment", "@api Window")
+		owner = DOCUMENT.replace(":api increment", ":api Window")
 		owner = owner[:owner.index("export fn")].replace("console.stdout.writeLine(increment(2))", "let setupWindow = showWindow()")
-		member = DOCUMENT.replace("@api increment", "@api Window.every")
+		member = DOCUMENT.replace(":api increment", ":api Window.every")
 		member = member.replace("console.stdout.writeLine(increment(2))", "setupWindow.every()")
 		member = member.replace("export fn increment(value: Number): Number => value + 1", "fn every() {}")
 		indented = "".join("\t" + line for line in member.splitlines(keepends=True))
@@ -279,10 +277,10 @@ class GenerationTests(unittest.TestCase):
 		self.assertTrue(declares_instance('let Dense = Tensor<element: Number>\nlet matrix = Dense(@[2, 2], @[1, 2, 3, 4])', "Tensor"))
 
 	def test_example_infers_receiver_through_annotated_member_chain(self):
-		owner = DOCUMENT.replace("@api increment", "@api Window")
+		owner = DOCUMENT.replace(":api increment", ":api Window")
 		owner = owner[:owner.index("export fn")].replace("console.stdout.writeLine(increment(2))",
-			"// @external factory: Builder\n/// let window = factory.prepare().open()")
-		member = DOCUMENT.replace("@api increment", "@api Window.every")
+			"// @external factory: Builder\n/// \t\tlet window = factory.prepare().open()")
+		member = DOCUMENT.replace(":api increment", ":api Window.every")
 		member = member.replace("console.stdout.writeLine(increment(2))", "window.every()")
 		member = member.replace("export fn increment(value: Number): Number => value + 1", "fn every() {}")
 		indented = "".join("\t" + line for line in member.splitlines(keepends=True))
@@ -310,7 +308,7 @@ class GenerationTests(unittest.TestCase):
 		self.assertIsNone(items["mystery"]["id"])
 		self.assertIsNone(items["cycle"]["source"])
 		page = render(model)["environment.md"]
-		self.assertIn("[math.el:12](modules/math.md#api-", page)
+		self.assertIn("[math.el:10](modules/math.md#api-", page)
 		self.assertIn("`count`", page)
 		html = markdown.markdown(page, extensions=["tables"])
 		self.assertIn("</table>\n<h2>M</h2>", html)
@@ -431,8 +429,8 @@ class GenerationTests(unittest.TestCase):
 		self.assertTrue(all(binding["id"] is None for binding in bindings.values()))
 
 	def test_overload_family_anchor_and_member_overview(self):
-		one = DOCUMENT.replace("@api increment", "@api Widget.increment~one")
-		two = DOCUMENT.replace("@api increment", "@api Widget.increment~two")
+		one = DOCUMENT.replace(":api increment", ":api Widget.increment~one")
+		two = DOCUMENT.replace(":api increment", ":api Widget.increment~two")
 		self.write_document("math.el", one + two)
 		model = collect(self.root)
 		page = render(model)["modules/math.md"]
@@ -442,10 +440,10 @@ class GenerationTests(unittest.TestCase):
 		self.assertEqual(page.count(f'<span id="{anchor("math::Widget.increment")}"></span>'), 1)
 
 	def test_render_initializer_and_link_unique_types(self):
-		doc = DOCUMENT.replace("@api increment", "@api Widget").replace("export fn increment(value: Number): Number => value + 1", "export class Widget {}")
-		value = DOCUMENT.replace("@api increment", "@api thing").replace("export fn increment(value: Number): Number => value + 1", "export const thing = Widget()")
-		member = DOCUMENT.replace("@api increment", "@api Widget.child").replace("export fn increment(value: Number): Number => value + 1", "get child(): Widget { return this }")
-		member = member.replace("console.stdout.writeLine(increment(2))", "let widget = Widget()\n/// widget.child")
+		doc = DOCUMENT.replace(":api increment", ":api Widget").replace("export fn increment(value: Number): Number => value + 1", "export class Widget {}")
+		value = DOCUMENT.replace(":api increment", ":api thing").replace("export fn increment(value: Number): Number => value + 1", "export const thing = Widget()")
+		member = DOCUMENT.replace(":api increment", ":api Widget.child").replace("export fn increment(value: Number): Number => value + 1", "get child(): Widget { return this }")
+		member = member.replace("console.stdout.writeLine(increment(2))", "let widget = Widget()\n/// \t\twidget.child")
 		self.write_document("math.el", doc + value + member, encoding="utf-8")
 		model = collect(self.root)
 		page = render(model)["modules/math.md"]
@@ -482,8 +480,8 @@ class GenerationTests(unittest.TestCase):
 		self.assertIn("let Bool: type = t_t | f_t", render(model)["types.md"])
 
 	def test_lexical_factory_and_value_parameters_and_local_alias(self):
-		doc = DOCUMENT.replace("@api increment", "@api Box.item").replace("export fn increment(value: Number): Number => value + 1", "fn item(start: Number, end: Number): Entry<element: element, size: end - start> { return value }")
-		doc = doc.replace("console.stdout.writeLine(increment(2))", "let box = Box<element: type>()\n/// box.item(0, 1)")
+		doc = DOCUMENT.replace(":api increment", ":api Box.item").replace("export fn increment(value: Number): Number => value + 1", "fn item(start: Number, end: Number): Entry<element: element, size: end - start> { return value }")
+		doc = doc.replace("console.stdout.writeLine(increment(2))", "let box = Box<element: type>()\n/// \t\tbox.item(0, 1)")
 		self.write_document("math.el", 'export fn Box(element: type): type {\n let Entry: type = element\n class BoxValue {\n' + doc + '}\n}\n')
 		model = collect(self.root)
 		entry = next(e for e in model["entries"] if e["name"] == "Box.item")
@@ -562,13 +560,13 @@ class GenerationTests(unittest.TestCase):
 		self.write_document("math.el", DOCUMENT + DOCUMENT)
 		with self.assertRaisesRegex(DocumentationError, "duplicate"):
 			collect(self.root)
-		self.write_document("math.el", DOCUMENT.replace("/// @param", "/// @see missing::symbol\n/// @param"))
-		with self.assertRaisesRegex(DocumentationError, "unknown @see"):
+		self.write_document("math.el", DOCUMENT.replace("/// :param", "/// :see missing::symbol\n/// :param"))
+		with self.assertRaisesRegex(DocumentationError, "unknown :see"):
 			collect(self.root)
 
 	def test_cross_module_reference_and_overload(self):
 		(self.stdlib / "nested").mkdir()
-		self.write_document("nested/other.el", DOCUMENT.replace("@api increment", "@api increment~number").replace("/// @param", "/// @see math::increment\n/// @param"))
+		self.write_document("nested/other.el", DOCUMENT.replace(":api increment", ":api increment~number").replace("/// :param", "/// :see math::increment\n/// :param"))
 		model = collect(self.root)
 		self.assertEqual(model["coverage"]["documented_apis"], 2)
 		page = render(model)["modules/nested/other.md"]
@@ -577,7 +575,7 @@ class GenerationTests(unittest.TestCase):
 	def test_github_source_links(self):
 		model = collect(self.root)
 		page = render(model)["modules/math.md"]
-		self.assertIn("[在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/math.el#L12)", page)
+		self.assertIn("[在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/math.el#L10)", page)
 		page = render(model, "https://github.com/example/el/blob/review/src/stdlib/")["modules/math.md"]
 		self.assertIn("https://github.com/example/el/blob/review/src/stdlib/math.el", page)
 
@@ -593,7 +591,7 @@ class GenerationTests(unittest.TestCase):
 
 	def test_reference_indexes_link_to_exact_symbol_and_group(self):
 		(self.stdlib / "nested").mkdir()
-		self.write_document("nested/other.el", DOCUMENT.replace("@api increment", "@api increment~number"))
+		self.write_document("nested/other.el", DOCUMENT.replace(":api increment", ":api increment~number"))
 		pages = render(collect(self.root))
 		self.assertIn("[root](categories/root.md)", pages["index.md"])
 		self.assertIn("[nested](categories/nested.md)", pages["index.md"])

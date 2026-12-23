@@ -149,19 +149,19 @@ def signature(source, stream, start):
 	while position < len(stream) and stream[position][0] == "space":
 		position += 1
 	if position == len(stream):
-		raise DocumentationError("@api must precede a declaration")
+		raise DocumentationError(":api must precede a declaration")
 	first = stream[position][2]
 	if stream[position][1] not in DECLARATIONS | {"@", "export", "static", "virtual", "override", "implicit"}:
-		raise DocumentationError("@api must immediately precede a supported declaration")
+		raise DocumentationError(":api must immediately precede a supported declaration")
 	depth = []
 	seen_declaration = False
 	for index in range(position, len(stream)):
 		kind, text, begin, end = stream[index]
 		if kind in ("doc", "comment"):
-			raise DocumentationError("place @api directly before its declaration, including attributes")
+			raise DocumentationError("place :api directly before its declaration, including attributes")
 		if kind == "code":
 			if text in ("import", "from", "{") and not depth and not seen_declaration:
-				raise DocumentationError("@api cannot bind across an import or re-export")
+				raise DocumentationError(":api cannot bind across an import or re-export")
 			if text in DECLARATIONS and not depth:
 				seen_declaration = True
 			if text in ("{", "=", ";") and not depth and seen_declaration:
@@ -173,7 +173,7 @@ def signature(source, stream, start):
 					raise DocumentationError("unbalanced declaration")
 		if kind == "space" and "\n" in text and seen_declaration and not depth:
 			return source[first:begin].strip(), source.count("\n", 0, first) + 1
-	raise DocumentationError("unsupported or incomplete declaration after @api")
+	raise DocumentationError("unsupported or incomplete declaration after :api")
 
 
 def initializer_expression(sig, source, line, name):
@@ -712,49 +712,111 @@ def example_externals(code):
 	return declared
 
 
+def _common_indent(lines):
+	common = None
+	for line in lines:
+		if not line.strip():
+			continue
+		indent = line[:len(line) - len(line.lstrip(" \t"))]
+		if common is None:
+			common = indent
+		else:
+			limit = 0
+			while limit < len(common) and limit < len(indent) and common[limit] == indent[limit]:
+				limit += 1
+			common = common[:limit]
+	return common or ""
+
+
+def _parse_example_blocks(raw_lines, body_line):
+	blocks = []
+	i = 0
+	n = len(raw_lines)
+	while i < n:
+		line = raw_lines[i]
+		header = re.fullmatch(r"([ \t]*):([a-z][a-z0-9_-]*)[ \t]*", line)
+		if not header:
+			i += 1
+			continue
+		base_indent, kind = header[1], header[2]
+		i += 1
+		block_lines = []
+		first_code_line = None
+		while i < n:
+			cur = raw_lines[i]
+			if not cur.strip():
+				block_lines.append("")
+				i += 1
+				continue
+			cur_indent = cur[:len(cur) - len(cur.lstrip(" \t"))]
+			if len(cur_indent) > len(base_indent) and cur_indent.startswith(base_indent):
+				if first_code_line is None:
+					first_code_line = body_line + i
+				block_lines.append(cur)
+				i += 1
+				continue
+			break
+		while block_lines and not block_lines[-1].strip():
+			block_lines.pop()
+		while block_lines and not block_lines[0].strip():
+			block_lines.pop(0)
+		inner = _common_indent(block_lines)
+		code_lines = [cl[len(inner):] if cl.startswith(inner) else cl for cl in block_lines]
+		code = ("\n".join(code_lines) + "\n") if code_lines else ""
+		blocks.append((kind, code, first_code_line or (body_line + i)))
+	return blocks
+
+
 def parse_comment(lines, first_line):
-	first = re.fullmatch(r"@(module|api)\s+(.+)", lines[0])
+	first = re.fullmatch(r":(module|api)\s+(.+)", lines[0])
 	if not first:
-		raise DocumentationError("documentation starts with @module title or @api name")
+		raise DocumentationError("documentation starts with :module title or :api name")
 	kind, name = first.groups()
 	if kind == "api" and not re.fullmatch(r"[^\s/\\:#]+(?:~[\w-]+)?", name):
 		raise DocumentationError("invalid API name; use a qualified name and optional ~overload label")
 	sections = [{"tag": "description", "value": "", "lines": [], "body_line": first_line + 1}]
-	fence = None
+	verb_indent = None
 	for offset, line in enumerate(lines[1:], 1):
-		marker = re.match(r"^(`{3,}|~{3,})(.*)$", line)
-		if marker:
-			if fence is None:
-				fence = marker[1]
-			elif marker[1][0] == fence[0] and len(marker[1]) >= len(fence) and not marker[2].strip():
-				fence = None
-		if line.startswith("@") and fence is None:
+		if verb_indent is not None:
+			if not line.strip():
+				sections[-1]["lines"].append(line)
+				continue
+			cur_indent = line[:len(line) - len(line.lstrip(" \t"))]
+			if len(cur_indent) > len(verb_indent) and cur_indent.startswith(verb_indent):
+				sections[-1]["lines"].append(line)
+				continue
+			verb_indent = None
+		verb_header = re.fullmatch(r"([ \t]*):(el|els|esh|eol|text|math|flow)[ \t]*", line)
+		if verb_header:
+			verb_indent = verb_header[1]
+			sections[-1]["lines"].append(line)
+			continue
+		if line.startswith(":"):
 			tag, _, value = line[1:].partition(" ")
 			if tag not in ("param", "returns", "throws", "note", "example", "see"):
-				raise DocumentationError(f"unknown documentation tag @{tag}")
+				raise DocumentationError(f"unknown documentation tag :{tag}")
 			if not value.strip():
-				raise DocumentationError(f"@{tag} requires text")
+				raise DocumentationError(f":{tag} requires text")
 			sections.append({"tag": tag, "value": value.strip(), "lines": [], "body_line": first_line + offset + 1})
 		else:
 			sections[-1]["lines"].append(line)
-	if fence:
-		raise DocumentationError("unclosed Markdown fence")
 	for section in sections:
-		body = "\n".join(section.pop("lines"))
+		raw_lines = section.pop("lines")
+		body = "\n".join(raw_lines)
 		body_line = section.pop("body_line")
 		section["markdown"] = body.strip()
 		if section["tag"] == "example":
-			blocks = list(re.finditer(r"^```([^\n]*)\n(.*?)^```[ \t]*$", body, re.M | re.S))
-			if [block[1] for block in blocks] not in (["el"], ["el", "text"]):
-				raise DocumentationError("@example requires one ```el block and an optional ```text expected-output block")
-			code = blocks[0][2]
-			source_line = body_line + body.count("\n", 0, blocks[0].start(2))
-			section.update(code=code, expected_stdout=blocks[1][2] if len(blocks) == 2 else None,
+			blocks = _parse_example_blocks(raw_lines, body_line)
+			if blocks is None or [block[0] for block in blocks] not in (["el"], ["el", "text"]):
+				raise DocumentationError(":example requires one :el block and an optional :text expected-output block")
+			code = blocks[0][1]
+			source_line = blocks[0][2]
+			section.update(code=code, expected_stdout=blocks[1][1] if len(blocks) == 2 else None,
 				source_line=source_line, external=example_externals(code), verification="not-run")
 	if kind == "api" and not sections[0]["markdown"]:
 		raise DocumentationError("a description is required")
 	if kind == "api" and not any(section["tag"] == "example" for section in sections):
-		raise DocumentationError("each API requires a concrete @example")
+		raise DocumentationError("each API requires a concrete :example")
 	return {"kind": kind, "name": name, "sections": sections}
 
 
@@ -870,7 +932,7 @@ def extract(source, path):
 			index += 2
 		# Only explicitly tagged groups publish API entries. Plain declaration
 		# documentation still belongs to EL, even without a website entry.
-		if not any(line_text.lstrip().startswith("@") for line_text in lines):
+		if not any(re.match(r"^[ \t]*:[a-z]+(?=[ \t]|$)", line_text) for line_text in lines):
 			continue
 		try:
 			entry = parse_comment(lines, line)
@@ -884,7 +946,7 @@ def extract(source, path):
 					raise DocumentationError("/// indentation must match its declaration")
 				declared = re.search(r"\b(?:fn|class|interface|let|const|get|set|syntax|enum|data)\s+(\w+)", entry["signature"])
 				if declared and declared[1] != entry["name"].split("~")[0].split(".")[-1]:
-					raise DocumentationError("@api name does not match the following declaration")
+					raise DocumentationError(":api name does not match the following declaration")
 				entry["id"] = path.removesuffix(".el") + "::" + entry["name"]
 				entry.update(declaration_metadata(entry["signature"], source, entry["declaration_line"], entry["name"]))
 				bounds = declared_bounds(entry["signature"])
@@ -1267,7 +1329,7 @@ def validate_module_docs(entries):
 			missing.setdefault(entry["source"], entry["line"])
 	if missing:
 		raise DocumentationError("\n".join(
-			f"{path}:{line}: documented API requires a //! @module comment"
+			f"{path}:{line}: documented API requires a //! :module comment"
 			for path, line in missing.items()))
 
 
@@ -1299,7 +1361,7 @@ def collect(root):
 	for entry in entries:
 		for section in entry["sections"]:
 			if section["tag"] == "see" and section["value"] not in identities:
-				raise DocumentationError(f"{entry['source']}:{entry['line']}: unknown @see {section['value']}")
+				raise DocumentationError(f"{entry['source']}:{entry['line']}: unknown :see {section['value']}")
 	documented = {entry['source'] for entry in entries}
 	digest = hashlib.sha256(json.dumps(files, ensure_ascii=False, separators=(",", ":")).encode()).hexdigest()
 	environment, exports = prelude_environment(sources, entries)
