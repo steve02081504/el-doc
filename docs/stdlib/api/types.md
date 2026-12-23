@@ -55983,7 +55983,7 @@ class NumericInt
 
 ## NumericRatio · number/arithmetic.el {#api-5d824c7b2238be4ee74d}
 
-[源码 number/arithmetic.el:1030](https://github.com/steve02081504/el/blob/master/src/stdlib/number/arithmetic.el#L1030)
+[源码 number/arithmetic.el:1050](https://github.com/steve02081504/el/blob/master/src/stdlib/number/arithmetic.el#L1050)
 
 ```el-signature
 class NumericRatio

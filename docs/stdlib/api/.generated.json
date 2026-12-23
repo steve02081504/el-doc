@@ -62,8 +62,8 @@
 	"categories/user-interface.md": "6bdb272d46b10b2dbb14066cd8c1ec242edd48e12100cceb5bedf0e6dbe36446",
 	"modules.md": "4317310b405941445d1eb88901065117e07fc1df708c80bbd71a7cb64d398750",
 	"symbols.md": "bc669ba34265943c2fe2c0c261855cc7a97cc491a3b8a85aa391d11e099541c2",
-	"environment.md": "939d2e06b4101ab71c48d3fad08d29debfa7b4685607cb274171d836f1228a65",
-	"types.md": "cc08752becac5f8d9d12288fc0e1ed0b561ac67eb35c9742d1566f2a212720bb",
+	"environment.md": "1416703313cff8bacf83a3a55c52d805270fb79f967c8fef66fa1b1cdc92fbb2",
+	"types.md": "5ea0cd5adbf79fea42dc24301255d2efbc1cb28a037e107d6c24a6bbaa403d36",
 	"modules/agent/shell.md": "980ab60b603e8490a1763fdb56c36968d36d1444ebc90903507ae4a975f8935f",
 	"modules/archives/binary.md": "d37743414fdb593915d4c22b08da90830ca74c16c52ab2e53e1c9eae7da03015",
 	"modules/archives/codec.md": "00c2592a29f77276028175dc0ef4d1cac86a076ace13a7dcbd0a69cfafaa29cd",
@@ -735,7 +735,7 @@
 	"modules/neural-networks/text/index.md": "2a471e0cdeb6770e8d1d9667212b9f4f1aebd5ce8ff83e9c0b23b03830779891",
 	"modules/neural-networks/text/package.md": "6cc60533569f73c6c2e17da4c1f160ee67391ca78b16f619ced6d2d10609806d",
 	"modules/neural-networks/text/tokenizer.md": "2da005e708d1fb21956326da1cd3b58432dabc050850361504307b67cdb36576",
-	"modules/number/arithmetic.md": "7b49adbc17206c4a5349022f43a890e3d9ffa1f233a8a17d2fba9fb2d443f40f",
+	"modules/number/arithmetic.md": "9543de385ea734b853ed72862fdb6a37157607c466c9aedfe39a4cabae20f3da",
 	"modules/number/decimal-counter.md": "c01c16cf11a1bd4654d850a05e77fa6478a6de7a23ad8f13503d5fda8b4d6c21",
 	"modules/number/dit-float.md": "512752afd1af7b5d5717d43c8862902af72caa0bbd7393cbe24709f4efcf270a",
 	"modules/number/dit-int.md": "771a64cd8392b0dc71f2990d9a09a254267a0ac3e9b1a69ee27f49643ce76a01",
@@ -1007,5 +1007,5 @@
 	"modules/user-interface/virtual-table.md": "feb66982ec1388d3464a09a667b4bb4e64b15fbdec4d9225da50b011d6e627ec",
 	"modules/user-interface/window.md": "54467f62a07b5b6f2d7bf179a623c4da16f83532026ec319dab0fe6117f8ad3e",
 	"index.md": "bc56ecc68e5fda0feddfee4b18c131a472481376e7195f8f7c4564d21e45d703",
-	"api.json": "94b14b632799a188e6b1c5d24e1b8ae5c51ae2a8b8377fb1a102142ea312ffd5"
+	"api.json": "009710a0a59903c886941cac28e72ad7ae2266232def282f3ff99378b24135d2"
 }
