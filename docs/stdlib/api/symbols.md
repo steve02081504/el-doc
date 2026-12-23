@@ -22,6 +22,7 @@
 | [Aabb3D.volume](modules/geometry/aabb-3d.md#api-54b9a21431235805e0e5) | `geometry/aabb-3d.el` |
 | [abi](modules/foreign-functions/abi.md#api-3fe30725f2369ae272d6) | `foreign-functions/abi.el` |
 | [AbiTarget](modules/foreign-functions/target-facts.md#api-ad1bc7df9299595e64c8) | `foreign-functions/target-facts.el` |
+| [abs](modules/mathematics/functions/discrete.md#api-a1ae2e4abe9a17a52ef6) | `mathematics/functions/discrete.el` |
 | [acceleration](modules/physics/mechanics.md#api-9d7415d27b0457c5abb2) | `physics/mechanics.el` |
 | [acre](modules/units/everyday.md#api-615258a2a73c66ae2c3d) | `units/everyday.el` |
 | [ActivityOwner](modules/concurrency/scheduling/runtime.md#api-0aeed0c5e2867bb52c6f) | `concurrency/scheduling/runtime.el` |
@@ -562,6 +563,7 @@
 | [DitSet.rotateRight](modules/collections/sets/dit-set.md#api-5e7bb9d8fb8dbd3d8cfa) | `collections/sets/dit-set.el` |
 | [DitSet.toNumber](modules/collections/sets/dit-set.md#api-282ea6306ccd98aa7377) | `collections/sets/dit-set.el` |
 | [DitWriter](modules/streams/dit-stream.md#api-5c4c114e1c952f5feb45) | `streams/dit-stream.el` |
+| [divmod](modules/mathematics/functions/discrete.md#api-f352d56d4c097d7eb79a) | `mathematics/functions/discrete.el` |
 | [DocumentValue](modules/formats/document-value.md#api-74045a5bdca44d96bfa0) | `formats/document-value.el` |
 | [dyadicGridHeight](modules/mathematics/geometry/tensors/dyadic.md#api-150df5479594559db3ac) | `mathematics/geometry/tensors/dyadic.el` |
 | [DyadicScale](modules/mathematics/geometry/tensors/dyadic.md#api-baabd9ea4f97505e670d) | `mathematics/geometry/tensors/dyadic.el` |
@@ -739,6 +741,7 @@
 | [GameWindowTickInput.sample](modules/game/tick-window.md#api-a30231b5c68d1fa08152) | `game/tick-window.el` |
 | [gc_collect](modules/memory/garbage-collection/control.md#api-bdf0742f458e829fd507) | `memory/garbage-collection/control.el` |
 | [gc_set_threshold](modules/memory/garbage-collection/control.md#api-effad26c1ab2c1ab2a07) | `memory/garbage-collection/control.el` |
+| [gcd](modules/mathematics/functions/discrete.md#api-9f02b3e09b2061064702) | `mathematics/functions/discrete.el` |
 | [gd](modules/units/dits.md#api-8b6ac4d36e9109a0c660) | `units/dits.el` |
 | [generateSeed](modules/random/seed.md#api-36d3ff723851611bfabb) | `random/seed.el` |
 | [generateText](modules/neural-networks/text/index.md#api-4cef645bf57c84498b12) | `neural-networks/text/index.el` |
@@ -876,7 +879,9 @@
 | [intro_sort](modules/collections/sorting/comparison.md#api-25406c1973ccd1e25d1e) | `collections/sorting/comparison.el` |
 | [invsqrt](modules/mathematics/functions/elementary.md#api-4e1a959a7cda2737d9b7) | `mathematics/functions/elementary.el` |
 | [invsqrt~interval](modules/mathematics/functions/elementary.md#api-16c53583ac27f70fe2c1) | `mathematics/functions/elementary.el` |
+| [is_even](modules/mathematics/functions/discrete.md#api-b1c151da32247d230edd) | `mathematics/functions/discrete.el` |
 | [is_lower_hex](modules/text/encoding/hex.md#api-d17f8da2721364f97183) | `text/encoding/hex.el` |
+| [is_odd](modules/mathematics/functions/discrete.md#api-f356bdc35f869e0f6ca1) | `mathematics/functions/discrete.el` |
 | [isDirectory](modules/filesystem/paths.md#api-6a013b01284325ed3fda) | `filesystem/paths.el` |
 | [isValidWikiRelativePath](modules/tools/wiki/path-validation.md#api-7d1b2e9c5f370ba66595) | `tools/wiki/path-validation.el` |
 | [isWikiControlOrSpace](modules/tools/wiki/path-validation.md#api-4817578926c0fba5ebef) | `tools/wiki/path-validation.el` |
@@ -1004,6 +1009,7 @@
 | [mldsa65_available](modules/cryptography/mldsa65.md#api-2432b08a209e23a8b3a5) | `cryptography/mldsa65.el` |
 | [mldsa65_verify](modules/cryptography/mldsa65.md#api-b07a6c454bf3d1ac777e) | `cryptography/mldsa65.el` |
 | [Mldsa65SigningKey](modules/cryptography/mldsa65.md#api-72ab4aad9e9bdcfbeb69) | `cryptography/mldsa65.el` |
+| [mod](modules/mathematics/functions/discrete.md#api-454eafdf574902cd4718) | `mathematics/functions/discrete.el` |
 | [molarGasConstant](modules/units/constants.md#api-030bb23bbb4fb15123d1) | `units/constants.el` |
 | [mole](modules/units/builtins.md#api-8f71df0717e044ed6fc1) | `units/builtins.el` |
 | [monthDays](modules/time/calendar.md#api-e4a535b45fe088abf757) | `time/calendar.el` |

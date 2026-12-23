@@ -459,10 +459,30 @@
 		{
 			"name": "abs",
 			"id": null,
-			"source": "number/arithmetic.el",
-			"line": 380,
-			"signature": "export fn abs(value: NumericInt): NumericInt\nexport fn abs(value: NumericRatio): NumericRatio",
-			"value_type": null
+			"source": null,
+			"line": null,
+			"signature": null,
+			"value_type": null,
+			"function_sources": [
+				{
+					"id": "mathematics/functions/discrete::abs",
+					"source": "mathematics/functions/discrete.el",
+					"line": 23,
+					"signatures": [
+						"export fn abs(value)"
+					]
+				},
+				{
+					"id": null,
+					"source": "number/arithmetic.el",
+					"line": 380,
+					"signatures": [
+						"export fn abs(value: NumericInt): NumericInt",
+						"export fn abs(value: NumericRatio): NumericRatio"
+					]
+				}
+			],
+			"documented": true
 		},
 		{
 			"name": "abs64",
@@ -670,7 +690,35 @@
 			"source": null,
 			"line": null,
 			"signature": null,
-			"value_type": null
+			"value_type": null,
+			"function_sources": [
+				{
+					"id": null,
+					"source": "desktop-automation/desktop.el",
+					"line": 30,
+					"signatures": [
+						"export fn activeDesktopWindow(): DesktopWindow | nil_t",
+						"export fn activeDesktopWindow(): DesktopWindow | nil_t"
+					]
+				},
+				{
+					"id": null,
+					"source": "desktop-automation/platform/macos-window.el",
+					"line": 751,
+					"signatures": [
+						"export fn activeDesktopWindow(): DesktopWindow | nil_t"
+					]
+				},
+				{
+					"id": null,
+					"source": "desktop-automation/platform/windows-window.el",
+					"line": 1249,
+					"signatures": [
+						"export fn activeDesktopWindow(): DesktopWindow | nil_t"
+					]
+				}
+			],
+			"documented": false
 		},
 		{
 			"name": "ActivityAction",
@@ -2460,7 +2508,7 @@
 			"name": "arccos",
 			"id": null,
 			"source": "mathematics/functions/elementary.el",
-			"line": 245,
+			"line": 237,
 			"signature": "export fn arccos(value)\nexport fn arccos(value, epsilon): Interval",
 			"value_type": null
 		},
@@ -2468,7 +2516,7 @@
 			"name": "arccot",
 			"id": null,
 			"source": "mathematics/functions/elementary.el",
-			"line": 269,
+			"line": 261,
 			"signature": "export fn arccot(value)\nexport fn arccot(value, epsilon): Interval",
 			"value_type": null
 		},
@@ -2476,7 +2524,7 @@
 			"name": "arccsc",
 			"id": null,
 			"source": "mathematics/functions/elementary.el",
-			"line": 293,
+			"line": 285,
 			"signature": "export fn arccsc(value)\nexport fn arccsc(value, epsilon): Interval",
 			"value_type": null
 		},
@@ -2556,7 +2604,7 @@
 			"name": "arcsec",
 			"id": null,
 			"source": "mathematics/functions/elementary.el",
-			"line": 279,
+			"line": 271,
 			"signature": "export fn arcsec(value)\nexport fn arcsec(value, epsilon): Interval",
 			"value_type": null
 		},
@@ -2564,7 +2612,7 @@
 			"name": "arcsin",
 			"id": null,
 			"source": "mathematics/functions/elementary.el",
-			"line": 231,
+			"line": 223,
 			"signature": "export fn arcsin(value)\nexport fn arcsin(value, epsilon): Interval",
 			"value_type": null
 		},
@@ -2572,7 +2620,7 @@
 			"name": "arctan",
 			"id": null,
 			"source": "mathematics/functions/elementary.el",
-			"line": 259,
+			"line": 251,
 			"signature": "export fn arctan(value)\nexport fn arctan(value, epsilon): Interval",
 			"value_type": null
 		},
@@ -2930,11 +2978,32 @@
 		},
 		{
 			"name": "assign",
-			"id": "language/contracts::assign",
-			"source": "language/contracts.el",
-			"line": 16,
-			"signature": "export @builtin:khaz:attribute:assign fn assign()",
-			"value_type": null
+			"id": null,
+			"source": null,
+			"line": null,
+			"signature": null,
+			"value_type": null,
+			"function_sources": [
+				{
+					"id": "language/contracts::assign",
+					"source": "language/contracts.el",
+					"line": 16,
+					"signatures": [
+						"export @builtin:khaz:attribute:assign fn assign()"
+					]
+				},
+				{
+					"id": null,
+					"source": "language/objects.el",
+					"line": 63,
+					"signatures": [
+						"export fn assign(target, ...sources)",
+						"export fn assign(rvalue target, ...sources)",
+						"export fn assign(target: Area, ...sources)"
+					]
+				}
+			],
+			"documented": true
 		},
 		{
 			"name": "assignFields",
@@ -3822,7 +3891,52 @@
 			"source": null,
 			"line": null,
 			"signature": null,
-			"value_type": null
+			"value_type": null,
+			"function_sources": [
+				{
+					"id": null,
+					"source": "collections/batch/array-domain.el",
+					"line": 31,
+					"signatures": [
+						"export fn batchDomain(value: Array)"
+					]
+				},
+				{
+					"id": null,
+					"source": "collections/batch/domain-types.el",
+					"line": 26,
+					"signatures": [
+						"export fn batchDomain(value)",
+						"export fn batchDomain(value: Text)"
+					]
+				},
+				{
+					"id": null,
+					"source": "collections/batch/map-domain.el",
+					"line": 50,
+					"signatures": [
+						"export fn batchDomain<key: type, value: type>(source: Map<key: key, value: value>)"
+					]
+				},
+				{
+					"id": null,
+					"source": "collections/batch/object-domain.el",
+					"line": 51,
+					"signatures": [
+						"export fn batchDomain(borrow value: DynamicObject)"
+					]
+				},
+				{
+					"id": null,
+					"source": "numerical-computing/batch-domain.el",
+					"line": 12,
+					"signatures": [
+						"export fn batchDomain<element: type>(borrow value: Tensor<element: element>)",
+						"export fn batchDomain<element: type, precision: DevicePrecision>(borrow value: DeviceTensor<element: element, precision: precision>)"
+					]
+				}
+			],
+			"documented": false
 		},
 		{
 			"name": "batchedCholesky",
@@ -4750,7 +4864,26 @@
 			"source": null,
 			"line": null,
 			"signature": null,
-			"value_type": null
+			"value_type": null,
+			"function_sources": [
+				{
+					"id": null,
+					"source": "concurrency/internal/native-blocking.el",
+					"line": 8,
+					"signatures": [
+						"export fn blockingCall(entry, packet: ptr)"
+					]
+				},
+				{
+					"id": null,
+					"source": "language/contracts.el",
+					"line": 72,
+					"signatures": [
+						"export @builtin:khaz:attribute:foreign:blocking fn blockingCall()"
+					]
+				}
+			],
+			"documented": false
 		},
 		{
 			"name": "BlockingPoolClosed",
@@ -6942,7 +7075,26 @@
 			"source": null,
 			"line": null,
 			"signature": null,
-			"value_type": null
+			"value_type": null,
+			"function_sources": [
+				{
+					"id": null,
+					"source": "desktop-automation/platform/portal-screen.el",
+					"line": 8,
+					"signatures": [
+						"export fn capturePortalScreenshot(interactive: Bool = t): RgbaImage"
+					]
+				},
+				{
+					"id": null,
+					"source": "desktop-automation/screen.el",
+					"line": 25,
+					"signatures": [
+						"export fn capturePortalScreenshot(interactive: Bool = t): RgbaImage"
+					]
+				}
+			],
+			"documented": false
 		},
 		{
 			"name": "captureScreen",
@@ -12380,7 +12532,7 @@
 			"name": "ceil",
 			"id": null,
 			"source": "mathematics/functions/discrete.el",
-			"line": 58,
+			"line": 63,
 			"signature": "export fn ceil(value)",
 			"value_type": null
 		},
@@ -12388,7 +12540,7 @@
 			"name": "ceil_div",
 			"id": null,
 			"source": "mathematics/functions/discrete.el",
-			"line": 111,
+			"line": 142,
 			"signature": "export fn ceil_div(left, right)",
 			"value_type": null
 		},
@@ -13790,7 +13942,35 @@
 			"source": null,
 			"line": null,
 			"signature": null,
-			"value_type": null
+			"value_type": null,
+			"function_sources": [
+				{
+					"id": null,
+					"source": "desktop-automation/clipboard.el",
+					"line": 21,
+					"signatures": [
+						"export fn clipboardFormats(): Text[]",
+						"export fn clipboardFormats(): Text[]"
+					]
+				},
+				{
+					"id": null,
+					"source": "desktop-automation/platform/macos-clipboard.el",
+					"line": 28,
+					"signatures": [
+						"export fn clipboardFormats(): Text[]"
+					]
+				},
+				{
+					"id": null,
+					"source": "desktop-automation/platform/windows-clipboard.el",
+					"line": 71,
+					"signatures": [
+						"export fn clipboardFormats(): Text[]"
+					]
+				}
+			],
+			"documented": false
 		},
 		{
 			"name": "clipboardImage",
@@ -13806,7 +13986,35 @@
 			"source": null,
 			"line": null,
 			"signature": null,
-			"value_type": null
+			"value_type": null,
+			"function_sources": [
+				{
+					"id": null,
+					"source": "desktop-automation/clipboard.el",
+					"line": 20,
+					"signatures": [
+						"export fn clipboardRevision(): Number",
+						"export fn clipboardRevision(): Number"
+					]
+				},
+				{
+					"id": null,
+					"source": "desktop-automation/platform/macos-clipboard.el",
+					"line": 24,
+					"signatures": [
+						"export fn clipboardRevision(): Number"
+					]
+				},
+				{
+					"id": null,
+					"source": "desktop-automation/platform/windows-clipboard.el",
+					"line": 38,
+					"signatures": [
+						"export fn clipboardRevision(): Number"
+					]
+				}
+			],
+			"documented": false
 		},
 		{
 			"name": "ClipboardSnapshot",
@@ -19455,6 +19663,24 @@
 			"line": null,
 			"signature": null,
 			"value_type": null,
+			"function_sources": [
+				{
+					"id": "filesystem/index::copyFile",
+					"source": "filesystem/index.el",
+					"line": 136,
+					"signatures": [
+						"export @discardable fn copyFile(source, target): Number"
+					]
+				},
+				{
+					"id": "operating-system/files/copy::copyFile",
+					"source": "operating-system/files/copy.el",
+					"line": 54,
+					"signatures": [
+						"export @discardable fn copyFile(source: Path, target: Path): Number"
+					]
+				}
+			],
 			"documented": true
 		},
 		{
@@ -19573,7 +19799,7 @@
 			"name": "cos",
 			"id": "mathematics/functions/elementary::cos",
 			"source": "mathematics/functions/elementary.el",
-			"line": 191,
+			"line": 183,
 			"signature": "@pure\nexport fn cos(value, epsilon): Interval",
 			"value_type": null
 		},
@@ -19613,7 +19839,7 @@
 			"name": "cot",
 			"id": null,
 			"source": "mathematics/functions/elementary.el",
-			"line": 207,
+			"line": 199,
 			"signature": "export fn cot(value)\nexport fn cot(value, epsilon): Interval",
 			"value_type": null
 		},
@@ -20029,7 +20255,7 @@
 			"name": "csc",
 			"id": null,
 			"source": "mathematics/functions/elementary.el",
-			"line": 223,
+			"line": 215,
 			"signature": "export fn csc(value)\nexport fn csc(value, epsilon): Interval",
 			"value_type": null
 		},
@@ -22143,7 +22369,34 @@
 			"source": null,
 			"line": null,
 			"signature": null,
-			"value_type": null
+			"value_type": null,
+			"function_sources": [
+				{
+					"id": null,
+					"source": "user-interface/platform/linux/window.el",
+					"line": 186,
+					"signatures": [
+						"export fn desktopCapabilities(host: DesktopHost): DesktopCapabilities"
+					]
+				},
+				{
+					"id": null,
+					"source": "user-interface/platform/windows/desktop-host.el",
+					"line": 76,
+					"signatures": [
+						"export fn desktopCapabilities(host: DesktopHost): DesktopCapabilities"
+					]
+				},
+				{
+					"id": null,
+					"source": "user-interface/window.el",
+					"line": 40,
+					"signatures": [
+						"export fn desktopCapabilities(host: DesktopHost): DesktopCapabilities"
+					]
+				}
+			],
+			"documented": false
 		},
 		{
 			"name": "DesktopCapability",
@@ -22295,7 +22548,42 @@
 			"source": null,
 			"line": null,
 			"signature": null,
-			"value_type": null
+			"value_type": null,
+			"function_sources": [
+				{
+					"id": null,
+					"source": "desktop-automation/idle.el",
+					"line": 11,
+					"signatures": [
+						"export fn desktopIdleTime(): TimeDiff"
+					]
+				},
+				{
+					"id": null,
+					"source": "desktop-automation/platform/linux-idle.el",
+					"line": 41,
+					"signatures": [
+						"export fn desktopIdleTime(): TimeDiff"
+					]
+				},
+				{
+					"id": null,
+					"source": "desktop-automation/platform/macos-idle.el",
+					"line": 10,
+					"signatures": [
+						"export fn desktopIdleTime(): TimeDiff"
+					]
+				},
+				{
+					"id": null,
+					"source": "desktop-automation/platform/windows-idle.el",
+					"line": 12,
+					"signatures": [
+						"export fn desktopIdleTime(): TimeDiff"
+					]
+				}
+			],
+			"documented": false
 		},
 		{
 			"name": "DesktopInput",
@@ -22495,7 +22783,42 @@
 			"source": null,
 			"line": null,
 			"signature": null,
-			"value_type": null
+			"value_type": null,
+			"function_sources": [
+				{
+					"id": null,
+					"source": "desktop-automation/platform/linux-process.el",
+					"line": 97,
+					"signatures": [
+						"export fn desktopProcessExists(processId: Number): Bool"
+					]
+				},
+				{
+					"id": null,
+					"source": "desktop-automation/platform/macos-process.el",
+					"line": 108,
+					"signatures": [
+						"export fn desktopProcessExists(processId: Number): Bool"
+					]
+				},
+				{
+					"id": null,
+					"source": "desktop-automation/platform/windows-process.el",
+					"line": 106,
+					"signatures": [
+						"export fn windowsProcessExists(processId: Number): Bool"
+					]
+				},
+				{
+					"id": null,
+					"source": "desktop-automation/process.el",
+					"line": 25,
+					"signatures": [
+						"export fn desktopProcessExists(processId: Number): Bool"
+					]
+				}
+			],
+			"documented": false
 		},
 		{
 			"name": "desktopPublishingPoint",
@@ -23820,10 +24143,29 @@
 		{
 			"name": "divmod",
 			"id": null,
-			"source": "number/arithmetic.el",
-			"line": 687,
-			"signature": "export fn divmod(left: NumericInt, right: NumericInt): NumericInt[]",
-			"value_type": null
+			"source": null,
+			"line": null,
+			"signature": null,
+			"value_type": null,
+			"function_sources": [
+				{
+					"id": "mathematics/functions/discrete::divmod",
+					"source": "mathematics/functions/discrete.el",
+					"line": 127,
+					"signatures": [
+						"export fn divmod(left, right)"
+					]
+				},
+				{
+					"id": null,
+					"source": "number/arithmetic.el",
+					"line": 687,
+					"signatures": [
+						"export fn divmod(left: NumericInt, right: NumericInt): NumericInt[]"
+					]
+				}
+			],
+			"documented": true
 		},
 		{
 			"name": "DmaChannel",
@@ -24887,7 +25229,26 @@
 			"source": null,
 			"line": null,
 			"signature": null,
-			"value_type": null
+			"value_type": null,
+			"function_sources": [
+				{
+					"id": null,
+					"source": "numerical-computing/linear-algebra/decompositions.el",
+					"line": 74,
+					"signatures": [
+						"export fn eigh(borrow input: Matrix, policy: NumericsPolicy = NumericsPolicy(), maxSweeps: Number = 100): SymmetricEigenResult"
+					]
+				},
+				{
+					"id": null,
+					"source": "numerical-computing/linear-algebra/hermitian.el",
+					"line": 124,
+					"signatures": [
+						"export fn eigh(borrow input: ComplexMatrix, policy: NumericsPolicy = NumericsPolicy(), maxSweeps: Number = 100,\n\tmode: HermitianInput = HermitianInput.Check): HermitianSpectrum"
+					]
+				}
+			],
+			"documented": false
 		},
 		{
 			"name": "eighDual",
@@ -26195,11 +26556,31 @@
 		},
 		{
 			"name": "equal",
-			"id": "functions/comparison::equal",
-			"source": "functions/comparison.el",
-			"line": 90,
-			"signature": "export fn equal(...values)",
-			"value_type": null
+			"id": null,
+			"source": null,
+			"line": null,
+			"signature": null,
+			"value_type": null,
+			"function_sources": [
+				{
+					"id": "functions/comparison::equal",
+					"source": "functions/comparison.el",
+					"line": 90,
+					"signatures": [
+						"export fn equal(...values)"
+					]
+				},
+				{
+					"id": null,
+					"source": "number/arithmetic.el",
+					"line": 312,
+					"signatures": [
+						"export fn equal(left: NumericInt, right: NumericInt): Bool",
+						"export fn equal(left: NumericRatio, right: NumericRatio): Bool"
+					]
+				}
+			],
+			"documented": true
 		},
 		{
 			"name": "equalityNotation",
@@ -27991,7 +28372,27 @@
 			"source": null,
 			"line": null,
 			"signature": null,
-			"value_type": null
+			"value_type": null,
+			"function_sources": [
+				{
+					"id": null,
+					"source": "execution/browser-map.el",
+					"line": 48,
+					"signatures": [
+						"export fn executionMap(values, transform, policy: ExecutionPolicy)"
+					]
+				},
+				{
+					"id": null,
+					"source": "execution/compute/numeric-map.el",
+					"line": 120,
+					"signatures": [
+						"export fn executionMap<element: type>(values, transform: sourceKernel<element: element>, policy: ExecutionPolicy, completed: (fn(MapCompletion): any) | nil_t = nil): element[]",
+						"export fn executionMap(values, transform, policy: ExecutionPolicy, completed: (fn(MapCompletion): any) | nil_t = nil)"
+					]
+				}
+			],
+			"documented": false
 		},
 		{
 			"name": "ExecutionMemory",
@@ -28083,11 +28484,30 @@
 		},
 		{
 			"name": "exists",
-			"id": "filesystem/index::exists",
-			"source": "filesystem/index.el",
-			"line": 95,
-			"signature": "@optimize(using: optimizeFileExists, contextual: t, data: @{ writer: writeFileAs, discard: discard, apply: writeFileIfExisting })\nexport fn exists(reference): Bool",
-			"value_type": null
+			"id": null,
+			"source": null,
+			"line": null,
+			"signature": null,
+			"value_type": null,
+			"function_sources": [
+				{
+					"id": "filesystem/index::exists",
+					"source": "filesystem/index.el",
+					"line": 96,
+					"signatures": [
+						"export fn exists(reference): Bool"
+					]
+				},
+				{
+					"id": null,
+					"source": "operating-system/files/index.el",
+					"line": 26,
+					"signatures": [
+						"export fn exists(reference: Path): Bool"
+					]
+				}
+			],
+			"documented": true
 		},
 		{
 			"name": "exists_elim",
@@ -28125,7 +28545,7 @@
 			"name": "exp",
 			"id": "mathematics/functions/elementary::exp",
 			"source": "mathematics/functions/elementary.el",
-			"line": 133,
+			"line": 128,
 			"signature": "@pure\nexport fn exp(value, epsilon): Interval",
 			"value_type": null
 		},
@@ -29485,7 +29905,7 @@
 			"name": "factorial",
 			"id": null,
 			"source": "mathematics/functions/discrete.el",
-			"line": 169,
+			"line": 206,
 			"signature": "export fn factorial(value, start = nil)",
 			"value_type": null
 		},
@@ -30127,7 +30547,35 @@
 			"source": null,
 			"line": null,
 			"signature": null,
-			"value_type": null
+			"value_type": null,
+			"function_sources": [
+				{
+					"id": null,
+					"source": "desktop-automation/desktop.el",
+					"line": 25,
+					"signatures": [
+						"export fn findDesktopWindow(title: Text): DesktopWindow | nil_t",
+						"export fn findDesktopWindow(title: Text): DesktopWindow | nil_t"
+					]
+				},
+				{
+					"id": null,
+					"source": "desktop-automation/platform/macos-window.el",
+					"line": 880,
+					"signatures": [
+						"export fn findDesktopWindow(title: Text): DesktopWindow | nil_t"
+					]
+				},
+				{
+					"id": null,
+					"source": "desktop-automation/platform/windows-window.el",
+					"line": 1387,
+					"signatures": [
+						"export fn findDesktopWindow(title: Text): DesktopWindow | nil_t"
+					]
+				}
+			],
+			"documented": false
 		},
 		{
 			"name": "findFiniteMagmaCounterexample",
@@ -33701,7 +34149,7 @@
 			"name": "floor",
 			"id": "mathematics/functions/discrete::floor",
 			"source": "mathematics/functions/discrete.el",
-			"line": 51,
+			"line": 56,
 			"signature": "export fn floor(value)",
 			"value_type": null
 		},
@@ -34580,10 +35028,29 @@
 		{
 			"name": "gcd",
 			"id": null,
-			"source": "number/arithmetic.el",
-			"line": 785,
-			"signature": "export fn gcd(left: NumericInt, right: NumericInt): NumericInt",
-			"value_type": null
+			"source": null,
+			"line": null,
+			"signature": null,
+			"value_type": null,
+			"function_sources": [
+				{
+					"id": "mathematics/functions/discrete::gcd",
+					"source": "mathematics/functions/discrete.el",
+					"line": 155,
+					"signatures": [
+						"export fn gcd(left, right)"
+					]
+				},
+				{
+					"id": null,
+					"source": "number/arithmetic.el",
+					"line": 785,
+					"signatures": [
+						"export fn gcd(left: NumericInt, right: NumericInt): NumericInt"
+					]
+				}
+			],
+			"documented": true
 		},
 		{
 			"name": "gd",
@@ -34967,7 +35434,26 @@
 			"source": null,
 			"line": null,
 			"signature": null,
-			"value_type": null
+			"value_type": null,
+			"function_sources": [
+				{
+					"id": null,
+					"source": "desktop-automation/platform/posix-process-nice.el",
+					"line": 19,
+					"signatures": [
+						"export fn getDesktopProcessNice(processId: Number): Number | nil_t"
+					]
+				},
+				{
+					"id": null,
+					"source": "desktop-automation/process.el",
+					"line": 38,
+					"signatures": [
+						"export fn getDesktopProcessNice(processId: Number): Number | nil_t"
+					]
+				}
+			],
+			"documented": false
 		},
 		{
 			"name": "getSoundMute",
@@ -35616,6 +36102,33 @@
 			"line": 9,
 			"signature": "export data GroupHom<A: Type(0), B: Type(0), source: Group(A), target: Group(B)>: Type(0)",
 			"value_type": null
+		},
+		{
+			"name": "groupNorm",
+			"id": null,
+			"source": null,
+			"line": null,
+			"signature": null,
+			"value_type": null,
+			"function_sources": [
+				{
+					"id": null,
+					"source": "mathematics/analysis/functional-analysis/normed-additive-group.el",
+					"line": 21,
+					"signatures": [
+						"export fn groupNorm(A: Type(0), space: NormedAdditiveCommGroup(A), value: A): CauchyReal()"
+					]
+				},
+				{
+					"id": null,
+					"source": "neural-networks/modules/index.el",
+					"line": 37,
+					"signatures": [
+						"export fn groupNorm(input, scale, bias, groups: Number, epsilon: Number = .00001)"
+					]
+				}
+			],
+			"documented": false
 		},
 		{
 			"name": "GroupNormData",
@@ -38743,7 +39256,42 @@
 			"source": null,
 			"line": null,
 			"signature": null,
-			"value_type": null
+			"value_type": null,
+			"function_sources": [
+				{
+					"id": null,
+					"source": "desktop-automation/platform/macos-window.el",
+					"line": 732,
+					"signatures": [
+						"export fn inspectDesktopPointer(): DesktopPointerTarget"
+					]
+				},
+				{
+					"id": null,
+					"source": "desktop-automation/platform/windows-window.el",
+					"line": 1257,
+					"signatures": [
+						"export fn inspectDesktopPointer(): DesktopPointerTarget"
+					]
+				},
+				{
+					"id": null,
+					"source": "desktop-automation/platform/x11-window.el",
+					"line": 648,
+					"signatures": [
+						"export fn inspectDesktopPointer(): DesktopPointerTarget"
+					]
+				},
+				{
+					"id": null,
+					"source": "desktop-automation/pointer-inspection.el",
+					"line": 11,
+					"signatures": [
+						"export fn inspectDesktopPointer(): DesktopPointerTarget"
+					]
+				}
+			],
+			"documented": false
 		},
 		{
 			"name": "inspectDesktopSelectors",
@@ -39005,7 +39553,7 @@
 			"name": "integer_log",
 			"id": null,
 			"source": "mathematics/functions/discrete.el",
-			"line": 158,
+			"line": 195,
 			"signature": "export fn integer_log(value, base)",
 			"value_type": null
 		},
@@ -39013,7 +39561,7 @@
 			"name": "integer_pow",
 			"id": null,
 			"source": "mathematics/functions/discrete.el",
-			"line": 140,
+			"line": 177,
 			"signature": "export fn integer_pow(base, exponent)",
 			"value_type": null
 		},
@@ -46205,7 +46753,7 @@
 			"name": "interpolate",
 			"id": null,
 			"source": "mathematics/functions/discrete.el",
-			"line": 245,
+			"line": 282,
 			"signature": "export fn interpolate(first, second, offset)",
 			"value_type": null
 		},
@@ -46485,7 +47033,7 @@
 			"name": "invsqrt",
 			"id": "mathematics/functions/elementary::invsqrt",
 			"source": "mathematics/functions/elementary.el",
-			"line": 69,
+			"line": 66,
 			"signature": "@pure\nexport fn invsqrt(value)",
 			"value_type": null
 		},
@@ -46500,10 +47048,29 @@
 		{
 			"name": "is_even",
 			"id": null,
-			"source": "number/arithmetic.el",
-			"line": 944,
-			"signature": "export fn is_even(value: NumericInt): Bool",
-			"value_type": null
+			"source": null,
+			"line": null,
+			"signature": null,
+			"value_type": null,
+			"function_sources": [
+				{
+					"id": "mathematics/functions/discrete::is_even",
+					"source": "mathematics/functions/discrete.el",
+					"line": 115,
+					"signatures": [
+						"export fn is_even(value): Bool"
+					]
+				},
+				{
+					"id": null,
+					"source": "number/arithmetic.el",
+					"line": 944,
+					"signatures": [
+						"export fn is_even(value: NumericInt): Bool"
+					]
+				}
+			],
+			"documented": true
 		},
 		{
 			"name": "is_integer",
@@ -46532,16 +47099,35 @@
 		{
 			"name": "is_odd",
 			"id": null,
-			"source": "number/arithmetic.el",
-			"line": 934,
-			"signature": "export fn is_odd(value: NumericInt): Bool",
-			"value_type": null
+			"source": null,
+			"line": null,
+			"signature": null,
+			"value_type": null,
+			"function_sources": [
+				{
+					"id": "mathematics/functions/discrete::is_odd",
+					"source": "mathematics/functions/discrete.el",
+					"line": 103,
+					"signatures": [
+						"export fn is_odd(value): Bool"
+					]
+				},
+				{
+					"id": null,
+					"source": "number/arithmetic.el",
+					"line": 934,
+					"signatures": [
+						"export fn is_odd(value: NumericInt): Bool"
+					]
+				}
+			],
+			"documented": true
 		},
 		{
 			"name": "is_prime",
 			"id": null,
 			"source": "mathematics/functions/discrete.el",
-			"line": 183,
+			"line": 220,
 			"signature": "export fn is_prime(value): Bool",
 			"value_type": null
 		},
@@ -47839,7 +48425,26 @@
 			"source": null,
 			"line": null,
 			"signature": null,
-			"value_type": null
+			"value_type": null,
+			"function_sources": [
+				{
+					"id": null,
+					"source": "language/contracts.el",
+					"line": 49,
+					"signatures": [
+						"export @builtin:khaz:attribute:layout fn layout()"
+					]
+				},
+				{
+					"id": null,
+					"source": "user-interface/layout.el",
+					"line": 615,
+					"signatures": [
+						"export fn layout(view: View, width: Number, height: Number, fonts: FontMetricsFrame | nil_t = nil, fallbackFontSize: Number = 16,\n\tdeviceScale: Number = 1, textWidths: TextWidthFrame | nil_t = nil): LayoutFrame"
+					]
+				}
+			],
+			"documented": false
 		},
 		{
 			"name": "LayoutContext",
@@ -48013,7 +48618,7 @@
 			"name": "lcm",
 			"id": null,
 			"source": "mathematics/functions/discrete.el",
-			"line": 132,
+			"line": 169,
 			"signature": "export fn lcm(left, right)",
 			"value_type": null
 		},
@@ -49543,7 +50148,35 @@
 			"source": null,
 			"line": null,
 			"signature": null,
-			"value_type": null
+			"value_type": null,
+			"function_sources": [
+				{
+					"id": null,
+					"source": "desktop-automation/display.el",
+					"line": 11,
+					"signatures": [
+						"export fn listDesktopDisplays(): DesktopDisplay[]",
+						"export fn listDesktopDisplays(): DesktopDisplay[]"
+					]
+				},
+				{
+					"id": null,
+					"source": "desktop-automation/platform/macos-display.el",
+					"line": 14,
+					"signatures": [
+						"export fn listDesktopDisplays(): DesktopDisplay[]"
+					]
+				},
+				{
+					"id": null,
+					"source": "desktop-automation/platform/windows-display.el",
+					"line": 18,
+					"signatures": [
+						"export fn listDesktopDisplays(): DesktopDisplay[]"
+					]
+				}
+			],
+			"documented": false
 		},
 		{
 			"name": "listDesktopProcessIds",
@@ -49567,7 +50200,35 @@
 			"source": null,
 			"line": null,
 			"signature": null,
-			"value_type": null
+			"value_type": null,
+			"function_sources": [
+				{
+					"id": null,
+					"source": "desktop-automation/desktop.el",
+					"line": 21,
+					"signatures": [
+						"export fn listDesktopWindows(): DesktopWindow[]",
+						"export fn listDesktopWindows(): DesktopWindow[]"
+					]
+				},
+				{
+					"id": null,
+					"source": "desktop-automation/platform/macos-window.el",
+					"line": 790,
+					"signatures": [
+						"export fn listDesktopWindows(): DesktopWindow[]"
+					]
+				},
+				{
+					"id": null,
+					"source": "desktop-automation/platform/windows-window.el",
+					"line": 1278,
+					"signatures": [
+						"export fn listDesktopWindows(): DesktopWindow[]"
+					]
+				}
+			],
+			"documented": false
 		},
 		{
 			"name": "listDesktopWindowTitles",
@@ -49575,7 +50236,35 @@
 			"source": null,
 			"line": null,
 			"signature": null,
-			"value_type": null
+			"value_type": null,
+			"function_sources": [
+				{
+					"id": null,
+					"source": "desktop-automation/desktop.el",
+					"line": 40,
+					"signatures": [
+						"export fn listDesktopWindowTitles(): Text[]",
+						"export fn listDesktopWindowTitles(): Text[]"
+					]
+				},
+				{
+					"id": null,
+					"source": "desktop-automation/platform/macos-window.el",
+					"line": 834,
+					"signatures": [
+						"export fn listDesktopWindowTitles(): Text[]"
+					]
+				},
+				{
+					"id": null,
+					"source": "desktop-automation/platform/windows-window.el",
+					"line": 1351,
+					"signatures": [
+						"export fn listDesktopWindowTitles(): Text[]"
+					]
+				}
+			],
+			"documented": false
 		},
 		{
 			"name": "listedMagmaDerivationRefutedByModel",
@@ -49847,7 +50536,42 @@
 			"source": null,
 			"line": null,
 			"signature": null,
-			"value_type": null
+			"value_type": null,
+			"function_sources": [
+				{
+					"id": null,
+					"source": "desktop-automation/platform/linux-sound.el",
+					"line": 146,
+					"signatures": [
+						"export fn listSoundOutputDevices(): DesktopSoundDevice[]"
+					]
+				},
+				{
+					"id": null,
+					"source": "desktop-automation/platform/macos-sound.el",
+					"line": 156,
+					"signatures": [
+						"export fn listSoundOutputDevices(): DesktopSoundDevice[]"
+					]
+				},
+				{
+					"id": null,
+					"source": "desktop-automation/platform/windows-sound.el",
+					"line": 142,
+					"signatures": [
+						"export fn listSoundOutputDevices(): DesktopSoundDevice[]"
+					]
+				},
+				{
+					"id": null,
+					"source": "desktop-automation/sound.el",
+					"line": 19,
+					"signatures": [
+						"export fn listSoundOutputDevices(): DesktopSoundDevice[]"
+					]
+				}
+			],
+			"documented": false
 		},
 		{
 			"name": "listSum",
@@ -50229,7 +50953,7 @@
 			"name": "log",
 			"id": "mathematics/functions/elementary::log",
 			"source": "mathematics/functions/elementary.el",
-			"line": 151,
+			"line": 145,
 			"signature": "@pure\nexport fn log(value, epsilon): Interval",
 			"value_type": null
 		},
@@ -50253,7 +50977,7 @@
 			"name": "log_base",
 			"id": null,
 			"source": "mathematics/functions/elementary.el",
-			"line": 307,
+			"line": 299,
 			"signature": "export fn log_base(value, base)\nexport fn log_base(value, base, epsilon): Interval",
 			"value_type": null
 		},
@@ -51098,38 +51822,6 @@
 			"value_type": null
 		},
 		{
-			"name": "mathAbs",
-			"id": null,
-			"source": "mathematics/functions/discrete.el",
-			"line": 15,
-			"signature": "export fn abs(value)",
-			"value_type": null
-		},
-		{
-			"name": "mathDivmod",
-			"id": null,
-			"source": "mathematics/functions/discrete.el",
-			"line": 102,
-			"signature": "export fn divmod(left, right)",
-			"value_type": null
-		},
-		{
-			"name": "mathGcd",
-			"id": null,
-			"source": "mathematics/functions/discrete.el",
-			"line": 118,
-			"signature": "export fn gcd(left, right)",
-			"value_type": null
-		},
-		{
-			"name": "mathGroupNorm",
-			"id": null,
-			"source": "mathematics/analysis/functional-analysis/normed-additive-group.el",
-			"line": 21,
-			"signature": "export fn groupNorm(A: Type(0), space: NormedAdditiveCommGroup(A), value: A): CauchyReal()",
-			"value_type": null
-		},
-		{
 			"name": "MathInteger",
 			"id": "number/integer-types::Integer~type",
 			"source": "number/integer-types.el",
@@ -51138,43 +51830,11 @@
 			"value_type": "type"
 		},
 		{
-			"name": "mathIsEven",
-			"id": null,
-			"source": "mathematics/functions/discrete.el",
-			"line": 98,
-			"signature": "export fn is_even(value): Bool",
-			"value_type": null
-		},
-		{
-			"name": "mathIsOdd",
-			"id": null,
-			"source": "mathematics/functions/discrete.el",
-			"line": 92,
-			"signature": "export fn is_odd(value): Bool",
-			"value_type": null
-		},
-		{
-			"name": "mathMod",
-			"id": null,
-			"source": "mathematics/functions/discrete.el",
-			"line": 110,
-			"signature": "export fn mod(left, right)",
-			"value_type": null
-		},
-		{
 			"name": "MathOrdered",
 			"id": null,
 			"source": "mathematics/set-theory/list-stable-sort.el",
 			"line": 14,
 			"signature": "export fn Ordered(A: Type(0), le: fn(left: A, right: A): Prop, values: List(A)): Prop",
-			"value_type": null
-		},
-		{
-			"name": "mathPow",
-			"id": "mathematics/functions/elementary::pow",
-			"source": "mathematics/functions/elementary.el",
-			"line": 360,
-			"signature": "@pure\nexport fn pow(base, exponent = Number(2))",
 			"value_type": null
 		},
 		{
@@ -51523,11 +52183,30 @@
 		},
 		{
 			"name": "max",
-			"id": "mathematics/functions/discrete::max",
-			"source": "mathematics/functions/discrete.el",
-			"line": 34,
-			"signature": "export fn max(...values)",
-			"value_type": null
+			"id": null,
+			"source": null,
+			"line": null,
+			"signature": null,
+			"value_type": null,
+			"function_sources": [
+				{
+					"id": null,
+					"source": "database/typed-aggregate.el",
+					"line": 88,
+					"signatures": [
+						"export fn max(rows: any, selector: fn(any): any): any | nil_t"
+					]
+				},
+				{
+					"id": "mathematics/functions/discrete::max",
+					"source": "mathematics/functions/discrete.el",
+					"line": 40,
+					"signatures": [
+						"export fn max(...values)"
+					]
+				}
+			],
+			"documented": true
 		},
 		{
 			"name": "max_positioned_offset",
@@ -52811,11 +53490,30 @@
 		},
 		{
 			"name": "min",
-			"id": "mathematics/functions/discrete::min",
-			"source": "mathematics/functions/discrete.el",
-			"line": 25,
-			"signature": "export fn min(...values)",
-			"value_type": null
+			"id": null,
+			"source": null,
+			"line": null,
+			"signature": null,
+			"value_type": null,
+			"function_sources": [
+				{
+					"id": null,
+					"source": "database/typed-aggregate.el",
+					"line": 84,
+					"signatures": [
+						"export fn min(rows: any, selector: fn(any): any): any | nil_t"
+					]
+				},
+				{
+					"id": "mathematics/functions/discrete::min",
+					"source": "mathematics/functions/discrete.el",
+					"line": 32,
+					"signatures": [
+						"export fn min(...values)"
+					]
+				}
+			],
+			"documented": true
 		},
 		{
 			"name": "min_heap_sort",
@@ -53012,10 +53710,29 @@
 		{
 			"name": "mod",
 			"id": null,
-			"source": "number/arithmetic.el",
-			"line": 706,
-			"signature": "export fn mod(left: NumericInt, right: NumericInt): NumericInt",
-			"value_type": null
+			"source": null,
+			"line": null,
+			"signature": null,
+			"value_type": null,
+			"function_sources": [
+				{
+					"id": "mathematics/functions/discrete::mod",
+					"source": "mathematics/functions/discrete.el",
+					"line": 141,
+					"signatures": [
+						"export fn mod(left, right)"
+					]
+				},
+				{
+					"id": null,
+					"source": "number/arithmetic.el",
+					"line": 706,
+					"signatures": [
+						"export fn mod(left: NumericInt, right: NumericInt): NumericInt"
+					]
+				}
+			],
+			"documented": true
 		},
 		{
 			"name": "ModeAnalysis",
@@ -57055,7 +57772,26 @@
 			"source": null,
 			"line": null,
 			"signature": null,
-			"value_type": null
+			"value_type": null,
+			"function_sources": [
+				{
+					"id": null,
+					"source": "tools/profiling/unsupported.el",
+					"line": 3,
+					"signatures": [
+						"export fn native_thread_sample(thread: ptr): NativeSample"
+					]
+				},
+				{
+					"id": null,
+					"source": "tools/profiling/windows-x64.el",
+					"line": 22,
+					"signatures": [
+						"export fn native_thread_sample(thread: ptr): NativeSample"
+					]
+				}
+			],
+			"documented": false
 		},
 		{
 			"name": "nativeAlign",
@@ -62162,14 +62898,6 @@
 			"value_type": null
 		},
 		{
-			"name": "NeuralGroupNorm",
-			"id": null,
-			"source": "neural-networks/modules/index.el",
-			"line": 37,
-			"signature": "export fn groupNorm(input, scale, bias, groups: Number, epsilon: Number = .00001)",
-			"value_type": null
-		},
-		{
 			"name": "NeuralSequential",
 			"id": "neural-networks/model::Sequential",
 			"source": "neural-networks/model.el",
@@ -62261,7 +62989,7 @@
 			"name": "next_prime",
 			"id": null,
 			"source": "mathematics/functions/discrete.el",
-			"line": 207,
+			"line": 244,
 			"signature": "export fn next_prime(value)",
 			"value_type": null
 		},
@@ -64047,7 +64775,42 @@
 			"source": null,
 			"line": null,
 			"signature": null,
-			"value_type": null
+			"value_type": null,
+			"function_sources": [
+				{
+					"id": null,
+					"source": "user-interface/theme/appearance-linux.el",
+					"line": 150,
+					"signatures": [
+						"export fn observeSystemAppearance(): LinuxSystemAppearanceObservation"
+					]
+				},
+				{
+					"id": null,
+					"source": "user-interface/theme/appearance-macos.el",
+					"line": 341,
+					"signatures": [
+						"export fn observeSystemAppearance(): MacosSystemAppearanceObservation"
+					]
+				},
+				{
+					"id": null,
+					"source": "user-interface/theme/appearance-windows.el",
+					"line": 150,
+					"signatures": [
+						"export fn observeSystemAppearance(): WindowsSystemAppearanceObservation"
+					]
+				},
+				{
+					"id": null,
+					"source": "user-interface/theme/appearance.el",
+					"line": 55,
+					"signatures": [
+						"export fn observeSystemAppearance()"
+					]
+				}
+			],
+			"documented": false
 		},
 		{
 			"name": "observeWithTimeout",
@@ -68404,11 +69167,34 @@
 		},
 		{
 			"name": "pow",
-			"id": "number/arithmetic::pow",
-			"source": "number/arithmetic.el",
-			"line": 818,
-			"signature": "@bounded(time: O((n * exponent)^3 * log(exponent)), memory: O(n * exponent))\nexport fn pow(base: NumericInt, exponent: Integer): NumericInt",
-			"value_type": null
+			"id": null,
+			"source": null,
+			"line": null,
+			"signature": null,
+			"value_type": null,
+			"function_sources": [
+				{
+					"id": "mathematics/functions/elementary::pow",
+					"source": "mathematics/functions/elementary.el",
+					"line": 352,
+					"signatures": [
+						"export fn pow(base, exponent = Number(2))",
+						"export fn pow(base, exponent, epsilon): Interval"
+					]
+				},
+				{
+					"id": "number/arithmetic::pow",
+					"source": "number/arithmetic.el",
+					"line": 819,
+					"signatures": [
+						"export fn pow(base: NumericInt, exponent: Integer): NumericInt",
+						"export fn pow(base: NumericInt, exponent: NumericInt): NumericInt",
+						"export fn pow(base: NumericRatio, exponent: Integer): NumericRatio",
+						"export fn pow(base: NumericRatio, exponent: NumericInt): NumericRatio"
+					]
+				}
+			],
+			"documented": true
 		},
 		{
 			"name": "pow64",
@@ -68758,7 +69544,7 @@
 			"name": "prime_at_least",
 			"id": null,
 			"source": "mathematics/functions/discrete.el",
-			"line": 198,
+			"line": 235,
 			"signature": "export fn prime_at_least(value)",
 			"value_type": null
 		},
@@ -68766,7 +69552,7 @@
 			"name": "prime_at_most",
 			"id": null,
 			"source": "mathematics/functions/discrete.el",
-			"line": 209,
+			"line": 246,
 			"signature": "export fn prime_at_most(value)",
 			"value_type": null
 		},
@@ -68774,7 +69560,7 @@
 			"name": "prime_factors",
 			"id": null,
 			"source": "mathematics/functions/discrete.el",
-			"line": 221,
+			"line": 258,
 			"signature": "export fn prime_factors(value, unique: Bool = f)",
 			"value_type": null
 		},
@@ -70428,11 +71214,30 @@
 		},
 		{
 			"name": "publishFileAs",
-			"id": "filesystem/index::publishFileAs",
-			"source": "filesystem/index.el",
-			"line": 183,
-			"signature": "export fn publishFileAs(format, path, value, temporary = nil): Number",
-			"value_type": null
+			"id": null,
+			"source": null,
+			"line": null,
+			"signature": null,
+			"value_type": null,
+			"function_sources": [
+				{
+					"id": "filesystem/index::publishFileAs",
+					"source": "filesystem/index.el",
+					"line": 183,
+					"signatures": [
+						"export fn publishFileAs(format, path, value, temporary = nil): Number"
+					]
+				},
+				{
+					"id": null,
+					"source": "operating-system/files/index.el",
+					"line": 28,
+					"signatures": [
+						"export fn publishFileAs(format, path: Path, value, temporary: Path | nil_t = nil): Number"
+					]
+				}
+			],
+			"documented": true
 		},
 		{
 			"name": "pullbackComparison",
@@ -75744,7 +76549,26 @@
 			"source": null,
 			"line": null,
 			"signature": null,
-			"value_type": null
+			"value_type": null,
+			"function_sources": [
+				{
+					"id": null,
+					"source": "memory/native/access.el",
+					"line": 6,
+					"signatures": [
+						"export @unsafeCall fn read<element: type>(address): element"
+					]
+				},
+				{
+					"id": null,
+					"source": "memory/native/pointer.el",
+					"line": 84,
+					"signatures": [
+						"export @unsafeCall fn read<element: type>(pointer: NativePtr<element: element>): element"
+					]
+				}
+			],
+			"documented": false
 		},
 		{
 			"name": "read_browser_stdin",
@@ -75888,7 +76712,35 @@
 			"source": null,
 			"line": null,
 			"signature": null,
-			"value_type": null
+			"value_type": null,
+			"function_sources": [
+				{
+					"id": null,
+					"source": "desktop-automation/clipboard.el",
+					"line": 14,
+					"signatures": [
+						"export fn readClipboardText(): Text | nil_t",
+						"export fn readClipboardText(): Text | nil_t"
+					]
+				},
+				{
+					"id": null,
+					"source": "desktop-automation/platform/macos-clipboard.el",
+					"line": 165,
+					"signatures": [
+						"export fn readClipboardText(): Text | nil_t"
+					]
+				},
+				{
+					"id": null,
+					"source": "desktop-automation/platform/windows-clipboard.el",
+					"line": 234,
+					"signatures": [
+						"export fn readClipboardText(): Text | nil_t"
+					]
+				}
+			],
+			"documented": false
 		},
 		{
 			"name": "readCookies",
@@ -76004,11 +76856,30 @@
 		},
 		{
 			"name": "readFileAs",
-			"id": "filesystem/index::readFileAs",
-			"source": "filesystem/index.el",
-			"line": 41,
-			"signature": "export fn readFileAs(format, reference, protection: ReadProtection = ReadProtection.Default, maximumSize: FileSize | nil_t = nil)",
-			"value_type": null
+			"id": null,
+			"source": null,
+			"line": null,
+			"signature": null,
+			"value_type": null,
+			"function_sources": [
+				{
+					"id": "filesystem/index::readFileAs",
+					"source": "filesystem/index.el",
+					"line": 41,
+					"signatures": [
+						"export fn readFileAs(format, reference, protection: ReadProtection = ReadProtection.Default, maximumSize: FileSize | nil_t = nil)"
+					]
+				},
+				{
+					"id": null,
+					"source": "operating-system/files/formatted.el",
+					"line": 19,
+					"signatures": [
+						"export fn readFileAs(format, reference: Path, protection: ReadProtection = ReadProtection.Default, maximumSize: FileSize | nil_t = nil)"
+					]
+				}
+			],
+			"documented": true
 		},
 		{
 			"name": "readFileBuffer",
@@ -76100,11 +76971,30 @@
 		},
 		{
 			"name": "readOptionalFileAs",
-			"id": "filesystem/index::readOptionalFileAs",
-			"source": "filesystem/index.el",
-			"line": 60,
-			"signature": "export fn readOptionalFileAs(format, reference, protection: ReadProtection = ReadProtection.Default, maximumSize: FileSize | nil_t = nil, onMissing = () => nil)",
-			"value_type": null
+			"id": null,
+			"source": null,
+			"line": null,
+			"signature": null,
+			"value_type": null,
+			"function_sources": [
+				{
+					"id": "filesystem/index::readOptionalFileAs",
+					"source": "filesystem/index.el",
+					"line": 60,
+					"signatures": [
+						"export fn readOptionalFileAs(format, reference, protection: ReadProtection = ReadProtection.Default, maximumSize: FileSize | nil_t = nil, onMissing = () => nil)"
+					]
+				},
+				{
+					"id": null,
+					"source": "operating-system/files/formatted.el",
+					"line": 26,
+					"signatures": [
+						"export fn readOptionalFileAs(format, reference: Path, protection: ReadProtection = ReadProtection.Default, maximumSize: FileSize | nil_t = nil, onMissing = () => nil)"
+					]
+				}
+			],
+			"documented": true
 		},
 		{
 			"name": "readPaymentFileReport",
@@ -79150,7 +80040,7 @@
 			"name": "reciprocal",
 			"id": null,
 			"source": "mathematics/functions/discrete.el",
-			"line": 82,
+			"line": 87,
 			"signature": "export fn reciprocal(value)",
 			"value_type": null
 		},
@@ -80316,11 +81206,30 @@
 		},
 		{
 			"name": "removeFile",
-			"id": "filesystem/index::removeFile",
-			"source": "filesystem/index.el",
-			"line": 108,
-			"signature": "export fn removeFile(reference, missingOk: Bool = f): nil_t",
-			"value_type": null
+			"id": null,
+			"source": null,
+			"line": null,
+			"signature": null,
+			"value_type": null,
+			"function_sources": [
+				{
+					"id": "filesystem/index::removeFile",
+					"source": "filesystem/index.el",
+					"line": 108,
+					"signatures": [
+						"export fn removeFile(reference, missingOk: Bool = f): nil_t"
+					]
+				},
+				{
+					"id": null,
+					"source": "operating-system/files/mutations.el",
+					"line": 14,
+					"signatures": [
+						"export fn removeFile(reference: Path, missingOk: Bool = f): nil_t"
+					]
+				}
+			],
+			"documented": true
 		},
 		{
 			"name": "renderFrame",
@@ -80388,11 +81297,30 @@
 		},
 		{
 			"name": "replaceFile",
-			"id": "filesystem/index::replaceFile",
-			"source": "filesystem/index.el",
-			"line": 119,
-			"signature": "export fn replaceFile(source, target): nil_t",
-			"value_type": null
+			"id": null,
+			"source": null,
+			"line": null,
+			"signature": null,
+			"value_type": null,
+			"function_sources": [
+				{
+					"id": "filesystem/index::replaceFile",
+					"source": "filesystem/index.el",
+					"line": 119,
+					"signatures": [
+						"export fn replaceFile(source, target): nil_t"
+					]
+				},
+				{
+					"id": null,
+					"source": "operating-system/files/mutations.el",
+					"line": 20,
+					"signatures": [
+						"export fn replaceFile(source: Path, target: Path): nil_t"
+					]
+				}
+			],
+			"documented": true
 		},
 		{
 			"name": "replaceFileSystemContext",
@@ -80950,7 +81878,7 @@
 			"name": "reverse_interpolate",
 			"id": null,
 			"source": "mathematics/functions/discrete.el",
-			"line": 246,
+			"line": 283,
 			"signature": "export fn reverse_interpolate(first, second, value)",
 			"value_type": null
 		},
@@ -81598,7 +82526,7 @@
 			"name": "round",
 			"id": null,
 			"source": "mathematics/functions/discrete.el",
-			"line": 66,
+			"line": 71,
 			"signature": "export fn round(value: Number, precision: Number): Number\nexport fn round(value)",
 			"value_type": null
 		},
@@ -81880,7 +82808,26 @@
 			"source": null,
 			"line": null,
 			"signature": null,
-			"value_type": null
+			"value_type": null,
+			"function_sources": [
+				{
+					"id": null,
+					"source": "user-interface/tui/index.el",
+					"line": 10,
+					"signatures": [
+						"export fn runTerminal(root: Definition)"
+					]
+				},
+				{
+					"id": null,
+					"source": "user-interface/tui/native.el",
+					"line": 99,
+					"signatures": [
+						"export fn runTerminal(root: Definition)"
+					]
+				}
+			],
+			"documented": false
 		},
 		{
 			"name": "runtimeChecked",
@@ -82121,15 +83068,100 @@
 			"line": null,
 			"signature": null,
 			"value_type": null,
+			"function_sources": [
+				{
+					"id": "user-interface/platform/linux/window::runWindow",
+					"source": "user-interface/platform/linux/window.el",
+					"line": 1506,
+					"signatures": [
+						"export fn runWindow(window: Window)"
+					]
+				},
+				{
+					"id": "user-interface/platform/macos/window::runWindow",
+					"source": "user-interface/platform/macos/window.el",
+					"line": 752,
+					"signatures": [
+						"export fn runWindow(window: Window)"
+					]
+				},
+				{
+					"id": null,
+					"source": "user-interface/platform/wasm/window.el",
+					"line": 474,
+					"signatures": [
+						"export fn runWindow(window: Window)"
+					]
+				},
+				{
+					"id": "user-interface/platform/windows/window::runWindow",
+					"source": "user-interface/platform/windows/window.el",
+					"line": 1236,
+					"signatures": [
+						"export fn runWindow(window: Window)"
+					]
+				},
+				{
+					"id": "user-interface/window::runWindow~definition",
+					"source": "user-interface/window.el",
+					"line": 268,
+					"signatures": [
+						"export fn runWindow(root, title: Text | LocalizedMessage | LocalizedContent | UnlocalizedTextContent = literal(\"EL\"), width: Number = 480, height: Number = 360)"
+					]
+				}
+			],
 			"documented": true
 		},
 		{
 			"name": "runWindows",
-			"id": "user-interface/platform/windows/window::runWindows",
-			"source": "user-interface/platform/windows/window.el",
-			"line": 1261,
-			"signature": "export fn runWindows(windows: Window[])",
-			"value_type": null
+			"id": null,
+			"source": null,
+			"line": null,
+			"signature": null,
+			"value_type": null,
+			"function_sources": [
+				{
+					"id": null,
+					"source": "user-interface/platform/linux/window.el",
+					"line": 1508,
+					"signatures": [
+						"export fn runWindows(windows: Window[])"
+					]
+				},
+				{
+					"id": null,
+					"source": "user-interface/platform/macos/window.el",
+					"line": 754,
+					"signatures": [
+						"export fn runWindows(windows: Window[])"
+					]
+				},
+				{
+					"id": null,
+					"source": "user-interface/platform/wasm/window.el",
+					"line": 475,
+					"signatures": [
+						"export fn runWindows(windows: Window[])"
+					]
+				},
+				{
+					"id": "user-interface/platform/windows/window::runWindows",
+					"source": "user-interface/platform/windows/window.el",
+					"line": 1261,
+					"signatures": [
+						"export fn runWindows(windows: Window[])"
+					]
+				},
+				{
+					"id": null,
+					"source": "user-interface/window.el",
+					"line": 117,
+					"signatures": [
+						"export fn runWindows(windows)"
+					]
+				}
+			],
+			"documented": true
 		},
 		{
 			"name": "rvalue",
@@ -82919,7 +83951,7 @@
 			"name": "sec",
 			"id": null,
 			"source": "mathematics/functions/elementary.el",
-			"line": 215,
+			"line": 207,
 			"signature": "export fn sec(value)\nexport fn sec(value, epsilon): Interval",
 			"value_type": null
 		},
@@ -83937,7 +84969,26 @@
 			"source": null,
 			"line": null,
 			"signature": null,
-			"value_type": null
+			"value_type": null,
+			"function_sources": [
+				{
+					"id": null,
+					"source": "desktop-automation/platform/posix-process-nice.el",
+					"line": 33,
+					"signatures": [
+						"export fn setDesktopProcessNice(processId: Number, nice: Number): Bool"
+					]
+				},
+				{
+					"id": null,
+					"source": "desktop-automation/process.el",
+					"line": 39,
+					"signatures": [
+						"export fn setDesktopProcessNice(processId: Number, nice: Number): Bool"
+					]
+				}
+			],
+			"documented": false
 		},
 		{
 			"name": "setExtensionality",
@@ -85695,7 +86746,7 @@
 			"name": "sin",
 			"id": "mathematics/functions/elementary::sin",
 			"source": "mathematics/functions/elementary.el",
-			"line": 173,
+			"line": 166,
 			"signature": "@pure\nexport fn sin(value, epsilon): Interval",
 			"value_type": null
 		},
@@ -85775,7 +86826,7 @@
 			"name": "slope",
 			"id": null,
 			"source": "mathematics/functions/discrete.el",
-			"line": 244,
+			"line": 281,
 			"signature": "export fn slope(first, second, distance)",
 			"value_type": null
 		},
@@ -85965,11 +87016,47 @@
 		},
 		{
 			"name": "solve",
-			"id": "numerical-computing/exact-solve::solve",
-			"source": "numerical-computing/exact-solve.el",
-			"line": 76,
-			"signature": "@bounded(sizes: {m: input.matrixShape.rows, k: input.matrixShape.columns, b: right.matrixShape.columns}, time: O(m * k * (k + b) * n^4), memory: O(m * (k + b) * n))\nexport fn solve(borrow input: Matrix, borrow right: Matrix): Matrix",
-			"value_type": null
+			"id": null,
+			"source": null,
+			"line": null,
+			"signature": null,
+			"value_type": null,
+			"function_sources": [
+				{
+					"id": null,
+					"source": "logic/clp.el",
+					"line": 23,
+					"signatures": [
+						"export fn solve(constraints: Term[], domain: ConstraintDomain, budget: SearchBudget): ConstraintReduction"
+					]
+				},
+				{
+					"id": null,
+					"source": "numerical-computing/dense.el",
+					"line": 43,
+					"signatures": [
+						"export fn solve(borrow input: Matrix, borrow right: Matrix, policy: NumericsPolicy = NumericsPolicy()): Matrix",
+						"export fn solve(borrow input: ComplexMatrix, borrow right: ComplexMatrix, policy: NumericsPolicy = NumericsPolicy()): ComplexMatrix"
+					]
+				},
+				{
+					"id": "numerical-computing/exact-solve::solve",
+					"source": "numerical-computing/exact-solve.el",
+					"line": 77,
+					"signatures": [
+						"export fn solve(borrow input: Matrix, borrow right: Matrix): Matrix"
+					]
+				},
+				{
+					"id": null,
+					"source": "numerical-computing/tridiagonal.el",
+					"line": 157,
+					"signatures": [
+						"export fn solve(borrow input: Tridiagonal, borrow right: Matrix, policy: NumericsPolicy = NumericsPolicy()): Matrix"
+					]
+				}
+			],
+			"documented": true
 		},
 		{
 			"name": "solveAdjoint",
@@ -86559,7 +87646,7 @@
 			"name": "sqrt",
 			"id": "mathematics/functions/elementary::sqrt",
 			"source": "mathematics/functions/elementary.el",
-			"line": 30,
+			"line": 29,
 			"signature": "@pure\nexport fn sqrt(value)",
 			"value_type": null
 		},
@@ -88069,11 +89156,30 @@
 		},
 		{
 			"name": "sum",
-			"id": "mathematics/functions/aggregation::sum",
-			"source": "mathematics/functions/aggregation.el",
-			"line": 15,
-			"signature": "export fn sum(...values)",
-			"value_type": null
+			"id": null,
+			"source": null,
+			"line": null,
+			"signature": null,
+			"value_type": null,
+			"function_sources": [
+				{
+					"id": null,
+					"source": "database/typed-aggregate.el",
+					"line": 37,
+					"signatures": [
+						"export fn sum(rows: any, selector: fn(any): any, initial: Number): Number"
+					]
+				},
+				{
+					"id": "mathematics/functions/aggregation::sum",
+					"source": "mathematics/functions/aggregation.el",
+					"line": 15,
+					"signatures": [
+						"export fn sum(...values)"
+					]
+				}
+			],
+			"documented": true
 		},
 		{
 			"name": "sumBetaInl",
@@ -88769,7 +89875,42 @@
 			"source": null,
 			"line": null,
 			"signature": null,
-			"value_type": null
+			"value_type": null,
+			"function_sources": [
+				{
+					"id": null,
+					"source": "user-interface/platform/linux/celebration.el",
+					"line": 28,
+					"signatures": [
+						"export fn tada()"
+					]
+				},
+				{
+					"id": null,
+					"source": "user-interface/platform/macos/celebration.el",
+					"line": 14,
+					"signatures": [
+						"export fn tada()"
+					]
+				},
+				{
+					"id": null,
+					"source": "user-interface/platform/windows/celebration.el",
+					"line": 19,
+					"signatures": [
+						"export fn tada()"
+					]
+				},
+				{
+					"id": null,
+					"source": "user-interface/tada.el",
+					"line": 7,
+					"signatures": [
+						"export fn tada()"
+					]
+				}
+			],
+			"documented": false
 		},
 		{
 			"name": "Tagged",
@@ -88799,7 +89940,7 @@
 			"name": "tan",
 			"id": null,
 			"source": "mathematics/functions/elementary.el",
-			"line": 199,
+			"line": 191,
 			"signature": "export fn tan(value)\nexport fn tan(value, epsilon): Interval",
 			"value_type": null
 		},
@@ -89017,7 +90158,28 @@
 			"source": null,
 			"line": null,
 			"signature": null,
-			"value_type": null
+			"value_type": null,
+			"function_sources": [
+				{
+					"id": null,
+					"source": "desktop-automation/clipboard.el",
+					"line": 8,
+					"signatures": [
+						"export fn temporaryClipboardText(value: Text)",
+						"export fn temporaryClipboardText(value: Text)",
+						"export fn temporaryClipboardText(value: Text)"
+					]
+				},
+				{
+					"id": null,
+					"source": "desktop-automation/platform/windows-clipboard.el",
+					"line": 405,
+					"signatures": [
+						"export fn temporaryClipboardText(value: Text): WindowsTemporaryClipboard"
+					]
+				}
+			],
+			"documented": false
 		},
 		{
 			"name": "Tendsto",
@@ -89425,7 +90587,26 @@
 			"source": null,
 			"line": null,
 			"signature": null,
-			"value_type": null
+			"value_type": null,
+			"function_sources": [
+				{
+					"id": null,
+					"source": "user-interface/tui/index.el",
+					"line": 9,
+					"signatures": [
+						"export fn terminalAvailable(): Bool"
+					]
+				},
+				{
+					"id": null,
+					"source": "user-interface/tui/native.el",
+					"line": 74,
+					"signatures": [
+						"export fn terminalAvailable(): Bool"
+					]
+				}
+			],
+			"documented": false
 		},
 		{
 			"name": "terminalComparison",
@@ -89465,7 +90646,42 @@
 			"source": null,
 			"line": null,
 			"signature": null,
-			"value_type": null
+			"value_type": null,
+			"function_sources": [
+				{
+					"id": null,
+					"source": "desktop-automation/platform/linux-process.el",
+					"line": 112,
+					"signatures": [
+						"export fn terminateDesktopProcess(processId: Number): Bool"
+					]
+				},
+				{
+					"id": null,
+					"source": "desktop-automation/platform/macos-process.el",
+					"line": 118,
+					"signatures": [
+						"export fn terminateDesktopProcess(processId: Number): Bool"
+					]
+				},
+				{
+					"id": null,
+					"source": "desktop-automation/platform/windows-process.el",
+					"line": 166,
+					"signatures": [
+						"export fn terminateWindowsProcess(processId: Number): Bool"
+					]
+				},
+				{
+					"id": null,
+					"source": "desktop-automation/process.el",
+					"line": 27,
+					"signatures": [
+						"export fn terminateDesktopProcess(processId: Number): Bool"
+					]
+				}
+			],
+			"documented": false
 		},
 		{
 			"name": "termModelSeparates",
@@ -91047,7 +92263,7 @@
 			"name": "trunc",
 			"id": null,
 			"source": "mathematics/functions/discrete.el",
-			"line": 37,
+			"line": 43,
 			"signature": "export fn trunc(value: Integer): Integer\nexport fn trunc(value)",
 			"value_type": null
 		},
@@ -93673,7 +94889,42 @@
 			"source": null,
 			"line": null,
 			"signature": null,
-			"value_type": null
+			"value_type": null,
+			"function_sources": [
+				{
+					"id": null,
+					"source": "desktop-automation/platform/linux-process.el",
+					"line": 101,
+					"signatures": [
+						"export fn waitForDesktopProcessExit(processId: Number, timeout: TimeDiff)"
+					]
+				},
+				{
+					"id": null,
+					"source": "desktop-automation/platform/macos-process.el",
+					"line": 112,
+					"signatures": [
+						"export fn waitForDesktopProcessExit(processId: Number, timeout: TimeDiff)"
+					]
+				},
+				{
+					"id": null,
+					"source": "desktop-automation/platform/windows-process.el",
+					"line": 122,
+					"signatures": [
+						"export fn waitForWindowsProcessExit(processId: Number, timeout: TimeDiff)"
+					]
+				},
+				{
+					"id": null,
+					"source": "desktop-automation/process.el",
+					"line": 26,
+					"signatures": [
+						"export fn waitForDesktopProcessExit(processId: Number, timeout: TimeDiff)"
+					]
+				}
+			],
+			"documented": false
 		},
 		{
 			"name": "waitForDesktopWindow",
@@ -94545,7 +95796,26 @@
 			"source": null,
 			"line": null,
 			"signature": null,
-			"value_type": null
+			"value_type": null,
+			"function_sources": [
+				{
+					"id": null,
+					"source": "memory/native/access.el",
+					"line": 10,
+					"signatures": [
+						"export @discardable @unsafeCall fn write<element: type>(address, value): element"
+					]
+				},
+				{
+					"id": null,
+					"source": "memory/native/pointer.el",
+					"line": 88,
+					"signatures": [
+						"export @discardable @unsafeCall fn write<element: type>(pointer: NativePtr<element: element>, value): element"
+					]
+				}
+			],
+			"documented": false
 		},
 		{
 			"name": "write_browser_stderr",
@@ -94609,7 +95879,35 @@
 			"source": null,
 			"line": null,
 			"signature": null,
-			"value_type": null
+			"value_type": null,
+			"function_sources": [
+				{
+					"id": null,
+					"source": "desktop-automation/clipboard.el",
+					"line": 27,
+					"signatures": [
+						"export fn writeClipboardText(value: Text)",
+						"export fn writeClipboardText(value: Text)"
+					]
+				},
+				{
+					"id": null,
+					"source": "desktop-automation/platform/macos-clipboard.el",
+					"line": 178,
+					"signatures": [
+						"export fn writeClipboardText(value: Text)"
+					]
+				},
+				{
+					"id": null,
+					"source": "desktop-automation/platform/windows-clipboard.el",
+					"line": 338,
+					"signatures": [
+						"export fn writeClipboardText(value: Text)"
+					]
+				}
+			],
+			"documented": false
 		},
 		{
 			"name": "writeDesktopReplaySource",
@@ -94645,11 +95943,30 @@
 		},
 		{
 			"name": "writeFileAs",
-			"id": "filesystem/index::writeFileAs",
-			"source": "filesystem/index.el",
-			"line": 77,
-			"signature": "export fn writeFileAs(format, reference, value): Number",
-			"value_type": null
+			"id": null,
+			"source": null,
+			"line": null,
+			"signature": null,
+			"value_type": null,
+			"function_sources": [
+				{
+					"id": "filesystem/index::writeFileAs",
+					"source": "filesystem/index.el",
+					"line": 77,
+					"signatures": [
+						"export fn writeFileAs(format, reference, value): Number"
+					]
+				},
+				{
+					"id": null,
+					"source": "operating-system/files/formatted.el",
+					"line": 33,
+					"signatures": [
+						"export fn writeFileAs(format, reference: Path, value): Number"
+					]
+				}
+			],
+			"documented": true
 		},
 		{
 			"name": "writeImage",
@@ -104570,9 +105887,9 @@
 		},
 		"chemistry/internal/numerics": {
 			"abs": {
-				"id": null,
+				"id": "mathematics/functions/discrete::abs",
 				"source": "mathematics/functions/discrete.el",
-				"line": 15,
+				"line": 23,
 				"value_type": null
 			},
 			"bisectSignChange": {
@@ -104612,9 +105929,9 @@
 				"value_type": null
 			},
 			"gcd": {
-				"id": null,
+				"id": "mathematics/functions/discrete::gcd",
 				"source": "mathematics/functions/discrete.el",
-				"line": 118,
+				"line": 155,
 				"value_type": null
 			},
 			"kelvinZeroCelsius": {
@@ -104632,13 +105949,13 @@
 			"max": {
 				"id": "mathematics/functions/discrete::max",
 				"source": "mathematics/functions/discrete.el",
-				"line": 34,
+				"line": 40,
 				"value_type": null
 			},
 			"min": {
 				"id": "mathematics/functions/discrete::min",
 				"source": "mathematics/functions/discrete.el",
-				"line": 25,
+				"line": 32,
 				"value_type": null
 			},
 			"piValue": {
@@ -208397,12 +209714,6 @@
 				"line": 55,
 				"value_type": null
 			},
-			"NeuralGroupNorm": {
-				"id": null,
-				"source": "neural-networks/modules/index.el",
-				"line": 37,
-				"value_type": null
-			},
 			"NeuralSequential": {
 				"id": "neural-networks/model::Sequential",
 				"source": "neural-networks/model.el",
@@ -215168,9 +216479,10 @@
 			},
 			"abs": {
 				"id": null,
-				"source": "number/arithmetic.el",
-				"line": 380,
-				"value_type": null
+				"source": null,
+				"line": null,
+				"value_type": null,
+				"documented": true
 			},
 			"abs64": {
 				"id": null,
@@ -215314,7 +216626,8 @@
 				"id": null,
 				"source": null,
 				"line": null,
-				"value_type": null
+				"value_type": null,
+				"documented": false
 			},
 			"acyclicConeDegreeZeroLift": {
 				"id": null,
@@ -216135,19 +217448,19 @@
 			"arccos": {
 				"id": null,
 				"source": "mathematics/functions/elementary.el",
-				"line": 245,
+				"line": 237,
 				"value_type": null
 			},
 			"arccot": {
 				"id": null,
 				"source": "mathematics/functions/elementary.el",
-				"line": 269,
+				"line": 261,
 				"value_type": null
 			},
 			"arccsc": {
 				"id": null,
 				"source": "mathematics/functions/elementary.el",
-				"line": 293,
+				"line": 285,
 				"value_type": null
 			},
 			"architecture": {
@@ -216159,19 +217472,19 @@
 			"arcsec": {
 				"id": null,
 				"source": "mathematics/functions/elementary.el",
-				"line": 279,
+				"line": 271,
 				"value_type": null
 			},
 			"arcsin": {
 				"id": null,
 				"source": "mathematics/functions/elementary.el",
-				"line": 231,
+				"line": 223,
 				"value_type": null
 			},
 			"arctan": {
 				"id": null,
 				"source": "mathematics/functions/elementary.el",
-				"line": 259,
+				"line": 251,
 				"value_type": null
 			},
 			"areaForm": {
@@ -216301,10 +217614,11 @@
 				"value_type": null
 			},
 			"assign": {
-				"id": "language/contracts::assign",
-				"source": "language/contracts.el",
-				"line": 16,
-				"value_type": null
+				"id": null,
+				"source": null,
+				"line": null,
+				"value_type": null,
+				"documented": true
 			},
 			"assignFields": {
 				"id": null,
@@ -216754,7 +218068,8 @@
 				"id": null,
 				"source": null,
 				"line": null,
-				"value_type": null
+				"value_type": null,
+				"documented": false
 			},
 			"batchNorm": {
 				"id": null,
@@ -217372,7 +218687,8 @@
 				"id": null,
 				"source": null,
 				"line": null,
-				"value_type": null
+				"value_type": null,
+				"documented": false
 			},
 			"bodyHeightFromEod": {
 				"id": null,
@@ -218602,7 +219918,8 @@
 				"id": null,
 				"source": null,
 				"line": null,
-				"value_type": null
+				"value_type": null,
+				"documented": false
 			},
 			"captureScreen": {
 				"id": "desktop-automation/screen::captureScreen",
@@ -222579,13 +223896,13 @@
 			"ceil": {
 				"id": null,
 				"source": "mathematics/functions/discrete.el",
-				"line": 58,
+				"line": 63,
 				"value_type": null
 			},
 			"ceil_div": {
 				"id": null,
 				"source": "mathematics/functions/discrete.el",
-				"line": 111,
+				"line": 142,
 				"value_type": null
 			},
 			"cellAddress": {
@@ -223378,7 +224695,8 @@
 				"id": null,
 				"source": null,
 				"line": null,
-				"value_type": null
+				"value_type": null,
+				"documented": false
 			},
 			"clipboardImage": {
 				"id": null,
@@ -223390,7 +224708,8 @@
 				"id": null,
 				"source": null,
 				"line": null,
-				"value_type": null
+				"value_type": null,
+				"documented": false
 			},
 			"clipboardTextData": {
 				"id": null,
@@ -226630,7 +227949,7 @@
 			"cos": {
 				"id": "mathematics/functions/elementary::cos",
 				"source": "mathematics/functions/elementary.el",
-				"line": 191,
+				"line": 183,
 				"value_type": null
 			},
 			"cos64": {
@@ -226648,7 +227967,7 @@
 			"cot": {
 				"id": null,
 				"source": "mathematics/functions/elementary.el",
-				"line": 207,
+				"line": 199,
 				"value_type": null
 			},
 			"coulomb": {
@@ -226882,7 +228201,7 @@
 			"csc": {
 				"id": null,
 				"source": "mathematics/functions/elementary.el",
-				"line": 223,
+				"line": 215,
 				"value_type": null
 			},
 			"csvBoolean": {
@@ -228053,13 +229372,15 @@
 				"id": null,
 				"source": null,
 				"line": null,
-				"value_type": null
+				"value_type": null,
+				"documented": false
 			},
 			"desktopIdleTime": {
 				"id": null,
 				"source": null,
 				"line": null,
-				"value_type": null
+				"value_type": null,
+				"documented": false
 			},
 			"desktopKey": {
 				"id": null,
@@ -228089,7 +229410,8 @@
 				"id": null,
 				"source": null,
 				"line": null,
-				"value_type": null
+				"value_type": null,
+				"documented": false
 			},
 			"desktopPublishingPoint": {
 				"id": "units/everyday::desktopPublishingPoint",
@@ -228537,9 +229859,10 @@
 			},
 			"divmod": {
 				"id": null,
-				"source": "number/arithmetic.el",
-				"line": 687,
-				"value_type": null
+				"source": null,
+				"line": null,
+				"value_type": null,
+				"documented": true
 			},
 			"documentFromPackage": {
 				"id": null,
@@ -229109,7 +230432,8 @@
 				"id": null,
 				"source": null,
 				"line": null,
-				"value_type": null
+				"value_type": null,
+				"documented": false
 			},
 			"eighDual": {
 				"id": null,
@@ -229850,10 +231174,11 @@
 				"value_type": null
 			},
 			"equal": {
-				"id": "functions/comparison::equal",
-				"source": "functions/comparison.el",
-				"line": 90,
-				"value_type": null
+				"id": null,
+				"source": null,
+				"line": null,
+				"value_type": null,
+				"documented": true
 			},
 			"equalTemperedSemitoneRatio": {
 				"id": "mathematics/functions/constants::equalTemperedSemitoneRatio",
@@ -230507,13 +231832,15 @@
 				"id": null,
 				"source": null,
 				"line": null,
-				"value_type": null
+				"value_type": null,
+				"documented": false
 			},
 			"exists": {
-				"id": "filesystem/index::exists",
-				"source": "filesystem/index.el",
-				"line": 95,
-				"value_type": null
+				"id": null,
+				"source": null,
+				"line": null,
+				"value_type": null,
+				"documented": true
 			},
 			"exists_elim": {
 				"id": null,
@@ -230542,7 +231869,7 @@
 			"exp": {
 				"id": "mathematics/functions/elementary::exp",
 				"source": "mathematics/functions/elementary.el",
-				"line": 133,
+				"line": 128,
 				"value_type": null
 			},
 			"exp64": {
@@ -231436,7 +232763,7 @@
 			"factorial": {
 				"id": null,
 				"source": "mathematics/functions/discrete.el",
-				"line": 169,
+				"line": 206,
 				"value_type": null
 			},
 			"fahrenheitDifference": {
@@ -231755,7 +233082,8 @@
 				"id": null,
 				"source": null,
 				"line": null,
-				"value_type": null
+				"value_type": null,
+				"documented": false
 			},
 			"findFiniteMagmaCounterexample": {
 				"id": null,
@@ -234208,7 +235536,7 @@
 			"floor": {
 				"id": "mathematics/functions/discrete::floor",
 				"source": "mathematics/functions/discrete.el",
-				"line": 51,
+				"line": 56,
 				"value_type": null
 			},
 			"floorDivide": {
@@ -234591,9 +235919,10 @@
 			},
 			"gcd": {
 				"id": null,
-				"source": "number/arithmetic.el",
-				"line": 785,
-				"value_type": null
+				"source": null,
+				"line": null,
+				"value_type": null,
+				"documented": true
 			},
 			"gd": {
 				"id": "units/dits::gd",
@@ -234791,7 +236120,8 @@
 				"id": null,
 				"source": null,
 				"line": null,
-				"value_type": null
+				"value_type": null,
+				"documented": false
 			},
 			"getSoundMute": {
 				"id": null,
@@ -235020,6 +236350,13 @@
 				"source": "mathematics/analysis/functional-analysis/normed-additive-group.el",
 				"line": 53,
 				"value_type": null
+			},
+			"groupNorm": {
+				"id": null,
+				"source": null,
+				"line": null,
+				"value_type": null,
+				"documented": false
 			},
 			"groupNormDifferenceBound": {
 				"id": null,
@@ -236615,7 +237952,8 @@
 				"id": null,
 				"source": null,
 				"line": null,
-				"value_type": null
+				"value_type": null,
+				"documented": false
 			},
 			"inspectDesktopSelectors": {
 				"id": null,
@@ -241978,13 +243316,13 @@
 			"integer_log": {
 				"id": null,
 				"source": "mathematics/functions/discrete.el",
-				"line": 158,
+				"line": 195,
 				"value_type": null
 			},
 			"integer_pow": {
 				"id": null,
 				"source": "mathematics/functions/discrete.el",
-				"line": 140,
+				"line": 177,
 				"value_type": null
 			},
 			"integrateAdaptive": {
@@ -242014,7 +243352,7 @@
 			"interpolate": {
 				"id": null,
 				"source": "mathematics/functions/discrete.el",
-				"line": 245,
+				"line": 282,
 				"value_type": null
 			},
 			"intersectSets": {
@@ -242098,7 +243436,7 @@
 			"invsqrt": {
 				"id": "mathematics/functions/elementary::invsqrt",
 				"source": "mathematics/functions/elementary.el",
-				"line": 69,
+				"line": 66,
 				"value_type": null
 			},
 			"irfft": {
@@ -242139,9 +243477,10 @@
 			},
 			"is_even": {
 				"id": null,
-				"source": "number/arithmetic.el",
-				"line": 944,
-				"value_type": null
+				"source": null,
+				"line": null,
+				"value_type": null,
+				"documented": true
 			},
 			"is_integer": {
 				"id": null,
@@ -242163,14 +243502,15 @@
 			},
 			"is_odd": {
 				"id": null,
-				"source": "number/arithmetic.el",
-				"line": 934,
-				"value_type": null
+				"source": null,
+				"line": null,
+				"value_type": null,
+				"documented": true
 			},
 			"is_prime": {
 				"id": null,
 				"source": "mathematics/functions/discrete.el",
-				"line": 183,
+				"line": 220,
 				"value_type": null
 			},
 			"is_space": {
@@ -242801,7 +244141,8 @@
 				"id": null,
 				"source": null,
 				"line": null,
-				"value_type": null
+				"value_type": null,
+				"documented": false
 			},
 			"layoutFontSizes": {
 				"id": null,
@@ -242854,7 +244195,7 @@
 			"lcm": {
 				"id": null,
 				"source": "mathematics/functions/discrete.el",
-				"line": 132,
+				"line": 169,
 				"value_type": null
 			},
 			"le": {
@@ -243791,7 +245132,8 @@
 				"id": null,
 				"source": null,
 				"line": null,
-				"value_type": null
+				"value_type": null,
+				"documented": false
 			},
 			"listDesktopProcessIds": {
 				"id": null,
@@ -243809,13 +245151,15 @@
 				"id": null,
 				"source": null,
 				"line": null,
-				"value_type": null
+				"value_type": null,
+				"documented": false
 			},
 			"listDesktopWindows": {
 				"id": null,
 				"source": null,
 				"line": null,
-				"value_type": null
+				"value_type": null,
+				"documented": false
 			},
 			"listFiberCardSum": {
 				"id": null,
@@ -243959,7 +245303,8 @@
 				"id": null,
 				"source": null,
 				"line": null,
-				"value_type": null
+				"value_type": null,
+				"documented": false
 			},
 			"listSum": {
 				"id": null,
@@ -244174,7 +245519,7 @@
 			"log": {
 				"id": "mathematics/functions/elementary::log",
 				"source": "mathematics/functions/elementary.el",
-				"line": 151,
+				"line": 145,
 				"value_type": null
 			},
 			"log2Ten": {
@@ -244204,7 +245549,7 @@
 			"log_base": {
 				"id": null,
 				"source": "mathematics/functions/elementary.el",
-				"line": 307,
+				"line": 299,
 				"value_type": null
 			},
 			"logicAll": {
@@ -244609,54 +245954,6 @@
 				"line": 72,
 				"value_type": null
 			},
-			"mathAbs": {
-				"id": null,
-				"source": "mathematics/functions/discrete.el",
-				"line": 15,
-				"value_type": null
-			},
-			"mathDivmod": {
-				"id": null,
-				"source": "mathematics/functions/discrete.el",
-				"line": 102,
-				"value_type": null
-			},
-			"mathGcd": {
-				"id": null,
-				"source": "mathematics/functions/discrete.el",
-				"line": 118,
-				"value_type": null
-			},
-			"mathGroupNorm": {
-				"id": null,
-				"source": "mathematics/analysis/functional-analysis/normed-additive-group.el",
-				"line": 21,
-				"value_type": null
-			},
-			"mathIsEven": {
-				"id": null,
-				"source": "mathematics/functions/discrete.el",
-				"line": 98,
-				"value_type": null
-			},
-			"mathIsOdd": {
-				"id": null,
-				"source": "mathematics/functions/discrete.el",
-				"line": 92,
-				"value_type": null
-			},
-			"mathMod": {
-				"id": null,
-				"source": "mathematics/functions/discrete.el",
-				"line": 110,
-				"value_type": null
-			},
-			"mathPow": {
-				"id": "mathematics/functions/elementary::pow",
-				"source": "mathematics/functions/elementary.el",
-				"line": 360,
-				"value_type": null
-			},
 			"mathType": {
 				"id": "language/proofs::Type",
 				"source": "language/proofs.el",
@@ -244874,10 +246171,11 @@
 				"value_type": null
 			},
 			"max": {
-				"id": "mathematics/functions/discrete::max",
-				"source": "mathematics/functions/discrete.el",
-				"line": 34,
-				"value_type": null
+				"id": null,
+				"source": null,
+				"line": null,
+				"value_type": null,
+				"documented": true
 			},
 			"maxOf": {
 				"id": null,
@@ -245630,10 +246928,11 @@
 				"value_type": "defineUnit"
 			},
 			"min": {
-				"id": "mathematics/functions/discrete::min",
-				"source": "mathematics/functions/discrete.el",
-				"line": 25,
-				"value_type": null
+				"id": null,
+				"source": null,
+				"line": null,
+				"value_type": null,
+				"documented": true
 			},
 			"minOf": {
 				"id": null,
@@ -245733,9 +247032,10 @@
 			},
 			"mod": {
 				"id": null,
-				"source": "number/arithmetic.el",
-				"line": 706,
-				"value_type": null
+				"source": null,
+				"line": null,
+				"value_type": null,
+				"documented": true
 			},
 			"moduleAddDifferenceZero": {
 				"id": null,
@@ -251975,7 +253275,8 @@
 				"id": null,
 				"source": null,
 				"line": null,
-				"value_type": null
+				"value_type": null,
+				"documented": false
 			},
 			"naturalAffineRules": {
 				"id": "mathematics/arithmetic/natural-affine::nat_arithmetic_rules",
@@ -252130,7 +253431,7 @@
 			"next_prime": {
 				"id": null,
 				"source": "mathematics/functions/discrete.el",
-				"line": 207,
+				"line": 244,
 				"value_type": null
 			},
 			"nil": {
@@ -253211,7 +254512,8 @@
 				"id": null,
 				"source": null,
 				"line": null,
-				"value_type": null
+				"value_type": null,
+				"documented": false
 			},
 			"observeWithTimeout": {
 				"id": null,
@@ -255662,10 +256964,11 @@
 				"value_type": "defineUnit"
 			},
 			"pow": {
-				"id": "number/arithmetic::pow",
-				"source": "number/arithmetic.el",
-				"line": 818,
-				"value_type": null
+				"id": null,
+				"source": null,
+				"line": null,
+				"value_type": null,
+				"documented": true
 			},
 			"pow64": {
 				"id": null,
@@ -255850,19 +257153,19 @@
 			"prime_at_least": {
 				"id": null,
 				"source": "mathematics/functions/discrete.el",
-				"line": 198,
+				"line": 235,
 				"value_type": null
 			},
 			"prime_at_most": {
 				"id": null,
 				"source": "mathematics/functions/discrete.el",
-				"line": 209,
+				"line": 246,
 				"value_type": null
 			},
 			"prime_factors": {
 				"id": null,
 				"source": "mathematics/functions/discrete.el",
-				"line": 221,
+				"line": 258,
 				"value_type": null
 			},
 			"principalFilter": {
@@ -256826,10 +258129,11 @@
 				"value_type": null
 			},
 			"publishFileAs": {
-				"id": "filesystem/index::publishFileAs",
-				"source": "filesystem/index.el",
-				"line": 183,
-				"value_type": null
+				"id": null,
+				"source": null,
+				"line": null,
+				"value_type": null,
+				"documented": true
 			},
 			"pullbackComparison": {
 				"id": null,
@@ -260375,7 +261679,8 @@
 				"id": null,
 				"source": null,
 				"line": null,
-				"value_type": null
+				"value_type": null,
+				"documented": false
 			},
 			"readAmbientIlluminance": {
 				"id": "devices/ambient-light::readAmbientIlluminance",
@@ -260435,7 +261740,8 @@
 				"id": null,
 				"source": null,
 				"line": null,
-				"value_type": null
+				"value_type": null,
+				"documented": false
 			},
 			"readCookies": {
 				"id": null,
@@ -260522,10 +261828,11 @@
 				"value_type": null
 			},
 			"readFileAs": {
-				"id": "filesystem/index::readFileAs",
-				"source": "filesystem/index.el",
-				"line": 41,
-				"value_type": null
+				"id": null,
+				"source": null,
+				"line": null,
+				"value_type": null,
+				"documented": true
 			},
 			"readFileBuffer": {
 				"id": "filesystem/resource-operations::readFileBuffer",
@@ -260588,10 +261895,11 @@
 				"value_type": null
 			},
 			"readOptionalFileAs": {
-				"id": "filesystem/index::readOptionalFileAs",
-				"source": "filesystem/index.el",
-				"line": 60,
-				"value_type": null
+				"id": null,
+				"source": null,
+				"line": null,
+				"value_type": null,
+				"documented": true
 			},
 			"readPaymentFileReport": {
 				"id": null,
@@ -262672,7 +263980,7 @@
 			"reciprocal": {
 				"id": null,
 				"source": "mathematics/functions/discrete.el",
-				"line": 82,
+				"line": 87,
 				"value_type": null
 			},
 			"reclaimEvilEvfsGarbage": {
@@ -263336,10 +264644,11 @@
 				"value_type": null
 			},
 			"removeFile": {
-				"id": "filesystem/index::removeFile",
-				"source": "filesystem/index.el",
-				"line": 108,
-				"value_type": null
+				"id": null,
+				"source": null,
+				"line": null,
+				"value_type": null,
+				"documented": true
 			},
 			"remove_durable": {
 				"id": null,
@@ -263396,10 +264705,11 @@
 				"value_type": null
 			},
 			"replaceFile": {
-				"id": "filesystem/index::replaceFile",
-				"source": "filesystem/index.el",
-				"line": 119,
-				"value_type": null
+				"id": null,
+				"source": null,
+				"line": null,
+				"value_type": null,
+				"documented": true
 			},
 			"replaceFileSystemContext": {
 				"id": null,
@@ -263692,7 +265002,7 @@
 			"reverse_interpolate": {
 				"id": null,
 				"source": "mathematics/functions/discrete.el",
-				"line": 246,
+				"line": 283,
 				"value_type": null
 			},
 			"rfft": {
@@ -264052,7 +265362,7 @@
 			"round": {
 				"id": null,
 				"source": "mathematics/functions/discrete.el",
-				"line": 66,
+				"line": 71,
 				"value_type": null
 			},
 			"roundNearestEven": {
@@ -264161,7 +265471,8 @@
 				"id": null,
 				"source": null,
 				"line": null,
-				"value_type": null
+				"value_type": null,
+				"documented": false
 			},
 			"runTui": {
 				"id": null,
@@ -264177,10 +265488,11 @@
 				"documented": true
 			},
 			"runWindows": {
-				"id": "user-interface/platform/windows/window::runWindows",
-				"source": "user-interface/platform/windows/window.el",
-				"line": 1261,
-				"value_type": null
+				"id": null,
+				"source": null,
+				"line": null,
+				"value_type": null,
+				"documented": true
 			},
 			"run_browser_process": {
 				"id": null,
@@ -264497,7 +265809,7 @@
 			"sec": {
 				"id": null,
 				"source": "mathematics/functions/elementary.el",
-				"line": 215,
+				"line": 207,
 				"value_type": null
 			},
 			"second": {
@@ -264936,7 +266248,8 @@
 				"id": null,
 				"source": null,
 				"line": null,
-				"value_type": null
+				"value_type": null,
+				"documented": false
 			},
 			"setExtensionality": {
 				"id": null,
@@ -265757,7 +267070,7 @@
 			"sin": {
 				"id": "mathematics/functions/elementary::sin",
 				"source": "mathematics/functions/elementary.el",
-				"line": 173,
+				"line": 166,
 				"value_type": null
 			},
 			"sin64": {
@@ -265817,7 +267130,7 @@
 			"slope": {
 				"id": null,
 				"source": "mathematics/functions/discrete.el",
-				"line": 244,
+				"line": 281,
 				"value_type": null
 			},
 			"slope_sort": {
@@ -265899,10 +267212,11 @@
 				"value_type": null
 			},
 			"solve": {
-				"id": "numerical-computing/exact-solve::solve",
-				"source": "numerical-computing/exact-solve.el",
-				"line": 76,
-				"value_type": null
+				"id": null,
+				"source": null,
+				"line": null,
+				"value_type": null,
+				"documented": true
 			},
 			"solveAdjoint": {
 				"id": null,
@@ -266129,7 +267443,7 @@
 			"sqrt": {
 				"id": "mathematics/functions/elementary::sqrt",
 				"source": "mathematics/functions/elementary.el",
-				"line": 30,
+				"line": 29,
 				"value_type": null
 			},
 			"sqrt64": {
@@ -266841,10 +268155,11 @@
 				"value_type": null
 			},
 			"sum": {
-				"id": "mathematics/functions/aggregation::sum",
-				"source": "mathematics/functions/aggregation.el",
-				"line": 15,
-				"value_type": null
+				"id": null,
+				"source": null,
+				"line": null,
+				"value_type": null,
+				"documented": true
 			},
 			"sumBetaInl": {
 				"id": null,
@@ -267072,7 +268387,8 @@
 				"id": null,
 				"source": null,
 				"line": null,
-				"value_type": null
+				"value_type": null,
+				"documented": false
 			},
 			"tagged": {
 				"id": null,
@@ -267089,7 +268405,7 @@
 			"tan": {
 				"id": null,
 				"source": "mathematics/functions/elementary.el",
-				"line": 199,
+				"line": 191,
 				"value_type": null
 			},
 			"targetEodDigitProfile": {
@@ -267150,7 +268466,8 @@
 				"id": null,
 				"source": null,
 				"line": null,
-				"value_type": null
+				"value_type": null,
+				"documented": false
 			},
 			"tendstoEventuallyEq": {
 				"id": null,
@@ -267378,7 +268695,8 @@
 				"id": null,
 				"source": null,
 				"line": null,
-				"value_type": null
+				"value_type": null,
+				"documented": false
 			},
 			"terminalComparison": {
 				"id": null,
@@ -267402,7 +268720,8 @@
 				"id": null,
 				"source": null,
 				"line": null,
-				"value_type": null
+				"value_type": null,
+				"documented": false
 			},
 			"ternary_heap_sort": {
 				"id": null,
@@ -268019,7 +269338,7 @@
 			"trunc": {
 				"id": null,
 				"source": "mathematics/functions/discrete.el",
-				"line": 37,
+				"line": 43,
 				"value_type": null
 			},
 			"tryAcquireDesktopInstance": {
@@ -269538,7 +270857,8 @@
 				"id": null,
 				"source": null,
 				"line": null,
-				"value_type": null
+				"value_type": null,
+				"documented": false
 			},
 			"waitForDesktopWindow": {
 				"id": null,
@@ -269928,7 +271248,8 @@
 				"id": null,
 				"source": null,
 				"line": null,
-				"value_type": null
+				"value_type": null,
+				"documented": false
 			},
 			"writeArchive": {
 				"id": null,
@@ -269946,7 +271267,8 @@
 				"id": null,
 				"source": null,
 				"line": null,
-				"value_type": null
+				"value_type": null,
+				"documented": false
 			},
 			"writeDesktopReplaySource": {
 				"id": null,
@@ -269973,10 +271295,11 @@
 				"value_type": null
 			},
 			"writeFileAs": {
-				"id": "filesystem/index::writeFileAs",
-				"source": "filesystem/index.el",
-				"line": 77,
-				"value_type": null
+				"id": null,
+				"source": null,
+				"line": null,
+				"value_type": null,
+				"documented": true
 			},
 			"writeImage": {
 				"id": null,
@@ -371260,166 +372583,172 @@
 			}
 		},
 		"mathematics/functions/discrete": {
-			"abs": {
+			"ArrayLiteral": {
 				"id": null,
+				"source": "collections/arrays/dynamic.el",
+				"line": 588,
+				"value_type": null
+			},
+			"abs": {
+				"id": "mathematics/functions/discrete::abs",
 				"source": "mathematics/functions/discrete.el",
-				"line": 15,
+				"line": 23,
 				"value_type": null
 			},
 			"ceil": {
 				"id": null,
 				"source": "mathematics/functions/discrete.el",
-				"line": 58,
+				"line": 63,
 				"value_type": null
 			},
 			"ceil_div": {
 				"id": null,
 				"source": "mathematics/functions/discrete.el",
-				"line": 111,
+				"line": 142,
 				"value_type": null
 			},
 			"divmod": {
-				"id": null,
+				"id": "mathematics/functions/discrete::divmod",
 				"source": "mathematics/functions/discrete.el",
-				"line": 102,
+				"line": 125,
 				"value_type": null
 			},
 			"factorial": {
 				"id": null,
 				"source": "mathematics/functions/discrete.el",
-				"line": 169,
+				"line": 206,
 				"value_type": null
 			},
 			"floor": {
 				"id": "mathematics/functions/discrete::floor",
 				"source": "mathematics/functions/discrete.el",
-				"line": 51,
+				"line": 56,
 				"value_type": null
 			},
 			"gcd": {
-				"id": null,
+				"id": "mathematics/functions/discrete::gcd",
 				"source": "mathematics/functions/discrete.el",
-				"line": 118,
+				"line": 155,
 				"value_type": null
 			},
 			"integer_log": {
 				"id": null,
 				"source": "mathematics/functions/discrete.el",
-				"line": 158,
+				"line": 195,
 				"value_type": null
 			},
 			"integer_pow": {
 				"id": null,
 				"source": "mathematics/functions/discrete.el",
-				"line": 140,
+				"line": 177,
 				"value_type": null
 			},
 			"interpolate": {
 				"id": null,
 				"source": "mathematics/functions/discrete.el",
-				"line": 245,
+				"line": 282,
 				"value_type": null
 			},
 			"is_even": {
-				"id": null,
+				"id": "mathematics/functions/discrete::is_even",
 				"source": "mathematics/functions/discrete.el",
-				"line": 98,
+				"line": 115,
 				"value_type": null
 			},
 			"is_odd": {
-				"id": null,
+				"id": "mathematics/functions/discrete::is_odd",
 				"source": "mathematics/functions/discrete.el",
-				"line": 92,
+				"line": 103,
 				"value_type": null
 			},
 			"is_prime": {
 				"id": null,
 				"source": "mathematics/functions/discrete.el",
-				"line": 183,
+				"line": 220,
 				"value_type": null
 			},
 			"lcm": {
 				"id": null,
 				"source": "mathematics/functions/discrete.el",
-				"line": 132,
+				"line": 169,
 				"value_type": null
 			},
 			"max": {
 				"id": "mathematics/functions/discrete::max",
 				"source": "mathematics/functions/discrete.el",
-				"line": 34,
+				"line": 40,
 				"value_type": null
 			},
 			"min": {
 				"id": "mathematics/functions/discrete::min",
 				"source": "mathematics/functions/discrete.el",
-				"line": 25,
+				"line": 32,
 				"value_type": null
 			},
 			"mod": {
-				"id": null,
+				"id": "mathematics/functions/discrete::mod",
 				"source": "mathematics/functions/discrete.el",
-				"line": 110,
+				"line": 141,
 				"value_type": null
 			},
 			"next_prime": {
 				"id": null,
 				"source": "mathematics/functions/discrete.el",
-				"line": 207,
+				"line": 244,
 				"value_type": null
 			},
 			"prime_at_least": {
 				"id": null,
 				"source": "mathematics/functions/discrete.el",
-				"line": 198,
+				"line": 235,
 				"value_type": null
 			},
 			"prime_at_most": {
 				"id": null,
 				"source": "mathematics/functions/discrete.el",
-				"line": 209,
+				"line": 246,
 				"value_type": null
 			},
 			"prime_factors": {
 				"id": null,
 				"source": "mathematics/functions/discrete.el",
-				"line": 221,
+				"line": 258,
 				"value_type": null
 			},
 			"reciprocal": {
 				"id": null,
 				"source": "mathematics/functions/discrete.el",
-				"line": 82,
+				"line": 87,
 				"value_type": null
 			},
 			"require_integer": {
 				"id": null,
 				"source": "mathematics/functions/discrete.el",
-				"line": 91,
+				"line": 96,
 				"value_type": null
 			},
 			"reverse_interpolate": {
 				"id": null,
 				"source": "mathematics/functions/discrete.el",
-				"line": 246,
+				"line": 283,
 				"value_type": null
 			},
 			"round": {
 				"id": null,
 				"source": "mathematics/functions/discrete.el",
-				"line": 66,
+				"line": 71,
 				"value_type": null
 			},
 			"slope": {
 				"id": null,
 				"source": "mathematics/functions/discrete.el",
-				"line": 244,
+				"line": 281,
 				"value_type": null
 			},
 			"trunc": {
 				"id": null,
 				"source": "mathematics/functions/discrete.el",
-				"line": 37,
+				"line": 43,
 				"value_type": null
 			}
 		},
@@ -371497,93 +372826,93 @@
 				"value_type": null
 			},
 			"abs": {
-				"id": null,
+				"id": "mathematics/functions/discrete::abs",
 				"source": "mathematics/functions/discrete.el",
-				"line": 15,
+				"line": 23,
 				"value_type": null
 			},
 			"arccos": {
 				"id": null,
 				"source": "mathematics/functions/elementary.el",
-				"line": 245,
+				"line": 237,
 				"value_type": null
 			},
 			"arccot": {
 				"id": null,
 				"source": "mathematics/functions/elementary.el",
-				"line": 269,
+				"line": 261,
 				"value_type": null
 			},
 			"arccsc": {
 				"id": null,
 				"source": "mathematics/functions/elementary.el",
-				"line": 293,
+				"line": 285,
 				"value_type": null
 			},
 			"arcsec": {
 				"id": null,
 				"source": "mathematics/functions/elementary.el",
-				"line": 279,
+				"line": 271,
 				"value_type": null
 			},
 			"arcsin": {
 				"id": null,
 				"source": "mathematics/functions/elementary.el",
-				"line": 231,
+				"line": 223,
 				"value_type": null
 			},
 			"arctan": {
 				"id": null,
 				"source": "mathematics/functions/elementary.el",
-				"line": 259,
+				"line": 251,
 				"value_type": null
 			},
 			"ceil": {
 				"id": null,
 				"source": "mathematics/functions/discrete.el",
-				"line": 58,
+				"line": 63,
 				"value_type": null
 			},
 			"ceil_div": {
 				"id": null,
 				"source": "mathematics/functions/discrete.el",
-				"line": 111,
+				"line": 142,
 				"value_type": null
 			},
 			"cos": {
 				"id": "mathematics/functions/elementary::cos",
 				"source": "mathematics/functions/elementary.el",
-				"line": 191,
+				"line": 183,
 				"value_type": null
 			},
 			"cot": {
 				"id": null,
 				"source": "mathematics/functions/elementary.el",
-				"line": 207,
+				"line": 199,
 				"value_type": null
 			},
 			"csc": {
 				"id": null,
 				"source": "mathematics/functions/elementary.el",
-				"line": 223,
+				"line": 215,
 				"value_type": null
 			},
 			"divmod": {
-				"id": null,
+				"id": "mathematics/functions/discrete::divmod",
 				"source": "mathematics/functions/discrete.el",
-				"line": 102,
+				"line": 125,
 				"value_type": null
 			},
 			"exp": {
 				"id": "mathematics/functions/elementary::exp",
 				"source": "mathematics/functions/elementary.el",
-				"line": 133,
+				"line": 128,
 				"value_type": null
 			},
 			"factorial": {
 				"id": null,
 				"source": "mathematics/functions/discrete.el",
-				"line": 169,
+				"line": 206,
 				"value_type": null
 			},
 			"factors_through_comp_left": {
@@ -371607,13 +372936,13 @@
 			"floor": {
 				"id": "mathematics/functions/discrete::floor",
 				"source": "mathematics/functions/discrete.el",
-				"line": 51,
+				"line": 56,
 				"value_type": null
 			},
 			"gcd": {
-				"id": null,
+				"id": "mathematics/functions/discrete::gcd",
 				"source": "mathematics/functions/discrete.el",
-				"line": 118,
+				"line": 155,
 				"value_type": null
 			},
 			"injective2_eq_iff": {
@@ -371661,19 +372990,19 @@
 			"integer_log": {
 				"id": null,
 				"source": "mathematics/functions/discrete.el",
-				"line": 158,
+				"line": 195,
 				"value_type": null
 			},
 			"integer_pow": {
 				"id": null,
 				"source": "mathematics/functions/discrete.el",
-				"line": 140,
+				"line": 177,
 				"value_type": null
 			},
 			"interpolate": {
 				"id": null,
 				"source": "mathematics/functions/discrete.el",
-				"line": 245,
+				"line": 282,
 				"value_type": null
 			},
 			"involutive_eq_iff": {
@@ -371703,13 +373032,13 @@
 			"invsqrt": {
 				"id": "mathematics/functions/elementary::invsqrt",
 				"source": "mathematics/functions/elementary.el",
-				"line": 69,
+				"line": 66,
 				"value_type": null
 			},
 			"is_even": {
-				"id": null,
+				"id": "mathematics/functions/discrete::is_even",
 				"source": "mathematics/functions/discrete.el",
-				"line": 98,
+				"line": 115,
 				"value_type": null
 			},
 			"is_fixed_pt_eq": {
@@ -371719,21 +373048,21 @@
 				"value_type": null
 			},
 			"is_odd": {
-				"id": null,
+				"id": "mathematics/functions/discrete::is_odd",
 				"source": "mathematics/functions/discrete.el",
-				"line": 92,
+				"line": 103,
 				"value_type": null
 			},
 			"is_prime": {
 				"id": null,
 				"source": "mathematics/functions/discrete.el",
-				"line": 183,
+				"line": 220,
 				"value_type": null
 			},
 			"lcm": {
 				"id": null,
 				"source": "mathematics/functions/discrete.el",
-				"line": 132,
+				"line": 169,
 				"value_type": null
 			},
 			"left_inverse_comp": {
@@ -371763,37 +373092,37 @@
 			"log": {
 				"id": "mathematics/functions/elementary::log",
 				"source": "mathematics/functions/elementary.el",
-				"line": 151,
+				"line": 145,
 				"value_type": null
 			},
 			"log_base": {
 				"id": null,
 				"source": "mathematics/functions/elementary.el",
-				"line": 307,
+				"line": 299,
 				"value_type": null
 			},
 			"max": {
 				"id": "mathematics/functions/discrete::max",
 				"source": "mathematics/functions/discrete.el",
-				"line": 34,
+				"line": 40,
 				"value_type": null
 			},
 			"min": {
 				"id": "mathematics/functions/discrete::min",
 				"source": "mathematics/functions/discrete.el",
-				"line": 25,
+				"line": 32,
 				"value_type": null
 			},
 			"mod": {
-				"id": null,
+				"id": "mathematics/functions/discrete::mod",
 				"source": "mathematics/functions/discrete.el",
-				"line": 110,
+				"line": 141,
 				"value_type": null
 			},
 			"next_prime": {
 				"id": null,
 				"source": "mathematics/functions/discrete.el",
-				"line": 207,
+				"line": 244,
 				"value_type": null
 			},
 			"pi": {
@@ -371805,37 +373134,37 @@
 			"pow": {
 				"id": "mathematics/functions/elementary::pow",
 				"source": "mathematics/functions/elementary.el",
-				"line": 360,
+				"line": 351,
 				"value_type": null
 			},
 			"prime_at_least": {
 				"id": null,
 				"source": "mathematics/functions/discrete.el",
-				"line": 198,
+				"line": 235,
 				"value_type": null
 			},
 			"prime_at_most": {
 				"id": null,
 				"source": "mathematics/functions/discrete.el",
-				"line": 209,
+				"line": 246,
 				"value_type": null
 			},
 			"prime_factors": {
 				"id": null,
 				"source": "mathematics/functions/discrete.el",
-				"line": 221,
+				"line": 258,
 				"value_type": null
 			},
 			"reciprocal": {
 				"id": null,
 				"source": "mathematics/functions/discrete.el",
-				"line": 82,
+				"line": 87,
 				"value_type": null
 			},
 			"reverse_interpolate": {
 				"id": null,
 				"source": "mathematics/functions/discrete.el",
-				"line": 246,
+				"line": 283,
 				"value_type": null
 			},
 			"right_inverse_comp": {
@@ -371871,31 +373200,31 @@
 			"round": {
 				"id": null,
 				"source": "mathematics/functions/discrete.el",
-				"line": 66,
+				"line": 71,
 				"value_type": null
 			},
 			"sec": {
 				"id": null,
 				"source": "mathematics/functions/elementary.el",
-				"line": 215,
+				"line": 207,
 				"value_type": null
 			},
 			"sin": {
 				"id": "mathematics/functions/elementary::sin",
 				"source": "mathematics/functions/elementary.el",
-				"line": 173,
+				"line": 166,
 				"value_type": null
 			},
 			"slope": {
 				"id": null,
 				"source": "mathematics/functions/discrete.el",
-				"line": 244,
+				"line": 281,
 				"value_type": null
 			},
 			"sqrt": {
 				"id": "mathematics/functions/elementary::sqrt",
 				"source": "mathematics/functions/elementary.el",
-				"line": 30,
+				"line": 29,
 				"value_type": null
 			},
 			"sum": {
@@ -371907,13 +373236,13 @@
 			"tan": {
 				"id": null,
 				"source": "mathematics/functions/elementary.el",
-				"line": 199,
+				"line": 191,
 				"value_type": null
 			},
 			"trunc": {
 				"id": null,
 				"source": "mathematics/functions/discrete.el",
-				"line": 37,
+				"line": 43,
 				"value_type": null
 			}
 		},
@@ -389253,9 +390582,9 @@
 				"value_type": null
 			},
 			"abs": {
-				"id": null,
+				"id": "mathematics/functions/discrete::abs",
 				"source": "mathematics/functions/discrete.el",
-				"line": 15,
+				"line": 23,
 				"value_type": null
 			},
 			"actionFixedMem": {
@@ -389843,37 +391172,37 @@
 			"arccos": {
 				"id": null,
 				"source": "mathematics/functions/elementary.el",
-				"line": 245,
+				"line": 237,
 				"value_type": null
 			},
 			"arccot": {
 				"id": null,
 				"source": "mathematics/functions/elementary.el",
-				"line": 269,
+				"line": 261,
 				"value_type": null
 			},
 			"arccsc": {
 				"id": null,
 				"source": "mathematics/functions/elementary.el",
-				"line": 293,
+				"line": 285,
 				"value_type": null
 			},
 			"arcsec": {
 				"id": null,
 				"source": "mathematics/functions/elementary.el",
-				"line": 279,
+				"line": 271,
 				"value_type": null
 			},
 			"arcsin": {
 				"id": null,
 				"source": "mathematics/functions/elementary.el",
-				"line": 231,
+				"line": 223,
 				"value_type": null
 			},
 			"arctan": {
 				"id": null,
 				"source": "mathematics/functions/elementary.el",
-				"line": 259,
+				"line": 251,
 				"value_type": null
 			},
 			"areaForm": {
@@ -395591,13 +396920,13 @@
 			"ceil": {
 				"id": null,
 				"source": "mathematics/functions/discrete.el",
-				"line": 58,
+				"line": 63,
 				"value_type": null
 			},
 			"ceil_div": {
 				"id": null,
 				"source": "mathematics/functions/discrete.el",
-				"line": 111,
+				"line": 142,
 				"value_type": null
 			},
 			"centerMem": {
@@ -398945,7 +400274,7 @@
 			"cos": {
 				"id": "mathematics/functions/elementary::cos",
 				"source": "mathematics/functions/elementary.el",
-				"line": 191,
+				"line": 183,
 				"value_type": null
 			},
 			"cosetDecEq": {
@@ -399005,7 +400334,7 @@
 			"cot": {
 				"id": null,
 				"source": "mathematics/functions/elementary.el",
-				"line": 207,
+				"line": 199,
 				"value_type": null
 			},
 			"countableIntersectionMeasurable": {
@@ -399155,7 +400484,7 @@
 			"csc": {
 				"id": null,
 				"source": "mathematics/functions/elementary.el",
-				"line": 223,
+				"line": 215,
 				"value_type": null
 			},
 			"cutAddImages": {
@@ -400197,9 +401526,9 @@
 				"value_type": null
 			},
 			"divmod": {
-				"id": null,
+				"id": "mathematics/functions/discrete::divmod",
 				"source": "mathematics/functions/discrete.el",
-				"line": 102,
+				"line": 125,
 				"value_type": null
 			},
 			"domainCancelLeft": {
@@ -401297,7 +402626,7 @@
 			"exp": {
 				"id": "mathematics/functions/elementary::exp",
 				"source": "mathematics/functions/elementary.el",
-				"line": 133,
+				"line": 128,
 				"value_type": null
 			},
 			"extendedNonnegativeAddMeasurableOfThresholds": {
@@ -402155,7 +403484,7 @@
 			"factorial": {
 				"id": null,
 				"source": "mathematics/functions/discrete.el",
-				"line": 169,
+				"line": 206,
 				"value_type": null
 			},
 			"factorialAsProduct": {
@@ -404921,7 +406250,7 @@
 			"floor": {
 				"id": "mathematics/functions/discrete::floor",
 				"source": "mathematics/functions/discrete.el",
-				"line": 51,
+				"line": 56,
 				"value_type": null
 			},
 			"formalDerivative": {
@@ -405201,9 +406530,9 @@
 				"value_type": null
 			},
 			"gcd": {
-				"id": null,
+				"id": "mathematics/functions/discrete::gcd",
 				"source": "mathematics/functions/discrete.el",
-				"line": 118,
+				"line": 155,
 				"value_type": null
 			},
 			"generalizedPigeonhole": {
@@ -412121,13 +413450,13 @@
 			"integer_log": {
 				"id": null,
 				"source": "mathematics/functions/discrete.el",
-				"line": 158,
+				"line": 195,
 				"value_type": null
 			},
 			"integer_pow": {
 				"id": null,
 				"source": "mathematics/functions/discrete.el",
-				"line": 140,
+				"line": 177,
 				"value_type": null
 			},
 			"integralWithDensity": {
@@ -412139,7 +413468,7 @@
 			"interpolate": {
 				"id": null,
 				"source": "mathematics/functions/discrete.el",
-				"line": 245,
+				"line": 282,
 				"value_type": null
 			},
 			"intersectionFamilyDisjoint": {
@@ -412169,7 +413498,7 @@
 			"invsqrt": {
 				"id": "mathematics/functions/elementary::invsqrt",
 				"source": "mathematics/functions/elementary.el",
-				"line": 69,
+				"line": 66,
 				"value_type": null
 			},
 			"irreducibleFactorable": {
@@ -412185,21 +413514,21 @@
 				"value_type": null
 			},
 			"is_even": {
-				"id": null,
+				"id": "mathematics/functions/discrete::is_even",
 				"source": "mathematics/functions/discrete.el",
-				"line": 98,
+				"line": 115,
 				"value_type": null
 			},
 			"is_odd": {
-				"id": null,
+				"id": "mathematics/functions/discrete::is_odd",
 				"source": "mathematics/functions/discrete.el",
-				"line": 92,
+				"line": 103,
 				"value_type": null
 			},
 			"is_prime": {
 				"id": null,
 				"source": "mathematics/functions/discrete.el",
-				"line": 183,
+				"line": 220,
 				"value_type": null
 			},
 			"isoComp": {
@@ -412721,7 +414050,7 @@
 			"lcm": {
 				"id": null,
 				"source": "mathematics/functions/discrete.el",
-				"line": 132,
+				"line": 169,
 				"value_type": null
 			},
 			"leastFixedPoint": {
@@ -414029,7 +415358,7 @@
 			"log": {
 				"id": "mathematics/functions/elementary::log",
 				"source": "mathematics/functions/elementary.el",
-				"line": 151,
+				"line": 145,
 				"value_type": null
 			},
 			"log2Ten": {
@@ -414041,7 +415370,7 @@
 			"log_base": {
 				"id": null,
 				"source": "mathematics/functions/elementary.el",
-				"line": 307,
+				"line": 299,
 				"value_type": null
 			},
 			"lowerBoundMonotone": {
@@ -414485,7 +415814,7 @@
 			"max": {
 				"id": "mathematics/functions/discrete::max",
 				"source": "mathematics/functions/discrete.el",
-				"line": 34,
+				"line": 40,
 				"value_type": null
 			},
 			"maximalIdealIsPrime": {
@@ -415037,7 +416366,7 @@
 			"min": {
 				"id": "mathematics/functions/discrete::min",
 				"source": "mathematics/functions/discrete.el",
-				"line": 25,
+				"line": 32,
 				"value_type": null
 			},
 			"minimizingCopyInformationLe": {
@@ -415071,9 +416400,9 @@
 				"value_type": null
 			},
 			"mod": {
-				"id": null,
+				"id": "mathematics/functions/discrete::mod",
 				"source": "mathematics/functions/discrete.el",
-				"line": 110,
+				"line": 141,
 				"value_type": null
 			},
 			"modularCutImageBound": {
@@ -421379,7 +422708,7 @@
 			"next_prime": {
 				"id": null,
 				"source": "mathematics/functions/discrete.el",
-				"line": 207,
+				"line": 244,
 				"value_type": null
 			},
 			"nilradicalEqInterPrimes": {
@@ -423797,7 +425126,7 @@
 			"pow": {
 				"id": "mathematics/functions/elementary::pow",
 				"source": "mathematics/functions/elementary.el",
-				"line": 360,
+				"line": 351,
 				"value_type": null
 			},
 			"powerPrecision": {
@@ -423971,19 +425300,19 @@
 			"prime_at_least": {
 				"id": null,
 				"source": "mathematics/functions/discrete.el",
-				"line": 198,
+				"line": 235,
 				"value_type": null
 			},
 			"prime_at_most": {
 				"id": null,
 				"source": "mathematics/functions/discrete.el",
-				"line": 209,
+				"line": 246,
 				"value_type": null
 			},
 			"prime_factors": {
 				"id": null,
 				"source": "mathematics/functions/discrete.el",
-				"line": 221,
+				"line": 258,
 				"value_type": null
 			},
 			"principalFilter": {
@@ -430697,7 +432026,7 @@
 			"reciprocal": {
 				"id": null,
 				"source": "mathematics/functions/discrete.el",
-				"line": 82,
+				"line": 87,
 				"value_type": null
 			},
 			"reciprocalIntegralScale": {
@@ -431015,7 +432344,7 @@
 			"reverse_interpolate": {
 				"id": null,
 				"source": "mathematics/functions/discrete.el",
-				"line": 246,
+				"line": 283,
 				"value_type": null
 			},
 			"riemannIntegrationByParts": {
@@ -431411,7 +432740,7 @@
 			"round": {
 				"id": null,
 				"source": "mathematics/functions/discrete.el",
-				"line": 66,
+				"line": 71,
 				"value_type": null
 			},
 			"rowCost": {
@@ -431609,7 +432938,7 @@
 			"sec": {
 				"id": null,
 				"source": "mathematics/functions/elementary.el",
-				"line": 215,
+				"line": 207,
 				"value_type": null
 			},
 			"semilinearEquivApplyEqZeroIff": {
@@ -432467,7 +433796,7 @@
 			"sin": {
 				"id": "mathematics/functions/elementary::sin",
 				"source": "mathematics/functions/elementary.el",
-				"line": 173,
+				"line": 166,
 				"value_type": null
 			},
 			"singletonGreatestLowerBound": {
@@ -432491,7 +433820,7 @@
 			"slope": {
 				"id": null,
 				"source": "mathematics/functions/discrete.el",
-				"line": 244,
+				"line": 281,
 				"value_type": null
 			},
 			"smallDoublingSlice": {
@@ -432569,7 +433898,7 @@
 			"sqrt": {
 				"id": "mathematics/functions/elementary::sqrt",
 				"source": "mathematics/functions/elementary.el",
-				"line": 30,
+				"line": 29,
 				"value_type": null
 			},
 			"stabilizerCard": {
@@ -433391,7 +434720,7 @@
 			"tan": {
 				"id": null,
 				"source": "mathematics/functions/elementary.el",
-				"line": 199,
+				"line": 191,
 				"value_type": null
 			},
 			"tau": {
@@ -435533,7 +436862,7 @@
 			"trunc": {
 				"id": null,
 				"source": "mathematics/functions/discrete.el",
-				"line": 37,
+				"line": 43,
 				"value_type": null
 			},
 			"twelfthPower": {
@@ -613073,7 +614402,7 @@
 			"anchor": "api-f654e0527b26c15a7d21"
 		}
 	],
-	"source_digest": "f73466940a1c1459559d5cf600892b737571a22e06f4ed75abf326cf54a1493f",
+	"source_digest": "847f3624df0d4102ff0f5127d13fc3c1f4787839c6e17b9a8d17b7f9b96c493e",
 	"files": [
 		{
 			"path": "agent/shell.el",
@@ -614861,11 +616190,11 @@
 		},
 		{
 			"path": "mathematics/functions/discrete.el",
-			"sha256": "371c2fe6c53057f9f0b699e1fd8ef5723eb1e3b8885f9715b73e3798603b1b0d"
+			"sha256": "7a35fbf17503d196083ae38b35531c9dfd5553887d28fe131086a2f9274a5d54"
 		},
 		{
 			"path": "mathematics/functions/elementary.el",
-			"sha256": "a7190eaa0c03762dc967aa2f6633f6e5ccb017ebc839639d3ffec3607d0698c2"
+			"sha256": "f2ffc7d709bba440259b40b8b1c1527f829e36c42b0f034186dd4e2a30ef3278"
 		},
 		{
 			"path": "mathematics/functions/pi.el",
@@ -667666,8 +668995,40 @@
 				}
 			],
 			"source": "mathematics/functions/discrete.el",
-			"line": 12,
+			"line": 14,
 			"id": "mathematics/functions/discrete"
+		},
+		{
+			"kind": "api",
+			"name": "abs",
+			"sections": [
+				{
+					"tag": "description",
+					"value": "",
+					"markdown": "取绝对值。默认环境会按实参选择普通数值或精确整数、分数的重载。"
+				},
+				{
+					"tag": "example",
+					"value": "取差的绝对值",
+					"markdown": "```el\nlet distance = abs(2 - 9)\n```",
+					"code": "let distance = abs(2 - 9)\n",
+					"expected_stdout": null,
+					"source_line": 21,
+					"external": [],
+					"verification": "not-run",
+					"id": "mathematics/functions/discrete::abs#example-1"
+				}
+			],
+			"source": "mathematics/functions/discrete.el",
+			"line": 17,
+			"signature": "export fn abs(value)",
+			"declaration_line": 23,
+			"id": "mathematics/functions/discrete::abs",
+			"value_type": null,
+			"owner": null,
+			"return_type": null,
+			"initializer": null,
+			"type_references": {}
 		},
 		{
 			"kind": "api",
@@ -667686,19 +669047,19 @@
 				{
 					"tag": "example",
 					"value": "使用示例",
-					"markdown": "```el\nimport { min } from \"el:mathematics/\"\nlet result = min(3, 1, 2)\n```",
-					"code": "import { min } from \"el:mathematics/\"\nlet result = min(3, 1, 2)\n",
+					"markdown": "```el\nlet result = min(3, 1, 2)\n```",
+					"code": "let result = min(3, 1, 2)\n",
 					"expected_stdout": null,
-					"source_line": 22,
+					"source_line": 30,
 					"external": [],
 					"verification": "not-run",
 					"id": "mathematics/functions/discrete::min#example-1"
 				}
 			],
 			"source": "mathematics/functions/discrete.el",
-			"line": 17,
+			"line": 25,
 			"signature": "export fn min(...values)",
-			"declaration_line": 25,
+			"declaration_line": 32,
 			"id": "mathematics/functions/discrete::min",
 			"value_type": null,
 			"owner": null,
@@ -667723,19 +669084,19 @@
 				{
 					"tag": "example",
 					"value": "使用示例",
-					"markdown": "```el\nimport { max } from \"el:mathematics/\"\nlet result = max(3, 1, 2)\n```",
-					"code": "import { max } from \"el:mathematics/\"\nlet result = max(3, 1, 2)\n",
+					"markdown": "```el\nlet result = max(3, 1, 2)\n```",
+					"code": "let result = max(3, 1, 2)\n",
 					"expected_stdout": null,
-					"source_line": 31,
+					"source_line": 38,
 					"external": [],
 					"verification": "not-run",
 					"id": "mathematics/functions/discrete::max#example-1"
 				}
 			],
 			"source": "mathematics/functions/discrete.el",
-			"line": 26,
+			"line": 33,
 			"signature": "export fn max(...values)",
-			"declaration_line": 34,
+			"declaration_line": 40,
 			"id": "mathematics/functions/discrete::max",
 			"value_type": null,
 			"owner": null,
@@ -667765,20 +669126,212 @@
 				{
 					"tag": "example",
 					"value": "对负数向下取整",
-					"markdown": "```el\nimport { floor } from \"el:mathematics/\"\nlet whole = floor(-1.25)\n```",
-					"code": "import { floor } from \"el:mathematics/\"\nlet whole = floor(-1.25)\n",
+					"markdown": "```el\nlet whole = floor(-1.25)\n```",
+					"code": "let whole = floor(-1.25)\n",
 					"expected_stdout": null,
-					"source_line": 48,
+					"source_line": 54,
 					"external": [],
 					"verification": "not-run",
 					"id": "mathematics/functions/discrete::floor#example-1"
 				}
 			],
 			"source": "mathematics/functions/discrete.el",
-			"line": 42,
+			"line": 48,
 			"signature": "export fn floor(value)",
-			"declaration_line": 51,
+			"declaration_line": 56,
 			"id": "mathematics/functions/discrete::floor",
+			"value_type": null,
+			"owner": null,
+			"return_type": null,
+			"initializer": null,
+			"type_references": {}
+		},
+		{
+			"kind": "api",
+			"name": "is_odd",
+			"sections": [
+				{
+					"tag": "description",
+					"value": "",
+					"markdown": "判断整数是否为奇数。传入非整数时抛出 DomainError。"
+				},
+				{
+					"tag": "example",
+					"value": "判断负整数的奇偶性",
+					"markdown": "```el\nlet odd = is_odd(-7)\n```",
+					"code": "let odd = is_odd(-7)\n",
+					"expected_stdout": null,
+					"source_line": 101,
+					"external": [],
+					"verification": "not-run",
+					"id": "mathematics/functions/discrete::is_odd#example-1"
+				}
+			],
+			"source": "mathematics/functions/discrete.el",
+			"line": 97,
+			"signature": "export fn is_odd(value): Bool",
+			"declaration_line": 103,
+			"id": "mathematics/functions/discrete::is_odd",
+			"value_type": null,
+			"owner": null,
+			"return_type": "Bool",
+			"initializer": null,
+			"type_references": {
+				"return_type": [
+					{
+						"name": "Bool",
+						"start": 0,
+						"end": 4,
+						"target": {
+							"type": "definition",
+							"source": "language/values.el",
+							"name": "Bool",
+							"id": "language/values::Bool~type",
+							"path": "modules/language/values.md",
+							"fragment": "api-3f0af31783849ef30c6e"
+						}
+					}
+				]
+			}
+		},
+		{
+			"kind": "api",
+			"name": "is_even",
+			"sections": [
+				{
+					"tag": "description",
+					"value": "",
+					"markdown": "判断整数是否为偶数。传入非整数时抛出 DomainError。"
+				},
+				{
+					"tag": "example",
+					"value": "判断偶数",
+					"markdown": "```el\nlet even = is_even(8)\n```",
+					"code": "let even = is_even(8)\n",
+					"expected_stdout": null,
+					"source_line": 113,
+					"external": [],
+					"verification": "not-run",
+					"id": "mathematics/functions/discrete::is_even#example-1"
+				}
+			],
+			"source": "mathematics/functions/discrete.el",
+			"line": 109,
+			"signature": "export fn is_even(value): Bool",
+			"declaration_line": 115,
+			"id": "mathematics/functions/discrete::is_even",
+			"value_type": null,
+			"owner": null,
+			"return_type": "Bool",
+			"initializer": null,
+			"type_references": {
+				"return_type": [
+					{
+						"name": "Bool",
+						"start": 0,
+						"end": 4,
+						"target": {
+							"type": "definition",
+							"source": "language/values.el",
+							"name": "Bool",
+							"id": "language/values::Bool~type",
+							"path": "modules/language/values.md",
+							"fragment": "api-3f0af31783849ef30c6e"
+						}
+					}
+				]
+			}
+		},
+		{
+			"kind": "api",
+			"name": "divmod",
+			"sections": [
+				{
+					"tag": "description",
+					"value": "",
+					"markdown": "同时求向零取整的商和余数。结果的第 0 项是商，第 1 项是余数。除数为零时抛出 DomainError。"
+				},
+				{
+					"tag": "example",
+					"value": "分解负数",
+					"markdown": "```el\nlet parts = divmod(-17, 5)\nlet quotient = parts[0] // -3\nlet remainder = parts[1] // -2\n```",
+					"code": "let parts = divmod(-17, 5)\nlet quotient = parts[0] // -3\nlet remainder = parts[1] // -2\n",
+					"expected_stdout": null,
+					"source_line": 121,
+					"external": [],
+					"verification": "not-run",
+					"id": "mathematics/functions/discrete::divmod#example-1"
+				}
+			],
+			"source": "mathematics/functions/discrete.el",
+			"line": 117,
+			"signature": "@pure\n@optimize(data: @{ operation: \"divmod\", division: \"truncated\", quotient: 0, remainder: 1 })\nexport fn divmod(left, right)",
+			"declaration_line": 125,
+			"id": "mathematics/functions/discrete::divmod",
+			"value_type": null,
+			"owner": null,
+			"return_type": null,
+			"initializer": null,
+			"type_references": {}
+		},
+		{
+			"kind": "api",
+			"name": "mod",
+			"sections": [
+				{
+					"tag": "description",
+					"value": "",
+					"markdown": "取向零截断除法的余数。非零余数与被除数同号。"
+				},
+				{
+					"tag": "example",
+					"value": "求负数的余数",
+					"markdown": "```el\nlet remainder = mod(-17, 5) // -2\n```",
+					"code": "let remainder = mod(-17, 5) // -2\n",
+					"expected_stdout": null,
+					"source_line": 139,
+					"external": [],
+					"verification": "not-run",
+					"id": "mathematics/functions/discrete::mod#example-1"
+				}
+			],
+			"source": "mathematics/functions/discrete.el",
+			"line": 135,
+			"signature": "export fn mod(left, right)",
+			"declaration_line": 141,
+			"id": "mathematics/functions/discrete::mod",
+			"value_type": null,
+			"owner": null,
+			"return_type": null,
+			"initializer": null,
+			"type_references": {}
+		},
+		{
+			"kind": "api",
+			"name": "gcd",
+			"sections": [
+				{
+					"tag": "description",
+					"value": "",
+					"markdown": "求两个整数的非负最大公约数。两个输入都为零时返回零。"
+				},
+				{
+					"tag": "example",
+					"value": "求最大公约数",
+					"markdown": "```el\nlet common = gcd(-12, 18) // 6\n```",
+					"code": "let common = gcd(-12, 18) // 6\n",
+					"expected_stdout": null,
+					"source_line": 153,
+					"external": [],
+					"verification": "not-run",
+					"id": "mathematics/functions/discrete::gcd#example-1"
+				}
+			],
+			"source": "mathematics/functions/discrete.el",
+			"line": 149,
+			"signature": "export fn gcd(left, right)",
+			"declaration_line": 155,
+			"id": "mathematics/functions/discrete::gcd",
 			"value_type": null,
 			"owner": null,
 			"return_type": null,
@@ -667811,8 +669364,8 @@
 				{
 					"tag": "example",
 					"value": "求平方根",
-					"markdown": "```el\nimport { sqrt } from \"el:mathematics/functions/elementary.el\"\nlet result = sqrt(9)\n```",
-					"code": "import { sqrt } from \"el:mathematics/functions/elementary.el\"\nlet result = sqrt(9)\n",
+					"markdown": "```el\nlet result = sqrt(9)\n```",
+					"code": "let result = sqrt(9)\n",
 					"expected_stdout": null,
 					"source_line": 27,
 					"external": [],
@@ -667823,7 +669376,7 @@
 			"source": "mathematics/functions/elementary.el",
 			"line": 23,
 			"signature": "@pure\nexport fn sqrt(value)",
-			"declaration_line": 30,
+			"declaration_line": 29,
 			"id": "mathematics/functions/elementary::sqrt",
 			"value_type": null,
 			"owner": null,
@@ -667843,19 +669396,19 @@
 				{
 					"tag": "example",
 					"value": "求平方根的上下界",
-					"markdown": "```el\nimport { sqrt } from \"el:mathematics/functions/elementary.el\"\nlet bounds = sqrt(2, epsilon: 1e-8)\nlet width = bounds.upper - bounds.lower\n```",
-					"code": "import { sqrt } from \"el:mathematics/functions/elementary.el\"\nlet bounds = sqrt(2, epsilon: 1e-8)\nlet width = bounds.upper - bounds.lower\n",
+					"markdown": "```el\nlet bounds = sqrt(2, epsilon: 1e-8)\nlet width = bounds.upper - bounds.lower\n```",
+					"code": "let bounds = sqrt(2, epsilon: 1e-8)\nlet width = bounds.upper - bounds.lower\n",
 					"expected_stdout": null,
-					"source_line": 47,
+					"source_line": 46,
 					"external": [],
 					"verification": "not-run",
 					"id": "mathematics/functions/elementary::sqrt~interval#example-1"
 				}
 			],
 			"source": "mathematics/functions/elementary.el",
-			"line": 43,
+			"line": 42,
 			"signature": "@pure\nexport fn sqrt(value, epsilon)",
-			"declaration_line": 51,
+			"declaration_line": 49,
 			"id": "mathematics/functions/elementary::sqrt~interval",
 			"value_type": null,
 			"owner": null,
@@ -667875,19 +669428,19 @@
 				{
 					"tag": "example",
 					"value": "求平方根的倒数",
-					"markdown": "```el\nimport { invsqrt } from \"el:mathematics/functions/elementary.el\"\nlet result = invsqrt(4)\n```",
-					"code": "import { invsqrt } from \"el:mathematics/functions/elementary.el\"\nlet result = invsqrt(4)\n",
+					"markdown": "```el\nlet result = invsqrt(4)\n```",
+					"code": "let result = invsqrt(4)\n",
 					"expected_stdout": null,
-					"source_line": 66,
+					"source_line": 64,
 					"external": [],
 					"verification": "not-run",
 					"id": "mathematics/functions/elementary::invsqrt#example-1"
 				}
 			],
 			"source": "mathematics/functions/elementary.el",
-			"line": 62,
+			"line": 60,
 			"signature": "@pure\nexport fn invsqrt(value)",
-			"declaration_line": 69,
+			"declaration_line": 66,
 			"id": "mathematics/functions/elementary::invsqrt",
 			"value_type": null,
 			"owner": null,
@@ -667907,19 +669460,19 @@
 				{
 					"tag": "example",
 					"value": "求平方根的倒数的上下界",
-					"markdown": "```el\nimport { invsqrt } from \"el:mathematics/functions/elementary.el\"\nlet bounds = invsqrt(2, epsilon: 1e-8)\nlet width = bounds.upper - bounds.lower\n```",
-					"code": "import { invsqrt } from \"el:mathematics/functions/elementary.el\"\nlet bounds = invsqrt(2, epsilon: 1e-8)\nlet width = bounds.upper - bounds.lower\n",
+					"markdown": "```el\nlet bounds = invsqrt(2, epsilon: 1e-8)\nlet width = bounds.upper - bounds.lower\n```",
+					"code": "let bounds = invsqrt(2, epsilon: 1e-8)\nlet width = bounds.upper - bounds.lower\n",
 					"expected_stdout": null,
-					"source_line": 86,
+					"source_line": 83,
 					"external": [],
 					"verification": "not-run",
 					"id": "mathematics/functions/elementary::invsqrt~interval#example-1"
 				}
 			],
 			"source": "mathematics/functions/elementary.el",
-			"line": 82,
+			"line": 79,
 			"signature": "@pure\nexport fn invsqrt(value, epsilon)",
-			"declaration_line": 90,
+			"declaration_line": 86,
 			"id": "mathematics/functions/elementary::invsqrt~interval",
 			"value_type": null,
 			"owner": null,
@@ -667939,19 +669492,19 @@
 				{
 					"tag": "example",
 					"value": "求自然指数的上下界",
-					"markdown": "```el\nimport { exp } from \"el:mathematics/functions/elementary.el\"\nlet bounds = exp(1, epsilon: 1e-8)\nlet width = bounds.upper - bounds.lower\n```",
-					"code": "import { exp } from \"el:mathematics/functions/elementary.el\"\nlet bounds = exp(1, epsilon: 1e-8)\nlet width = bounds.upper - bounds.lower\n",
+					"markdown": "```el\nlet bounds = exp(1, epsilon: 1e-8)\nlet width = bounds.upper - bounds.lower\n```",
+					"code": "let bounds = exp(1, epsilon: 1e-8)\nlet width = bounds.upper - bounds.lower\n",
 					"expected_stdout": null,
-					"source_line": 129,
+					"source_line": 125,
 					"external": [],
 					"verification": "not-run",
 					"id": "mathematics/functions/elementary::exp#example-1"
 				}
 			],
 			"source": "mathematics/functions/elementary.el",
-			"line": 125,
+			"line": 121,
 			"signature": "@pure\nexport fn exp(value, epsilon): Interval",
-			"declaration_line": 133,
+			"declaration_line": 128,
 			"id": "mathematics/functions/elementary::exp",
 			"value_type": null,
 			"owner": null,
@@ -667987,19 +669540,19 @@
 				{
 					"tag": "example",
 					"value": "求自然对数的上下界",
-					"markdown": "```el\nimport { log } from \"el:mathematics/functions/elementary.el\"\nlet bounds = log(2, epsilon: 1e-8)\nlet width = bounds.upper - bounds.lower\n```",
-					"code": "import { log } from \"el:mathematics/functions/elementary.el\"\nlet bounds = log(2, epsilon: 1e-8)\nlet width = bounds.upper - bounds.lower\n",
+					"markdown": "```el\nlet bounds = log(2, epsilon: 1e-8)\nlet width = bounds.upper - bounds.lower\n```",
+					"code": "let bounds = log(2, epsilon: 1e-8)\nlet width = bounds.upper - bounds.lower\n",
 					"expected_stdout": null,
-					"source_line": 147,
+					"source_line": 142,
 					"external": [],
 					"verification": "not-run",
 					"id": "mathematics/functions/elementary::log#example-1"
 				}
 			],
 			"source": "mathematics/functions/elementary.el",
-			"line": 143,
+			"line": 138,
 			"signature": "@pure\nexport fn log(value, epsilon): Interval",
-			"declaration_line": 151,
+			"declaration_line": 145,
 			"id": "mathematics/functions/elementary::log",
 			"value_type": null,
 			"owner": null,
@@ -668035,19 +669588,19 @@
 				{
 					"tag": "example",
 					"value": "求正弦的上下界",
-					"markdown": "```el\nimport { sin } from \"el:mathematics/functions/elementary.el\"\nlet bounds = sin(1, epsilon: 1e-8)\nlet width = bounds.upper - bounds.lower\n```",
-					"code": "import { sin } from \"el:mathematics/functions/elementary.el\"\nlet bounds = sin(1, epsilon: 1e-8)\nlet width = bounds.upper - bounds.lower\n",
+					"markdown": "```el\nlet bounds = sin(1, epsilon: 1e-8)\nlet width = bounds.upper - bounds.lower\n```",
+					"code": "let bounds = sin(1, epsilon: 1e-8)\nlet width = bounds.upper - bounds.lower\n",
 					"expected_stdout": null,
-					"source_line": 169,
+					"source_line": 163,
 					"external": [],
 					"verification": "not-run",
 					"id": "mathematics/functions/elementary::sin#example-1"
 				}
 			],
 			"source": "mathematics/functions/elementary.el",
-			"line": 165,
+			"line": 159,
 			"signature": "@pure\nexport fn sin(value, epsilon): Interval",
-			"declaration_line": 173,
+			"declaration_line": 166,
 			"id": "mathematics/functions/elementary::sin",
 			"value_type": null,
 			"owner": null,
@@ -668083,19 +669636,19 @@
 				{
 					"tag": "example",
 					"value": "求余弦的上下界",
-					"markdown": "```el\nimport { cos } from \"el:mathematics/functions/elementary.el\"\nlet bounds = cos(1, epsilon: 1e-8)\nlet width = bounds.upper - bounds.lower\n```",
-					"code": "import { cos } from \"el:mathematics/functions/elementary.el\"\nlet bounds = cos(1, epsilon: 1e-8)\nlet width = bounds.upper - bounds.lower\n",
+					"markdown": "```el\nlet bounds = cos(1, epsilon: 1e-8)\nlet width = bounds.upper - bounds.lower\n```",
+					"code": "let bounds = cos(1, epsilon: 1e-8)\nlet width = bounds.upper - bounds.lower\n",
 					"expected_stdout": null,
-					"source_line": 187,
+					"source_line": 180,
 					"external": [],
 					"verification": "not-run",
 					"id": "mathematics/functions/elementary::cos#example-1"
 				}
 			],
 			"source": "mathematics/functions/elementary.el",
-			"line": 183,
+			"line": 176,
 			"signature": "@pure\nexport fn cos(value, epsilon): Interval",
-			"declaration_line": 191,
+			"declaration_line": 183,
 			"id": "mathematics/functions/elementary::cos",
 			"value_type": null,
 			"owner": null,
@@ -668131,19 +669684,19 @@
 				{
 					"tag": "example",
 					"value": "求幂",
-					"markdown": "```el\nimport { pow } from \"el:mathematics/functions/elementary.el\"\nlet result = pow(2, 3)\n```",
-					"code": "import { pow } from \"el:mathematics/functions/elementary.el\"\nlet result = pow(2, 3)\n",
+					"markdown": "```el\nlet result = pow(2, 3)\n```",
+					"code": "let result = pow(2, 3)\n",
 					"expected_stdout": null,
-					"source_line": 357,
+					"source_line": 349,
 					"external": [],
 					"verification": "not-run",
 					"id": "mathematics/functions/elementary::pow#example-1"
 				}
 			],
 			"source": "mathematics/functions/elementary.el",
-			"line": 353,
+			"line": 345,
 			"signature": "@pure\nexport fn pow(base, exponent = Number(2))",
-			"declaration_line": 360,
+			"declaration_line": 351,
 			"id": "mathematics/functions/elementary::pow",
 			"value_type": null,
 			"owner": null,
@@ -668163,19 +669716,19 @@
 				{
 					"tag": "example",
 					"value": "求幂的上下界",
-					"markdown": "```el\nimport { pow } from \"el:mathematics/functions/elementary.el\"\nlet bounds = pow(2, Number(1) / 3, epsilon: 1e-8)\nlet width = bounds.upper - bounds.lower\n```",
-					"code": "import { pow } from \"el:mathematics/functions/elementary.el\"\nlet bounds = pow(2, Number(1) / 3, epsilon: 1e-8)\nlet width = bounds.upper - bounds.lower\n",
+					"markdown": "```el\nlet bounds = pow(2, Number(1) / 3, epsilon: 1e-8)\nlet width = bounds.upper - bounds.lower\n```",
+					"code": "let bounds = pow(2, Number(1) / 3, epsilon: 1e-8)\nlet width = bounds.upper - bounds.lower\n",
 					"expected_stdout": null,
-					"source_line": 372,
+					"source_line": 363,
 					"external": [],
 					"verification": "not-run",
 					"id": "mathematics/functions/elementary::pow~interval#example-1"
 				}
 			],
 			"source": "mathematics/functions/elementary.el",
-			"line": 368,
+			"line": 359,
 			"signature": "@pure\nexport fn pow(base, exponent, epsilon): Interval",
-			"declaration_line": 376,
+			"declaration_line": 366,
 			"id": "mathematics/functions/elementary::pow~interval",
 			"value_type": null,
 			"owner": null,
@@ -716606,6 +718159,6 @@
 	"coverage": {
 		"source_files": 6526,
 		"documented_files": 942,
-		"documented_apis": 1807
+		"documented_apis": 1813
 	}
 }

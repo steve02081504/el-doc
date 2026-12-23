@@ -4,7 +4,7 @@
 
 [结构化文档数据](api.json)
 
-已标注文档的文件：942 / 6526；API 条目：1807。此比例不是公开 API 覆盖率。
+已标注文档的文件：942 / 6526；API 条目：1813。此比例不是公开 API 覆盖率。
 
 [按模块查找](modules.md) · [按符号查找](symbols.md) · [默认环境](environment.md) · [类型定义](types.md)
 
@@ -43,7 +43,7 @@
 | [intermediate-representation](categories/intermediate-representation.md) | 2 | 5 |
 | [language](categories/language.md) | 10 | 41 |
 | [logic](categories/logic.md) | 10 | 40 |
-| [mathematics](categories/mathematics.md) | 34 | 81 |
+| [mathematics](categories/mathematics.md) | 34 | 87 |
 | [memory](categories/memory.md) | 19 | 99 |
 | [multimedia](categories/multimedia.md) | 16 | 62 |
 | [multiplayer](categories/multiplayer.md) | 2 | 0 |

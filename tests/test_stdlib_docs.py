@@ -349,6 +349,21 @@ class GenerationTests(unittest.TestCase):
 		self.assertIn("export class Widget", items["Widget"]["signature"])
 		self.assertIn("export fn Widget", items["Widget"]["signature"])
 
+	def test_environment_links_all_function_sources_once(self):
+		(self.stdlib / "index.el").write_text('export increment from "file:./math.el"\nexport increment from "file:./typed.el"\nexport increment from "file:./bridge.el"\n')
+		(self.stdlib / "bridge.el").write_text('export increment from "file:./math.el"\n')
+		(self.stdlib / "typed.el").write_text('export fn increment(n: Integer): Integer => n+1\nexport fn increment(n: Ratio): Ratio => n+1\n')
+		model = collect(self.root)
+		item, = model["environment"]
+		self.assertIsNone(item["id"])
+		self.assertIsNone(model["exports"]["index"]["increment"]["id"])
+		self.assertEqual([group["source"] for group in item["function_sources"]], ["math.el", "typed.el"])
+		page = render(model)["environment.md"]
+		self.assertEqual(page.count("(modules/math.md#api-"), 1)
+		self.assertIn("typed.el#L1", page)
+		self.assertIn("increment(n: Integer)", page)
+		self.assertIn("increment(n: Ratio)", page)
+
 	def test_environment_conservative_sources_and_anchors(self):
 		(self.stdlib / "index.el").write_text('export { thing } from "file:./plain.el"\nexport { absent } from "file:./conditional.el"\nexport { outside } from "file:../../outside.el"\nlet fake = \'export { invented } from "file:./plain.el"\'\n// export { madeup } from "file:./plain.el"\n')
 		(self.stdlib / "plain.el").write_text('export const thing = Widget()\n')

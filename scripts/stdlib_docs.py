@@ -355,9 +355,9 @@ def prelude_environment(sources, entries):
 						pass
 				else:
 					# Skip attributes, then capture a straightforward exported declaration.
-					match = re.match(r'export\s+(?:(?:lazy|extern)\s+)?(?:@\w+(?::\w+)*(?:\([^\n]*?\))?\s+)*(?:fn|class|interface|let|const|syntax|enum|data)\s+(\w+)', text[start:])
+					match = re.match(r'export\s+(?:(?:lazy|extern)\s+)?(?:@\w+(?::\w+)*(?:\([^\n]*?\))?\s+)*(fn|class|interface|let|const|syntax|enum|data)\s+(\w+)', text[start:])
 					if match:
-						name = match[1]
+						name = match[2]
 						items = declarations.setdefault(name, [])
 						if preprocessed:
 							continue
@@ -366,7 +366,7 @@ def prelude_environment(sources, entries):
 						except DocumentationError:
 							continue
 						metadata = declaration_metadata(sig, text, line, name)
-						items.append((line, sig, metadata["value_type"]))
+						items.append((line, sig, metadata["value_type"], match[1] == "fn"))
 		cache[path] = exports, declarations
 		return exports, declarations
 	paths = sources.keys()
@@ -384,12 +384,14 @@ def prelude_environment(sources, entries):
 						outgoing.setdefault(name, []).append((target, name))
 						changed = True
 
-	def resolve(path, name, seen):
+	def resolve(path, name, seen, origins=None):
 		if (path, name) in seen:
 			return None
 		exports, declarations = module(path)
 		candidates = []
 		local = declarations.get(name, [])
+		if origins is not None and (name in declarations or not exports.get(name)):
+			origins[path, name] = local
 		if local:
 			# Same-module declarations form an overload/type family, not ambiguous imports.
 			entry = by_identity.get((path, name))
@@ -399,7 +401,7 @@ def prelude_environment(sources, entries):
 			value_type = next(iter(value_types)) if len(value_types) == 1 else None
 			candidates.append((entry["id"] if entry else None, path, line, sig, value_type, entry is not None))
 		for target, original in exports.get(name, []):
-			resolved = resolve(target, original, seen | {(path, name)})
+			resolved = resolve(target, original, seen | {(path, name)}, origins)
 			if resolved is not None:
 				candidates.append(resolved)
 		unique = list(dict.fromkeys(candidates))
@@ -412,8 +414,17 @@ def prelude_environment(sources, entries):
 			return None, None, None, None, None, True
 		return None
 
-	def binding(path, name):
-		resolved = resolve(path, name, set())
+	def binding(path, name, *, environment=False):
+		origins = {} if environment else None
+		resolved = resolve(path, name, set(), origins)
+		if origins and len(origins) > 1 and all(group and all(item[3] for item in group) for group in origins.values()):
+			function_sources = []
+			for (source, original), group in sorted(origins.items()):
+				entry = by_identity.get((source, original))
+				function_sources.append({"id": entry["id"] if entry else None, "source": source, "line": group[0][0],
+					"signatures": [item[1] for item in group]})
+			return {"id": None, "source": None, "line": None, "signature": None, "value_type": None,
+				"function_sources": function_sources, "documented": any(item["id"] for item in function_sources)}
 		if not resolved:
 			return {"id": None, "source": None, "line": None, "signature": None, "value_type": None}
 		identity, source, line, signature_text, value_type, documented = resolved
@@ -422,13 +433,16 @@ def prelude_environment(sources, entries):
 			item["documented"] = True
 		return item
 	exports, declarations = module("index.el")
-	result = [{"name": name, **binding("index.el", name)}
+	result = [{"name": name, **binding("index.el", name, environment=True)}
 		for name in sorted(set(exports) | set(declarations), key=lambda name: (name.casefold(), name))]
 	public_exports = {}
 	for path in paths:
 		reexports, declarations = module(path)
 		names = set(reexports) | set(declarations)
-		bindings = {name: binding(path, name) for name in sorted(names)}
+		if path == "index.el":
+			bindings = {item["name"]: {key: value for key, value in item.items() if key not in ("name", "function_sources")} for item in sorted(result, key=lambda item: item["name"])}
+		else:
+			bindings = {name: binding(path, name) for name in sorted(names)}
 		for item in bindings.values():
 			del item["signature"]
 		public_exports[path.removesuffix(".el")] = bindings
@@ -1371,7 +1385,29 @@ def render(model, source_url=SOURCE_URL):
 		symbols.append(f"| [{entry['name']}]({page_path(entry['source'])}#{anchor(entry['id'])}) | `{entry['source']}` |")
 	pages['modules.md'] = '\n'.join(module_index) + '\n'
 	pages['symbols.md'] = '\n'.join(symbols) + '\n'
-	environment = ["# 默认环境", "", "由标准库入口显式重导出名字表生成；仅按词法解析 file: 路径，不执行模块。未解析或有歧义的来源留空。", "", "按名称首字母分组；声明签名和类型为词法提取结果，不代表编译器的语义分析。", ""]
+	environment = ["# 默认环境", "", "由标准库入口的显式重导出生成。同名函数按模块列出候选签名，其余无法确定的来源留空。", "", "按名称首字母分组。此表仅提取词法信息，实际可用的重载由编译器根据目标和实参选择。", ""]
+
+	def environment_row(item):
+		entry = by_id.get(item["id"])
+		if entry:
+			declaration = f"[{item['source']}:{item['line']}]({page_path(item['source'])}#{anchor(item['id'])})"
+			summary = entry["sections"][0]["markdown"].replace("\n", " ").replace("|", "\\|")
+		elif item["source"]:
+			url = source_url.rstrip("/") + "/" + quote(item["source"], safe="/") + f"#L{item['line']}"
+			declaration = f"[{item['source']}:{item['line']}]({url})"
+			summary = "未标注文档"
+			if item.get("value_type"):
+				summary += f"；词法类型：`{item['value_type']}`"
+		elif item.get("documented"):
+			declaration, summary = "—", "有多条 API 文档，具体来源取决于重载或目标"
+		else:
+			declaration, summary = "—", "来源未解析或有歧义"
+		for sig in item.get("signatures", [item.get("signature")]):
+			if sig:
+				signature_text = sig.replace("`", "\\`").replace("|", "\\|").replace("\n", " ")
+				declaration += f"<br>`{signature_text}`"
+		return declaration, summary
+
 	current_initial = None
 	# Keep long tables in separate search fields without changing symbol anchors.
 	rows_per_section = 400
@@ -1390,23 +1426,12 @@ def render(model, source_url=SOURCE_URL):
 			environment += ["| 名字 | 声明 | 说明 |", "| --- | --- | --- |"]
 		rows += 1
 
-		entry = by_id.get(item["id"])
-		if entry:
-			declaration = f"[{item['source']}:{item['line']}]({page_path(item['source'])}#{anchor(item['id'])})"
-			summary = entry["sections"][0]["markdown"].replace("\n", " ").replace("|", "\\|")
-		elif item["source"]:
-			url = source_url.rstrip("/") + "/" + quote(item["source"], safe="/") + f"#L{item['line']}"
-			declaration = f"[{item['source']}:{item['line']}]({url})"
-			summary = "未标注文档"
-			if item.get("value_type"):
-				summary += f"；词法类型：`{item['value_type']}`"
-		elif item.get("documented"):
-			declaration, summary = "—", "有多条 API 文档，具体来源取决于重载或目标"
+		if sources := item.get("function_sources"):
+			columns = [environment_row(candidate) for candidate in sources]
+			declaration = "<br><br>".join(column[0] for column in columns)
+			summary = "<br><br>".join(column[1] for column in columns)
 		else:
-			declaration, summary = "—", "来源未解析或有歧义"
-		signature_text = (item["signature"] or "").replace("`", "\\`").replace("|", "\\|").replace("\n", " ")
-		if signature_text:
-			declaration += f"<br>`{signature_text}`"
+			declaration, summary = environment_row(item)
 		environment.append(f"| <span id=\"{anchor(item['name'])}\"></span>`{item['name']}` | {declaration} | {summary} |")
 	pages["environment.md"] = "\n".join(environment) + "\n"
 	type_groups = {}
