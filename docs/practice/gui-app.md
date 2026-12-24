@@ -75,7 +75,6 @@ el run src/main.el
 export class Counter {
 	let #value: Number = 0
 	let #steps: Number = 0
-	constructor() { init this }
 	get value(): Number { return this.#value }
 	get steps(): Number { return this.#steps }
 	fn increase() { this.#value++; this.#steps++ }
@@ -286,7 +285,6 @@ counter/
 export class Counter {
 	let #value: Number = 0
 	let #steps: Number = 0
-	constructor() { init this }
 	get value(): Number { return this.#value }
 	get steps(): Number { return this.#steps }
 	fn increase() { this.#value++; this.#steps++ }

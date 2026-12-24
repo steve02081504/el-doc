@@ -94,7 +94,7 @@ EL 没有 `main`：模块顶层代码就是入口，按书写顺序执行到最�
 
 ### 为什么类必须写 `@assign`？
 
-具名用户类型必须显式选择赋值与传参语义：`@assign(mode: "copy")` 复制出独立对象，`@assign(mode: "shared")` 共享同一个对象。语言不替你猜该用值语义还是引用语义，所以漏写就是编译错误。字段默认值写在字段声明上，构造器用 `constructor(...)` 并以 `init this` 开始。
+具名用户类型必须显式选择赋值与传参语义：`@assign(mode: "copy")` 复制出独立对象，`@assign(mode: "shared")` 共享同一个对象。语言不替你猜该用值语义还是引用语义，所以漏写就是编译错误。字段默认值写在字段声明上，构造器用 `constructor(...)`（空体或仅含 `super` 时可省略 `init this`，包含其他语句时显式写 `init this`）。
 
 ```el
 @assign(mode: "shared")

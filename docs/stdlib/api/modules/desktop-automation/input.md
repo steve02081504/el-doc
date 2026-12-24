@@ -55,7 +55,7 @@ import { ClickInterval, pointerPolicies, withInputPolicy } from "el:desktop-auto
 @assign(mode: "shared")
 class RecordingInput extends InputBackend {
 	let events: Number = 0
-	constructor() { super<InputBackend>(); init this }
+	constructor() { super<InputBackend>() }
 	override fn pointerMove(point: DesktopPoint) {}
 	override fn buttonHeldForSynthesis(button: MouseButton): Bool { return f }
 	override fn buttonEvent(button: MouseButton, down: Bool) { this.events++ }

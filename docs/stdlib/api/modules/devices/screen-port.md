@@ -45,7 +45,7 @@ export @assign(mode: "shared") class ScreenPort
 import { ScreenEvent, ScreenPort } from "el:devices/screen-port.el"
 import { TimeDiff } from "el:time/diff.el"
 @assign(mode: "shared") class ClosedPort extends ScreenPort {
-	constructor() { super<ScreenPort>(); init this }
+	constructor() { super<ScreenPort>() }
 	override fn nextEvent(timeout: TimeDiff | nil_t): ScreenEvent { return .Closed }
 }
 const port = ClosedPort()
