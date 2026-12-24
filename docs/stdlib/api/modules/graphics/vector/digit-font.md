@@ -6,13 +6,13 @@
 
 ## 数位字体轮廓文件 {#api-7308156c1e51ead2de7c}
 
-源码：`src/stdlib/graphics/vector/digit-font.el:1` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/vector/digit-font.el#L1)
+源码：`src/stdlib/graphics/vector/digit-font.el:2` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/vector/digit-font.el#L2)
 
 保存字形映射、轮廓和水平度量。系统 TrueType 字体由显式导入接口读取。
 
 ## DigitFontFace {#api-d9a1fa94abcf1ae4087e}
 
-源码：`src/stdlib/graphics/vector/digit-font.el:31` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/vector/digit-font.el#L31)
+源码：`src/stdlib/graphics/vector/digit-font.el:32` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/vector/digit-font.el#L32)
 
 按 Unicode 标量顺序保存字形及水平步进；查找缺失字形返回 nil。
 
@@ -29,7 +29,7 @@ let face = DigitFontFace(2048)
 
 ## importTrueTypeGlyphs {#api-31d352a61e5dea29b735}
 
-源码：`src/stdlib/graphics/vector/digit-font.el:65` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/vector/digit-font.el#L65)
+源码：`src/stdlib/graphics/vector/digit-font.el:66` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/vector/digit-font.el#L66)
 
 显式从固定 TrueType 格式导入指定字符的轮廓。codes 按 Unicode 标量升序排列。
 
@@ -52,7 +52,7 @@ finally { face.close() }
 
 ## DigitFontFormat {#api-ce8530d88bb1d311b969}
 
-源码：`src/stdlib/graphics/vector/digit-font.el:94` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/vector/digit-font.el#L94)
+源码：`src/stdlib/graphics/vector/digit-font.el:95` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/vector/digit-font.el#L95)
 
 用目标或指定的较小基数保存字体轮廓。可通过 readFileAs 和 writeFileAs 读写。
 

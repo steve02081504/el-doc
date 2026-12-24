@@ -37,7 +37,7 @@ try { let row = sheet.next() } finally { sheet.close() }
 
 ## XlsxSheetReader.remainingHint {#api-51ca99321356fd55737c}
 
-源码：`src/stdlib/documents/xlsx-rows.el:201` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/documents/xlsx-rows.el#L201)
+源码：`src/stdlib/documents/xlsx-rows.el:200` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/documents/xlsx-rows.el#L200)
 
 剩余实际输出行数的上界，不将工作表坐标范围当作行数，也不会解压/读入数据。
 

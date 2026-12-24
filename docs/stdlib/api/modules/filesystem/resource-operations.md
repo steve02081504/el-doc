@@ -6,25 +6,25 @@
 
 ## 文件资源操作 {#api-cf6f371e5de11b73ab88}
 
-源码：`src/stdlib/filesystem/resource-operations.el:1` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/resource-operations.el#L1)
+源码：`src/stdlib/filesystem/resource-operations.el:2` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/resource-operations.el#L2)
 
 从逻辑位置打开读取或写入会话，并按作用域管理关闭。
 
 ## openFileReader {#api-54678f292e75b3ac0d41}
 
-源码：`src/stdlib/filesystem/resource-operations.el:23` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/resource-operations.el#L23)
+源码：`src/stdlib/filesystem/resource-operations.el:24` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/resource-operations.el#L24)
 
 为逻辑位置打开顺序读取器；需要随机访问时使用 openRandomFileReader。
 
 ```el-signature
-export fn openFileReader(reference, lock: Bool | nil_t = nil): FileReader
+export fn openFileReader(reference, policy: ReadProtection = ReadProtection.Default): FileReader
 ```
 
 **返回类型**：[`FileReader`](reader.md#api-3152ff28a38c0533af33)
 
 **参数**：reference 文件或 provider 位置引用。
 
-**参数**：lock 可选的读取保护配置。
+**参数**：policy 可选的读取保护配置。
 
 **返回值**：打开的 FileReader。
 
@@ -41,19 +41,19 @@ reader.close()
 
 ## openRandomFileReader {#api-969cfe8c4798ca16fdb0}
 
-源码：`src/stdlib/filesystem/resource-operations.el:36` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/resource-operations.el#L36)
+源码：`src/stdlib/filesystem/resource-operations.el:37` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/resource-operations.el#L37)
 
 打开支持随机访问的文件读取器。
 
 ```el-signature
-export fn openRandomFileReader(reference, lock: Bool | nil_t = nil): FileReader
+export fn openRandomFileReader(reference, policy: ReadProtection = ReadProtection.Default): FileReader
 ```
 
 **返回类型**：[`FileReader`](reader.md#api-3152ff28a38c0533af33)
 
 **参数**：reference 文件或 provider 位置引用。
 
-**参数**：lock 可选的读取保护配置。
+**参数**：policy 可选的读取保护配置。
 
 **返回值**：可读取并定位的 FileReader。
 
@@ -70,7 +70,7 @@ reader.close()
 
 ## openFileWriter {#api-ee4728fd938f852d917c}
 
-源码：`src/stdlib/filesystem/resource-operations.el:48` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/resource-operations.el#L48)
+源码：`src/stdlib/filesystem/resource-operations.el:49` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/resource-operations.el#L49)
 
 为逻辑位置打开文件写入器。
 
@@ -97,12 +97,12 @@ writer.close()
 
 ## withFileReaderAsync {#api-67b575c1322a5696b4ca}
 
-源码：`src/stdlib/filesystem/resource-operations.el:66` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/resource-operations.el#L66)
+源码：`src/stdlib/filesystem/resource-operations.el:67` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/resource-operations.el#L67)
 
 在指定活动所有者中打开文件、执行读取回调并关闭会话。提交时绑定逻辑位置，Promise 在关闭收束后发布。
 
 ```el-signature
-export fn withFileReaderAsync(owner: ActivityOwner, reference, work, randomAccess: Bool = f, lock: Bool | nil_t = nil)
+export fn withFileReaderAsync(owner: ActivityOwner, reference, work, randomAccess: Bool = f, policy: ReadProtection = ReadProtection.Default)
 ```
 
 **参数**：owner 负责取消和等待工作的活动所有者。
@@ -113,7 +113,7 @@ export fn withFileReaderAsync(owner: ActivityOwner, reference, work, randomAcces
 
 **参数**：randomAccess 是否要求实际的定位读取能力。
 
-**参数**：lock 可选的读取保护配置。
+**参数**：policy 可选的读取保护配置。
 
 **返回值**：代表回调结果或失败的 Promise。独立拥有的读取缓冲可由回调交付给调用方。
 
@@ -131,7 +131,7 @@ try {
 
 ## withFileWriterAsync {#api-0fb0dd1dde681cfd67d7}
 
-源码：`src/stdlib/filesystem/resource-operations.el:84` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/resource-operations.el#L84)
+源码：`src/stdlib/filesystem/resource-operations.el:85` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/resource-operations.el#L85)
 
 在指定活动所有者中以创建或截断模式打开文件、执行写入回调并关闭会话。提交时绑定逻辑位置。
 
@@ -161,7 +161,7 @@ try {
 
 ## readFileBuffer {#api-ea1475720fadec325eb4}
 
-源码：`src/stdlib/filesystem/resource-operations.el:100` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/resource-operations.el#L100)
+源码：`src/stdlib/filesystem/resource-operations.el:101` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/resource-operations.el#L101)
 
 将文件内容读入拥有其底层存储的 FileBuffer，可设置字节上限。
 

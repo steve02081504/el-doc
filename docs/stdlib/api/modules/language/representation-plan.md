@@ -172,7 +172,7 @@ let predicate = FactKind.AllWritesSatisfy
 
 ## FactQuery {#api-599fae30004a46f844cd}
 
-源码：`src/stdlib/language/representation-plan.el:237` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/language/representation-plan.el#L237)
+源码：`src/stdlib/language/representation-plan.el:248` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/language/representation-plan.el#L248)
 
 带阶段与作用域限制的只读事实查询能力；不可逃逸、不可持久化、不可修改编译器状态。
 
@@ -189,7 +189,7 @@ fn redBounds(query: FactQuery) { return query.bounds("color", "r") }
 
 ## RepresentationPlan {#api-fa6457ad3cb2a816995f}
 
-源码：`src/stdlib/language/representation-plan.el:400` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/language/representation-plan.el#L400)
+源码：`src/stdlib/language/representation-plan.el:481` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/language/representation-plan.el#L481)
 
 由 `@representationPlan` 提供者产出的受检表示规划协议记录，供编译器独立核验。
 storageType、computationType、operationBridges 与其余说明文字用于展示，不授予转换或替换运算的权限。

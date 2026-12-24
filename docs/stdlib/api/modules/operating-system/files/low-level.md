@@ -6,13 +6,13 @@
 
 ## 原生文件字节与读写会话 {#api-8b4172060d6a2fa3e9ad}
 
-源码：`src/stdlib/operating-system/files/low-level.el:1` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/operating-system/files/low-level.el#L1)
+源码：`src/stdlib/operating-system/files/low-level.el:3` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/operating-system/files/low-level.el#L3)
 
 
 
 ## readBytes {#api-6edb667411b181c55dec}
 
-源码：`src/stdlib/operating-system/files/low-level.el:23` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/operating-system/files/low-level.el#L23)
+源码：`src/stdlib/operating-system/files/low-level.el:25` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/operating-system/files/low-level.el#L25)
 
 从原生 Path 一次读出全部可寻址单元。相对路径按宿主进程的工作目录解析；可指定大小上限。
 

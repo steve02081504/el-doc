@@ -105,8 +105,9 @@ GUI 程序用 `el:user-interface/` 导出的 `SoundPlayer`，它由窗口拥有�
 ```el
 import { AudioFormat, PcmAudio, writeWav } from "el:multimedia/audio/"
 import { floor, sin } from "el:mathematics/"
+import { Path } from "el:operating-system/paths/"
 
-fn writeTone(path: Text) {
+fn writeTone(path: Path) {
 	let format = AudioFormat(24000, 1)
 	let frames = 12000
 	let audio = PcmAudio(frames, format)
@@ -121,7 +122,7 @@ fn writeTone(path: Text) {
 	}
 }
 
-writeTone("file:./tone.wav")
+writeTone(Path("tone.wav"))
 ```
 
 `readWav`/`writeWav` 失败时抛 `CaptureError`（来自 `el:multimedia/capture/`），`failure` 字段给出 `InvalidInput`、`UnsupportedFormat`、`LimitExceeded` 等分类。数位 WAV 保存 PCM16 采样与时间，缺省按目标基数写入。读取会核对基数、地址宽度、长度和校验值。需要交接固定 RIFF/WAVE 文件时使用 `readRiffWav`、`writeRiffWav` 或 `RiffWavWriter`。
@@ -136,8 +137,9 @@ writeTone("file:./tone.wav")
 ```el
 import { PcmAudio, PcmOutput, readWav } from "el:multimedia/audio/"
 import { sleep } from "el:concurrency/"
+import { Path } from "el:operating-system/paths/"
 
-fn playWav(path: Text) {
+fn playWav(path: Path) {
 	let source = readWav(path)
 	try {
 		let output = PcmOutput(source.format, 4, 1024)
@@ -169,7 +171,7 @@ fn playWav(path: Text) {
 	}
 }
 
-playWav("file:./tone.wav")
+playWav(Path("tone.wav"))
 ```
 
 `finish()` 在 Linux OSS 上发 `SNDCTL_DSP_POST` 提交最后一段不完整的片段，在 Windows 与 macOS 上是空操作；`idle()` 在设备队列真正排空后返回真，Windows 与 macOS 分别用 `WHDR_DONE` 和 AudioQueue 的完成回调判断。

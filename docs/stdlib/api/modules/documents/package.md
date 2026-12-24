@@ -6,18 +6,18 @@
 
 ## Office 文档包 {#api-e8e525f24ff71ac11a24}
 
-源码：`src/stdlib/documents/package.el:1` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/documents/package.el#L1)
+源码：`src/stdlib/documents/package.el:2` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/documents/package.el#L2)
 
 读取、编辑和重新封装文档包部件。
 
-## decodeOffice {#api-883cff65608e857e1b28}
+## decodeOfficeDigitRecord {#api-180d0837a3adbd640394}
 
-源码：`src/stdlib/documents/package.el:223` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/documents/package.el#L223)
+源码：`src/stdlib/documents/package.el:261` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/documents/package.el#L261)
 
 读取使用目标或指定基数的 Office 包。
 
 ```el-signature
-export fn decodeOffice(data: Number[], radix: Number | nil_t = nil): OfficePackage
+export fn decodeOfficeDigitRecord(data: Buffer | BufferSlice | Number[], radix: Number | nil_t = nil): OfficePackage
 ```
 
 **返回类型**：[`OfficePackage`](../../types.md#api-7fca6822013b6b181832)
@@ -25,20 +25,20 @@ export fn decodeOffice(data: Number[], radix: Number | nil_t = nil): OfficePacka
 ### 示例：读取 EL 写出的办公室文档
 
 ```el
-import { decodeOffice } from "el:documents/"
+import { decodeOfficeDigitRecord } from "el:documents/"
 import { resolvePath } from "el:filesystem/paths.el"
 import { readBytes } from "el:filesystem/low-level.el"
-let package = decodeOffice(readBytes(resolvePath("notes.docx")))
+let package = decodeOfficeDigitRecord(readBytes(resolvePath("notes.record")))
 ```
 
-## decodeStandardOffice {#api-ade927989703a058998d}
+## decodeOffice {#api-883cff65608e857e1b28}
 
-源码：`src/stdlib/documents/package.el:235` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/documents/package.el#L235)
+源码：`src/stdlib/documents/package.el:273` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/documents/package.el#L273)
 
 显式读取按固定 PK ZIP 协议编码的 OOXML 或 OpenDocument 包。
 
 ```el-signature
-export fn decodeStandardOffice(data: Number[]): OfficePackage
+export fn decodeOffice(data: Buffer | BufferSlice | Number[]): OfficePackage
 ```
 
 **返回类型**：[`OfficePackage`](../../types.md#api-7fca6822013b6b181832)
@@ -46,8 +46,8 @@ export fn decodeStandardOffice(data: Number[]): OfficePackage
 ### 示例：读取固定协议的文档包
 
 ```el
-import { decodeStandardOffice } from "el:documents/"
+import { decodeOffice } from "el:documents/"
 import { resolvePath } from "el:filesystem/paths.el"
 import { readBytes } from "el:filesystem/low-level.el"
-let package = decodeStandardOffice(readBytes(resolvePath("notes.docx")))
+let package = decodeOffice(readBytes(resolvePath("notes.docx")))
 ```

@@ -12,15 +12,15 @@
 
 ## compressDigits {#api-8a6f985fe2ea53bec761}
 
-源码：`src/stdlib/archives/radix-archive.el:411` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/archives/radix-archive.el#L411)
+源码：`src/stdlib/archives/radix-archive.el:462` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/archives/radix-archive.el#L462)
 
-使用与数位归档共用的自适应游程编码压缩地址单元数组。
+使用与数位归档共用的自适应游程编码压缩缓冲区或非负整数序列，返回目标缓冲区。
 
 ```el-signature
-export fn compressDigits(data: Number[], options: ArchiveOptions = ArchiveOptions()): Number[]
+export fn compressDigits(data: Buffer | BufferSlice | Number[], options: ArchiveOptions = ArchiveOptions()): Buffer
 ```
 
-**返回类型**：[`Number`](../number/number.md#api-3cc24d3ef702e8652fb4)[]
+**返回类型**：[`Buffer`](../streams/buffer.md#api-80af2b4a017fc9c8d506)
 
 ### 示例：压缩重复单元
 
@@ -31,12 +31,12 @@ let units = compressDigits(@[5, 5, 5, 5, 5])
 
 ## decompressDigits {#api-4afa577110bd475339d9}
 
-源码：`src/stdlib/archives/radix-archive.el:431` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/archives/radix-archive.el#L431)
+源码：`src/stdlib/archives/radix-archive.el:482` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/archives/radix-archive.el#L482)
 
-按选定数位基数恢复地址单元数组，展开前检查 options.limits 的输出额度。
+按选定数位基数恢复非负整数序列，展开前检查 options.limits 的输出额度。
 
 ```el-signature
-export fn decompressDigits(data: Number[], options: ArchiveOptions = ArchiveOptions()): Number[]
+export fn decompressDigits(data: Buffer | BufferSlice, options: ArchiveOptions = ArchiveOptions()): Number[]
 ```
 
 **返回类型**：[`Number`](../number/number.md#api-3cc24d3ef702e8652fb4)[]

@@ -12,7 +12,7 @@
 
 ## AviVideo {#api-f61f160b1acde4dc8291}
 
-源码：`src/stdlib/multimedia/video/digit-avi.el:55` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/digit-avi.el#L55)
+源码：`src/stdlib/multimedia/video/digit-avi.el:56` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/digit-avi.el#L56)
 
 保存解码出的 AVI 模式和帧。关闭视频会关闭它拥有的帧。
 
@@ -30,7 +30,7 @@ let frames = video.frames.count
 
 ## AviWriter {#api-291a3c29de7c6ff84a3b}
 
-源码：`src/stdlib/multimedia/video/digit-avi.el:123` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/digit-avi.el#L123)
+源码：`src/stdlib/multimedia/video/digit-avi.el:124` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/digit-avi.el#L124)
 
 增量写入无损 RGBA 数位 AVI。未提供时间戳时由帧索引与帧率推导。
 
@@ -49,7 +49,7 @@ writer.append(image)
 
 ## encodeAvi {#api-8a701b2b4bc5e865c4bd}
 
-源码：`src/stdlib/multimedia/video/digit-avi.el:168` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/digit-avi.el#L168)
+源码：`src/stdlib/multimedia/video/digit-avi.el:169` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/digit-avi.el#L169)
 
 编码数位 AVI，保留准确帧率、各帧时间戳和 RGBA 样本。
 
@@ -69,7 +69,7 @@ let data = encodeAvi(mode, frames)
 
 ## decodeAvi {#api-8d2f0d7d71e67a9d584d}
 
-源码：`src/stdlib/multimedia/video/digit-avi.el:178` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/digit-avi.el#L178)
+源码：`src/stdlib/multimedia/video/digit-avi.el:179` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/digit-avi.el#L179)
 
 按所选数位配置解码 AVI；返回值拥有解码出的帧。
 
@@ -88,7 +88,7 @@ let video = decodeAvi(data)
 
 ## readAvi {#api-bd26b19ff3a04ef9a35d}
 
-源码：`src/stdlib/multimedia/video/digit-avi.el:188` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/digit-avi.el#L188)
+源码：`src/stdlib/multimedia/video/digit-avi.el:189` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/digit-avi.el#L189)
 
 按所选的基数配置读取数位 AVI 文件。
 
@@ -107,7 +107,7 @@ let video = readAvi(Path("clip.avi"))
 
 ## writeAvi {#api-54b24132bea93c7d46ce}
 
-源码：`src/stdlib/multimedia/video/digit-avi.el:202` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/digit-avi.el#L202)
+源码：`src/stdlib/multimedia/video/digit-avi.el:203` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/digit-avi.el#L203)
 
 将帧按给定模式增量写入数位 AVI 文件。
 

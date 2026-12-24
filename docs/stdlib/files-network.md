@@ -126,7 +126,7 @@ if (exists(path)) { discard(writeFileAs(formats.Text, path, "updated")) }
 
 ## 按字节位置修改文件
 
-`reader.position` 是顺序读取已交付的字节数。定位读保持这个位置，文本字符数也不能代替 UTF-8 字节偏移。确定要操作的原始字节和偏移后，对解析出的 `Location` 调用 `writeBytesAt(offset, bytes)` 覆盖，`insertBytes(offset, bytes)` 插入并后移旧后缀，或调用 `appendBytes(bytes)` 在文件尾追加。需要以整文件为单位原子发布时，使用 `publishFileAs`。
+`reader.position` 是顺序读取已交付的地址单元数（二进制主机上即字节数）。定位读保持这个位置，文本字符数也不能代替 UTF-8 字节偏移。确定要操作的原始单元和偏移后，使用 `el:filesystem/low-level.el` 导出的独立函数，将解析出的 `Location` 作为首参调用：`writeBytesAt(location, offset, units)` 覆盖，`insertBytes(location, offset, units)` 插入并后移旧后缀，或 `appendBytes(location, units)` 在文件尾追加。需要以整文件为单位原子发布时，使用 `publishFileAs`。
 
 直接把完整的新内容交给 `writeFileAs`。provider 支持安全比较时会跳过未变区间，并在只有新增尾部时只写尾部。Linux 的 `PrivateRandomFileSystem` 在实际文件支持范围插入时，可以为对齐的中段新增保留旧后缀的块映射。显式导入 `el:operating-system/files/` 的同名函数可以直写原生路径。
 
@@ -148,14 +148,14 @@ writeFileAs(formats.Text, "file:./copy.txt", "already text")
 
 `writeFileAs` 需要所选格式提供编码器。用 `publishFileAs(formats.Text, path, value)` 可以先写入并关闭暂存文件，再原子替换目标。省略 `temporary` 时，file provider 在目标旁独占创建暂存文件。目标为 `a.exe` 时，自动暂存名为 `a.exe.<随机串>.tmp`。显式名称必须以 `.tmp` 结尾，发生碰撞时在 `.tmp` 前加入随机段重试。`formats.Text` 的编码就是原样输出文本；`formats.JSON` 编码支持的 JSON 值。自定义 `TextFormat` 如果没有提供编码器，调用它的 `encode` 会明确报“这个文本格式没有编码器”。
 
-EOL 和矢量图文本 EVL 共用[文件头与注释规则](../reference/language/lexical.md)。字符串里的 `//` 和对象图锚点 `@#id` 保持原意。二进制 EOD、EVD 和 EDB 不处理文本文件头或注释。
+EOL 和矢量图文本 EVL 共用[文件头与注释规则](../reference/language/lexical.md)。字符串里的 `//` 和对象图锚点 `@#id` 保持原意。进制原生数位格式 EOD、EVD 和 EDB 不处理文本文件头或注释。
 
 `el:graphics/vector/evd.el` 提供两种矢量图格式的读写接口。
 
 | 格式 | 内存读写 | 文件读写 |
 | --- | --- | --- |
 | EVL 文本（`Text`） | `readEvl`、`writeEvl` | `readEvlFile`、`writeEvlFile` 或 `formats.EVL` |
-| EVD 二进制数据（`Number[]`） | `readEvd`、`writeEvd` | `readEvdFile`、`writeEvdFile` 或 `formats.EVD` |
+| EVD 数位数据（`Buffer` / `Number[]`） | `readEvd`、`writeEvd` | `readEvdFile`、`writeEvdFile` 或 `formats.EVD` |
 
 `el:formats/serialization/io.el` 提供文件读写简写。EOL 用 `scanFile(path)` 和 `printFile(path, value)`，EOD 用 `readFile(path)` 和 `writeFile(path, value)`。
 

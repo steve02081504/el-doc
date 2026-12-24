@@ -6,13 +6,13 @@
 
 ## 主题解析 {#api-224b230015f3d1b52207}
 
-源码：`src/stdlib/user-interface/theme/resolve.el:4` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/theme/resolve.el#L4)
+源码：`src/stdlib/user-interface/theme/resolve.el:5` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/theme/resolve.el#L5)
 
 将局部主题、父主题和默认值合成为完整角色表，并报告颜色对比度问题。
 
 ## resolveTheme {#api-5476c321d4252c83869a}
 
-源码：`src/stdlib/user-interface/theme/resolve.el:35` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/theme/resolve.el#L35)
+源码：`src/stdlib/user-interface/theme/resolve.el:36` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/theme/resolve.el#L36)
 
 根据主题及可选父级上下文生成完整的解析主题，缺失角色使用生成值或基线值补齐。
 
@@ -34,5 +34,5 @@ export fn resolveTheme(theme: Theme, context: ThemeContext = ThemeContext()): Re
 
 ```el
 let resolved = resolveTheme(Theme(@{base100: 0x191B20}))
-let primary = resolved.value("primary")
+let primary = resolved.primary
 ```

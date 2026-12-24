@@ -6,4 +6,4 @@
 
 ## 已授权设备导出的客户端与单请求服务端。每次打开独占一条受保护的 evil 链路。 {#api-8e2e7913878dece66b1e}
 
-源码：`src/stdlib/filesystem/device-export.el:1` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/device-export.el#L1)
+源码：`src/stdlib/filesystem/device-export.el:2` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/device-export.el#L2)

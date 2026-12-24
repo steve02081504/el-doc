@@ -35,7 +35,8 @@ let maybeText: Text | nil_t = nil
 
 在 `let x: Base = Derived()` 中，能无歧义地适配到 `Base` 的派生值保留 `Derived` 类型。后续可给 `x` 写入其他满足 `Base` 的值。若初值不属于 `Base` 且 `Base` 指定具体类，初始化按显式 `Base(expr)` 处理，shared 类也适用。
 
-### 数值范围如何随写入变化 { #numeric-range-updates }
+<a id="numeric-range-updates"></a>
+### 数值范围如何随写入变化
 
 ```el
 let Minute: type = Natural where { it <= 60 }
@@ -56,7 +57,8 @@ fn shift(input: Minute) {
 
 精确算术、近似区间与显式环绕的选择见[数值与位类型](../../language/numeric-types.md)。这里描述规范合同，未验证编译器对本例的范围推导。
 
-### 容器的构造推断 { #container-construction-inference }
+<a id="container-construction-inference"></a>
+### 容器的构造推断
 
 数组、Map 和 Set 的构造推断由容器库登记。函数内声明在同一函数内求解，模块声明在同一模块内求解，类声明在同一类内求解。证据不足或无法确定唯一类型时，在声明处报错。
 

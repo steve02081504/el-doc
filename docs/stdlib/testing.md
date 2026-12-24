@@ -170,7 +170,7 @@ el test --bench                # 只跑基准用例
 el test --allow-empty          # 允许零个用例
 ```
 
-增量执行按内容与依赖记录判断，而不是时间戳：测试文件、实际依赖源码、项目配置、工具身份、构建模式等都参与判断。成功记录保存在项目本地的 `.el/local/test-state.eol`，不入库；失败、超时、中断与不完整执行不会登记为成功，`--full` 会忽略成功记录重新执行。零用例与过滤无匹配都返回非零，只有显式 `--allow-empty` 才放行。基准与快照更新始终实际执行，不复用旧测量值。
+增量执行在复用缓存前先通过规约门禁与源码硬审计，再按内容与声明级依赖记录判断，而不是时间戳：测试文件、实际依赖源码、项目配置、工具身份、构建模式等都参与判断。声明了 `hermetic: t` 的模拟域用例具备用例级跳过资格。成功记录保存在项目本地的 `.el/local/test-state.eol`，不入库；失败、超时、中断与不完整执行不会登记为成功，`--full` 会忽略成功记录重新执行。零用例与过滤无匹配都返回非零，只有显式 `--allow-empty` 才放行。基准与快照更新始终实际执行，不复用旧测量值。
 
 ## 在 CI 里跑
 
@@ -189,6 +189,7 @@ el test --full --jobs 4
 - 需要每条用例一个新进程时，给用例传 `TestOptions(isolation: "case")`；需要自定义超时用 `TestOptions(timeout: 10s)`。
 - 用例显式读取实时系统状态、未声明文件或外部服务时，用 `TestOptions(incremental: f)` 关闭该文件的结果复用。
 - 单条用例默认总期限 60 秒，包含夹具创建、主体、受管理任务等待和正常清理；超时会先请求取消，再终止该执行单元拥有的进程树。
+- 确定性并发、时钟与状态机测试可使用标准库模拟域 `withSimulation(@{ seed:, hermetic: t, context: }, body)`（配套 `ExecutionDomain`、虚拟时钟、`ScheduleTrace` 调度重放与 `StateModel`/`SystemAdapter`）；证据体系按规范区分 `Example`、`Property`、`Exhaustive`、`StaticAnalysis`、`KernelProof` 与 `ImplementationProof` 六级，详见[标准测试规范](https://github.com/steve02081504/el/blob/master/docs/spec/standard-testing.md)。
 
 !!! warning "常见坑：测试没跑、跑错或假装通过"
     - 测试文件没被发现：不在 `tests/`、后缀不是 `.test.el`，或命令跑在了错误的项目根。

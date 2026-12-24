@@ -51,18 +51,24 @@ console.stdout.writeLine(hour + 3)
 
 ## 要纯整数，就别自己取整：`Integer` 与 `UnsignedInteger`
 
-`Integer` 是无界精确整数约束，`UnsignedInteger` 另外要求值非负。需要机器整数或地址偏移时，使用相应的显式原生类型。
+`Integer` 是基于 `Digital` 的无界精确整数精化约束（`Digital where { it % 1 == 0 }`），`UnsignedInteger`（与 `Natural` 等价）另外要求值非负。需要机器整数或地址偏移时，使用相应的显式原生类型。
 
 ```el
 import { Integer, UnsignedInteger } from "el:number/index.el"
 
-let quotient = Integer(8) / Integer(2)          // 4
-let fraction = Integer(7) / Integer(2)          // 7/2
+let left: Integer = 8
+let right: Integer = 2
+let quotient = left / right        // 4
+let fraction = 7 / 2               // 7/2
 
-let negative = UnsignedInteger(5) - UnsignedInteger(6)  // -1
+let negative = 5 - 6               // -1
 ```
 
-将结果写回整数目标时才检查整数约束。显式转换 `Integer(fraction)` 或 `UnsignedInteger(negative)` 抛 `RangeError`。
+将结果写回精化目标（例如给 `Integer` 或 `UnsignedInteger` 绑定赋值，或传入对应形参）时才检查精化约束。注意不要在同一底层基类型 `Digital` 的精化声明间做显式重标注强转（例如 `Integer(fraction)` 或 `UnsignedInteger(negative)`）：按规范这属于未定义行为，应先用条件分支检查（如 `fraction % 1 == 0`、`negative >= 0`）再写入目标精化类型。
+
+## 精确离散数与连续近似：`Digital` 与 `Analog`
+
+`Number` 是分层逻辑类型，按静态证据在 `Digital`（精确离散数）与 `Analog`（区间／连续近似）之间委托。与 `Analog` 或宽 `Number` 比较不会直接得到 `Bool`，而是产生待定比较结果 `PendingComparison`，需要用 `in eps` 或 `notin eps` 在给定容差内结算。依赖精确判定的位置（如直接作为 `if` 条件、`..` 范围、默认哈希键）要求 `Digital`，宽 `Number` 与 `Analog` 不提供到 `Bool` 的转换。
 
 ## 用 DitInt 固定目标数位宽度
 

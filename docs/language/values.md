@@ -194,7 +194,7 @@ console.log.value(tail)              // [4]
 
 ```el
 let numbers = @[1, 2, 3]
-let mixed = @[1, "one"]                 // 元素类型是 Number | Text
+let mixed = @[1, "one"]                 // 元素类型是 Digital | Text
 let empty: Number[] = @[]               // 注解提供空数组的元素类型
 let point = @{ name: "origin", x: 0 }
 let short = @{ numbers }                // 裸标识符缩写：numbers: numbers

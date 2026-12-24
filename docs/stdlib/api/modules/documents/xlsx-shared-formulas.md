@@ -12,7 +12,7 @@
 
 ## XlsxSharedFormula {#api-298b754a023ebd895448}
 
-源码：`src/stdlib/documents/xlsx-shared-formulas.el:32` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/documents/xlsx-shared-formulas.el#L32)
+源码：`src/stdlib/documents/xlsx-shared-formulas.el:33` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/documents/xlsx-shared-formulas.el#L33)
 
 保存工作表内的共享组编号、主单元格坐标、范围及主表达式。跟随单元格的行列偏移由本单元格坐标减去主坐标得到。
 

@@ -8,17 +8,17 @@
 
 | 写法 | 作用 |
 | --- | --- |
-| <span id="directive-define"></span>`#define NAME replacement` | 记录文本替换；替换体可为空，重复定义覆盖旧值 |
-| <span id="directive-undefine"></span>`#undefine NAME` | 删除定义；名字未定义时无操作 |
-| <span id="directive-include"></span>`#include "source"` | 在当前位置包含来源文本，与当前文件共用宏环境 |
+| <a id="directive-define"></a>`#define NAME replacement` | 记录文本替换；替换体可为空，重复定义覆盖旧值 |
+| <a id="directive-undefine"></a>`#undefine NAME` | 删除定义；名字未定义时无操作 |
+| <a id="directive-include"></a>`#include "source"` | 在当前位置包含来源文本，与当前文件共用宏环境 |
 | `#include sources("first", "second")` | 按参数顺序包含零个或多个来源 |
 | `#include directory("./fragments")` | 按成员名字的确定顺序包含目录的直接文件成员 |
-| <span id="directive-if"></span>`#if condition` | 开始条件组，条件成立时选择首个分支 |
-| <span id="directive-else_if"></span>`#else_if condition` | 此前分支均未命中且本条件成立时，选择这个分支 |
-| <span id="directive-else"></span>`#else` | 当前面分支都未命中时选择最后一个分支 |
-| <span id="directive-end_if"></span>`#end_if` | 结束当前文件中的条件组 |
-| <span id="directive-error"></span>`#error "message"` | 发出错误并终止预处理 |
-| <span id="directive-warning"></span>`#warning "message"` | 保存带位置的警告，继续处理 |
+| <a id="directive-if"></a>`#if condition` | 开始条件组，条件成立时选择首个分支 |
+| <a id="directive-else_if"></a>`#else_if condition` | 此前分支均未命中且本条件成立时，选择这个分支 |
+| <a id="directive-else"></a>`#else` | 当前面分支都未命中时选择最后一个分支 |
+| <a id="directive-end_if"></a>`#end_if` | 结束当前文件中的条件组 |
+| <a id="directive-error"></a>`#error "message"` | 发出错误并终止预处理 |
+| <a id="directive-warning"></a>`#warning "message"` | 保存带位置的警告，继续处理 |
 
 不提供函数式 define、`##`、C 字符串化或反斜杠跨行续接。未知 `#name` 留给原生或扩展词法；表达式中的私有成员访问不是预处理指令。替换结果不会再次识别为指令。
 
@@ -131,7 +131,7 @@ let sourceLine = "let sourceLine = __BUILTIN_LINE_CONTENT__"
 
 ## 与源码宏的区别
 
-预处理处理文本，没有 EL 名称绑定、导入重命名或类型语义。源码宏在后续语法阶段按声明身份参与展开，仍受名字、类型、效果和生命周期规则约束。要组织模块使用 import；要操作语法与绑定使用源码宏；只有需要条件文本选择或文本包含时才使用预处理。
+预处理处理文本，没有 EL 名称绑定、导入重命名或类型语义。预处理与词法分析共用原文花括号组 `#{ … }` 的边界识别（单行配平闭合，多行以起始行首空白前缀紧接 `}` 闭合），并禁止宏替换合成或改写原文组边界。源码宏在后续语法阶段按声明身份参与展开，仍受名字、类型、效果和生命周期规则约束。要组织模块使用 import；要操作语法与绑定使用源码宏；只有需要条件文本选择或文本包含时才使用预处理。
 
 ## 相关条目与规范出处
 

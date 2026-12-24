@@ -10,33 +10,33 @@
 
 按文件签名分派归档，并管理数位分卷。
 
-## encodeSevenZip {#api-1f8a56498a6add9d286a}
+## encodeDigitSevenZip {#api-8140fa86b181c9abb62d}
 
-源码：`src/stdlib/archives/codec.el:57` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/archives/codec.el#L57)
+源码：`src/stdlib/archives/codec.el:61` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/archives/codec.el#L61)
 
 以目标基数或 options.radix 指定的较小基数编码 .7z 数位归档。
 
 ```el-signature
-export fn encodeSevenZip(entries: ArchiveEntry[], options: ArchiveOptions = ArchiveOptions()): Number[]
+export fn encodeDigitSevenZip(entries: ArchiveEntry[], options: ArchiveOptions = ArchiveOptions()): Buffer
 ```
 
-**返回类型**：[`Number`](../number/number.md#api-3cc24d3ef702e8652fb4)[]
+**返回类型**：[`Buffer`](../streams/buffer.md#api-80af2b4a017fc9c8d506)
 
 ### 示例：写一个空归档
 
 ```el
-import { encodeSevenZip } from "el:archives/"
-let units = encodeSevenZip(@[])
+import { encodeDigitSevenZip } from "el:archives/"
+let units = encodeDigitSevenZip(@[])
 ```
 
-## decodeSevenZip {#api-f70437506647945123f8}
+## decodeDigitSevenZip {#api-f8d54eef8e2b70eb5549}
 
-源码：`src/stdlib/archives/codec.el:66` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/archives/codec.el#L66)
+源码：`src/stdlib/archives/codec.el:70` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/archives/codec.el#L70)
 
 读取与所选数位基数和地址单元宽度匹配的 .7z 数位归档。
 
 ```el-signature
-export fn decodeSevenZip(data: Number[], options: ArchiveOptions = ArchiveOptions()): ArchiveEntry[]
+export fn decodeDigitSevenZip(data: Buffer | BufferSlice, options: ArchiveOptions = ArchiveOptions()): ArchiveEntry[]
 ```
 
 **返回类型**：[`ArchiveEntry`](../../types.md#api-566266bfda7d84271278)[]
@@ -44,37 +44,37 @@ export fn decodeSevenZip(data: Number[], options: ArchiveOptions = ArchiveOption
 ### 示例：读回同一配置的归档
 
 ```el
-import { encodeSevenZip, decodeSevenZip } from "el:archives/"
-let entries = decodeSevenZip(encodeSevenZip(@[]))
+import { encodeDigitSevenZip, decodeDigitSevenZip } from "el:archives/"
+let entries = decodeDigitSevenZip(encodeDigitSevenZip(@[]))
 ```
 
-## encodeRar {#api-c202bac1391b2f0c4f02}
+## encodeDigitRar {#api-1e004844e258b21bd087}
 
-源码：`src/stdlib/archives/codec.el:75` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/archives/codec.el#L75)
+源码：`src/stdlib/archives/codec.el:79` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/archives/codec.el#L79)
 
 以目标基数或 options.radix 指定的较小基数编码 .rar 数位归档。
 
 ```el-signature
-export fn encodeRar(entries: ArchiveEntry[], options: ArchiveOptions = ArchiveOptions()): Number[]
+export fn encodeDigitRar(entries: ArchiveEntry[], options: ArchiveOptions = ArchiveOptions()): Buffer
 ```
 
-**返回类型**：[`Number`](../number/number.md#api-3cc24d3ef702e8652fb4)[]
+**返回类型**：[`Buffer`](../streams/buffer.md#api-80af2b4a017fc9c8d506)
 
 ### 示例：按基数二写一个空归档
 
 ```el
-import { ArchiveOptions, encodeRar } from "el:archives/"
-let units = encodeRar(@[], ArchiveOptions(radix: 2))
+import { ArchiveOptions, encodeDigitRar } from "el:archives/"
+let units = encodeDigitRar(@[], ArchiveOptions(radix: 2))
 ```
 
-## decodeRar {#api-0596b678ca17cef788e4}
+## decodeDigitRar {#api-eb983c1cff9752ceacbd}
 
-源码：`src/stdlib/archives/codec.el:84` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/archives/codec.el#L84)
+源码：`src/stdlib/archives/codec.el:88` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/archives/codec.el#L88)
 
 读取与所选数位基数和地址单元宽度匹配的 .rar 数位归档。
 
 ```el-signature
-export fn decodeRar(data: Number[], options: ArchiveOptions = ArchiveOptions()): ArchiveEntry[]
+export fn decodeDigitRar(data: Buffer | BufferSlice, options: ArchiveOptions = ArchiveOptions()): ArchiveEntry[]
 ```
 
 **返回类型**：[`ArchiveEntry`](../../types.md#api-566266bfda7d84271278)[]
@@ -82,6 +82,6 @@ export fn decodeRar(data: Number[], options: ArchiveOptions = ArchiveOptions()):
 ### 示例：读回同一配置的归档
 
 ```el
-import { encodeRar, decodeRar } from "el:archives/"
-let entries = decodeRar(encodeRar(@[]))
+import { encodeDigitRar, decodeDigitRar } from "el:archives/"
+let entries = decodeDigitRar(encodeDigitRar(@[]))
 ```

@@ -11,7 +11,7 @@
 | [documents/formats.el](../modules/documents/formats.md) | 模块说明 |
 | [documents/index.el](../modules/documents/index.md) | 模块说明 |
 | [documents/ods-workbook.el](../modules/documents/ods-workbook.md) | 模块说明 |
-| [documents/package.el](../modules/documents/package.md) | [decodeOffice](../modules/documents/package.md#api-883cff65608e857e1b28)、[decodeStandardOffice](../modules/documents/package.md#api-ade927989703a058998d) |
+| [documents/package.el](../modules/documents/package.md) | [decodeOfficeDigitRecord](../modules/documents/package.md#api-180d0837a3adbd640394)、[decodeOffice](../modules/documents/package.md#api-883cff65608e857e1b28) |
 | [documents/spreadsheet-model.el](../modules/documents/spreadsheet-model.md) | [CellValue](../modules/documents/spreadsheet-model.md#api-7eb56ad650e33d04f164)、[Worksheet](../modules/documents/spreadsheet-model.md#api-bc62243866620181112f) |
 | [documents/spreadsheet-values.el](../modules/documents/spreadsheet-values.md) | 模块说明 |
 | [documents/workbook-model.el](../modules/documents/workbook-model.md) | [readWorkbook](../modules/documents/workbook-model.md#api-e8cb9c9807cc460e703f) |

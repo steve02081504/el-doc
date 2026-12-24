@@ -12,12 +12,12 @@
 
 ## part {#api-fae160acc3595c76e137}
 
-源码：`src/stdlib/archives/binary.el:86` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/archives/binary.el#L86)
+源码：`src/stdlib/archives/binary.el:101` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/archives/binary.el#L101)
 
 复制归档输入中的一段八位字节。偏移从零开始，指定范围必须在输入内。
 
 ```el-signature
-export fn part(bytes: Number[], at: Number, count: Number): Number[]
+export fn part(bytes: Buffer | BufferSlice | Number[], at: Number, count: Number): Number[]
 ```
 
 **返回类型**：[`Number`](../number/number.md#api-3cc24d3ef702e8652fb4)[]

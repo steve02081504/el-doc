@@ -68,6 +68,10 @@ fn putBack(box: Box): Number {
 
 `putBack` 无需知道元素到底是数值还是文本。同一个盒子的 `get` 返回值恰好满足它的 `put` 参数要求。换成两个独立的盒子，单凭它们都满足 `Box`，无法证明 `left.put(right.get())` 合法。具体实现未知时，元素类型保持抽象，不能当作 `any` 随意写入。
 
+## 值协议证据与 `@defaults`
+
+相等（`==`）、哈希键（`keyEqual` 与 `hash` 成对）和全序（`compare`）同样作为值协议证据参与检查，由 `@defaults` 原子发布：哈希键协议要求 `keyEqual` 与 `hash` 一致成对提供，全序要求确定性反对称与传递性。对数值类型，只有满足键协议的精确子域（如 `Digital`）才能沿用默认相等与哈希键证据，宽 `Number` 与 `Analog` 不能隐式充当精确键。
+
 ## 依据与验证范围
 
 本页依据[类型构造、能力与证据运输](https://github.com/steve02081504/el/blob/master/docs/spec/type-evidence.md)，调用与读写形式可对照[编译器回归用例](https://github.com/steve02081504/el/blob/master/tests/compiler-state/given-capabilities.el)。示例按合同推导，未编译或执行。另见[函数](functions.md)与[重载解析](overload-resolution.md)。

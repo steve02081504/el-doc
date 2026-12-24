@@ -6,6 +6,6 @@
 
 ## 浏览器 VFS 文件系统提供者 {#api-fe9cdaa14975fba95e06}
 
-源码：`src/stdlib/browser/vfs-provider.el:1` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/browser/vfs-provider.el#L1)
+源码：`src/stdlib/browser/vfs-provider.el:2` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/browser/vfs-provider.el#L2)
 
 把浏览器 VFS 接入逻辑文件系统上下文。

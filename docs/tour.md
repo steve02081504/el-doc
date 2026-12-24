@@ -93,6 +93,7 @@ class Counter {
 	let value: Number = 0
 
 	constructor(start: Number = 0) {
+		init this
 		this.value = start
 	}
 
@@ -111,7 +112,7 @@ console.stdout.writeLine(counter.advance(3))
 ```
 
 - 类声明前必须写 `@assign(mode: "copy")`、`@assign(mode: "shared")` 或 `@assign(mode: "unique")`，明确普通赋值是复制、共享还是独占所有权。没有默认值。
-- 构造器用 `constructor`，实例用 `Counter(5)` 创建，不需要 `new`。
+- 构造器用 `constructor`（含非空普通语句时在开头写 `init this`），实例用 `Counter(5)` 创建，不需要 `new`。
 - 方法里可以省略 `this.` 读成员，但写清楚更好读。
 - 对象字面量 `@{ name: "Ada" }` 是另一条路：匿名、共享、字段可写，没有方法和继承。需要行为时用 `class`。
 
@@ -183,6 +184,7 @@ class Task {
 	let done: Bool = f
 
 	constructor(title: Text) {
+		init this
 		this.title = title
 	}
 

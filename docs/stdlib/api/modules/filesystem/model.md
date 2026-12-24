@@ -6,13 +6,13 @@
 
 ## 文件系统引用与位置 {#api-e5202594b7cb01716dd4}
 
-源码：`src/stdlib/filesystem/model.el:2` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/model.el#L2)
+源码：`src/stdlib/filesystem/model.el:3` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/model.el#L3)
 
 定义文件引用、已解析位置、提供者登记和文件系统错误。
 
 ## FileReference {#api-16fe87d98247ac831ace}
 
-源码：`src/stdlib/filesystem/model.el:111` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/model.el#L111)
+源码：`src/stdlib/filesystem/model.el:128` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/model.el#L128)
 
 保存传给文件系统的引用文本。相对引用在解析时使用所选上下文。
 

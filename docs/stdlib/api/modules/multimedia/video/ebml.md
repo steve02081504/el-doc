@@ -12,7 +12,7 @@
 
 ## EbmlVint {#api-911c673228070e358513}
 
-源码：`src/stdlib/multimedia/video/ebml.el:61` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/ebml.el#L61)
+源码：`src/stdlib/multimedia/video/ebml.el:68` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/ebml.el#L68)
 
 表示解析后的 EBML 变长整数（VINT）及其字节长度和全 1 标志。
 
@@ -31,7 +31,7 @@ let result = parsed.value
 
 ## EbmlElement {#api-5a99e7aa110efb943b8a}
 
-源码：`src/stdlib/multimedia/video/ebml.el:81` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/ebml.el#L81)
+源码：`src/stdlib/multimedia/video/ebml.el:88` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/ebml.el#L88)
 
 表示解析后的 EBML 元素头部及数据边界。
 
@@ -50,7 +50,7 @@ let result = parsed.id
 
 ## encodeEbmlId {#api-7da951c498ebfa4fe2bd}
 
-源码：`src/stdlib/multimedia/video/ebml.el:103` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/ebml.el#L103)
+源码：`src/stdlib/multimedia/video/ebml.el:110` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/ebml.el#L110)
 
 将 1 至 4 字节的合法 EBML Element ID 编码为大端八位组序列。
 
@@ -69,7 +69,7 @@ let bytes = encodeEbmlId(0xA3)
 
 ## encodeEbmlSize {#api-55f625217488e3b924eb}
 
-源码：`src/stdlib/multimedia/video/ebml.el:122` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/ebml.el#L122)
+源码：`src/stdlib/multimedia/video/ebml.el:129` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/ebml.el#L129)
 
 将非负整数编码为最短的 EBML VINT Data Size 八位组序列。
 
@@ -88,7 +88,7 @@ let bytes = encodeEbmlSize(12)
 
 ## encodeEbmlSizeFixed {#api-cbf887cb5e0ebd34dfd8}
 
-源码：`src/stdlib/multimedia/video/ebml.el:145` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/ebml.el#L145)
+源码：`src/stdlib/multimedia/video/ebml.el:152` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/ebml.el#L152)
 
 将非负整数编码为指定字节宽度（1..8）的 EBML VINT Data Size。
 
@@ -107,7 +107,7 @@ let bytes = encodeEbmlSizeFixed(12, 3)
 
 ## encodeEbmlUnknownSize {#api-b7c9e955eaa68c168f72}
 
-源码：`src/stdlib/multimedia/video/ebml.el:162` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/ebml.el#L162)
+源码：`src/stdlib/multimedia/video/ebml.el:169` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/ebml.el#L169)
 
 生成指定字节宽度（1..8，默认 8）的 EBML 未知大小 VINT（全 1 数据位）。
 
@@ -126,7 +126,7 @@ let bytes = encodeEbmlUnknownSize(4)
 
 ## encodeEbmlUint {#api-ece997da50ca07185264}
 
-源码：`src/stdlib/multimedia/video/ebml.el:177` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/ebml.el#L177)
+源码：`src/stdlib/multimedia/video/ebml.el:184` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/ebml.el#L184)
 
 将无符号整数编码为大端 EBML Unsigned Integer（1..8 字节）。
 
@@ -145,7 +145,7 @@ let bytes = encodeEbmlUint(42)
 
 ## encodeEbmlSint {#api-7f971deed0fe0f8c88aa}
 
-源码：`src/stdlib/multimedia/video/ebml.el:198` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/ebml.el#L198)
+源码：`src/stdlib/multimedia/video/ebml.el:205` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/ebml.el#L205)
 
 将有符号整数编码为大端二补码 EBML Signed Integer（1..8 字节）。
 
@@ -164,7 +164,7 @@ let bytes = encodeEbmlSint(-7)
 
 ## encodeEbmlFloat64 {#api-fe05aac668707c193150}
 
-源码：`src/stdlib/multimedia/video/ebml.el:221` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/ebml.el#L221)
+源码：`src/stdlib/multimedia/video/ebml.el:228` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/ebml.el#L228)
 
 将数值编码为大端 8 字节 IEEE 754 binary64 浮点。
 
@@ -183,7 +183,7 @@ let bytes = encodeEbmlFloat64(1.5)
 
 ## encodeEbmlText {#api-402e3eb3c7941b7a8540}
 
-源码：`src/stdlib/multimedia/video/ebml.el:281` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/ebml.el#L281)
+源码：`src/stdlib/multimedia/video/ebml.el:288` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/ebml.el#L288)
 
 将文本编码为 UTF-8 八位组序列。
 
@@ -202,7 +202,7 @@ let bytes = encodeEbmlText("EL")
 
 ## ebmlElement {#api-506c3ada453ef45f483e}
 
-源码：`src/stdlib/multimedia/video/ebml.el:291` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/ebml.el#L291)
+源码：`src/stdlib/multimedia/video/ebml.el:298` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/ebml.el#L298)
 
 构造完整的 EBML 元素（Element ID + VINT Size + Payload）。
 
@@ -221,7 +221,7 @@ let bytes = ebmlElement(0xA3, @[1, 2])
 
 ## ebmlUintElement {#api-50d6edb11496ac3e353c}
 
-源码：`src/stdlib/multimedia/video/ebml.el:308` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/ebml.el#L308)
+源码：`src/stdlib/multimedia/video/ebml.el:315` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/ebml.el#L315)
 
 构造无符号整数类型的 EBML 元素。
 
@@ -240,7 +240,7 @@ let bytes = ebmlUintElement(0xD7, 1)
 
 ## ebmlTextElement {#api-101ab61fb31dcc1fa4ad}
 
-源码：`src/stdlib/multimedia/video/ebml.el:318` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/ebml.el#L318)
+源码：`src/stdlib/multimedia/video/ebml.el:325` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/ebml.el#L325)
 
 构造 UTF-8 文本类型的 EBML 元素。
 
@@ -259,7 +259,7 @@ let bytes = ebmlTextElement(0x86, "V_VP9")
 
 ## ebmlFloatElement {#api-7b58c94c7e46c6900521}
 
-源码：`src/stdlib/multimedia/video/ebml.el:328` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/ebml.el#L328)
+源码：`src/stdlib/multimedia/video/ebml.el:335` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/ebml.el#L335)
 
 构造 64 位浮点类型的 EBML 元素。
 
@@ -278,12 +278,12 @@ let bytes = ebmlFloatElement(0xB5, 48000)
 
 ## readEbmlVint {#api-3c2f7b94b893cf27d937}
 
-源码：`src/stdlib/multimedia/video/ebml.el:340` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/ebml.el#L340)
+源码：`src/stdlib/multimedia/video/ebml.el:347` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/ebml.el#L347)
 
 从八位组序列读取 EBML VINT；maskMarker 为真时掩去前导长度标记位（用于 Data Size 和 TrackNumber）。
 
 ```el-signature
-export fn readEbmlVint(borrow bytes: Number[], at: Number, limit: Number, maskMarker: Bool): EbmlVint
+export fn readEbmlVint(borrow bytes: Buffer | BufferSlice | Number[], at: Number, limit: Number, maskMarker: Bool): EbmlVint
 ```
 
 **返回类型**：[`EbmlVint`](ebml.md#api-911c673228070e358513)
@@ -299,12 +299,12 @@ let result = parsed.value
 
 ## readEbmlElement {#api-f4ebfab252b27077d745}
 
-源码：`src/stdlib/multimedia/video/ebml.el:371` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/ebml.el#L371)
+源码：`src/stdlib/multimedia/video/ebml.el:378` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/ebml.el#L378)
 
 从给定偏移解析一个 EBML 元素头部（ID 与 VINT Data Size），并做严格边界检查。
 
 ```el-signature
-export fn readEbmlElement(borrow bytes: Number[], at: Number, limit: Number): EbmlElement
+export fn readEbmlElement(borrow bytes: Buffer | BufferSlice | Number[], at: Number, limit: Number): EbmlElement
 ```
 
 **返回类型**：[`EbmlElement`](ebml.md#api-5a99e7aa110efb943b8a)
@@ -320,12 +320,12 @@ let result = parsed.id
 
 ## readEbmlUint {#api-bd7f4f4b2730e238c991}
 
-源码：`src/stdlib/multimedia/video/ebml.el:395` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/ebml.el#L395)
+源码：`src/stdlib/multimedia/video/ebml.el:402` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/ebml.el#L402)
 
 读取 0..8 字节大端无符号整数（0 字节按 EBML 规范返回 0）。
 
 ```el-signature
-export fn readEbmlUint(borrow bytes: Number[], start: Number, end: Number): Number
+export fn readEbmlUint(borrow bytes: Buffer | BufferSlice | Number[], start: Number, end: Number): Number
 ```
 
 **返回类型**：[`Number`](../../number/number.md#api-3cc24d3ef702e8652fb4)
@@ -340,12 +340,12 @@ let value = readEbmlUint(bytes, 0, Number(bytes.count))
 
 ## readEbmlSint {#api-f3a9a495b15eb9ce9608}
 
-源码：`src/stdlib/multimedia/video/ebml.el:414` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/ebml.el#L414)
+源码：`src/stdlib/multimedia/video/ebml.el:421` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/ebml.el#L421)
 
 读取 0..8 字节大端有符号整数（0 字节按 EBML 规范返回 0）。
 
 ```el-signature
-export fn readEbmlSint(borrow bytes: Number[], start: Number, end: Number): Number
+export fn readEbmlSint(borrow bytes: Buffer | BufferSlice | Number[], start: Number, end: Number): Number
 ```
 
 **返回类型**：[`Number`](../../number/number.md#api-3cc24d3ef702e8652fb4)
@@ -360,12 +360,12 @@ let value = readEbmlSint(bytes, 0, Number(bytes.count))
 
 ## readEbmlFloat {#api-69287e76bcca275e17ef}
 
-源码：`src/stdlib/multimedia/video/ebml.el:450` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/ebml.el#L450)
+源码：`src/stdlib/multimedia/video/ebml.el:457` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/ebml.el#L457)
 
 读取 0、4 或 8 字节大端 IEEE 754 浮点（0 字节返回 0）。
 
 ```el-signature
-export fn readEbmlFloat(borrow bytes: Number[], start: Number, end: Number): Number
+export fn readEbmlFloat(borrow bytes: Buffer | BufferSlice | Number[], start: Number, end: Number): Number
 ```
 
 **返回类型**：[`Number`](../../number/number.md#api-3cc24d3ef702e8652fb4)
@@ -380,12 +380,12 @@ let value = readEbmlFloat(bytes, 0, Number(bytes.count))
 
 ## readEbmlText {#api-0d57653d536ed7c271c1}
 
-源码：`src/stdlib/multimedia/video/ebml.el:467` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/ebml.el#L467)
+源码：`src/stdlib/multimedia/video/ebml.el:474` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/ebml.el#L474)
 
 读取 UTF-8/ASCII 文本元素，自动去除尾部 NUL 填充字节。
 
 ```el-signature
-export fn readEbmlText(borrow bytes: Number[], start: Number, end: Number): Text
+export fn readEbmlText(borrow bytes: Buffer | BufferSlice | Number[], start: Number, end: Number): Text
 ```
 
 **返回类型**：[`Text`](../../text/text.md#api-6116e54b075df026a90a)

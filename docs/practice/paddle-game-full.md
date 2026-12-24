@@ -93,12 +93,12 @@ if (rows isnot nil_t) {
 }
 
 fn phaseLabel(): Text {
-	switch (phase) {
-		case "menu" => return "主菜单：请选择比赛模式"
-		case "paused" => return "暂停菜单：继续或重开"
-		case "confirm" => return "重开菜单：确认或取消"
-		case "finished" => return "结算"
-		default => return "比赛中"
+	return match phase {
+		"menu" => "主菜单：请选择比赛模式"
+		"paused" => "暂停菜单：继续或重开"
+		"confirm" => "重开菜单：确认或取消"
+		"finished" => "结算"
+		_ => "比赛中"
 	}
 }
 

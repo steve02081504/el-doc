@@ -6,13 +6,13 @@
 
 ## UTF-8 编解码 {#api-1ec11c199b33f8413726}
 
-源码：`src/stdlib/text/encoding/utf8.el:1` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/encoding/utf8.el#L1)
+源码：`src/stdlib/text/encoding/utf8.el:2` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/encoding/utf8.el#L2)
 
 在文本、八位组数组及逐字节回调之间转换，拒绝无效标量和不完整序列。
 
 ## encodeUtf8 {#api-c1f27de8163403b7c981}
 
-源码：`src/stdlib/text/encoding/utf8.el:140` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/encoding/utf8.el#L140)
+源码：`src/stdlib/text/encoding/utf8.el:146` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/encoding/utf8.el#L146)
 
 将文本编码为 UTF-8 字节数组。
 

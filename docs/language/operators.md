@@ -74,14 +74,20 @@ console.stdout.writeLine(2 ^ -3)     // 0.125，右侧允许带符号
 
 ## 比较看内容，身份看对象
 
-`==`／`!=` 走类型的相等重载，`===`／`!==` 比较对象身份。复制类型赋值会产生另一个对象：
+`==`／`!=` 走类型的相等重载，`===`／`!==` 比较对象身份，任意两类型均可对称比较。对共享对象，指向同一实例时 `===` 为真，独立实例为假；对复制类型（`copy`），`===` 比较优化后的实际存储槽位，不能依赖 `a === b` 为假来区分副本：
 
 ```el
-let a = 1
-let b = a
+@assign(mode: "shared")
+class Counter {
+	let value = 0
+}
 
-console.log.value(a == b)    // t：值相等
-console.log.value(a === b)   // f：两个对象身份不同
+let first = Counter()
+let same = first
+let another = Counter()
+
+console.log.value(first === same)    // t：指向同一个共享对象
+console.log.value(first === another) // f：两个独立对象
 ```
 
 `is` 与 `isnot` 做类型判断，右侧只接一个类型原子；联合类型必须加括号：

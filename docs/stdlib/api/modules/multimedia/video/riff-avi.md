@@ -12,7 +12,7 @@
 
 ## encodeRiffAvi {#api-cf0fc129ffd14d1b6282}
 
-源码：`src/stdlib/multimedia/video/riff-avi.el:251` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/riff-avi.el#L251)
+源码：`src/stdlib/multimedia/video/riff-avi.el:261` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/riff-avi.el#L261)
 
 将 AviVideo 编码为标准 RIFF/AVI（MJPEG + 可选 PCM16）字节序列。
 
@@ -31,7 +31,7 @@ let bytes = encodeRiffAvi(video)
 
 ## writeRiffAvi {#api-e4dd487a5c4b4d019076}
 
-源码：`src/stdlib/multimedia/video/riff-avi.el:359` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/riff-avi.el#L359)
+源码：`src/stdlib/multimedia/video/riff-avi.el:369` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/riff-avi.el#L369)
 
 将 AviVideo 编码并写入标准 RIFF/AVI 文件。
 

@@ -13,7 +13,7 @@
 
 ## BoundedInlineArray {#api-2d685ad943880a562d27}
 
-源码：`src/stdlib/collections/arrays/representation-plan.el:119` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/representation-plan.el#L119)
+源码：`src/stdlib/collections/arrays/representation-plan.el:120` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/representation-plan.el#L120)
 
 有界内联数组内部载体类型工厂：派生自 `Array<element: element>`，固定容量上限 `max_length`，在上限内零堆扩容，跟踪当前 `count` 并保持 `capacity` 契约。
 
@@ -31,7 +31,7 @@ let samples = Samples(@[4, 7])
 
 ## FixedHeapSlice {#api-c25226f236de41623368}
 
-源码：`src/stdlib/collections/arrays/representation-plan.el:232` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/representation-plan.el#L232)
+源码：`src/stdlib/collections/arrays/representation-plan.el:233` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/representation-plan.el#L233)
 
 初始化后长度不可变的堆切片内部载体类型工厂：派生自 `Array<element: element>`，省略可变 `capacity` 扩容元数据开销。
 
@@ -49,7 +49,7 @@ let point = PairStorage(@[3, 4])
 
 ## ArrayPlanInput {#api-99a13c6fb85254d7b499}
 
-源码：`src/stdlib/collections/arrays/representation-plan.el:285` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/representation-plan.el#L285)
+源码：`src/stdlib/collections/arrays/representation-plan.el:286` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/representation-plan.el#L286)
 
 数组表示规划输入：分离声明可写元素类型、物理拆箱资格、容量观察状态与内联上界。
 
@@ -67,7 +67,7 @@ let request = ArrayPlanInput("samples", "Number", f, t, 4, Number)
 
 ## planArray {#api-c9dfcb69b8d0c5d4f20c}
 
-源码：`src/stdlib/collections/arrays/representation-plan.el:421` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/representation-plan.el#L421)
+源码：`src/stdlib/collections/arrays/representation-plan.el:419` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/representation-plan.el#L419)
 
 `Array` 的库级表示规划器：独立判定派生自 `Array<element: element>` 的容器内部载体
 （`StaticArray`/`BoundedInlineArray`/`FixedHeapSlice`/`DynamicArray`）与元素物理存储编码（连续拆箱 vs 装箱覆盖）。

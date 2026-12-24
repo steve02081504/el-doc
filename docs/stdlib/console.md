@@ -60,7 +60,7 @@ count: 3
 done
 ```
 
-`write` 不是通用对象打印机。`console.stdout.write(obj)` 会按 `Text(value)` 的失败合同报错，不会自动调用同名方法或猜格式；要展示结构用 `.value(...)`，要保存或传输用 EOL/EOD。需要明确控制文本或字节时，用成对的显式入口：
+`write` 不是通用对象打印机。`console.stdout.write(obj)` 会按 `Text(value)` 的失败合同报错，不会自动调用同名方法或猜格式；要展示结构用 `.value(...)`，要保存或传输用 EOL/EOD。需要明确控制文本或原始地址单元时，用成对的显式入口：
 
 ```el
 console.stdout.writeText("already text")
@@ -68,7 +68,7 @@ console.stdout.writeBytes(Buffer.from(@[72, 105]))
 ```
 
 - `writeText(text)` 只接受已经确定的 `Text`，不做任意值转换。
-- `writeBytes(bytes)` 接受字节缓冲，原样写出，不经过文本编码。
+- `writeBytes(bytes)` 接受原始缓冲（`Buffer`），原样写出，不经过文本编码。
 
 ## 等级调用与 `.value`：一个发消息，一个展示值
 
@@ -116,7 +116,7 @@ console.info.value(@{ count: 3 }, stdoutChannel)
 - 给 `.value` 传 `stdoutChannel` 会跳过 stdout 文本的捕获投影，记录仍是 Display 类型。
 
 ```el
-// @external rows: Number, key: Text, elapsed: Number
+// @external rows: Text[], key: Text, elapsed: Number
 // 业务数据：进 stdout，能被管道和重定向拿到
 console.stdout.writeLine("rows: ", rows.count)
 

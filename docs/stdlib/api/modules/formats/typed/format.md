@@ -10,13 +10,13 @@
 
 ## 把数据声明绑定到格式读取器 {#api-75c738d4582d6eabb208}
 
-源码：`src/stdlib/formats/typed/format.el:1` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/typed/format.el#L1)
+源码：`src/stdlib/formats/typed/format.el:2` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/typed/format.el#L2)
 
 
 
 ## field {#api-0d0d8821a80007064cbc}
 
-源码：`src/stdlib/formats/typed/format.el:34` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/typed/format.el#L34)
+源码：`src/stdlib/formats/typed/format.el:35` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/typed/format.el#L35)
 
 指定输入中的键名，结果字段名由 fields 中的本地名称决定。
 
@@ -32,7 +32,7 @@ let profile = fields(@{name: field("display_name", Text)})
 
 ## optional {#api-b73ce7ed1ae3af79e2aa}
 
-源码：`src/stdlib/formats/typed/format.el:40` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/typed/format.el#L40)
+源码：`src/stdlib/formats/typed/format.el:41` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/typed/format.el#L41)
 
 允许键缺失。缺失时使用 fallback 或 nil，显式 null 仍须满足原规则。
 
@@ -48,7 +48,7 @@ let item = fields(@{note: optional(Text)})
 
 ## where {#api-e9973cf962418edaa31c}
 
-源码：`src/stdlib/formats/typed/format.el:47` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/typed/format.el#L47)
+源码：`src/stdlib/formats/typed/format.el:48` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/typed/format.el#L48)
 
 解析与校验都对选中的最终值执行纯谓词。
 
@@ -64,7 +64,7 @@ let name = where(Text, value => value.count > 0)
 
 ## arrayOf {#api-cac7e92aa0fda9954537}
 
-源码：`src/stdlib/formats/typed/format.el:53` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/typed/format.el#L53)
+源码：`src/stdlib/formats/typed/format.el:54` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/typed/format.el#L54)
 
 将元素规则组合为数组规则。
 
@@ -80,7 +80,7 @@ let tags = formats.JSON.of(arrayOf(Text))
 
 ## BoundFormat.into {#api-3a79192ed4507a8e5b78}
 
-源码：`src/stdlib/formats/typed/format.el:141` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/typed/format.el#L141)
+源码：`src/stdlib/formats/typed/format.el:142` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/typed/format.el#L142)
 
 把绑定结果交给显式工厂。只做布尔校验时不会调用工厂。
 

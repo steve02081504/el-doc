@@ -8,7 +8,7 @@
 
 ## 先在本地验证密码派生和数据库重开
 
-在空目录保存 `account-store.el`，运行 `el run account-store.el`。下面的完整程序只使用教学口令，首次运行创建账户，再关闭数据库并重新打开验证。再次练习时另选空目录，以免重复创建同一张表。迭代数 1000 仅供这个可快速执行的夹具使用。
+在空目录保存 `account-store.el`，运行 `el run account-store.el`。下面的完整程序只使用教学口令，首次运行创建账户，再关闭数据库并重新打开验证。再次练习时另选空目录，以免重复创建同一张表。这里用 `pbkdf2_sha256`（迭代数 1000）仅作兼容外部协议的快速夹具；实际 EL 生产口令存储优先使用 `el:cryptography/` 提供的 `hashPassword` / `verifyPassword` 与进制原生 `Hash` / `Hkdf`。
 
 ```el
 import { Path, make_directories } from "el:operating-system/paths/"

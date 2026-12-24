@@ -10,13 +10,13 @@
 
 ## 文本格式 {#api-4debf16b1bb002d0eda7}
 
-源码：`src/stdlib/formats/text-format.el:1` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/text-format.el#L1)
+源码：`src/stdlib/formats/text-format.el:2` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/text-format.el#L2)
 
 提供文本格式的读取、编码与字符转换协议。
 
 ## TextFormat {#api-5d821ca4f8d541863abb}
 
-源码：`src/stdlib/formats/text-format.el:27` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/text-format.el#L27)
+源码：`src/stdlib/formats/text-format.el:28` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/text-format.el#L28)
 
 创建文本格式对象，按需解码文本，并可选提供反向编码器。
 
@@ -40,7 +40,7 @@ let plainFormat = TextFormat<output: Text>((source: Text, limits: JsonLimits) =>
 
 ## TextFormat.of {#api-9c21f7d62bdabbb77e1d}
 
-源码：`src/stdlib/formats/text-format.el:50` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/text-format.el#L50)
+源码：`src/stdlib/formats/text-format.el:51` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/text-format.el#L51)
 
 绑定目标类型或字段声明。默认忽略未声明的键，unknown: .Reject 在校验时拒绝。
 

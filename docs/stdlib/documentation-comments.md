@@ -2,7 +2,7 @@
 
 标准库参考按库分类、模块路径、符号名字和[默认环境](api/environment.md)提供查询入口，均从同一模型生成。标准库的接口说明与实现放在一起。生成器读取 `src/stdlib/**/*.el`，输出[API 参考](api/index.md)及同源 JSON；教程继续负责学习路线，不复制每个接口的合同。
 
-本方案服从 EL 的 `docs/spec/12-syntax.md` DOC-1 至 DOC-8、`docs/spec/11-build-and-toolchain.md` CLI-5.2 至 CLI-5.5 和 `docs/design/wiki-object-model.md`。Python 工具是 el-doc 的过渡提取器，标签是注释内的作者约定，不新增编译器语法或另一套示例测试语言。
+本方案服从 EL 的 `docs/spec/12-syntax.md` DOC-1 至 DOC-8、`docs/spec/11-build-and-toolchain.md` CLI-5.2 至 CLI-5.5、[EM 标记规范](https://github.com/steve02081504/el/blob/master/docs/spec/em.md)和 `docs/design/wiki-object-model.md`。Python 工具是 el-doc 的过渡提取器，标签是注释内的作者约定，不新增编译器语法或另一套示例测试语言。
 
 ## 写一份能直接阅读的注释
 
@@ -35,7 +35,7 @@ export fn over(merge, transform) {
 | --- | --- |
 | `//! :module 标题` | 模块说明，后续正文也用 `//!`，每个文件最多一个 |
 | `:api 名字` | 后续声明的文档；成员写 `Type.member`，重载写 `name~label` |
-| 正文 | 必填的用途摘要，后续段落可使用 EM 正文语法 |
+| 正文 | 必填的用途摘要，后续段落可使用 [EM 正文语法](https://github.com/steve02081504/el/blob/master/docs/spec/em.md)（独立文档用 `.em`，源码内嵌用 `mark #{ … }`） |
 | `:param 名字 说明` | 参数语义、单位、取值范围、所有权等；按声明顺序书写 |
 | `:returns 说明` | 返回值及其合同 |
 | `:throws 说明` | 失败条件、异常传播与已发生的副作用 |

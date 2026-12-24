@@ -4,7 +4,7 @@
 
 [结构化文档数据](api.json)
 
-已标注文档的文件：1078 / 6711；API 条目：1877。此比例不是公开 API 覆盖率。
+已标注文档的文件：1088 / 6728；API 条目：1882。此比例不是公开 API 覆盖率。
 
 [按模块查找](modules.md) · [按符号查找](symbols.md) · [默认环境](environment.md) · [类型定义](types.md)
 
@@ -49,9 +49,9 @@
 | [multimedia](categories/multimedia.md) | 21 | 109 |
 | [multiplayer](categories/multiplayer.md) | 2 | 0 |
 | [network](categories/network.md) | 133 | 59 |
-| [neural-networks](categories/neural-networks.md) | 35 | 50 |
+| [neural-networks](categories/neural-networks.md) | 36 | 54 |
 | [number](categories/number.md) | 21 | 36 |
-| [numerical-computing](categories/numerical-computing.md) | 19 | 56 |
+| [numerical-computing](categories/numerical-computing.md) | 20 | 57 |
 | [operating-system](categories/operating-system.md) | 8 | 9 |
 | [optimization](categories/optimization.md) | 6 | 3 |
 | [parsing](categories/parsing.md) | 2 | 1 |
@@ -74,4 +74,4 @@
 | [time](categories/time.md) | 6 | 18 |
 | [tools](categories/tools.md) | 76 | 34 |
 | [units](categories/units.md) | 12 | 167 |
-| [user-interface](categories/user-interface.md) | 37 | 69 |
+| [user-interface](categories/user-interface.md) | 45 | 69 |

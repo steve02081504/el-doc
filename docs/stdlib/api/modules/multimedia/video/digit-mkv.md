@@ -12,7 +12,7 @@
 
 ## MkvVideo {#api-f0b4fb79e188894e8859}
 
-源码：`src/stdlib/multimedia/video/digit-mkv.el:108` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/digit-mkv.el#L108)
+源码：`src/stdlib/multimedia/video/digit-mkv.el:109` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/digit-mkv.el#L109)
 
 保存解码出的 MKV 模式、视频帧、可选音轨与标题。关闭视频会关闭它拥有的帧与音频。
 
@@ -30,7 +30,7 @@ let frames = video.frames.count
 
 ## MkvInfo {#api-9c5a7334ec4563c5ce2f}
 
-源码：`src/stdlib/multimedia/video/digit-mkv.el:137` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/digit-mkv.el#L137)
+源码：`src/stdlib/multimedia/video/digit-mkv.el:138` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/digit-mkv.el#L138)
 
 描述数位 MKV 记录的模式、帧数、是否包含音轨以及标题。
 
@@ -49,7 +49,7 @@ let count = info.frameCount
 
 ## encodeDigitMkv {#api-02b0c213f485974f6635}
 
-源码：`src/stdlib/multimedia/video/digit-mkv.el:158` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/digit-mkv.el#L158)
+源码：`src/stdlib/multimedia/video/digit-mkv.el:159` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/digit-mkv.el#L159)
 
 在指定基数与地址宽度下编码数位 MKV，保留准确帧率、时间戳、可选 PCM16 音轨与标题。
 
@@ -69,12 +69,12 @@ let bytes = encodeDigitMkv(mode, frames, radix, addressDigits)
 
 ## decodeDigitMkv {#api-40f19a23ae9d2b590ae0}
 
-源码：`src/stdlib/multimedia/video/digit-mkv.el:181` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/digit-mkv.el#L181)
+源码：`src/stdlib/multimedia/video/digit-mkv.el:182` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/digit-mkv.el#L182)
 
 在指定基数与地址宽度下解码数位 MKV；返回值拥有解码出的帧与音频。
 
 ```el-signature
-export fn decodeDigitMkv(data: Number[], radix: Number, addressDigits: Number, limits: ImageLimits = ImageLimits()): MkvVideo
+export fn decodeDigitMkv(data: Buffer | BufferSlice | Number[], radix: Number, addressDigits: Number, limits: ImageLimits = ImageLimits()): MkvVideo
 ```
 
 **返回类型**：[`MkvVideo`](digit-mkv.md#api-f0b4fb79e188894e8859)
@@ -89,12 +89,12 @@ let video = decodeDigitMkv(bytes, radix, addressDigits)
 
 ## inspectDigitMkv {#api-0815ea687b0dd0cf47f0}
 
-源码：`src/stdlib/multimedia/video/digit-mkv.el:264` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/digit-mkv.el#L264)
+源码：`src/stdlib/multimedia/video/digit-mkv.el:265` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/digit-mkv.el#L265)
 
 校验并检查数位 MKV 记录的元数据与帧数，不分配像素或音频样本缓冲区。
 
 ```el-signature
-export fn inspectDigitMkv(data: Number[], radix: Number, addressDigits: Number, limits: ImageLimits = ImageLimits()): MkvInfo
+export fn inspectDigitMkv(data: Buffer | BufferSlice | Number[], radix: Number, addressDigits: Number, limits: ImageLimits = ImageLimits()): MkvInfo
 ```
 
 **返回类型**：[`MkvInfo`](digit-mkv.md#api-9c5a7334ec4563c5ce2f)
@@ -110,7 +110,7 @@ let count = info.frameCount
 
 ## MkvWriter {#api-d73d499648119c93521e}
 
-源码：`src/stdlib/multimedia/video/digit-mkv.el:324` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/digit-mkv.el#L324)
+源码：`src/stdlib/multimedia/video/digit-mkv.el:325` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/digit-mkv.el#L325)
 
 增量写入无损 RGBA 与可选 PCM16 音轨的数位 MKV。未提供时间戳时由帧索引与帧率推导。
 
@@ -129,7 +129,7 @@ writer.append(image)
 
 ## encodeMkv {#api-990831d908e62c91646c}
 
-源码：`src/stdlib/multimedia/video/digit-mkv.el:385` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/digit-mkv.el#L385)
+源码：`src/stdlib/multimedia/video/digit-mkv.el:386` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/digit-mkv.el#L386)
 
 编码数位 MKV，保留准确帧率、各帧时间戳、RGBA 样本、可选音轨与标题。
 
@@ -149,7 +149,7 @@ let bytes = encodeMkv(mode, frames)
 
 ## decodeMkv {#api-f5efad8fe309ffde4721}
 
-源码：`src/stdlib/multimedia/video/digit-mkv.el:396` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/digit-mkv.el#L396)
+源码：`src/stdlib/multimedia/video/digit-mkv.el:397` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/digit-mkv.el#L397)
 
 按所选数位配置解码 MKV；返回值拥有解码出的帧与音频。
 
@@ -169,7 +169,7 @@ let video = decodeMkv(bytes)
 
 ## readMkv {#api-ddb00466a4910e3c9522}
 
-源码：`src/stdlib/multimedia/video/digit-mkv.el:407` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/digit-mkv.el#L407)
+源码：`src/stdlib/multimedia/video/digit-mkv.el:408` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/digit-mkv.el#L408)
 
 按所选的基数配置读取数位 MKV 文件。
 
@@ -189,7 +189,7 @@ let video = readMkv(path)
 
 ## writeMkv {#api-6fa4cff586a783b4d51b}
 
-源码：`src/stdlib/multimedia/video/digit-mkv.el:420` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/digit-mkv.el#L420)
+源码：`src/stdlib/multimedia/video/digit-mkv.el:421` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/digit-mkv.el#L421)
 
 将帧与可选音频按给定模式增量写入数位 MKV 文件。
 

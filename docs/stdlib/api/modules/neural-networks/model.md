@@ -90,7 +90,7 @@ let model = Network(@[Linear(2, 4), ReLU(), Linear(4, 1)], seed: 1)
 
 ## Sequential.forward {#api-daa36f8828e242c94dc1}
 
-源码：`src/stdlib/neural-networks/model.el:468` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/model.el#L468)
+源码：`src/stdlib/neural-networks/model.el:470` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/model.el#L470)
 
 依次执行模型中的各层并返回前向结果；Linear 使用权重转置与偏置，ReLU 对负值置零。
 
@@ -119,7 +119,7 @@ let prediction = model.forward(sampleBatch)
 
 ## Sequential.valueAndGrad {#api-b110e0a242d250ad6166}
 
-源码：`src/stdlib/neural-networks/model.el:565` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/model.el#L565)
+源码：`src/stdlib/neural-networks/model.el:567` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/model.el#L567)
 
 对模型闭包返回的标量损失求值并计算模型参数梯度。
 

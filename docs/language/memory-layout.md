@@ -67,7 +67,7 @@ class Header {
 console.stdout.writeLine("size: ", Number(layoutByteCount(Header)), " align: ", Number(alignment(Header)))
 ```
 
-`tag` 放在 0；`payload` 固定到 16，正好落在 8 字节对齐上；范围到 24，`align: 64` 把整体对齐抬到 64，大小也取到 64，查询结果是 64 和 64。`@layout` 只改载荷布局，方法表、动态键表和 GC 登记不受影响。
+`tag` 放在 0；`payload` 固定到 16，正好落在 8 字节对齐上；范围到 24，`align: 64` 把整体对齐抬到 64，大小也取到 64，查询结果是 64 和 64。`@layout` 只改载荷布局，方法表、动态键表和 GC 登记不受影响。需要向原生接口或低层内存操作传递物理 `ptr` 时，也必须在类型定义自身显式声明 `@layout` 或 `@abi`；未显式声明的类型即使在 `unsafe` 中也不允许取物理指针，且未声明的填充与不可达 niche 可被外层复用。
 
 ## 需要完全控制偏移时，自己写规划器
 

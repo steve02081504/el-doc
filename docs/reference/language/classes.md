@@ -13,15 +13,18 @@
 @assign(mode: "copy")
 class Point {
 	let x = 0
-	constructor(x: Number) { this.x = x }
+	constructor(x: Number) {
+		init this
+		this.x = x
+	}
 }
 ```
 
-用户类型必须明确选择 `@assign(mode: "copy")`、`@assign(mode: "shared")` 或 `@assign(mode: "unique")`，没有默认赋值模式。`assign` 和 `destruct` 已由默认环境提供，通常无需显式导入。类可声明字段、方法、构造器、析构器和运算符。继承用 `extends`，接口使用结构匹配；`implements` 可声明完整契约断言。普通字段在构造时确定类型，动态类则通过 `@dynamic` 采用专门的动态字段操作。
+用户类型必须明确选择 `@assign(mode: "copy")`、`@assign(mode: "shared")` 或 `@assign(mode: "unique")`，没有默认赋值模式。`assign` 和 `destruct` 已由默认环境提供，通常无需显式导入。类可声明字段、方法、构造器、析构器、运算符以及不变量 `invariant { expr }`。继承用 `extends`，接口使用结构匹配；`implements` 可声明完整契约断言。普通字段在构造时确定类型，动态类则通过 `@dynamic` 采用专门的动态字段操作。
 
 ## 构造与分派
 
-具名类通过调用类名构造实例。构造器默认只参与显式构造；`implicit constructor` 可成为符合规则的隐式目标转换候选。虚方法显式标记 `virtual`，覆盖必须写 `override`。运算符重载可在类内或满足关联规则的类外声明。
+具名类通过调用类名构造实例。空体或仅含 `super` 调用的构造器可省略 `init this`；包含其他语句且未委托 `init this(...)` 时，须显式写 `init this`（省略会触发 `elf` 警告）。构造器默认只参与显式构造；`implicit constructor` 可成为符合规则的隐式目标转换候选。虚方法显式标记 `virtual`，覆盖必须写 `override`。运算符重载可在类内或满足关联规则的类外声明。
 
 ## 动态字段 {#dynamic-fields}
 
