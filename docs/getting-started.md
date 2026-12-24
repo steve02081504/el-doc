@@ -9,13 +9,19 @@
 
     <span class="el-chip">可以分步完成，不计时</span> <span class="el-chip">前置：一台电脑和可用的 EL 工具</span>
 
+## 安装 EL
+
+克隆 EL 仓库，然后运行 `el build`：
+
+```sh
+git clone https://github.com/steve02081504/el.git
+cd el
+el build
+```
+
+如果终端提示找不到 `el`，请先按上面的步骤安装 `el`。
+
 ## 先确认工具已经准备好
-
-先按手头的东西选一条路。
-
-- **还没有 EL 工具**。当前教程没有配套的一键安装包。可以直接跳到[第一步](#first-file)，把代码里的文字换成自己的提醒，再对照下方预期输出。想先学计算，可以继续做[零花钱练习](beginner/budget.md)，用纸笔核对结果。
-- **已经拿到工具**。先按配套说明配置命令和标准库，再做下面的终端检查。只有源码压缩包时，还缺配套的宿主和编译服务。
-- **手里有完整的开发环境**。在 EL 仓库根目录用 Windows PowerShell 运行 `.\bin\el.exe run tests/hello.el`，Linux 用 `./bin/el run tests/hello.el`，预期看到 `answer=72`。仓库外的配置见[独立项目说明](https://github.com/steve02081504/el/blob/master/docs/implementation/compiler/build-toolchain.md#在仓库外运行和构建程序)。维护者可查[构建和恢复所需输入](https://github.com/steve02081504/el/blob/master/docs/implementation/compiler/build/bootstrap.md#恢复与构建输入)。
 
 **终端**是可以输入命令、查看运行结果的窗口。Windows 可以从开始菜单打开 PowerShell。先在里面输入这行，再按回车：
 
