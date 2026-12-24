@@ -139,7 +139,7 @@ for (let {key: name, value: score} in scores) {
 ```el
 let grades = Map<key: Text, value: Number | nil_t>()
 grades.set("ada", nil)
-let entry = grades.find("ada")
+let entry = grades.findEntry("ada")
 let grade = if (entry is nil_t) 0 else entry.value
 ```
 
