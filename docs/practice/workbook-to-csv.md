@@ -22,7 +22,7 @@
 程序把大于等于 60 分的记录标记为“达标”，其余标记为“需补充”，并写入同目录下的 `classified.csv`。==原始 XLSX 不会被修改。== 再次运行会覆盖已有的 `classified.csv`，请不要把自己的数据放在这个输出文件里。
 
 !!! note "实现状态"
-    示例需要支持数组来源的 `el:queries/` 以及工作簿和 CSV 标准库。示例尚未经过 EL 编译和运行验证。工具链的获取方式见[工具准备](../getting-started.md)。
+    示例需要支持数组来源的 `el:database/queries/` 以及工作簿和 CSV 标准库。示例尚未经过 EL 编译和运行验证。工具链的获取方式见[工具准备](../getting-started.md)。
 
 ## 第一步：准备文件和完整程序
 
@@ -32,7 +32,7 @@
 import { CellValue, Worksheet } from "el:documents/"
 import { readFileAs, writeFileAs } from "el:filesystem/"
 import { formats } from "el:formats/"
-import { query } from "el:queries/"
+import { query } from "el:database/queries/"
 
 fn textCell(value: CellValue): Text {
 	return match value {
@@ -135,7 +135,7 @@ CSV 格式按需为字段加引号，并以 UTF-8 写入。
 ```el
 import { readFileAs } from "el:filesystem/"
 import { formats } from "el:formats/"
-import { query } from "el:queries/"
+import { query } from "el:database/queries/"
 
 let names = query {
 	from row in $(readFileAs(formats.CSV, "classified.csv"))

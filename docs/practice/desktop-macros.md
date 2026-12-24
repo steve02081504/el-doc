@@ -11,7 +11,7 @@
 ```el
 import { sleep } from "el:concurrency/index.el"
 import { Random } from "el:random/index.el"
-import { DesktopInput, WindowSelector, WindowTextMatch, findActiveDesktopWindow } from "el:desktop-automation/index.el"
+import { DesktopInput, WindowSelector, WindowTextMatch, findActiveDesktopWindow } from "el:automation/desktop/index.el"
 
 let title = "把这里换成完整窗口标题"
 let target = WindowSelector(title: WindowTextMatch(title))

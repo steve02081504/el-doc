@@ -101,7 +101,7 @@ runWindow(showWindow(root, title: "board.window", width: 320, height: 320))
 
 ```el
 import { element } from "el:user-interface/index.el"
-import { Theme, ThemeContext } from "el:theme/index.el"
+import { Theme, ThemeContext } from "el:user-interface/theme/index.el"
 
 let root = element(.Column)
 root.theme = Theme(fn(context: ThemeContext) => @{base100: 0x191B20; primary: 0x80A7F0})

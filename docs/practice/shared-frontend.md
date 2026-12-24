@@ -30,7 +30,7 @@
 ```el
 import { element, appendChild, on, GuiEvent } from "el:user-interface/model.el"
 import { showWindow, runWindows } from "el:user-interface/window.el"
-import { Theme } from "el:theme/"
+import { Theme } from "el:user-interface/theme/"
 
 let root = element(.Column)
 root.style.padding = 20

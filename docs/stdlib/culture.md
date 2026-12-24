@@ -45,7 +45,7 @@ if (release is nil_t) {
 把下面的完整程序另存为 `preview.el`，执行 `el run preview.el`。locale 是系统或进程配置的语言偏好。标签 `zh-Hant-TW` 中的 `TW` 明示地区，`zh-Hant` 只说明语言和书写系统。
 
 ```el
-import { currentLocaleRegion, localeRegion } from "el:culture/"
+import { currentLocaleRegion, localeRegion } from "el:i18n/"
 
 console.stdout.writeLine(localeRegion("zh-Hant-TW") ? "未指定地区")
 console.stdout.writeLine(localeRegion("zh-Hant") ? "未指定地区")

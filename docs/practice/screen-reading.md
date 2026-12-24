@@ -10,7 +10,7 @@
 
 ```el
 import { sleep } from "el:concurrency/"
-import { DesktopPoint, DesktopInput, WindowSelector, WindowTextMatch, captureScreen, imagePixel, findActiveDesktopWindow } from "el:desktop-automation/"
+import { DesktopPoint, DesktopInput, WindowSelector, WindowTextMatch, captureScreen, imagePixel, findActiveDesktopWindow } from "el:automation/desktop/"
 
 let width = 100
 let origin = DesktopPoint(120, 80)

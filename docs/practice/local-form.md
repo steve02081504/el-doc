@@ -14,7 +14,7 @@ python -m http.server 8766 --bind 127.0.0.1
 
 ```el
 import { sleep } from "el:concurrency/"
-import { DesktopInput, WindowSelector, WindowTextMatch, WindowTextMode, findActiveDesktopWindow, openDesktopUri } from "el:desktop-automation/"
+import { DesktopInput, WindowSelector, WindowTextMatch, WindowTextMode, findActiveDesktopWindow, openDesktopUri } from "el:automation/desktop/"
 
 let target = WindowSelector(title: WindowTextMatch("EL 本机登录练习 271", WindowTextMode.Contains))
 fn requirePracticeWindow() {

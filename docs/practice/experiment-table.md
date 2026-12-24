@@ -27,7 +27,7 @@ a-002,1,20.7
 
 ```el
 import { openCSVRows, openCSVWriter } from "el:formats/delimited-text/"
-import { query } from "el:queries/"
+import { query } from "el:database/queries/"
 
 fn validateSample(row: Text[]): Text[] {
 	if (row.count != 3) throw "采样记录应有三列"

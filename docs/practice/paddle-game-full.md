@@ -34,10 +34,10 @@
 ```el
 import { Grid } from "el:collections/grids.el"
 import { showWindow, runWindow, element, appendChild, dataView, on, GuiEvent } from "el:user-interface/"
-import { Theme } from "el:theme/"
+import { Theme } from "el:user-interface/theme/"
 import { publishFileAs, readOptionalFileAs } from "el:filesystem/"
 import { formats } from "el:formats/"
-import { FileSize } from "el:quantities/file-size.el"
+import { FileSize } from "el:units/file-size.el"
 import { parse_integer } from "el:number/"
 
 let board = Grid<element: any>(16, 10, @{color: "black"})
