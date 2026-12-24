@@ -12,7 +12,7 @@
 
 ## PlusMinusRmq {#api-46e6fe6afedea524a4b7}
 
-源码：`src/stdlib/collections/arrays/plus-minus-rmq.el:40` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/plus-minus-rmq.el#L40)
+源码：`src/stdlib/collections/arrays/plus-minus-rmq.el:38` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/plus-minus-rmq.el#L38)
 
 从相邻差严格为 ±1 的数值数组建立区间 argmin 索引。
 
@@ -33,6 +33,7 @@ export class PlusMinusRmq
 let index = PlusMinusRmq(@[2, 1, 0, 1, 0])
 console.stdout.writeLine(index.argmin(0, 5))
 ```
+
 ```text
 2
 ```

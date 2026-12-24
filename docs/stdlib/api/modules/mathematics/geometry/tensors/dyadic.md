@@ -12,7 +12,7 @@
 
 ## dyadicGridHeight {#api-150df5479594559db3ac}
 
-源码：`src/stdlib/mathematics/geometry/tensors/dyadic.el:16` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/dyadic.el#L16)
+源码：`src/stdlib/mathematics/geometry/tensors/dyadic.el:15` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/dyadic.el#L15)
 
 返回使 2^h × value 为整数的最小非负整数 h。分母含奇素因子时返回 nil。
 
@@ -31,7 +31,7 @@ let height = dyadicGridHeight(Number(3) / 8)
 
 ## DyadicScale {#api-baabd9ea4f97505e670d}
 
-源码：`src/stdlib/mathematics/geometry/tensors/dyadic.el:51` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/dyadic.el#L51)
+源码：`src/stdlib/mathematics/geometry/tensors/dyadic.el:49` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/dyadic.el#L49)
 
 在同一精度上复用网格、模数与低位容差。精度必须为非负整数。
 
@@ -49,7 +49,7 @@ let parts = scale.split(Number(1) / 9)
 
 ## withinDyadicGrowth {#api-2656464e85b7358a6286}
 
-源码：`src/stdlib/mathematics/geometry/tensors/dyadic.el:138` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/dyadic.el#L138)
+源码：`src/stdlib/mathematics/geometry/tensors/dyadic.el:135` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/dyadic.el#L135)
 
 对两个非负整数和正有理数 rate，精确判定 target ≤ source × 2^rate。无需构造以分母为指数的巨整数。
 
@@ -68,7 +68,7 @@ let allowed = withinDyadicGrowth(4, 2, 1)
 
 ## withinTensorCopyBudget {#api-1b6a5a94cf7bd3ed02f7}
 
-源码：`src/stdlib/mathematics/geometry/tensors/dyadic.el:160` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/dyadic.el#L160)
+源码：`src/stdlib/mathematics/geometry/tensors/dyadic.el:156` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/dyadic.el#L156)
 
 精确判定 copies ≤ 2^(epsilon × power)。
 

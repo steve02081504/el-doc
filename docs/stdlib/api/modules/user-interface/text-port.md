@@ -18,7 +18,7 @@
 
 ## GuiTextRevision {#api-8eb2b28ac0a41d96e063}
 
-源码：`src/stdlib/user-interface/text-port.el:21` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/text-port.el#L21)
+源码：`src/stdlib/user-interface/text-port.el:20` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/text-port.el#L20)
 
 记录后端确认的文本及其修订号。修订号必须是非负整数。
 
@@ -35,7 +35,7 @@ let initial = GuiTextRevision("草稿", 0)
 
 ## GuiWriteRejection {#api-567f05d28695f45e32a1}
 
-源码：`src/stdlib/user-interface/text-port.el:41` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/text-port.el#L41)
+源码：`src/stdlib/user-interface/text-port.el:39` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/text-port.el#L39)
 
 记录后端拒绝文本写入的原因。
 
@@ -52,7 +52,7 @@ let rejection = GuiWriteRejection("文档为只读")
 
 ## GuiWrite {#api-04ac892ad434dc787acb}
 
-源码：`src/stdlib/user-interface/text-port.el:69` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/text-port.el#L69)
+源码：`src/stdlib/user-interface/text-port.el:66` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/text-port.el#L66)
 
 跟踪一次文本写入的等待状态与后端回执。
 
@@ -75,7 +75,7 @@ console.stdout.writeLine(write.receipt is GuiTextRevision)
 
 ## GuiWrite.reconnect {#api-b5174df885f359d28661}
 
-源码：`src/stdlib/user-interface/text-port.el:101` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/text-port.el#L101)
+源码：`src/stdlib/user-interface/text-port.el:97` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/text-port.el#L97)
 
 等待结束后向后端查询原始操作。
 
@@ -99,7 +99,7 @@ write.reconnect()
 
 ## GuiTextPort {#api-561f0dd54bb2e2a2a8e4}
 
-源码：`src/stdlib/user-interface/text-port.el:118` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/text-port.el#L118)
+源码：`src/stdlib/user-interface/text-port.el:113` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/text-port.el#L113)
 
 后端显式授予此端口。派发与投递由同一所有者调度，可延后到后续事件循环轮次。
 
@@ -120,7 +120,7 @@ let port = GuiTextPort(GuiTextRevision("", 0),
 
 ## GuiTextPort.constructor {#api-12e9e87edbf878a07322}
 
-源码：`src/stdlib/user-interface/text-port.el:147` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/text-port.el#L147)
+源码：`src/stdlib/user-interface/text-port.el:141` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/text-port.el#L141)
 
 queryReceipt 在后端拥有的记录中查找此端口的操作身份。
 nil 使结果保持不变。
@@ -151,7 +151,7 @@ let port = GuiTextPort(snapshot,
 
 ## GuiTextPort.refreshSnapshot {#api-2d8f72bb55ab639d0c49}
 
-源码：`src/stdlib/user-interface/text-port.el:207` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/text-port.el#L207)
+源码：`src/stdlib/user-interface/text-port.el:200` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/text-port.el#L200)
 
 传输重连后刷新已确认的值。
 修订前进时返回 true。

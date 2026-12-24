@@ -12,7 +12,7 @@
 
 ## ArchiveOptions {#api-fb8f27ddabacf5633ba8}
 
-源码：`src/stdlib/archives/model.el:88` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/archives/model.el#L88)
+源码：`src/stdlib/archives/model.el:87` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/archives/model.el#L87)
 
 选择数位归档配置
 

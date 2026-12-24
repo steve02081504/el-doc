@@ -12,12 +12,12 @@
 
 ## CausalLanguageModel {#api-f1bfef9fe7b41a7e212c}
 
-源码：`src/stdlib/neural-networks/text/decoder.el:46` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/text/decoder.el#L46)
+源码：`src/stdlib/neural-networks/text/decoder.el:45` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/text/decoder.el#L45)
 
 创建因果语言模型类工厂。元素类型、权重存储类型和参数库类型由调用方提供；返回的模型以 `DecoderConfig` 定义结构，并通过调用方传入的上传回调初始化或载入参数。
 
 ```el-signature
-export fn CausalLanguageModel(element: type, storage: type = Tensor<element: element>, parameterBank: type = ParameterModel<element: element, storage: storage>): type
+export fn CausalLanguageModel<element: type, storage: type = Tensor<element: element>, parameterBank: type = ParameterModel<element: element, storage: storage>>: type
 ```
 
 **返回类型**：[`type`](../../../../../reference/language/types.md)
@@ -37,4 +37,3 @@ import { CausalLanguageModel } from "el:neural-networks/index.el"
 import { Tensor } from "el:numerical-computing/tensor.el"
 let Model = CausalLanguageModel<element: Number, storage: Tensor<element: Number>>
 ```
-该示例只展示工厂类型选择，不分配权重或执行推理。

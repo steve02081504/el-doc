@@ -24,7 +24,7 @@
 
 ## Checks.equal {#api-9bc8bfe594dbb59dd408}
 
-源码：`src/stdlib/tools/testing/check.el:31` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/testing/check.el#L31)
+源码：`src/stdlib/tools/testing/check.el:30` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/testing/check.el#L30)
 
 使用值相等语义比较实际值与期望值，失败时报告两侧快照。
 
@@ -46,7 +46,7 @@ check.equal(2 + 2, 4)
 
 ## Checks.same {#api-614ee7f25af8cfe5ae5c}
 
-源码：`src/stdlib/tools/testing/check.el:42` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/testing/check.el#L42)
+源码：`src/stdlib/tools/testing/check.el:40` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/testing/check.el#L40)
 
 使用身份相等比较两个值，而不比较其内容。
 
@@ -69,7 +69,7 @@ check.same(value, value)
 
 ## Checks.near {#api-5c82c4bd1b5ec6b37fdb}
 
-源码：`src/stdlib/tools/testing/check.el:54` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/testing/check.el#L54)
+源码：`src/stdlib/tools/testing/check.el:51` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/testing/check.el#L51)
 
 按显式绝对与相对容差比较两个数值。
 
@@ -95,7 +95,7 @@ check.near(0.1 + 0.2, 0.3, absolute: 0.000001, relative: 0)
 
 ## Checks.throws {#api-8db3d707f3691300a2a5}
 
-源码：`src/stdlib/tools/testing/check.el:71` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/testing/check.el#L71)
+源码：`src/stdlib/tools/testing/check.el:67` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/testing/check.el#L67)
 
 断言回调抛出指定类型的异常，并返回捕获到的异常值。
 
@@ -120,7 +120,7 @@ check.throws(MissingKeyError, () => scores["missing"])
 
 ## Checks.items {#api-e911952584eb01963356}
 
-源码：`src/stdlib/tools/testing/check.el:90` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/testing/check.el#L90)
+源码：`src/stdlib/tools/testing/check.el:85` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/testing/check.el#L85)
 
 按位置逐项比较两个有限序列，并报告长度或首个不同元素。
 
@@ -142,7 +142,7 @@ check.items(@[1, 2], @[1, 2])
 
 ## Checks.collect {#api-80bbd1f2ffdd433e943e}
 
-源码：`src/stdlib/tools/testing/check.el:107` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/testing/check.el#L107)
+源码：`src/stdlib/tools/testing/check.el:101` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/testing/check.el#L101)
 
 执行一组比较并聚合其中的比较失败，结束后一次报告。
 
@@ -165,7 +165,7 @@ check.collect(() => {
 
 ## Checks.snapshot {#api-a2dedfe1b1939a02b3e0}
 
-源码：`src/stdlib/tools/testing/check.el:125` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/testing/check.el#L125)
+源码：`src/stdlib/tools/testing/check.el:118` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/testing/check.el#L118)
 
 将编码后的值按当前测试上下文中的键记录为快照。
 
@@ -189,7 +189,7 @@ check.snapshot(@{ status: "ready" }, key: "response")
 
 ## Checks.compiles {#api-2e049b79fd2a4c6c9dcb}
 
-源码：`src/stdlib/tools/testing/check.el:138` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/testing/check.el#L138)
+源码：`src/stdlib/tools/testing/check.el:130` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/testing/check.el#L130)
 
 断言编译结果成功并生成产物。
 
@@ -209,7 +209,7 @@ check.compiles(compileFixture("valid.el"))
 
 ## Checks.diagnostic {#api-ca64dd756b7a7d68a372}
 
-源码：`src/stdlib/tools/testing/check.el:158` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/testing/check.el#L158)
+源码：`src/stdlib/tools/testing/check.el:149` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/testing/check.el#L149)
 
 断言编译失败并包含指定阶段、诊断键或诊断码与源码位置。
 
@@ -246,7 +246,7 @@ check.diagnostic(result, phase: "check", id: "compiler.privateFieldAccess", mark
 
 ## check {#api-b55c78812b9aee65b8c4}
 
-源码：`src/stdlib/tools/testing/check.el:189` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/testing/check.el#L189)
+源码：`src/stdlib/tools/testing/check.el:179` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/testing/check.el#L179)
 
 提供比较断言入口；失败时抛出带结构化差异信息的 TestFailure。
 

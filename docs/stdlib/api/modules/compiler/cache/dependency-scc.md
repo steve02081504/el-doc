@@ -12,7 +12,7 @@
 
 ## DependencySccNode {#api-8dce538d918bf03a8001}
 
-源码：`src/stdlib/compiler/cache/dependency-scc.el:22` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/cache/dependency-scc.el#L22)
+源码：`src/stdlib/compiler/cache/dependency-scc.el:21` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/cache/dependency-scc.el#L21)
 
 依赖图中的具名模块节点，记录模块标识与自身内容摘要。
 
@@ -31,7 +31,7 @@ console.stdout.writeLine(node.id)
 
 ## DependencySccComponent {#api-c4ba2e775c21c53e18ae}
 
-源码：`src/stdlib/compiler/cache/dependency-scc.el:42` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/cache/dependency-scc.el#L42)
+源码：`src/stdlib/compiler/cache/dependency-scc.el:40` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/cache/dependency-scc.el#L40)
 
 凝聚后的强连通分量节点，包含按标识排序的成员、去重后的直接出边分量下标与内容摘要。
 
@@ -50,7 +50,7 @@ console.stdout.writeLine(comp.index)
 
 ## DependencySccGraph {#api-e7f069c2c87483d34a9f}
 
-源码：`src/stdlib/compiler/cache/dependency-scc.el:71` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/cache/dependency-scc.el#L71)
+源码：`src/stdlib/compiler/cache/dependency-scc.el:68` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/cache/dependency-scc.el#L68)
 
 依赖图强连通分量凝聚器与缓存摘要查询表。
 完整源图只凝聚一次，每个强连通分量只保存自身成员摘要与直接出边分量摘要，避免传递闭包的 O(N^2) 复制。
@@ -74,7 +74,7 @@ console.stdout.writeLine(graph.components().count)
 
 ## DecisionSequence {#api-fb54ff1f1bfade81e5b5}
 
-源码：`src/stdlib/compiler/cache/dependency-scc.el:272` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/cache/dependency-scc.el#L272)
+源码：`src/stdlib/compiler/cache/dependency-scc.el:282` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/cache/dependency-scc.el#L282)
 
 程序无关的静态分支选择序列。仅保存按源码位置顺序记录的分支下标，不含指针或单次编译编号。
 

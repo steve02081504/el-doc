@@ -12,7 +12,7 @@
 
 ## WeightedEdge {#api-29c8f10154d6ca026075}
 
-源码：`src/stdlib/collections/graphs/weighted-path.el:14` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/weighted-path.el#L14)
+源码：`src/stdlib/collections/graphs/weighted-path.el:13` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/weighted-path.el#L13)
 
 带数值权重的有向边。哪些权重有效取决于所用算法，例如 Dijkstra 不接受负权。
 

@@ -12,7 +12,7 @@
 
 ## dataView {#api-f2ebc0934aca73231ec0}
 
-源码：`src/stdlib/user-interface/grid-view.el:171` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/grid-view.el#L171)
+源码：`src/stdlib/user-interface/grid-view.el:180` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/grid-view.el#L180)
 
 将二维数据源包装为网格视图，并把每个单元转换为 DataCell。
 
@@ -35,7 +35,7 @@ let view = dataView(source)
 
 ## keyed {#api-9fe309de58f9430f1798}
 
-源码：`src/stdlib/user-interface/grid-view.el:191` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/grid-view.el#L191)
+源码：`src/stdlib/user-interface/grid-view.el:199` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/grid-view.el#L199)
 
 将显式键和可转为界面定义的值配成一条子边。键的唯一性在同一父节点内检查。
 

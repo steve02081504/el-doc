@@ -90,6 +90,7 @@ class ExtractionTests(unittest.TestCase):
 		self.assertEqual(entry["id"], "math::increment")
 		self.assertEqual(entry["declaration_line"], 10)
 		self.assertEqual(entry["sections"][-1]["expected_stdout"], "3\n")
+		self.assertEqual(entry["sections"][-1]["markdown"], "```el\nconsole.stdout.writeLine(increment(2))\n```\n\n```text\n3\n```")
 		self.assertEqual(entry["sections"][-1]["verification"], "not-run")
 
 	def test_literals_and_ordinary_comments_are_not_documentation(self):
@@ -173,6 +174,30 @@ class ExtractionTests(unittest.TestCase):
 	def test_preprocessing_is_rejected(self):
 		with self.assertRaisesRegex(DocumentationError, "preprocessed"):
 			extract("#if FLAG\n" + DOCUMENT + "#endif\n", "math.el")
+
+	def test_array_data_include_does_not_hide_following_declarations(self):
+		include = '#include directory("./data")\n'
+		source = "const values = @[\n" + include + "]\n" + DOCUMENT
+		self.assertEqual(extract(source, "math.el")[0]["name"], "increment")
+		with self.assertRaisesRegex(DocumentationError, "preprocessed"):
+			extract(include + DOCUMENT, "math.el")
+		for directive in ("#if FLAG\n", "#include other\n"):
+			with self.subTest(directive=directive), self.assertRaisesRegex(DocumentationError, "preprocessed"):
+				extract(source.replace(include, directive), "math.el")
+
+	def test_reexport_binds_only_the_public_name(self):
+		signature = 'export { addOne as increment, count } from "file:./impl.el"'
+		source = DOCUMENT.split("export fn")[0] + signature + "\nexport fn unrelated() {}\n"
+		self.assertEqual(extract(source, "math.el")[0]["signature"], signature)
+		with self.assertRaisesRegex(DocumentationError, "does not match"):
+			extract(source.replace(":api increment", ":api addOne"), "math.el")
+
+	def test_generic_factory_default_keeps_the_return_type(self):
+		sig = "export fn Box<T: type, storage: type = Array<T>>: type"
+		source = DOCUMENT.split("export fn")[0].replace(":api increment", ":api Box") + sig + " {}\n"
+		entry = extract(source, "box.el")[0]
+		self.assertEqual(entry["signature"], sig)
+		self.assertEqual(entry["return_type"], "type")
 
 	def test_mismatched_name_is_rejected(self):
 		with self.assertRaisesRegex(DocumentationError, "does not match"):
@@ -296,6 +321,15 @@ class GenerationTests(unittest.TestCase):
 		setup = "fn makeWindow() => Window()\n"
 		self.assertTrue(declares_instance(setup + "makeWindow().every()", "Window", member="every"))
 		self.assertFalse(declares_instance(setup + "let callback = makeWindow\ncallback.every()", "Window", member="every"))
+
+	def test_documented_alias_links_to_public_declaration(self):
+		self.write_document("bridge.el", DOCUMENT.split("export fn")[0].replace(":api increment", ":api addOne")
+			+ 'export increment as addOne from "file:./math.el"\n')
+		(self.stdlib / "index.el").write_text('export addOne from "file:./bridge.el"\n')
+		model = collect(self.root)
+		self.assertEqual(model["exports"]["bridge"]["addOne"]["id"], "bridge::addOne")
+		self.assertEqual(model["environment"][0]["id"], "bridge::addOne")
+		self.assertEqual(model["environment"][0]["source"], "bridge.el")
 
 	def test_environment_alias_cycles_and_source_link(self):
 		(self.stdlib / "index.el").write_text('export increment as count from "file:./bridge.el"\nexport { mystery } from "file:./missing.el"\nexport { cycle } from "file:./cycle.el"\n')

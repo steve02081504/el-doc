@@ -12,7 +12,7 @@
 
 ## encodeMjpeg {#api-977aec81f8b95a10a76a}
 
-源码：`src/stdlib/multimedia/video/mjpeg.el:68` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/mjpeg.el#L68)
+源码：`src/stdlib/multimedia/video/mjpeg.el:67` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/mjpeg.el#L67)
 
 把单帧 RGBA 编码为无损数位 MJPEG。
 
@@ -31,7 +31,7 @@ let data = encodeMjpeg(image)
 
 ## decodeMjpeg {#api-1a5fd749892e976fa974}
 
-源码：`src/stdlib/multimedia/video/mjpeg.el:80` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/mjpeg.el#L80)
+源码：`src/stdlib/multimedia/video/mjpeg.el:78` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/mjpeg.el#L78)
 
 按所选的基数配置解码单帧数位 MJPEG。
 

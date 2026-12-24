@@ -42,7 +42,7 @@ if (block != null_pointer()) {
 
 ## heap_alloc {#api-b7871e91d49bbde9993d}
 
-源码：`src/stdlib/memory/allocation/heap.el:44` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/heap.el#L44)
+源码：`src/stdlib/memory/allocation/heap.el:43` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/heap.el#L43)
 
 从平台堆分配；首次失败后请求压力回收并重试一次。
 
@@ -71,7 +71,7 @@ finally { heap_free(block) }
 
 ## heap_free {#api-0f5cb29929b7fbf1ffbe}
 
-源码：`src/stdlib/memory/allocation/heap.el:66` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/heap.el#L66)
+源码：`src/stdlib/memory/allocation/heap.el:64` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/heap.el#L64)
 
 释放由平台堆分配入口取得的块。
 

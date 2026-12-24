@@ -20,13 +20,13 @@
 
 ## Map {#api-4f70fe0b29e63a840346}
 
-源码：`src/stdlib/collections/maps/hash-map.el:77` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/hash-map.el#L77)
+源码：`src/stdlib/collections/maps/hash-map.el:83` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/hash-map.el#L83)
 
 创建以键和值类型参数化的哈希映射类型。
 
 ```el-signature
 @inferConstruction
-export fn Map(key: type, value: type): type
+export fn Map<key: type, value: type>: type
 ```
 
 **返回类型**：[`type`](../../../../../reference/language/types.md)
@@ -47,7 +47,7 @@ console.stdout.writeLine((scores.get("ada") ? 0))
 
 ## Map.reserve {#api-f7d59581f3f1cbc587a2}
 
-源码：`src/stdlib/collections/maps/hash-map.el:209` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/hash-map.el#L209)
+源码：`src/stdlib/collections/maps/hash-map.el:213` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/hash-map.el#L213)
 
 为至少指定数量的条目预留容量，不改变已有键值。
 
@@ -66,14 +66,14 @@ let scores = Map<key: Text, value: Number>()
 scores.reserve(20)
 console.stdout.writeLine(scores.count)
 ```
-预期标准输出：
+
 ```text
 0
 ```
 
 ## Map.set {#api-2237aab881f7dd69a3e3}
 
-源码：`src/stdlib/collections/maps/hash-map.el:268` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/hash-map.el#L268)
+源码：`src/stdlib/collections/maps/hash-map.el:271` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/hash-map.el#L271)
 
 写入键值；若键已存在则保留原键并替换原值。
 
@@ -98,7 +98,7 @@ scores.set("ada", 98)
 
 ## Map.tryAdd {#api-e277e1770ee904b688d8}
 
-源码：`src/stdlib/collections/maps/hash-map.el:294` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/hash-map.el#L294)
+源码：`src/stdlib/collections/maps/hash-map.el:295` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/hash-map.el#L295)
 
 仅当键不存在时插入键值，已有值保持不变。
 
@@ -122,7 +122,7 @@ scores.tryAdd("ada", 98)
 scores.tryAdd("ada", 10)
 console.stdout.writeLine((scores.get("ada") ? 0))
 ```
-预期标准输出：
+
 ```text
 98
 ```
@@ -131,7 +131,7 @@ console.stdout.writeLine((scores.get("ada") ? 0))
 
 ## Map.getOrInsert {#api-dbfec9db9a187199f071}
 
-源码：`src/stdlib/collections/maps/hash-map.el:320` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/hash-map.el#L320)
+源码：`src/stdlib/collections/maps/hash-map.el:319` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/hash-map.el#L319)
 
 返回已有值；键缺失时调用 make 一次并返回结果。
 
@@ -139,7 +139,9 @@ console.stdout.writeLine((scores.get("ada") ? 0))
 override fn getOrInsert(lookupKey: key, make): value
 ```
 
-**返回类型**：[`value`](../../../types.md#api-a01eb409d868b4943198)
+**返回类型**：`value`
+
+未解析：`value`
 
 **参数**：lookupKey 要查询或插入的键。
 
@@ -156,7 +158,7 @@ let counts = Map<key: Text, value: Number>()
 console.stdout.writeLine(counts.getOrInsert("red", () => 3))
 console.stdout.writeLine(counts.getOrInsert("red", () => 9))
 ```
-预期标准输出：
+
 ```text
 3
 3
@@ -164,7 +166,7 @@ console.stdout.writeLine(counts.getOrInsert("red", () => 9))
 
 ## Map.update {#api-ecbb1ca6393ae8693785}
 
-源码：`src/stdlib/collections/maps/hash-map.el:348` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/hash-map.el#L348)
+源码：`src/stdlib/collections/maps/hash-map.el:345` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/hash-map.el#L345)
 
 用回调计算并保存新值；键缺失时以 initial 为输入。
 
@@ -172,7 +174,9 @@ console.stdout.writeLine(counts.getOrInsert("red", () => 9))
 @discardable override fn update(lookupKey: key, change, initial: value): value
 ```
 
-**返回类型**：[`value`](../../../types.md#api-a01eb409d868b4943198)
+**返回类型**：`value`
+
+未解析：`value`
 
 **参数**：lookupKey 要更新的键。
 
@@ -191,7 +195,7 @@ let counts = Map<key: Text, value: Number>()
 counts.update("red", value => value + 1, 0)
 console.stdout.writeLine(counts.update("red", value => value + 1, 0))
 ```
-预期标准输出：
+
 ```text
 2
 ```

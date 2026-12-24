@@ -12,7 +12,7 @@
 
 ## DesktopFileDialogMode {#api-0cea57697e4efa0049ab}
 
-源码：`src/stdlib/desktop-automation/dialog-model.el:12` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/desktop-automation/dialog-model.el#L12)
+源码：`src/stdlib/desktop-automation/dialog-model.el:11` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/desktop-automation/dialog-model.el#L11)
 
 指定桌面对话框用于打开文件、选择保存路径或选择目录。依次使用 `OpenFile`、`SaveFile` 和 `Directory`。
 

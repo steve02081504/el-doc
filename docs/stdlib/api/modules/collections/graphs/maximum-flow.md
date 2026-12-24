@@ -12,7 +12,7 @@
 
 ## FlowEdge {#api-bfd66dfbe591f27b19b8}
 
-源码：`src/stdlib/collections/graphs/maximum-flow.el:16` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/maximum-flow.el#L16)
+源码：`src/stdlib/collections/graphs/maximum-flow.el:15` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/maximum-flow.el#L15)
 
 有向流网络中的一条边；容量必须有限且非负。两条平行边各有独立的容量。
 
@@ -31,7 +31,7 @@ console.stdout.writeLine(edge.capacity)
 
 ## ford_fulkerson {#api-eb760617722fdc7bcf82}
 
-源码：`src/stdlib/collections/graphs/maximum-flow.el:232` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/maximum-flow.el#L232)
+源码：`src/stdlib/collections/graphs/maximum-flow.el:230` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/maximum-flow.el#L230)
 
 用深度优先搜索选择增广路径。只接收非负整数容量；每次增广至少增加一单位流量。
 
@@ -57,7 +57,7 @@ console.stdout.writeLine(flow.value)
 
 ## edmonds_karp {#api-f5f066396c293c9afc7b}
 
-源码：`src/stdlib/collections/graphs/maximum-flow.el:246` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/maximum-flow.el#L246)
+源码：`src/stdlib/collections/graphs/maximum-flow.el:243` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/maximum-flow.el#L243)
 
 用广度优先搜索选择弧数最少的增广路径。支持有限非负有理容量。
 
@@ -83,13 +83,13 @@ console.stdout.writeLine(flow.value)
 
 ## dinic {#api-7e41cbb5ca2ecee5cc01}
 
-源码：`src/stdlib/collections/graphs/maximum-flow.el:260` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/maximum-flow.el#L260)
+源码：`src/stdlib/collections/graphs/maximum-flow.el:256` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/maximum-flow.el#L256)
 
 在分层残量网络上迭代构造阻塞流。支持有限非负有理容量。
 
 ```el-signature
 @bounded(sizes: {v: vertex_count, e: edges.count}, time: O(v^2 * (v + e)), memory: O(v + e * n))
-export fn dinic(edges: FlowEdge[], vertex_count: Number, source: Number, sink: Number): MaxFlowResult
+export fn dinic(edges: FlowEdge[], vertex_count: Natural, source: Natural, sink: Natural): MaxFlowResult
 ```
 
 **返回类型**：[`MaxFlowResult`](../../../types.md#api-243693da04fa51a234c6)

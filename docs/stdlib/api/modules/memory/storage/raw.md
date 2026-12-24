@@ -12,7 +12,7 @@
 
 ## null_pointer {#api-4ba01f78fbc0e7f9d54c}
 
-源码：`src/stdlib/memory/storage/raw.el:22` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/storage/raw.el#L22)
+源码：`src/stdlib/memory/storage/raw.el:23` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/storage/raw.el#L23)
 
 返回空原生指针；它不指向可解引用的存储。
 
@@ -31,15 +31,15 @@ let pointer = null_pointer()
 
 ## byte_load {#api-d255f2a912ce7e585dc1}
 
-源码：`src/stdlib/memory/storage/raw.el:52` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/storage/raw.el#L52)
+源码：`src/stdlib/memory/storage/raw.el:84` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/storage/raw.el#L84)
 
 按原始存储偏移读取一个目标字节。调用方须保证该位置可读。
 
 ```el-signature
-export @builtin:vome:raw:byte:load fn byte_load(pointer: ptr, byte_offset: Integer): Integer
+export @unsafeCall fn byte_load(pointer: ptr, byte_offset: Integer): Integer
 ```
 
-**返回类型**：[`Integer`](../../platform/machine/integer.md#api-45690472287900730a5f)
+**返回类型**：[`Integer`](../../../types.md#api-e4a7a2d499bf7ad02e97)
 
 ### 示例：读取调用方提供的缓冲区的首字节
 
@@ -53,15 +53,15 @@ fn readFirstByte(buffer: ptr): Number {
 
 ## byte_store {#api-5ee41bf147840ce929cc}
 
-源码：`src/stdlib/memory/storage/raw.el:63` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/storage/raw.el#L63)
+源码：`src/stdlib/memory/storage/raw.el:96` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/storage/raw.el#L96)
 
 按原始存储偏移写入一个目标字节。调用方须保证该位置可写。
 
 ```el-signature
-export @builtin:vome:raw:byte:store fn byte_store(pointer: ptr, byte_offset: Integer, replacement: Integer): Integer
+export @discardable @unsafeCall fn byte_store(pointer: ptr, byte_offset: Integer, replacement: Integer): Integer
 ```
 
-**返回类型**：[`Integer`](../../platform/machine/integer.md#api-45690472287900730a5f)
+**返回类型**：[`Integer`](../../../types.md#api-e4a7a2d499bf7ad02e97)
 
 ### 示例：清零调用方提供的缓冲区的首字节
 
@@ -75,38 +75,38 @@ fn clearFirstByte(buffer: ptr) {
 
 ## scalar_load {#api-434a60afcb17b8b68d9c}
 
-源码：`src/stdlib/memory/storage/raw.el:71` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/storage/raw.el#L71)
+源码：`src/stdlib/memory/storage/raw.el:108` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/storage/raw.el#L108)
 
-从 pointer 的 byte_offset 处读取标量；调用方须保证存储有效、范围和对齐满足原生访问要求。
+从 pointer 的 byte_offset 处读取标量；允许非对齐访问，调用方须保证整个标量可读。
 
 ```el-signature
-export @builtin:vome:raw:scalar:load fn scalar_load(pointer: ptr, byte_offset: Integer): Integer
+export @unsafeCall fn scalar_load(pointer: ptr, byte_offset: Integer): Integer
 ```
 
-**返回类型**：[`Integer`](../../platform/machine/integer.md#api-45690472287900730a5f)
+**返回类型**：[`Integer`](../../../types.md#api-e4a7a2d499bf7ad02e97)
 
 ### 示例：用法
 
 ```el
 import { scalar_load } from "el:memory/storage/raw.el"
-fn readScalar(pointer: ptr) { return scalar_load(pointer, 0) }
+fn readScalar(pointer: ptr) { unsafe { return scalar_load(pointer, 0) } }
 ```
 
 ## scalar_store {#api-fd0e9c100c89857ad579}
 
-源码：`src/stdlib/memory/storage/raw.el:79` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/storage/raw.el#L79)
+源码：`src/stdlib/memory/storage/raw.el:117` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/storage/raw.el#L117)
 
-向 pointer 的 byte_offset 处写入标量；调用方须保证存储可写且范围、对齐满足原生访问要求。
+向 pointer 的 byte_offset 处写入标量；允许非对齐访问，调用方须保证整个标量可写。
 
 ```el-signature
-export @builtin:vome:raw:scalar:store fn scalar_store(pointer: ptr, byte_offset: Integer, replacement: Integer): Integer
+export @discardable @unsafeCall fn scalar_store(pointer: ptr, byte_offset: Integer, replacement: Integer): Integer
 ```
 
-**返回类型**：[`Integer`](../../platform/machine/integer.md#api-45690472287900730a5f)
+**返回类型**：[`Integer`](../../../types.md#api-e4a7a2d499bf7ad02e97)
 
 ### 示例：用法
 
 ```el
 import { scalar_store } from "el:memory/storage/raw.el"
-fn writeScalar(pointer: ptr) { return scalar_store(pointer, 0, 65) }
+fn writeScalar(pointer: ptr) { unsafe { return scalar_store(pointer, 0, 65) } }
 ```

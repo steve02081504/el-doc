@@ -21,6 +21,14 @@ let maybeText: Text | nil_t = nil
 
 类型参数与值参数的声明、具名实参、单类型参数简写及 `@requires` 候选约束见[泛型与约束](generics.md)。
 
+### 用 `via` 指定实现 { #via }
+
+`T via Impl` 为类型 `T` 指定实现。后缀从左向右结合，`(T via Impl)[]` 指定元素的实现，`T[] via ArrayImpl` 指定整个数组的实现。
+
+例如，`Sample[] via SoA<Sample>` 把同一字段的值存放在同一列。仍然可以按下标读取记录，也可以通过 `.columns` 访问列视图。示例见 [SoA](../../stdlib/api/modules/collections/representations/soa.md)。
+
+`via` 只在类型后缀位置有这个含义，仍可用作变量名或成员名。
+
 ## 声明约束与当前位置的类型
 
 每次初始化或写入都建立一个值版本。读取、`typeof` 和重载选择使用当前位置可到达的类型。显式注解规定绑定可以接收哪些值。省略注解的局部 `let` 可以在后续写入时换类型。分支合流需要容纳所有可达版本。

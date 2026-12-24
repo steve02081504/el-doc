@@ -12,7 +12,7 @@
 
 ## hkdf_sha256 {#api-7c67285c72766cec637c}
 
-源码：`src/stdlib/cryptography/hkdf.el:76` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/cryptography/hkdf.el#L76)
+源码：`src/stdlib/cryptography/hkdf.el:75` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/cryptography/hkdf.el#L75)
 
 依次执行 HKDF-SHA256 的 Extract 与 Expand。
 

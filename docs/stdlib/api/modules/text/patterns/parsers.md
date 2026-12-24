@@ -12,7 +12,7 @@
 
 ## parsers {#api-a99b3fa5dc38a9c0e767}
 
-源码：`src/stdlib/text/patterns/parsers.el:35` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/parsers.el#L35)
+源码：`src/stdlib/text/patterns/parsers.el:34` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/parsers.el#L34)
 
 提供整数、十进制数模式和定长文本读取解析器的构造方法。
 

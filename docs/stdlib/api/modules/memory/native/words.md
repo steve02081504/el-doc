@@ -13,12 +13,12 @@
 
 ## Word {#api-b4df158baf8b36f8e967}
 
-源码：`src/stdlib/memory/native/words.el:24` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/native/words.el#L24)
+源码：`src/stdlib/memory/native/words.el:20` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/native/words.el#L20)
 
 返回目标基数下宽度为 `dit_radix() ^ exponent` 个 dit 的原生无符号字类型。
 
 ```el-signature
-export @pure fn Word(exponent: Number): type
+export @pure fn Word<exponent: Number>: type
 ```
 
 **返回类型**：[`type`](../../../../../reference/language/types.md)
@@ -33,7 +33,7 @@ let value: ByteWord = ByteWord(7)
 
 ## SignedWord {#api-b7bca3bcaad819748c0e}
 
-源码：`src/stdlib/memory/native/words.el:40` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/native/words.el#L40)
+源码：`src/stdlib/memory/native/words.el:35` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/native/words.el#L35)
 
 返回目标基数下宽度为 `dit_radix() ^ exponent` 个 dit 的原生有符号字类型。
 
@@ -53,7 +53,7 @@ let value: SmallSigned = SmallSigned(-3)
 
 ## wordDitWidth {#api-98f8cb1b84ad9fa19584}
 
-源码：`src/stdlib/memory/native/words.el:56` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/native/words.el#L56)
+源码：`src/stdlib/memory/native/words.el:50` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/native/words.el#L50)
 
 返回给定指数在当前目标基数下的总 dit 宽度：`dit_radix() ^ exponent`。
 

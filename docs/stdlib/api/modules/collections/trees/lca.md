@@ -12,7 +12,7 @@
 
 ## TreeLca {#api-e28f9d138e7f53b2d548}
 
-源码：`src/stdlib/collections/trees/lca.el:25` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/trees/lca.el#L25)
+源码：`src/stdlib/collections/trees/lca.el:24` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/trees/lca.el#L24)
 
 从稳定整数键树建立 LCA 索引；默认使用 ±1 RMQ。
 

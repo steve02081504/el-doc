@@ -12,7 +12,7 @@
 
 ## insertion_sort {#api-8c708d47f0f161a2d6f5}
 
-源码：`src/stdlib/collections/sorting/insertion.el:17` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sorting/insertion.el#L17)
+源码：`src/stdlib/collections/sorting/insertion.el:16` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sorting/insertion.el#L16)
 
 使用相邻交换执行稳定插入排序。
 
@@ -41,4 +41,3 @@ import { insertion_sort } from "el:collections/sorting/insertion.el"
 let values = @[3, 1, 2]
 insertion_sort(values)
 ```
-调用后 values 的顺序为 [1, 2, 3]。

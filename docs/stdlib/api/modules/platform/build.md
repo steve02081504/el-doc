@@ -12,7 +12,7 @@
 
 ## debug_mode {#api-6627dfa1f08b2c8d69e4}
 
-源码：`src/stdlib/platform/build.el:19` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/platform/build.el#L19)
+源码：`src/stdlib/platform/build.el:18` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/platform/build.el#L18)
 
 查询所选构建产物是否启用了调试模式。
 

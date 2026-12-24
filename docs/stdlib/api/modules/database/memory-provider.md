@@ -12,7 +12,7 @@
 
 ## memoryProvider {#api-7246c6e9c30331ae57ef}
 
-源码：`src/stdlib/database/memory-provider.el:710` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/memory-provider.el#L710)
+源码：`src/stdlib/database/memory-provider.el:709` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/memory-provider.el#L709)
 
 创建无表的可写内存关系提供者；写入仅保存在内存中。
 

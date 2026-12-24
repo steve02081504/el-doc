@@ -12,7 +12,7 @@
 
 ## dit {#api-b774fbdde3efd95b452b}
 
-源码：`src/stdlib/units/dits.el:18` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/dits.el#L18)
+源码：`src/stdlib/units/dits.el:17` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/dits.el#L17)
 
 一个目标原生数位，其状态数由编译目标基数决定。
 
@@ -31,7 +31,7 @@ let capacity = 8 * dit
 
 ## kd {#api-ff9201f88257e3dd5325}
 
-源码：`src/stdlib/units/dits.el:28` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/dits.el#L28)
+源码：`src/stdlib/units/dits.el:26` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/dits.el#L26)
 
 容量为编译目标基数的 10 次方个 dit。
 
@@ -49,7 +49,7 @@ let digitCount = kd.ratioTo(dit)
 
 ## md {#api-4e9a9feca66c3c9aa552}
 
-源码：`src/stdlib/units/dits.el:38` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/dits.el#L38)
+源码：`src/stdlib/units/dits.el:35` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/dits.el#L35)
 
 容量为编译目标基数的 20 次方个 dit。
 
@@ -67,7 +67,7 @@ let digitCount = md.ratioTo(dit)
 
 ## gd {#api-8b6ac4d36e9109a0c660}
 
-源码：`src/stdlib/units/dits.el:48` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/dits.el#L48)
+源码：`src/stdlib/units/dits.el:44` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/dits.el#L44)
 
 容量为编译目标基数的 30 次方个 dit。
 
@@ -85,7 +85,7 @@ let digitCount = gd.ratioTo(dit)
 
 ## td {#api-bbfa5b4ec47a7481e183}
 
-源码：`src/stdlib/units/dits.el:58` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/dits.el#L58)
+源码：`src/stdlib/units/dits.el:53` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/dits.el#L53)
 
 容量为编译目标基数的 40 次方个 dit。
 
@@ -103,7 +103,7 @@ let digitCount = td.ratioTo(dit)
 
 ## pd {#api-dbe42f8924c1c4e37ef0}
 
-源码：`src/stdlib/units/dits.el:68` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/dits.el#L68)
+源码：`src/stdlib/units/dits.el:62` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/dits.el#L62)
 
 容量为编译目标基数的 50 次方个 dit。
 
@@ -121,7 +121,7 @@ let digitCount = pd.ratioTo(dit)
 
 ## ed {#api-7c7a8894505905efc006}
 
-源码：`src/stdlib/units/dits.el:78` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/dits.el#L78)
+源码：`src/stdlib/units/dits.el:71` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/dits.el#L71)
 
 容量为编译目标基数的 60 次方个 dit。
 

@@ -41,7 +41,7 @@ console.stdout.writeLine(entry.id)
 
 ## RTree3D {#api-a6f34794a08ac8f722f9}
 
-源码：`src/stdlib/collections/spatial/rtree.el:101` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/spatial/rtree.el#L101)
+源码：`src/stdlib/collections/spatial/rtree.el:100` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/spatial/rtree.el#L100)
 
 三维动态 R-Tree 空间索引，支持增量插入、二次分裂（Quadratic Split）、删除重插与范围/点查询。
 
@@ -63,15 +63,15 @@ console.stdout.writeLine(tree.queryPoint(Vec3(0.5, 0.5, 0.5)).count)
 
 ## RTree3D.count {#api-fdf98e8fefaea17bdb15}
 
-源码：`src/stdlib/collections/spatial/rtree.el:125` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/spatial/rtree.el#L125)
+源码：`src/stdlib/collections/spatial/rtree.el:123` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/spatial/rtree.el#L123)
 
 返回当前树中存储的条目总数。
 
 ```el-signature
-get count(): Number
+get count(): NativeStorageSize
 ```
 
-**返回类型**：[`Number`](../../number/number.md#api-3cc24d3ef702e8652fb4)
+**返回类型**：[`NativeStorageSize`](../../../types.md#api-5cf6bd5ee78fdce6d0c6)
 
 ### 示例：查询 R-Tree 中的条目数量
 
@@ -84,7 +84,7 @@ console.stdout.writeLine(tree.count)
 
 ## RTree3D.bounds {#api-382a0943127fa386a70f}
 
-源码：`src/stdlib/collections/spatial/rtree.el:136` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/spatial/rtree.el#L136)
+源码：`src/stdlib/collections/spatial/rtree.el:133` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/spatial/rtree.el#L133)
 
 返回根节点的整体包围盒；空树时返回 `nil`。
 
@@ -105,7 +105,7 @@ console.stdout.writeLine(tree.bounds isnot nil_t)
 
 ## RTree3D.clear {#api-cfa2f41ae5c354cbed45}
 
-源码：`src/stdlib/collections/spatial/rtree.el:152` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/spatial/rtree.el#L152)
+源码：`src/stdlib/collections/spatial/rtree.el:148` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/spatial/rtree.el#L148)
 
 清空整棵 R-Tree。
 
@@ -125,7 +125,7 @@ console.stdout.writeLine(tree.count)
 
 ## RTree3D.insert {#api-2c5bb70c352746042f5a}
 
-源码：`src/stdlib/collections/spatial/rtree.el:166` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/spatial/rtree.el#L166)
+源码：`src/stdlib/collections/spatial/rtree.el:161` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/spatial/rtree.el#L161)
 
 插入一条 `(id, box)` 记录；必要时执行二次分裂并逐层向上更新包围盒。
 
@@ -144,7 +144,7 @@ console.stdout.writeLine(tree.count)
 
 ## RTree3D.remove {#api-7df38c1d0dad30a3f4a3}
 
-源码：`src/stdlib/collections/spatial/rtree.el:223` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/spatial/rtree.el#L223)
+源码：`src/stdlib/collections/spatial/rtree.el:218` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/spatial/rtree.el#L218)
 
 删除一条与 `(id, box)` 完全匹配的条目；若节点下溢则摘除并重新插入孤立条目以维持平衡。
 找到并删除时返回 `t`，未找到返回 `f`。
@@ -167,7 +167,7 @@ console.stdout.writeLine(tree.remove(1, box))
 
 ## RTree3D.queryBox {#api-fb1fca31462d7d0821bd}
 
-源码：`src/stdlib/collections/spatial/rtree.el:281` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/spatial/rtree.el#L281)
+源码：`src/stdlib/collections/spatial/rtree.el:275` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/spatial/rtree.el#L275)
 
 返回所有与查询包围盒相交的条目 `id` 列表。
 
@@ -189,7 +189,7 @@ console.stdout.writeLine(hits.count)
 
 ## RTree3D.queryPoint {#api-d6051dcab6b6dec8850d}
 
-源码：`src/stdlib/collections/spatial/rtree.el:295` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/spatial/rtree.el#L295)
+源码：`src/stdlib/collections/spatial/rtree.el:288` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/spatial/rtree.el#L288)
 
 返回所有包含指定点的条目 `id` 列表。
 

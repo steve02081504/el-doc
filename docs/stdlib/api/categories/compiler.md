@@ -8,7 +8,9 @@
 | --- | --- |
 | [compiler/cache/dependency-scc.el](../modules/compiler/cache/dependency-scc.md) | [DependencySccNode](../modules/compiler/cache/dependency-scc.md#api-8dce538d918bf03a8001)、[DependencySccComponent](../modules/compiler/cache/dependency-scc.md#api-c4ba2e775c21c53e18ae)、[DependencySccGraph](../modules/compiler/cache/dependency-scc.md#api-e7f069c2c87483d34a9f)、[DecisionSequence](../modules/compiler/cache/dependency-scc.md#api-fb54ff1f1bfade81e5b5) |
 | [compiler/hosts/android/bindings/jvm.el](../modules/compiler/hosts/android/bindings/jvm.md) | 模块说明 |
-| [compiler/inputs/negative-evidence.el](../modules/compiler/inputs/negative-evidence.md) | [NegativeEvidenceEntry](../modules/compiler/inputs/negative-evidence.md#api-11ca6c97a29f452cfa09)、[NegativeEvidenceReceipt](../modules/compiler/inputs/negative-evidence.md#api-84feb237ab38322e592c) |
+| [compiler/identity/canonical-frame.el](../modules/compiler/identity/canonical-frame.md) | 模块说明 |
+| [compiler/inputs/environment-observation.el](../modules/compiler/inputs/environment-observation.md) | 模块说明 |
+| [compiler/inputs/negative-evidence.el](../modules/compiler/inputs/negative-evidence.md) | 模块说明 |
 | [compiler/parser/documentation-comment.el](../modules/compiler/parser/documentation-comment.md) | 模块说明 |
 | [compiler/proof/affine-dense.el](../modules/compiler/proof/affine-dense.md) | 模块说明 |
 | [compiler/proof/affine.el](../modules/compiler/proof/affine.md) | 模块说明 |

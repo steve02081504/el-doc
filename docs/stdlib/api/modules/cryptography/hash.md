@@ -15,12 +15,12 @@
 
 ## Hash {#api-98f4e4ccf78448d089d8}
 
-源码：`src/stdlib/cryptography/hash.el:75` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/cryptography/hash.el#L75)
+源码：`src/stdlib/cryptography/hash.el:86` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/cryptography/hash.el#L86)
 
 基数原生海绵哈希类型工厂。默认 `exponent = 8`（二进制 256-bit，三进制 6561-trit）。
 
 ```el-signature
-export @pure fn Hash(exponent: Number = 8, radix: Number | nil_t = nil, unitDits: Number | nil_t = nil): type
+export @pure fn Hash<exponent: Number = 8, radix: Number | nil_t = nil, unitDits: Number | nil_t = nil>: type
 ```
 
 **返回类型**：[`type`](../../../../reference/language/types.md)

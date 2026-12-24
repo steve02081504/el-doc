@@ -12,7 +12,7 @@
 
 ## regionCode {#api-352f37986f69275a8bef}
 
-源码：`src/stdlib/culture/index.el:30` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/culture/index.el#L30)
+源码：`src/stdlib/culture/index.el:29` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/culture/index.el#L29)
 
 校验两字母地区代码并返回小写形式。无效代码或完整语言标签会触发 `RangeError`。
 
@@ -31,7 +31,7 @@ console.stdout.writeLine(regionCode("CN"))
 
 ## localeRegion {#api-a3bcee449997ddd8738a}
 
-源码：`src/stdlib/culture/index.el:43` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/culture/index.el#L43)
+源码：`src/stdlib/culture/index.el:41` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/culture/index.el#L41)
 
 提取语言标签中明示的有效两字母地区，返回小写代码。没有有效地区时返回 `nil`，不根据语言或书写系统推测地区。
 
@@ -50,7 +50,7 @@ console.stdout.writeLine(localeRegion("zh-Hant-TW"))
 
 ## currentLocaleRegion {#api-571b269e9e2d5d72c19e}
 
-源码：`src/stdlib/culture/index.el:58` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/culture/index.el#L58)
+源码：`src/stdlib/culture/index.el:55` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/culture/index.el#L55)
 
 从当前配置的语言标签中提取明示地区。标签没有有效地区时返回 `nil`。
 

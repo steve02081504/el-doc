@@ -19,7 +19,7 @@
 
 ## ShuffledIndices {#api-9235e03f104343c44d0c}
 
-源码：`src/stdlib/random/shuffled-indices.el:169` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/shuffled-indices.el#L169)
+源码：`src/stdlib/random/shuffled-indices.el:166` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/shuffled-indices.el#L166)
 
 按可复现的伪随机次序遍历从零开始的编号，一轮内不重不漏。
 未追加时不分配索引数组；追加的记录按批增长，而非按元素增长。
@@ -40,11 +40,10 @@ import { ShuffledIndices } from "el:random/index.el"
 let indices = ShuffledIndices(100, 72)
 let first = indices.next()
 ```
-预期结果：`first` 是 0 到 99 的编号。
 
 ## ShuffledIndices.remainingHint {#api-04cedc3f83335dde385f}
 
-源码：`src/stdlib/random/shuffled-indices.el:193` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/shuffled-indices.el#L193)
+源码：`src/stdlib/random/shuffled-indices.el:189` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/shuffled-indices.el#L189)
 
 返回剩余编号的精确数量，不前进游标。
 
@@ -62,11 +61,10 @@ let indices = ShuffledIndices(3, 72)
 indices.next()
 let remaining = indices.remainingHint().exact
 ```
-预期结果：`remaining` 为 2。
 
 ## ShuffledIndices.next {#api-b0b947830c349ff074e0}
 
-源码：`src/stdlib/random/shuffled-indices.el:205` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/shuffled-indices.el#L205)
+源码：`src/stdlib/random/shuffled-indices.el:200` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/shuffled-indices.el#L200)
 
 读出下一个尚未使用的编号；耗尽时返回 nil，之后仍可追加。
 
@@ -86,11 +84,10 @@ let indices = ShuffledIndices(1, 72)
 let first = indices.next()
 let end = indices.next()
 ```
-预期结果：`first` 为 0，`end` 为 `nil`。
 
 ## ShuffledIndices.append {#api-789767186c16ebfcb7b6}
 
-源码：`src/stdlib/random/shuffled-indices.el:223` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/shuffled-indices.el#L223)
+源码：`src/stdlib/random/shuffled-indices.el:217` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/shuffled-indices.el#L217)
 
 将这一批新编号与所有未读编号重新洗牌，不改变已经读出的编号。
 
@@ -109,11 +106,10 @@ indices.next()
 indices.append(2)
 let remaining = indices.remainingHint().exact
 ```
-预期结果：`remaining` 为 4，已读编号不再出现。
 
 ## ShuffledIndices.iterator {#api-05abc011096b797c3e64}
 
-源码：`src/stdlib/random/shuffled-indices.el:249` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/shuffled-indices.el#L249)
+源码：`src/stdlib/random/shuffled-indices.el:242` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/shuffled-indices.el#L242)
 
 以标准迭代器读取同一个游标，不复制或重置位置。
 
@@ -128,4 +124,3 @@ import { ShuffledIndices } from "el:random/index.el"
 let sum = 0
 for (let slot in ShuffledIndices(4, 72)) sum += slot
 ```
-预期结果：`sum` 为 6。

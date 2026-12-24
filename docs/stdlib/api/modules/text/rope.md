@@ -30,7 +30,7 @@
 
 ## RopeSplit {#api-fb4e2e8d77645074d8b3}
 
-源码：`src/stdlib/text/rope.el:70` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/rope.el#L70)
+源码：`src/stdlib/text/rope.el:69` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/rope.el#L69)
 
 表示 `Rope.split` 返回的左右两段绳索。
 
@@ -50,7 +50,7 @@ let rightText = parts.right.toText()
 
 ## Rope {#api-4e805555612944f5e5a5}
 
-源码：`src/stdlib/text/rope.el:90` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/rope.el#L90)
+源码：`src/stdlib/text/rope.el:88` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/rope.el#L88)
 
 不可变、结构共享的 AVL 平衡二叉树文本结构。
 叶节点保存分块 `Text`，内部节点维护子树长度、换行数与树高，保证 $O(\log n)$ 深度。
@@ -70,7 +70,7 @@ let text = rope.toText()
 
 ## Rope.empty {#api-b79b5f6298e2e2de9c8c}
 
-源码：`src/stdlib/text/rope.el:228` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/rope.el#L228)
+源码：`src/stdlib/text/rope.el:225` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/rope.el#L225)
 
 返回空绳索。
 
@@ -91,7 +91,7 @@ let rope = Rope.empty()
 
 ## Rope.fromText {#api-36f27bfc8c269c5ad8dc}
 
-源码：`src/stdlib/text/rope.el:241` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/rope.el#L241)
+源码：`src/stdlib/text/rope.el:237` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/rope.el#L237)
 
 从 `Text` 构造平衡绳索；大文本自动切分为合理大小的叶块。
 
@@ -114,7 +114,7 @@ let rope = Rope.fromText("hello\nworld")
 
 ## Rope.length {#api-4a41a96a909f408646b3}
 
-源码：`src/stdlib/text/rope.el:256` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/rope.el#L256)
+源码：`src/stdlib/text/rope.el:251` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/rope.el#L251)
 
 绳索中的 Unicode 标量数，与 `Text` 索引一致。
 
@@ -134,7 +134,7 @@ let len = rope.length
 
 ## Rope.isEmpty {#api-33f9ceaa138e1fafedd9}
 
-源码：`src/stdlib/text/rope.el:268` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/rope.el#L268)
+源码：`src/stdlib/text/rope.el:262` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/rope.el#L262)
 
 判断绳索是否为空。
 
@@ -154,7 +154,7 @@ let empty = rope.isEmpty
 
 ## Rope.lineCount {#api-95a964dfd6c7ceb1f587}
 
-源码：`src/stdlib/text/rope.el:280` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/rope.el#L280)
+源码：`src/stdlib/text/rope.el:273` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/rope.el#L273)
 
 绳索中的逻辑行数（换行符数加一）。
 
@@ -174,7 +174,7 @@ let lines = rope.lineCount
 
 ## Rope.concat {#api-c879cf6c60cdbe967455}
 
-源码：`src/stdlib/text/rope.el:294` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/rope.el#L294)
+源码：`src/stdlib/text/rope.el:286` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/rope.el#L286)
 
 将另一段绳索拼接到当前绳索末尾，返回新的平衡绳索。
 
@@ -198,7 +198,7 @@ let joined = left.concat(Rope.fromText("world"))
 
 ## Rope.split {#api-0c8651c45aab3ea1e2fd}
 
-源码：`src/stdlib/text/rope.el:329` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/rope.el#L329)
+源码：`src/stdlib/text/rope.el:320` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/rope.el#L320)
 
 在指定标量偏移处将绳索切分为左右两段。
 
@@ -224,7 +224,7 @@ let parts = rope.split(3)
 
 ## Rope.insert {#api-718f37b38641abdfda06}
 
-源码：`src/stdlib/text/rope.el:346` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/rope.el#L346)
+源码：`src/stdlib/text/rope.el:336` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/rope.el#L336)
 
 在指定标量偏移处插入文本，返回新绳索。
 
@@ -252,7 +252,7 @@ let updated = rope.insert(3, "l")
 
 ## Rope.delete {#api-4f247e3a68190a5dbd9d}
 
-源码：`src/stdlib/text/rope.el:365` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/rope.el#L365)
+源码：`src/stdlib/text/rope.el:354` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/rope.el#L354)
 
 删除半开标量区间 `[start, end)` 内的文本，返回新绳索。
 
@@ -280,7 +280,7 @@ let trimmed = rope.delete(5, 11)
 
 ## Rope.slice {#api-c2db8536a458ece21856}
 
-源码：`src/stdlib/text/rope.el:388` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/rope.el#L388)
+源码：`src/stdlib/text/rope.el:376` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/rope.el#L376)
 
 提取半开标量区间 `[start, end)` 对应的新绳索。
 
@@ -308,7 +308,7 @@ let sub = rope.slice(0, 5)
 
 ## Rope.charAt {#api-539d687850c93385ef45}
 
-源码：`src/stdlib/text/rope.el:409` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/rope.el#L409)
+源码：`src/stdlib/text/rope.el:396` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/rope.el#L396)
 
 返回指定标量下标处的单标量文本。
 
@@ -334,7 +334,7 @@ let ch = rope.charAt(1)
 
 ## Rope.lineOfOffset {#api-ae8ab42cde22830dd89f}
 
-源码：`src/stdlib/text/rope.el:438` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/rope.el#L438)
+源码：`src/stdlib/text/rope.el:424` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/rope.el#L424)
 
 计算指定标量偏移所在的 0-based 行号。
 
@@ -360,7 +360,7 @@ let line = rope.lineOfOffset(4)
 
 ## Rope.offsetOfLine {#api-015ee30c208260ff37f8}
 
-源码：`src/stdlib/text/rope.el:470` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/rope.el#L470)
+源码：`src/stdlib/text/rope.el:455` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/rope.el#L455)
 
 计算指定 0-based 行号对应的行首标量偏移。
 
@@ -386,7 +386,7 @@ let offset = rope.offsetOfLine(1)
 
 ## Rope.lineAt {#api-c5105d9dc7b12ad94f87}
 
-源码：`src/stdlib/text/rope.el:502` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/rope.el#L502)
+源码：`src/stdlib/text/rope.el:486` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/rope.el#L486)
 
 返回指定 0-based 行的文本内容，不含尾部换行符 `\n`。
 
@@ -412,7 +412,7 @@ let second = rope.lineAt(1)
 
 ## Rope.toText {#api-1c1dd2640a6d9fc77e5d}
 
-源码：`src/stdlib/text/rope.el:529` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/rope.el#L529)
+源码：`src/stdlib/text/rope.el:512` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/rope.el#L512)
 
 将整棵绳索物化为连续的 `Text`。
 

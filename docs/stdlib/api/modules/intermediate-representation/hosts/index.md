@@ -12,7 +12,7 @@
 
 ## HostKind {#api-1554be784c15476c66e9}
 
-源码：`src/stdlib/intermediate-representation/hosts/index.el:13` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/intermediate-representation/hosts/index.el#L13)
+源码：`src/stdlib/intermediate-representation/hosts/index.el:12` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/intermediate-representation/hosts/index.el#L12)
 
 标识调用宿主的种类；Native 表示直接使用原生入口。
 
@@ -29,7 +29,7 @@ const kind = HostKind.JavaScript
 
 ## ForeignHost {#api-d8c4028ec6d3bbf6880e}
 
-源码：`src/stdlib/intermediate-representation/hosts/index.el:24` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/intermediate-representation/hosts/index.el#L24)
+源码：`src/stdlib/intermediate-representation/hosts/index.el:22` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/intermediate-representation/hosts/index.el#L22)
 
 名称由调用库和宿主绑定约定；对象句柄只在创建它的宿主内有效。
 
@@ -48,7 +48,7 @@ fn describeHost(dispatch: fn(Text, any[]): any): ForeignHost {
 
 ## installForeignHost {#api-da555f76f529f1195f07}
 
-源码：`src/stdlib/intermediate-representation/hosts/index.el:45` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/intermediate-representation/hosts/index.el#L45)
+源码：`src/stdlib/intermediate-representation/hosts/index.el:42` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/intermediate-representation/hosts/index.el#L42)
 
 只允许在宿主启动阶段、用户任务开始之前安装。Java 与 Kotlin 共用同一 JVM 调用约定。
 
@@ -67,7 +67,7 @@ fn setupHost(dispatch: fn(Text, any[]): any) {
 
 ## currentForeignHost {#api-97c4ac3404a77f661584}
 
-源码：`src/stdlib/intermediate-representation/hosts/index.el:57` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/intermediate-representation/hosts/index.el#L57)
+源码：`src/stdlib/intermediate-representation/hosts/index.el:53` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/intermediate-representation/hosts/index.el#L53)
 
 原生进程可以没有外部宿主；不根据操作系统或 PATH 猜测。
 

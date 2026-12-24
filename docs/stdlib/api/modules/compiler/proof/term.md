@@ -31,7 +31,7 @@ let propositionSort = proof_sort(0)
 
 ## proof_constant {#api-cd0dce69eb7ed98f96cd}
 
-源码：`src/stdlib/compiler/proof/term.el:199` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/proof/term.el#L199)
+源码：`src/stdlib/compiler/proof/term.el:198` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/proof/term.el#L198)
 
 构造按名称引用声明的常量项。
 
@@ -50,7 +50,7 @@ let proposition = proof_constant("P")
 
 ## proof_pi {#api-b37052d536b90ae3014d}
 
-源码：`src/stdlib/compiler/proof/term.el:276` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/proof/term.el#L276)
+源码：`src/stdlib/compiler/proof/term.el:274` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/proof/term.el#L274)
 
 从参数类型与项体构造依赖函数类型项。
 

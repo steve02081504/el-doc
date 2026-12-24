@@ -12,7 +12,7 @@
 
 ## openFileReader {#api-54678f292e75b3ac0d41}
 
-源码：`src/stdlib/filesystem/resource-operations.el:24` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/resource-operations.el#L24)
+源码：`src/stdlib/filesystem/resource-operations.el:23` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/resource-operations.el#L23)
 
 为逻辑位置打开顺序读取器；需要随机访问时使用 openRandomFileReader。
 
@@ -41,7 +41,7 @@ reader.close()
 
 ## openRandomFileReader {#api-969cfe8c4798ca16fdb0}
 
-源码：`src/stdlib/filesystem/resource-operations.el:38` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/resource-operations.el#L38)
+源码：`src/stdlib/filesystem/resource-operations.el:36` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/resource-operations.el#L36)
 
 打开支持随机访问的文件读取器。
 
@@ -70,7 +70,7 @@ reader.close()
 
 ## openFileWriter {#api-ee4728fd938f852d917c}
 
-源码：`src/stdlib/filesystem/resource-operations.el:51` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/resource-operations.el#L51)
+源码：`src/stdlib/filesystem/resource-operations.el:48` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/resource-operations.el#L48)
 
 为逻辑位置打开文件写入器。
 
@@ -97,7 +97,7 @@ writer.close()
 
 ## withFileReaderAsync {#api-67b575c1322a5696b4ca}
 
-源码：`src/stdlib/filesystem/resource-operations.el:70` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/resource-operations.el#L70)
+源码：`src/stdlib/filesystem/resource-operations.el:66` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/resource-operations.el#L66)
 
 在指定活动所有者中打开文件、执行读取回调并关闭会话。提交时绑定逻辑位置，Promise 在关闭收束后发布。
 
@@ -131,7 +131,7 @@ try {
 
 ## withFileWriterAsync {#api-0fb0dd1dde681cfd67d7}
 
-源码：`src/stdlib/filesystem/resource-operations.el:89` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/resource-operations.el#L89)
+源码：`src/stdlib/filesystem/resource-operations.el:84` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/resource-operations.el#L84)
 
 在指定活动所有者中以创建或截断模式打开文件、执行写入回调并关闭会话。提交时绑定逻辑位置。
 
@@ -161,7 +161,7 @@ try {
 
 ## readFileBuffer {#api-ea1475720fadec325eb4}
 
-源码：`src/stdlib/filesystem/resource-operations.el:106` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/resource-operations.el#L106)
+源码：`src/stdlib/filesystem/resource-operations.el:100` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/resource-operations.el#L100)
 
 将文件内容读入拥有其底层存储的 FileBuffer，可设置字节上限。
 

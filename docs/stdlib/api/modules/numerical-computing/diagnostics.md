@@ -14,7 +14,7 @@
 
 ## solveDiagnostic~dense {#api-e0ab268d3c4c908e5d38}
 
-源码：`src/stdlib/numerical-computing/diagnostics.el:214` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/diagnostics.el#L214)
+源码：`src/stdlib/numerical-computing/diagnostics.el:213` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/diagnostics.el#L213)
 
 用 WorkingFloat 稠密 LU 求解并返回残差与主元阈值诊断。
 
@@ -49,7 +49,7 @@ let residualMagnitude = report.residualNorm
 
 ## leastSquaresDiagnostic {#api-5db73d0f1734381d6751}
 
-源码：`src/stdlib/numerical-computing/diagnostics.el:283` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/diagnostics.el#L283)
+源码：`src/stdlib/numerical-computing/diagnostics.el:281` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/diagnostics.el#L281)
 
 用 WorkingFloat 列主元 QR 求最小二乘解并返回残差与秩阈值诊断。
 

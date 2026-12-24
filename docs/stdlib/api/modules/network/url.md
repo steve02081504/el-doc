@@ -12,7 +12,7 @@
 
 ## NetworkUrl {#api-ce5b237af29ddf9960d5}
 
-源码：`src/stdlib/network/url.el:55` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/url.el#L55)
+源码：`src/stdlib/network/url.el:54` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/url.el#L54)
 
 解析受支持的 HTTP、HTTPS、WS 或 WSS 绝对 URL，并提供其规范化组成部分。
 
@@ -34,7 +34,7 @@ console.stdout.writeLine(url.host)
 
 ## resolveUrl {#api-e85150a75a8ab3b2c844}
 
-源码：`src/stdlib/network/url.el:113` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/url.el#L113)
+源码：`src/stdlib/network/url.el:111` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/url.el#L111)
 
 根据基础 URL 解析绝对或相对引用，并规范化相对路径中的点段。
 

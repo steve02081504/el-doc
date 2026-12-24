@@ -12,7 +12,7 @@
 
 ## TimeResolution {#api-9d758eb17ca9b412a29d}
 
-源码：`src/stdlib/time/instant.el:32` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/time/instant.el#L32)
+源码：`src/stdlib/time/instant.el:37` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/time/instant.el#L37)
 
 选择本地时间映射到多个或零个时间点时的处理策略。
 
@@ -26,11 +26,10 @@ export enum TimeResolution
 import { TimeResolution } from "el:time/instant.el"
 TimeResolution.Earlier
 ```
-预期结果：选择较早的候选时间点。
 
 ## MonthOverflow {#api-759d477c1154e5461c89}
 
-源码：`src/stdlib/time/instant.el:41` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/time/instant.el#L41)
+源码：`src/stdlib/time/instant.el:45` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/time/instant.el#L45)
 
 选择按日历月移动时目标月份没有原日期的处理策略。
 
@@ -44,4 +43,3 @@ export enum MonthOverflow
 import { MonthOverflow } from "el:time/instant.el"
 MonthOverflow.Clamp
 ```
-预期结果：将日期限制为目标月最后一天。

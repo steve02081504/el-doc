@@ -12,15 +12,13 @@
 
 ## IterationStep {#api-e4b3e3cc13c7cec14564}
 
-源码：`src/stdlib/collections/sequences/iteration-step.el:17` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sequences/iteration-step.el#L17)
+源码：`src/stdlib/collections/sequences/iteration-step.el:16` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sequences/iteration-step.el#L16)
 
 单次迭代的结果。无参构造表示已结束，有参构造表示成功产生一个元素。结束状态与元素值是否为假或 nil 无关。
 
 ```el-signature
-export fn IterationStep(element: type): type
+export @assign(mode: "shared") class IterationStep<element: type>
 ```
-
-**返回类型**：[`type`](../../../../../reference/language/types.md)
 
 ### 示例：区分零和结束
 

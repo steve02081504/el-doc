@@ -12,7 +12,7 @@
 
 ## tensorAxisTransportMaps {#api-34b33bf15a8e441b62fb}
 
-源码：`src/stdlib/mathematics/geometry/tensors/transport.el:19` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/transport.el#L19)
+源码：`src/stdlib/mathematics/geometry/tensors/transport.el:18` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/transport.el#L18)
 
 从原始指标形状和放置构造移动 axis 至 targetSite 的局部矩阵，行表示输出坐标，列表示输入坐标。
 输入为 regroup 后的张量和 D_{old,target}(q) 的逐点积；同站传输使用单位张量。
@@ -32,7 +32,7 @@ let maps = tensorAxisTransportMaps(@[2, 2], 2, @[0, 1], 0, 1)
 
 ## tensorAxisTransport {#api-b33221a9124d3aeaf9b5}
 
-源码：`src/stdlib/mathematics/geometry/tensors/transport.el:81` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/transport.el#L81)
+源码：`src/stdlib/mathematics/geometry/tensors/transport.el:79` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/transport.el#L79)
 
 实际应用共享指标资源及局部限制，得到移动一个原始指标后的站点张量。
 

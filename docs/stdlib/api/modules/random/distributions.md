@@ -18,7 +18,7 @@ drawBelow(bound) 在 [0, bound) 内均匀抽取整数，只在本次调用内使
 
 ## DistributionDraw {#api-521d04b2b42411c00313}
 
-源码：`src/stdlib/random/distributions.el:29` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/distributions.el#L29)
+源码：`src/stdlib/random/distributions.el:28` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/distributions.el#L28)
 
 抽样时借用的均匀整数抽取函数；参数是大于零的整数，结果包含零、排除参数本身。
 
@@ -36,20 +36,17 @@ let random = Random(72)
 let draw: DistributionDraw = (bound: Number) => random.integer(bound)
 let faces = draw(6) + 1
 ```
-预期结果：`faces` 是 1 到 6 的整数。
 
 ## Categorical {#api-4e8cc16bf3f75c0b3140}
 
-源码：`src/stdlib/random/distributions.el:64` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/distributions.el#L64)
+源码：`src/stdlib/random/distributions.el:62` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/distributions.el#L62)
 
 从有限候选中按非负精确有理权重抽取；重复候选分别按各自权重贡献概率。
 权重必须与候选逐项对应且总权重大于零。构造时快照候选，抽样为 O(log n)。
 
 ```el-signature
-export fn Categorical(element: type): type
+export @assign(mode: "shared") class Categorical<element: type>
 ```
-
-**返回类型**：[`type`](../../../../reference/language/types.md)
 
 ### 示例：抽取一个带权颜色
 
@@ -60,7 +57,7 @@ let color = rand.sample(Categorical<element: Text>(@["red", "blue"], @[1, 2]))
 
 ## Empirical {#api-ede731498323d70edc1f}
 
-源码：`src/stdlib/random/distributions.el:112` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/distributions.el#L112)
+源码：`src/stdlib/random/distributions.el:107` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/distributions.el#L107)
 
 按一个有限数值样本的观测频率构造分布。构造时复制并排序；重复值保留重数。
 
@@ -78,7 +75,7 @@ let median = estimates.quantile(0.5)
 
 ## Empirical.cdf {#api-3d0add73607b16ebfea1}
 
-源码：`src/stdlib/random/distributions.el:134` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/distributions.el#L134)
+源码：`src/stdlib/random/distributions.el:128` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/distributions.el#L128)
 
 返回样本中不大于 value 的精确比例。
 
@@ -94,11 +91,10 @@ fn cdf(value: Number): Number
 import { Empirical } from "el:random/index.el"
 let proportion = Empirical(@[8, 6, 8, 15]).cdf(8)
 ```
-预期结果：`proportion` 为 3/4。
 
 ## Empirical.quantile {#api-939b258fdd5510561ed6}
 
-源码：`src/stdlib/random/distributions.el:146` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/distributions.el#L146)
+源码：`src/stdlib/random/distributions.el:139` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/distributions.el#L139)
 
 返回累计概率首次达到 probability 的取值；0 返回最小值，1 返回最大值。
 
@@ -114,11 +110,10 @@ fn quantile(probability: Number): Number
 import { Empirical } from "el:random/index.el"
 let median = Empirical(@[8, 6, 8, 15]).quantile(0.5)
 ```
-预期结果：`median` 为 8。
 
 ## Normal {#api-0b3dd226c168dfa74871}
 
-源码：`src/stdlib/random/distributions.el:163` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/distributions.el#L163)
+源码：`src/stdlib/random/distributions.el:155` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/distributions.el#L155)
 
 在单位圆内拒绝抽样，并将样本变换为正态分布的数值近似。
 sd 为零时得到位于 mean 的点分布。precision 约束数值变换的绝对误差，
@@ -137,12 +132,12 @@ let sample = rand.sample(Normal(mean: 0, sd: 1))
 
 ## Mixture {#api-c5f2dce79813dcbdeaed}
 
-源码：`src/stdlib/random/distributions.el:210` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/distributions.el#L210)
+源码：`src/stdlib/random/distributions.el:201` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/distributions.el#L201)
 
 按精确权重先选分量，再用同一个抽取函数在分量内抽样。分量自身也可以是混合分布。
 
 ```el-signature
-export fn Mixture(distribution: type): type
+export fn Mixture<distribution: type>: type
 ```
 
 **返回类型**：[`type`](../../../../reference/language/types.md)
@@ -154,4 +149,3 @@ import { Random, Normal, Mixture } from "el:random/index.el"
 let points = Mixture<distribution: Normal>(@[Normal(mean: 10, sd: 0), Normal(mean: 17, sd: 0)], @[1, 3])
 let sample = Random(72).sample(points)
 ```
-预期结果：`sample` 为 10 或 17，权重分别为 1 和 3。

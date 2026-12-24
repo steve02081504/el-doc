@@ -12,7 +12,7 @@
 
 ## command_arguments {#api-63581d2f8e010264bb14}
 
-源码：`src/stdlib/operating-system/arguments/index.el:15` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/operating-system/arguments/index.el#L15)
+源码：`src/stdlib/operating-system/arguments/index.el:14` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/operating-system/arguments/index.el#L14)
 
 读取平台提供的当前进程命令行参数。
 

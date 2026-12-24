@@ -8,14 +8,14 @@
 
 源码：`src/stdlib/cryptography/checksum.el:1` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/cryptography/checksum.el#L1)
 
-`Checksum<exponent: E>` 使用原生字 `Word<E>` 与 EIR `dit.add.mod` 提供基数原生快速完整性校验：
-二进制默认 `exponent = 5` 为 32-bit 校验和，三进制为 243-trit 校验和。
+`Checksum` 使用原生字 `Word5` 与 EIR `dit.add.mod` 提供基数原生快速完整性校验：
+二进制下为 32-bit 校验和，三进制下为 243-trit 校验和。
 
 ## Checksum {#api-d96a3cca563914374b9f}
 
-源码：`src/stdlib/cryptography/checksum.el:47` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/cryptography/checksum.el#L47)
+源码：`src/stdlib/cryptography/checksum.el:26` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/cryptography/checksum.el#L26)
 
-默认 `exponent = 5`（二进制 32-bit，三进制 243-trit）。
+基于原生字 `Word5` 的基数原生流式校验和（二进制 32-bit，三进制 243-trit）。
 
 ```el-signature
 export @assign(mode: "shared") class Checksum

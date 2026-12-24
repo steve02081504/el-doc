@@ -12,7 +12,7 @@
 
 ## isWikiControlOrSpace {#api-4817578926c0fba5ebef}
 
-源码：`src/stdlib/tools/wiki/path-validation.el:15` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/path-validation.el#L15)
+源码：`src/stdlib/tools/wiki/path-validation.el:14` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/path-validation.el#L14)
 
 判断字符是否为 ASCII 控制字符、空格或 DEL（`<= ' '` 或 `U+007F`）。
 
@@ -33,7 +33,7 @@ let blank = isWikiControlOrSpace(Char(' '))
 
 ## hasWikiControlOrSpace {#api-75f081a3b849535fe024}
 
-源码：`src/stdlib/tools/wiki/path-validation.el:27` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/path-validation.el#L27)
+源码：`src/stdlib/tools/wiki/path-validation.el:25` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/path-validation.el#L25)
 
 判断文本是否包含任何控制字符、空格或 DEL。
 
@@ -53,7 +53,7 @@ let invalid = hasWikiControlOrSpace("guide intro.md")
 
 ## isValidWikiRelativePath {#api-7d1b2e9c5f370ba66595}
 
-源码：`src/stdlib/tools/wiki/path-validation.el:42` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/path-validation.el#L42)
+源码：`src/stdlib/tools/wiki/path-validation.el:39` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/path-validation.el#L39)
 
 校验以 `/` 分隔的相对逻辑路径：禁止空路径、保留分隔符、`.`/`..` 段以及控制字符或空格。
 

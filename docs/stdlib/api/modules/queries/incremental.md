@@ -23,7 +23,7 @@
 
 ## IncrementalStats {#api-428fc62eaf985eff6420}
 
-源码：`src/stdlib/queries/incremental.el:80` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/queries/incremental.el#L80)
+源码：`src/stdlib/queries/incremental.el:79` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/queries/incremental.el#L79)
 
 增量计算运行时的统计快照，记录当前版本号、重算次数、缓存命中次数和早停次数。
 
@@ -42,7 +42,7 @@ console.stdout.writeLine(snap.revision)
 
 ## IncrementalRuntime {#api-0ad5d189000d0f497d73}
 
-源码：`src/stdlib/queries/incremental.el:111` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/queries/incremental.el#L111)
+源码：`src/stdlib/queries/incremental.el:109` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/queries/incremental.el#L109)
 
 按需增量计算运行时，维护输入表、派生查询缓存、自动依赖追踪、循环检测与早停优化。
 
@@ -62,7 +62,7 @@ console.stdout.writeLine(rt.query("double", "x"))
 
 ## IncrementalRuntime.revision {#api-052a9de5e3f358f317ba}
 
-源码：`src/stdlib/queries/incremental.el:130` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/queries/incremental.el#L130)
+源码：`src/stdlib/queries/incremental.el:126` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/queries/incremental.el#L126)
 
 返回当前单调递增的版本号（初始为 1）。
 
@@ -82,7 +82,7 @@ let rev = rt.revision
 
 ## IncrementalRuntime.stats {#api-b6b3c9cafe09964930b2}
 
-源码：`src/stdlib/queries/incremental.el:140` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/queries/incremental.el#L140)
+源码：`src/stdlib/queries/incremental.el:135` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/queries/incremental.el#L135)
 
 返回当前运行时的统计快照。
 
@@ -102,7 +102,7 @@ let snap = rt.stats()
 
 ## IncrementalRuntime.invalidateAll {#api-798a2e63c905895c053e}
 
-源码：`src/stdlib/queries/incremental.el:152` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/queries/incremental.el#L152)
+源码：`src/stdlib/queries/incremental.el:146` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/queries/incremental.el#L146)
 
 递增版本号，强制后续查询重新校验其依赖链。
 
@@ -120,7 +120,7 @@ rt.invalidateAll()
 
 ## IncrementalRuntime.setInput {#api-bbcf4bba6a6727080ae3}
 
-源码：`src/stdlib/queries/incremental.el:167` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/queries/incremental.el#L167)
+源码：`src/stdlib/queries/incremental.el:160` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/queries/incremental.el#L160)
 
 设置或更新输入值。若旧值存在且相等则不推进版本号；否则递增版本号并更新变更记录。
 
@@ -139,12 +139,12 @@ fn setInput(key: Text, value: any, equalFn: (fn(any, any): Bool) | nil_t = nil)
 ```el
 import { IncrementalRuntime } from "el:queries/incremental.el"
 let rt = IncrementalRuntime()
-rt.setInput("count", 42)
+rt.setInput("count", 72)
 ```
 
 ## IncrementalRuntime.hasInput {#api-3d5f1425922c9b6a2f57}
 
-源码：`src/stdlib/queries/incremental.el:191` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/queries/incremental.el#L191)
+源码：`src/stdlib/queries/incremental.el:183` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/queries/incremental.el#L183)
 
 判断指定输入键是否存在。
 
@@ -169,7 +169,7 @@ let exists = rt.hasInput("count")
 
 ## IncrementalRuntime.readInput {#api-1d7db6e9700235331201}
 
-源码：`src/stdlib/queries/incremental.el:206` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/queries/incremental.el#L206)
+源码：`src/stdlib/queries/incremental.el:197` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/queries/incremental.el#L197)
 
 读取指定输入键的值；若当前处于派生查询计算中，自动登记对该输入键的依赖。
 
@@ -194,7 +194,7 @@ let value = rt.readInput("count")
 
 ## IncrementalRuntime.defineQuery {#api-89b1de5b273798b923e0}
 
-源码：`src/stdlib/queries/incremental.el:224` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/queries/incremental.el#L224)
+源码：`src/stdlib/queries/incremental.el:214` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/queries/incremental.el#L214)
 
 注册命名派生查询及其计算函数与可选相等比较函数。
 
@@ -218,7 +218,7 @@ rt.defineQuery("double", (runtime, key) => runtime.readInput(key) * 2)
 
 ## IncrementalRuntime.query {#api-6280133c48b467dac770}
 
-源码：`src/stdlib/queries/incremental.el:242` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/queries/incremental.el#L242)
+源码：`src/stdlib/queries/incremental.el:231` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/queries/incremental.el#L231)
 
 按需执行或复用命名派生查询，自动处理循环依赖检测、依赖校验、早停与父级依赖登记。
 

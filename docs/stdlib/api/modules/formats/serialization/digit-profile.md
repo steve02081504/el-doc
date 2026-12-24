@@ -29,7 +29,7 @@ let profile = EodDigitProfile(3, 5)
 
 ## targetEodDigitProfile {#api-c80af33e1eb6c69c7d01}
 
-源码：`src/stdlib/formats/serialization/digit-profile.el:45` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/serialization/digit-profile.el#L45)
+源码：`src/stdlib/formats/serialization/digit-profile.el:48` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/serialization/digit-profile.el#L48)
 
 按目标地址宽度及选定基数创建 EOD 数位载荷配置。缺省使用目标基数。
 

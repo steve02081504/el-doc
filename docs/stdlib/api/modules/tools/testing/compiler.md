@@ -12,7 +12,7 @@
 
 ## compileFixture {#api-e87d6eec10bbd8634566}
 
-源码：`src/stdlib/tools/testing/compiler.el:23` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/testing/compiler.el#L23)
+源码：`src/stdlib/tools/testing/compiler.el:22` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/testing/compiler.el#L22)
 
 在当前测试服务中编译夹具入口，并返回编译结果供 check.compiles 或 check.diagnostic 检查。
 

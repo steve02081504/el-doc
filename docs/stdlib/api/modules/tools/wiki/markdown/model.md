@@ -12,7 +12,7 @@
 
 ## wikiMarkdownTableAlignmentName {#api-08dc2898c8585336df86}
 
-源码：`src/stdlib/tools/wiki/markdown/model.el:31` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/markdown/model.el#L31)
+源码：`src/stdlib/tools/wiki/markdown/model.el:32` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/markdown/model.el#L32)
 
 返回表格对齐方式对应的 CSS / 协议字符串（默认对齐为空字符串）。
 
@@ -25,7 +25,7 @@ export fn wikiMarkdownTableAlignmentName(alignment: WikiMarkdownTableAlignment):
 ### 示例：获取表格对齐名称
 
 ```el
-import { wikiMarkdownTableAlignmentName } from "el:tools/wiki/markdown/model.el"
+import { wikiMarkdownTableAlignmentName } from "el:tools/wiki/markdown.el"
 
 let name = wikiMarkdownTableAlignmentName(.Center)
 ```
@@ -45,7 +45,7 @@ export fn wikiMarkdownContainerMarker(kind: WikiMarkdownContainerKind): Text
 ### 示例：获取教学容器源码标记
 
 ```el
-import { wikiMarkdownContainerMarker } from "el:tools/wiki/markdown/model.el"
+import { wikiMarkdownContainerMarker } from "el:tools/wiki/markdown.el"
 
 let marker = wikiMarkdownContainerMarker(.Admonition)
 ```

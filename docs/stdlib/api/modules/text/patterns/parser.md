@@ -25,7 +25,7 @@
 
 ## ParseError {#api-134641b6a74ac9dc39ed}
 
-源码：`src/stdlib/text/patterns/parser.el:23` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/parser.el#L23)
+源码：`src/stdlib/text/patterns/parser.el:20` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/parser.el#L20)
 
 表示输入未匹配解析器时的诊断，包含失败偏移、合并后的期望项和规则上下文。
 
@@ -44,15 +44,15 @@ console.stderr.writeLine(failure.offset)
 
 ## ParseError.offset {#api-6dd7855dda76480009da}
 
-源码：`src/stdlib/text/patterns/parser.el:32` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/parser.el#L32)
+源码：`src/stdlib/text/patterns/parser.el:28` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/parser.el#L28)
 
 输入中第一个没有成功解析的位置，以 Unicode 标量下标计。
 
 ```el-signature
-let offset: Number
+let offset: Natural
 ```
 
-**类型**：[`Number`](../../number/number.md#api-3cc24d3ef702e8652fb4)
+**类型**：[`Natural`](../../number/integer-types.md#api-463502a3ebd53d95a880)
 
 ### 示例：显示失败偏移
 
@@ -63,7 +63,7 @@ console.stderr.writeLine(error.offset)
 
 ## ParseError.expected {#api-2b3956bc77cb8ed6d897}
 
-源码：`src/stdlib/text/patterns/parser.el:40` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/parser.el#L40)
+源码：`src/stdlib/text/patterns/parser.el:35` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/parser.el#L35)
 
 在失败位置可接受的预期项列表。
 
@@ -82,7 +82,7 @@ console.stderr.writeLine(error.expected.join(", "))
 
 ## ParseError.contexts {#api-2d3bebc3de2f96ffe6a8}
 
-源码：`src/stdlib/text/patterns/parser.el:48` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/parser.el#L48)
+源码：`src/stdlib/text/patterns/parser.el:42` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/parser.el#L42)
 
 失败时处于活动状态的解析规则上下文栈。
 
@@ -101,15 +101,13 @@ console.stderr.writeLine(error.contexts.join("/"))
 
 ## ParseReply {#api-97a3a0dc8d534b09c3e7}
 
-源码：`src/stdlib/text/patterns/parser.el:111` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/parser.el#L111)
+源码：`src/stdlib/text/patterns/parser.el:104` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/parser.el#L104)
 
 根据语义输出类型构造解析结果类型；每个结果保存匹配状态、结束偏移或解析错误。
 
 ```el-signature
-export fn ParseReply(output: type): type
+export @assign(mode: "shared") class ParseReply<output: type>
 ```
-
-**返回类型**：[`type`](../../../../../reference/language/types.md)
 
 **参数**：output 解析成功时产生的语义值类型。
 
@@ -125,7 +123,7 @@ console.stdout.writeLine(reply.matched, " ", reply.end)
 
 ## ParseReply.matched {#api-eed8f57e3bc622e71c4d}
 
-源码：`src/stdlib/text/patterns/parser.el:120` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/parser.el#L120)
+源码：`src/stdlib/text/patterns/parser.el:111` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/parser.el#L111)
 
 指示前缀解析是否成功。
 
@@ -144,15 +142,15 @@ console.stdout.writeLine(reply.matched)
 
 ## ParseReply.end {#api-aa042bd0e5020bde8f9a}
 
-源码：`src/stdlib/text/patterns/parser.el:129` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/parser.el#L129)
+源码：`src/stdlib/text/patterns/parser.el:119` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/parser.el#L119)
 
 成功解析后第一个未消费位置的标量下标。
 
 ```el-signature
-let end: Number
+let end: Natural
 ```
 
-**类型**：[`Number`](../../number/number.md#api-3cc24d3ef702e8652fb4)
+**类型**：[`Natural`](../../number/integer-types.md#api-463502a3ebd53d95a880)
 
 ### 示例：查看消费偏移
 
@@ -163,7 +161,7 @@ console.stdout.writeLine(reply.end)
 
 ## ParseReply.error {#api-c04ba9afd567cf3d838f}
 
-源码：`src/stdlib/text/patterns/parser.el:138` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/parser.el#L138)
+源码：`src/stdlib/text/patterns/parser.el:127` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/parser.el#L127)
 
 未匹配时保存的 ParseError。
 
@@ -182,7 +180,7 @@ console.stderr.writeLine(reply.error.offset)
 
 ## ParseReply.value {#api-51d18d3ab11cb736b67e}
 
-源码：`src/stdlib/text/patterns/parser.el:171` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/parser.el#L171)
+源码：`src/stdlib/text/patterns/parser.el:159` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/parser.el#L159)
 
 返回成功解析得到的语义值；失败时抛出保存的 ParseError。
 
@@ -190,7 +188,9 @@ console.stderr.writeLine(reply.error.offset)
 fn value(): output
 ```
 
-**返回类型**：[`output`](../../../types.md#api-01c398cedfd9b3fedb86)
+**返回类型**：`output`
+
+未解析：`output`
 
 **返回值**：解析器产生的值。
 
@@ -205,15 +205,13 @@ if (reply.matched) console.stdout.writeLine(reply.value())
 
 ## Parser {#api-93c73ae8c76ebc48d097}
 
-源码：`src/stdlib/text/patterns/parser.el:239` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/parser.el#L239)
+源码：`src/stdlib/text/patterns/parser.el:225` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/parser.el#L225)
 
 根据语义输出类型构造解析器类型。解析器保存从输入上下文与起点读取 ParseReply 的函数。
 
 ```el-signature
-export fn Parser(output: type): type
+export @assign(mode: "copy") class Parser<output: type>
 ```
-
-**返回类型**：[`type`](../../../../../reference/language/types.md)
 
 **参数**：output 解析成功时产生的语义值类型。
 
@@ -229,7 +227,7 @@ let value = parser.parse("72")
 
 ## Parser.asParser {#api-d229b8c3837af00d72d9}
 
-源码：`src/stdlib/text/patterns/parser.el:273` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/parser.el#L273)
+源码：`src/stdlib/text/patterns/parser.el:257` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/parser.el#L257)
 
 将模式包装值转换为解析器；解析器自身调用时也返回自身。
 
@@ -247,7 +245,7 @@ let value = decimal(Integer).asParser().parse("72")
 
 ## Parser.parse {#api-d313f1ac56d1be2399e2}
 
-源码：`src/stdlib/text/patterns/parser.el:307` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/parser.el#L307)
+源码：`src/stdlib/text/patterns/parser.el:290` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/parser.el#L290)
 
 从输入起点解析完整文本；输入有剩余或无法匹配时抛出 ParseError。
 
@@ -255,7 +253,9 @@ let value = decimal(Integer).asParser().parse("72")
 fn parse(source: Text, limits: PatternLimits = PatternLimits()): output
 ```
 
-**返回类型**：[`output`](../../../types.md#api-f654e0527b26c15a7d21)
+**返回类型**：`output`
+
+未解析：`output`
 
 **参数**：source 待解析文本。
 
@@ -275,7 +275,7 @@ console.stdout.writeLine(value)
 
 ## Parser.parsePrefix {#api-7aff463fca2745d8ab80}
 
-源码：`src/stdlib/text/patterns/parser.el:328` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/parser.el#L328)
+源码：`src/stdlib/text/patterns/parser.el:310` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/parser.el#L310)
 
 从指定偏移尝试解析输入前缀，不要求消费完整文本，并以 ParseReply 返回匹配状态。
 
@@ -283,7 +283,9 @@ console.stdout.writeLine(value)
 fn parsePrefix(source: Text, from: Natural = 0, limits: PatternLimits = PatternLimits()): ParseReply<output: output>
 ```
 
-**返回类型**：[`ParseReply`](parser.md#api-97a3a0dc8d534b09c3e7)<output: [`output`](../../../types.md#api-f654e0527b26c15a7d21)>
+**返回类型**：[`ParseReply`](parser.md#api-97a3a0dc8d534b09c3e7)<output: `output`>
+
+未解析：`output`
 
 **参数**：source 待解析文本。
 
@@ -303,7 +305,7 @@ console.stdout.writeLine(reply.matched, " ", reply.end)
 
 ## firstOf {#api-f45406a31ca93535cd3d}
 
-源码：`src/stdlib/text/patterns/parser.el:657` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/parser.el#L657)
+源码：`src/stdlib/text/patterns/parser.el:637` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/parser.el#L637)
 
 从当前位置依次尝试解析器或文本候选，返回首个成功分支的结果。
 
@@ -326,7 +328,7 @@ let literalParser = firstOf(constant("null", f), constant("true", t))
 
 ## constant {#api-e3e533cb002f8125c11d}
 
-源码：`src/stdlib/text/patterns/parser.el:709` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/parser.el#L709)
+源码：`src/stdlib/text/patterns/parser.el:688` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/parser.el#L688)
 
 匹配完整的固定文本，并将指定值作为解析结果。
 
@@ -349,7 +351,7 @@ let trueParser = constant("true", t)
 
 ## pair {#api-cd138cf7450ba86c77a7}
 
-源码：`src/stdlib/text/patterns/parser.el:730` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/parser.el#L730)
+源码：`src/stdlib/text/patterns/parser.el:706` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/parser.el#L706)
 
 解析左值、分隔符与右值，并返回包含两侧结果的配对值。
 
@@ -374,7 +376,7 @@ let member = pair("name", ":", "EL")
 
 ## list {#api-71fc4d87dd834fa519c1}
 
-源码：`src/stdlib/text/patterns/parser.el:820` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/parser.el#L820)
+源码：`src/stdlib/text/patterns/parser.el:795` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/parser.el#L795)
 
 解析由括号包围、以分隔符隔开的元素序列；默认拒绝尾随分隔符。
 

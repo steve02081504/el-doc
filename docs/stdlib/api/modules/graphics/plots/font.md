@@ -12,7 +12,7 @@
 
 ## digitPlotFont {#api-3d2d8ed27a8c642d35a7}
 
-源码：`src/stdlib/graphics/plots/font.el:127` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/plots/font.el#L127)
+源码：`src/stdlib/graphics/plots/font.el:126` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/plots/font.el#L126)
 
 从数位字体文件读取绘图用字形。按 paths 顺序查找字符，缺省使用目标基数。
 

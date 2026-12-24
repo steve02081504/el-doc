@@ -13,7 +13,7 @@
 
 ## blake2b {#api-6518485a1567e33bea2d}
 
-源码：`src/stdlib/cryptography/blake2b.el:284` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/cryptography/blake2b.el#L284)
+源码：`src/stdlib/cryptography/blake2b.el:283` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/cryptography/blake2b.el#L283)
 
 计算输入字节数组的 BLAKE2b 摘要，支持 1 到 64 字节摘要长度与可选密钥。
 
@@ -42,7 +42,7 @@ let digest = blake2b(@[97, 98, 99], 32)
 
 ## blake2b_hex {#api-2569a7060ed991c4297a}
 
-源码：`src/stdlib/cryptography/blake2b.el:297` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/cryptography/blake2b.el#L297)
+源码：`src/stdlib/cryptography/blake2b.el:295` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/cryptography/blake2b.el#L295)
 
 计算输入字节数组的 BLAKE2b 摘要并编码为小写十六进制文本。
 

@@ -12,7 +12,7 @@
 
 ## FlockAgent {#api-66495ecca6268787d28e}
 
-源码：`src/stdlib/game/flocking.el:19` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/flocking.el#L19)
+源码：`src/stdlib/game/flocking.el:18` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/flocking.el#L18)
 
 群集个体某一时刻的位置和速度；推进时用旧状态计算新状态。
 
@@ -31,7 +31,7 @@ console.stdout.writeLine(agent.velocity.x)
 
 ## FlockRules {#api-6b8c5ef7c6c0cfd10b23}
 
-源码：`src/stdlib/game/flocking.el:38` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/flocking.el#L38)
+源码：`src/stdlib/game/flocking.el:36` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/flocking.el#L36)
 
 设定邻域半径、排斥／对齐／内聚强度和速度、加速度上限；各值必须有限且非负。
 
@@ -49,7 +49,7 @@ console.stdout.writeLine(rules.neighborRadius)
 
 ## flockPlane {#api-3d42906b88a9d69b8b76}
 
-源码：`src/stdlib/game/flocking.el:94` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/flocking.el#L94)
+源码：`src/stdlib/game/flocking.el:91` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/flocking.el#L91)
 
 创建可传给 stepFlock 的无限平面投影。二维 XY 平面使用法向 (0, 0, 1)。
 
@@ -57,7 +57,7 @@ console.stdout.writeLine(rules.neighborRadius)
 export fn flockPlane(origin: Vec3, normal: Vec3): fn(Number, Vec3, Vec3): FlockSurfacePoint
 ```
 
-**返回类型**：`fn`([`Number`](../number/number.md#api-3cc24d3ef702e8652fb4), [`Vec3`](../geometry/vector-3d.md#api-eeac39eabda6a59469ff), [`Vec3`](../geometry/vector-3d.md#api-eeac39eabda6a59469ff)): [`FlockSurfacePoint`](../../types.md#api-ad8cec7a5e898931741a)
+**返回类型**：`fn`([`Number`](../number/number.md#api-3cc24d3ef702e8652fb4), [`Vec3`](../geometry/vector.md#api-756b4edad6c182608a9a), [`Vec3`](../geometry/vector.md#api-756b4edad6c182608a9a)): [`FlockSurfacePoint`](../../types.md#api-ad8cec7a5e898931741a)
 
 未解析：`fn`
 
@@ -75,7 +75,7 @@ console.stdout.writeLine(moved[0].position.z)
 
 ## stepFlock {#api-c0509b3a497eb78cf98d}
 
-源码：`src/stdlib/game/flocking.el:232` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/flocking.el#L232)
+源码：`src/stdlib/game/flocking.el:228` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/flocking.el#L228)
 
 从同一份快照计算各个体的下一步，按原索引返回。
 surface 接收个体索引、当前位置和候选位置，返回落点及该处法向。

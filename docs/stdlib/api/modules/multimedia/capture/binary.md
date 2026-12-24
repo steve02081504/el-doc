@@ -12,7 +12,7 @@
 
 ## put {#api-63ad5caf77920fa2e7b1}
 
-源码：`src/stdlib/multimedia/capture/binary.el:43` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/capture/binary.el#L43)
+源码：`src/stdlib/multimedia/capture/binary.el:42` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/capture/binary.el#L42)
 
 将数值按小端地址单元序写入原生缓冲区；调用者负责提供有效缓冲区及足够空间。
 

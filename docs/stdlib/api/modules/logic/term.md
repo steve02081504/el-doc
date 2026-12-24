@@ -12,7 +12,7 @@
 
 ## Term {#api-7560e808aaee9c6517d2}
 
-源码：`src/stdlib/logic/term.el:34` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/term.el#L34)
+源码：`src/stdlib/logic/term.el:33` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/term.el#L33)
 
 逻辑搜索使用的项；变量以索引和作用域身份区分，复合项保存构造子及字段。
 
@@ -28,7 +28,7 @@ let person = compound("person", @[atom("Ada")])
 
 ## variable_scope {#api-eca5da0b5d022e6d8dc0}
 
-源码：`src/stdlib/logic/term.el:76` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/term.el#L76)
+源码：`src/stdlib/logic/term.el:74` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/term.el#L74)
 
 创建一份独立的逻辑变量作用域，使不同作用域中的同索引变量互不相同。
 
@@ -49,7 +49,7 @@ let x = variable(0, scope)
 
 ## variable {#api-c456fe7ff5956d254aa2}
 
-源码：`src/stdlib/logic/term.el:88` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/term.el#L88)
+源码：`src/stdlib/logic/term.el:85` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/term.el#L85)
 
 创建指定索引的逻辑变量，可显式提供作用域以避免变量身份冲突。
 
@@ -75,7 +75,7 @@ let x = variable(0, variable_scope())
 
 ## atom {#api-1c020ac00b2b4255febc}
 
-源码：`src/stdlib/logic/term.el:100` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/term.el#L100)
+源码：`src/stdlib/logic/term.el:96` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/term.el#L96)
 
 创建由文本符号标识的零元逻辑项。
 
@@ -97,7 +97,7 @@ let ada = atom("Ada")
 
 ## compound {#api-369e82d0107bb36bce88}
 
-源码：`src/stdlib/logic/term.el:110` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/term.el#L110)
+源码：`src/stdlib/logic/term.el:105` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/term.el#L105)
 
 创建带文本符号及有序字段的复合逻辑项。
 

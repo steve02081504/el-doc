@@ -12,7 +12,7 @@
 
 ## targetStorageDigitProfile {#api-a0b3c9cadc98ac106c18}
 
-源码：`src/stdlib/database/storage/digit-framing.el:183` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/storage/digit-framing.el#L183)
+源码：`src/stdlib/database/storage/digit-framing.el:182` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/storage/digit-framing.el#L182)
 
 为持久存储选择目标支持的基数。缺省使用目标基数。
 

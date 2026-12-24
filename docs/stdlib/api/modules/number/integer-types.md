@@ -14,12 +14,12 @@
 
 ## Integer~type {#api-e6464852a41e557da275}
 
-源码：`src/stdlib/number/integer-types.el:13` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/number/integer-types.el#L13)
+源码：`src/stdlib/number/integer-types.el:17` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/number/integer-types.el#L17)
 
-精确的无界整数透明精化类型，定义为 `Number where { it % 1 == 0 }`，在过程式代码与形式化证明中均可使用。
+精确的无界整数透明精化类型，定义为 `Digital where { it % 1 == 0 }`，在过程式代码与形式化证明中均可使用。
 
 ```el-signature
-export let Integer: type = Number where { it % 1 == 0 }
+export let Integer: type = Digital where { it % 1 == 0 }
 ```
 
 **类型**：[`type`](../../../../reference/language/types.md)
@@ -27,7 +27,7 @@ export let Integer: type = Number where { it % 1 == 0 }
 ### 示例：用法
 
 ```el
-let value: Integer = Integer(-12)
+let value: Integer = -12
 let positive: PositiveInteger = 3
 ```
 
@@ -35,7 +35,7 @@ let positive: PositiveInteger = 3
 
 ## Natural~type {#api-463502a3ebd53d95a880}
 
-源码：`src/stdlib/number/integer-types.el:21` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/number/integer-types.el#L21)
+源码：`src/stdlib/number/integer-types.el:24` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/number/integer-types.el#L24)
 
 精确的非负无界整数（自然数）透明精化类型，定义为 `Integer where { it >= 0 }`，与 `UnsignedInteger` 指代同一声明。
 
@@ -48,12 +48,12 @@ export let Natural: type = Integer where { it >= 0 }
 ### 示例：用法
 
 ```el
-let count: Natural = Natural(12)
+let count: Natural = 12
 ```
 
 ## Positive {#api-e86e2d2f721c8b8b5c25}
 
-源码：`src/stdlib/number/integer-types.el:29` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/number/integer-types.el#L29)
+源码：`src/stdlib/number/integer-types.el:31` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/number/integer-types.el#L31)
 
 精确的正数透明精化类型，定义为 `Number where { it > 0 }`。
 
@@ -71,7 +71,7 @@ let scale: Positive = 0.5
 
 ## PositiveInteger {#api-5985f4087d6c9dc406e8}
 
-源码：`src/stdlib/number/integer-types.el:37` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/number/integer-types.el#L37)
+源码：`src/stdlib/number/integer-types.el:38` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/number/integer-types.el#L38)
 
 精确的正整数透明精化类型，定义为 `Integer where { it > 0 }`。
 

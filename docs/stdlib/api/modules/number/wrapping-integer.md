@@ -12,14 +12,14 @@
 
 ## WrappingInteger {#api-7e1905617a66a765e2ab}
 
-源码：`src/stdlib/number/wrapping-integer.el:44` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/number/wrapping-integer.el#L44)
+源码：`src/stdlib/number/wrapping-integer.el:41` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/number/wrapping-integer.el#L41)
 
 创建按整数周期、起点与步长进行模环绕的精确整数 Number 类型。
 有效值为 `[origin, origin + period)` 内形如 `origin + k * step` 的整数。
 直接构造要求输入在合法网格与区间内；算术运算结果与 `wrap` 会环绕回区间内。
 
 ```el-signature
-export fn WrappingInteger(period, origin = 0, step = 1): type
+export fn WrappingInteger<period, origin = 0, step = 1>: type
 ```
 
 **返回类型**：[`type`](../../../../reference/language/types.md)
@@ -43,7 +43,7 @@ let Clock = WrappingInteger<period: 12, origin: 1>
 let hour: Clock = 11
 console.stdout.writeLine(hour + 3)
 ```
-预期标准输出：
+
 ```text
 2
 ```

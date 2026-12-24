@@ -14,7 +14,7 @@
 
 ## sum~all {#api-d58fd8966d5de0726a4a}
 
-源码：`src/stdlib/numerical-computing/reductions.el:46` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/reductions.el#L46)
+源码：`src/stdlib/numerical-computing/reductions.el:45` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/reductions.el#L45)
 
 对张量的全部元素求和；空张量返回加法单位元 0。
 
@@ -39,7 +39,7 @@ let total = sum(@(1, 2; 3, 4))
 
 ## sum~axis {#api-da20ccaa7740d44e7fec}
 
-源码：`src/stdlib/numerical-computing/reductions.el:61` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/reductions.el#L61)
+源码：`src/stdlib/numerical-computing/reductions.el:59` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/reductions.el#L59)
 
 沿指定轴求和，并将该轴长度保留为 1。
 
@@ -65,7 +65,7 @@ let totals = sum(@(1, 2; 3, 4), 0)
 
 ## mean~all {#api-1b092a7a4f6058d36233}
 
-源码：`src/stdlib/numerical-computing/reductions.el:75` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/reductions.el#L75)
+源码：`src/stdlib/numerical-computing/reductions.el:72` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/reductions.el#L72)
 
 对张量全部元素求算术平均值。
 
@@ -93,7 +93,7 @@ let average = mean(@(1, 2; 3, 4))
 
 ## mean~axis {#api-f52f0b1491a320de2f06}
 
-源码：`src/stdlib/numerical-computing/reductions.el:92` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/reductions.el#L92)
+源码：`src/stdlib/numerical-computing/reductions.el:88` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/reductions.el#L88)
 
 沿指定轴求算术平均值，并将该轴长度保留为 1。
 

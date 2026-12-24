@@ -12,7 +12,7 @@
 
 ## PointerAction {#api-a61d955537e86b5f40ae}
 
-源码：`src/stdlib/desktop-automation/pointer-policy.el:22` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/desktop-automation/pointer-policy.el#L22)
+源码：`src/stdlib/desktop-automation/pointer-policy.el:21` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/desktop-automation/pointer-policy.el#L21)
 
 供指针时序策略区分移动、点击与拖动。
 
@@ -29,7 +29,7 @@ let action = PointerAction.Move
 
 ## ClickInterval {#api-27d83d30d2423e7404dd}
 
-源码：`src/stdlib/desktop-automation/pointer-policy.el:32` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/desktop-automation/pointer-policy.el#L32)
+源码：`src/stdlib/desktop-automation/pointer-policy.el:30` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/desktop-automation/pointer-policy.el#L30)
 
 重复点击之间的固定时长，或包含两个端点的固定时长范围。
 
@@ -48,7 +48,7 @@ console.stdout.writeLine(interval.sample())
 
 ## PointerPolicy {#api-f4b54965ade23fdf2071}
 
-源码：`src/stdlib/desktop-automation/pointer-policy.el:68` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/desktop-automation/pointer-policy.el#L68)
+源码：`src/stdlib/desktop-automation/pointer-policy.el:65` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/desktop-automation/pointer-policy.el#L65)
 
 可复用的指针时序。省略 duration 时立即移动；提供 duration 时按 curve 插值。
 curve 的结果须有限、单调不减且处于 0..1。
@@ -69,7 +69,7 @@ console.stdout.writeLine(policy.duration(DesktopPoint(0, 0), DesktopPoint(6, 8),
 
 ## pointerPolicies {#api-84826ca8eb03ad68a47a}
 
-源码：`src/stdlib/desktop-automation/pointer-policy.el:114` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/desktop-automation/pointer-policy.el#L114)
+源码：`src/stdlib/desktop-automation/pointer-policy.el:110` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/desktop-automation/pointer-policy.el#L110)
 
 natural 用自然缓动；immediate 不插入等待，直接到位。
 
@@ -89,7 +89,7 @@ console.stdout.writeLine(pointerPolicies.immediate.isImmediate)
 
 ## currentInputPolicy {#api-149df0acfd73c1c35b8c}
 
-源码：`src/stdlib/desktop-automation/pointer-policy.el:125` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/desktop-automation/pointer-policy.el#L125)
+源码：`src/stdlib/desktop-automation/pointer-policy.el:120` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/desktop-automation/pointer-policy.el#L120)
 
 返回当前逻辑任务使用的指针策略。没有覆盖时返回平滑移动的默认策略。
 
@@ -108,7 +108,7 @@ console.stdout.writeLine(currentInputPolicy().isImmediate)
 
 ## withInputPolicy {#api-00b770e4cf45861efc24}
 
-源码：`src/stdlib/desktop-automation/pointer-policy.el:138` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/desktop-automation/pointer-policy.el#L138)
+源码：`src/stdlib/desktop-automation/pointer-policy.el:132` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/desktop-automation/pointer-policy.el#L132)
 
 在 work 的逻辑任务作用域内安装策略；返回或异常展开后恢复原策略。
 

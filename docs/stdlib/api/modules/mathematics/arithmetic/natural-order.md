@@ -12,7 +12,7 @@
 
 ## Le {#api-67278193356d441cf5be}
 
-源码：`src/stdlib/mathematics/arithmetic/natural-order.el:27` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/arithmetic/natural-order.el#L27)
+源码：`src/stdlib/mathematics/arithmetic/natural-order.el:26` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/arithmetic/natural-order.el#L26)
 
 表示左端加上某个自然数后等于右端。
 
@@ -32,7 +32,7 @@ fn keep(a: Natural, b: Natural, h: Le(a, b)): Le(a, b) => h
 
 ## nat_arithmetic_refutation_rules {#api-ce27618fbeea48da1be5}
 
-源码：`src/stdlib/mathematics/arithmetic/natural-order.el:345` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/arithmetic/natural-order.el#L345)
+源码：`src/stdlib/mathematics/arithmetic/natural-order.el:343` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/arithmetic/natural-order.el#L343)
 
 提供自然数偏移规则和消去严格自环的定律，用于显式 `arith [nat_arithmetic_refutation_rules()]`。
 
@@ -54,7 +54,7 @@ fn refuteStrictSelfBound(a: Natural, strict: a < a): False => prove {
 
 ## nat_arithmetic_equality_rules {#api-3123fce2425782ec6940}
 
-源码：`src/stdlib/mathematics/arithmetic/natural-order.el:368` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/arithmetic/natural-order.el#L368)
+源码：`src/stdlib/mathematics/arithmetic/natural-order.el:365` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/arithmetic/natural-order.el#L365)
 
 在自然数偏移定律组中加入反身律和反对称律，供 `arith` 使用等式前提和推出等式目标。
 
@@ -76,7 +76,7 @@ fn refuteOrderCycle((a, b): Natural, equal: Eq(Natural, a, b), strict: b < a): F
 
 ## nat_affine_rules {#api-3a4c500501599895b948}
 
-源码：`src/stdlib/mathematics/arithmetic/natural-order.el:589` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/arithmetic/natural-order.el#L589)
+源码：`src/stdlib/mathematics/arithmetic/natural-order.el:585` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/arithmetic/natural-order.el#L585)
 
 为 arith 提供偏移、等式、加法正规化、非负性和反向严格界消去定律。
 
@@ -98,7 +98,7 @@ fn first_bound((x, y, n): Natural, h: Le(add(x, y), n)): Le(x, n) => prove {
 
 ## nat_arithmetic_rules {#api-2448c87e5840d363d406}
 
-源码：`src/stdlib/mathematics/arithmetic/natural-order.el:630` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/arithmetic/natural-order.el#L630)
+源码：`src/stdlib/mathematics/arithmetic/natural-order.el:625` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/arithmetic/natural-order.el#L625)
 
 为裸 `arith` 提供偏移、等式和多变量加法。要同时使用乘法、截断减法和除余，改从 natural-affine.el 导入同名定律组。
 

@@ -13,7 +13,7 @@
 
 ## TableRule {#api-59ef583f88344d472ae5}
 
-源码：`src/stdlib/logic/table.el:27` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/table.el#L27)
+源码：`src/stdlib/logic/table.el:26` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/table.el#L26)
 
 有限活动域上的规则，包含头部、正向条件和可选的否定条件。
 

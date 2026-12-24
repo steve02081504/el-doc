@@ -13,7 +13,7 @@
 
 ## wikiDigestText {#api-ff9a9f0e060d22ec222b}
 
-源码：`src/stdlib/tools/wiki/digest.el:16` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/digest.el#L16)
+源码：`src/stdlib/tools/wiki/digest.el:17` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/digest.el#L17)
 
 计算文本的基数原生十六进制摘要。
 
@@ -35,10 +35,10 @@ let digest = wikiDigestText("hello wiki")
 
 源码：`src/stdlib/tools/wiki/digest.el:30` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/digest.el#L30)
 
-计算原始存储单元序列的基数原生十六进制摘要。
+计算原始存储单元序列或缓冲区的基数原生十六进制摘要。
 
 ```el-signature
-export fn wikiDigestUnits(units: Number[]): Text
+export fn wikiDigestUnits(units: Buffer | BufferSlice | Number[]): Text
 ```
 
 **返回类型**：[`Text`](../../text/text.md#api-6116e54b075df026a90a)
@@ -53,7 +53,7 @@ let digest = wikiDigestUnits(@[1, 2, 3])
 
 ## wikiDigestHexLength {#api-ad98decdaf0fb38d94ba}
 
-源码：`src/stdlib/tools/wiki/digest.el:46` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/digest.el#L46)
+源码：`src/stdlib/tools/wiki/digest.el:49` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/digest.el#L49)
 
 返回当前目标上 `wikiDigestText` / `wikiDigestUnits` 产生的十六进制摘要长度。
 

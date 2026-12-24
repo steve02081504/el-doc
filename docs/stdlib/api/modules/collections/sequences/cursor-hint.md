@@ -12,7 +12,7 @@
 
 ## cursorRemainingHint {#api-b6ea34edfe944e4c9981}
 
-源码：`src/stdlib/collections/sequences/cursor-hint.el:14` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sequences/cursor-hint.el#L14)
+源码：`src/stdlib/collections/sequences/cursor-hint.el:13` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sequences/cursor-hint.el#L13)
 
 查询普通游标的可选提示。旧游标没有该成员时视为未知，不调用 next。
 

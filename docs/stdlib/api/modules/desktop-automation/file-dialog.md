@@ -12,7 +12,7 @@
 
 ## chooseDesktopPaths {#api-bbbfd14284ae6b25746f}
 
-源码：`src/stdlib/desktop-automation/file-dialog.el:27` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/desktop-automation/file-dialog.el#L27)
+源码：`src/stdlib/desktop-automation/file-dialog.el:26` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/desktop-automation/file-dialog.el#L26)
 
 返回用户选定的本机绝对路径。取消返回空数组，保存只选择路径。
 multiple 适用于打开文件。

@@ -12,7 +12,7 @@
 
 ## one {#api-ce3dd1134717aa952f89}
 
-源码：`src/stdlib/units/builtins.el:18` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/builtins.el#L18)
+源码：`src/stdlib/units/builtins.el:17` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/builtins.el#L17)
 
 无量纲单位一。
 
@@ -31,7 +31,7 @@ let quantity = 1 * one
 
 ## metre {#api-b32408cdaf0a7e358c90}
 
-源码：`src/stdlib/units/builtins.el:28` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/builtins.el#L28)
+源码：`src/stdlib/units/builtins.el:26` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/builtins.el#L26)
 
 长度的国际单位制基本单位，符号 m。
 
@@ -50,7 +50,7 @@ let quantity = 1metre
 
 ## centimetre {#api-3080aef0789598381951}
 
-源码：`src/stdlib/units/builtins.el:38` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/builtins.el#L38)
+源码：`src/stdlib/units/builtins.el:35` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/builtins.el#L35)
 
 长度单位厘米，等于百分之一米。
 
@@ -69,7 +69,7 @@ let quantity = 1centimetre
 
 ## millimetre {#api-4b19c340cc1b67ebcadb}
 
-源码：`src/stdlib/units/builtins.el:48` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/builtins.el#L48)
+源码：`src/stdlib/units/builtins.el:44` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/builtins.el#L44)
 
 长度单位毫米，等于千分之一米。
 
@@ -88,7 +88,7 @@ let quantity = 1 * millimetre
 
 ## kilometre {#api-5655325fb10d72db67cc}
 
-源码：`src/stdlib/units/builtins.el:58` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/builtins.el#L58)
+源码：`src/stdlib/units/builtins.el:53` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/builtins.el#L53)
 
 长度单位千米，等于一千米。
 
@@ -107,7 +107,7 @@ let quantity = 1kilometre
 
 ## inch {#api-8cc1487a3290a95a0fc6}
 
-源码：`src/stdlib/units/builtins.el:68` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/builtins.el#L68)
+源码：`src/stdlib/units/builtins.el:62` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/builtins.el#L62)
 
 国际英寸，精确等于 0.0254 米。
 
@@ -126,7 +126,7 @@ let quantity = 1 * inch
 
 ## foot {#api-00386fa0826510dcb30d}
 
-源码：`src/stdlib/units/builtins.el:78` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/builtins.el#L78)
+源码：`src/stdlib/units/builtins.el:71` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/builtins.el#L71)
 
 国际英尺，精确等于 12 英寸。
 
@@ -145,7 +145,7 @@ let quantity = 1 * foot
 
 ## second {#api-230fcff883b7bd288a08}
 
-源码：`src/stdlib/units/builtins.el:88` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/builtins.el#L88)
+源码：`src/stdlib/units/builtins.el:80` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/builtins.el#L80)
 
 时间的国际单位制基本单位，符号 s。
 
@@ -164,7 +164,7 @@ let quantity = 1second
 
 ## nanosecond {#api-df0c7cdcde04e6f397c6}
 
-源码：`src/stdlib/units/builtins.el:98` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/builtins.el#L98)
+源码：`src/stdlib/units/builtins.el:89` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/builtins.el#L89)
 
 时间单位纳秒，等于十亿分之一秒。
 
@@ -183,7 +183,7 @@ let quantity = 1 * nanosecond
 
 ## microsecond {#api-b78bdf085d79f1afe5e7}
 
-源码：`src/stdlib/units/builtins.el:108` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/builtins.el#L108)
+源码：`src/stdlib/units/builtins.el:98` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/builtins.el#L98)
 
 时间单位微秒，等于百万分之一秒。
 
@@ -202,7 +202,7 @@ let quantity = 1 * microsecond
 
 ## millisecond {#api-7692226990c917ffa974}
 
-源码：`src/stdlib/units/builtins.el:118` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/builtins.el#L118)
+源码：`src/stdlib/units/builtins.el:107` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/builtins.el#L107)
 
 时间单位毫秒，等于千分之一秒。
 
@@ -221,7 +221,7 @@ let quantity = 1 * millisecond
 
 ## minute {#api-4c969db3b42489227a34}
 
-源码：`src/stdlib/units/builtins.el:128` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/builtins.el#L128)
+源码：`src/stdlib/units/builtins.el:116` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/builtins.el#L116)
 
 时间单位分，等于 60 秒。
 
@@ -240,7 +240,7 @@ let quantity = 1 * minute
 
 ## hour {#api-cfb3480341fa6cdcab1c}
 
-源码：`src/stdlib/units/builtins.el:138` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/builtins.el#L138)
+源码：`src/stdlib/units/builtins.el:125` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/builtins.el#L125)
 
 时间单位小时，等于 3600 秒。
 
@@ -259,7 +259,7 @@ let quantity = 1hour
 
 ## day {#api-b75d19dff7243069061d}
 
-源码：`src/stdlib/units/builtins.el:148` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/builtins.el#L148)
+源码：`src/stdlib/units/builtins.el:134` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/builtins.el#L134)
 
 时间单位日，等于 86400 秒。
 
@@ -278,7 +278,7 @@ let quantity = 1 * day
 
 ## kilogram {#api-f2ac2d0de5ca0ce0dc2d}
 
-源码：`src/stdlib/units/builtins.el:158` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/builtins.el#L158)
+源码：`src/stdlib/units/builtins.el:143` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/builtins.el#L143)
 
 质量的国际单位制基本单位，符号 kg。
 
@@ -297,7 +297,7 @@ let quantity = 1kilogram
 
 ## gram {#api-0155cadf76b765a93fe9}
 
-源码：`src/stdlib/units/builtins.el:168` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/builtins.el#L168)
+源码：`src/stdlib/units/builtins.el:152` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/builtins.el#L152)
 
 质量单位克，等于千分之一千克。
 
@@ -316,7 +316,7 @@ let quantity = 1 * gram
 
 ## byte {#api-dac96bd726aa5b725ea0}
 
-源码：`src/stdlib/units/builtins.el:178` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/builtins.el#L178)
+源码：`src/stdlib/units/builtins.el:161` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/builtins.el#L161)
 
 文件和协议使用的字节单位，表示固定的八位组。
 
@@ -335,7 +335,7 @@ let quantity = 1 * byte
 
 ## kibibyte {#api-3b63c493276fc8f4fabd}
 
-源码：`src/stdlib/units/builtins.el:188` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/builtins.el#L188)
+源码：`src/stdlib/units/builtins.el:170` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/builtins.el#L170)
 
 二进制千字节，等于 1024 字节。
 
@@ -354,7 +354,7 @@ let quantity = 1 * kibibyte
 
 ## mebibyte {#api-42314e3c67dace9f9fe3}
 
-源码：`src/stdlib/units/builtins.el:198` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/builtins.el#L198)
+源码：`src/stdlib/units/builtins.el:179` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/builtins.el#L179)
 
 二进制兆字节，等于 1048576 字节。
 
@@ -373,7 +373,7 @@ let quantity = 1 * mebibyte
 
 ## gibibyte {#api-55d2ac2d34ab1f19964c}
 
-源码：`src/stdlib/units/builtins.el:208` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/builtins.el#L208)
+源码：`src/stdlib/units/builtins.el:188` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/builtins.el#L188)
 
 二进制吉字节，等于 1073741824 字节。
 
@@ -392,7 +392,7 @@ let quantity = 1 * gibibyte
 
 ## tebibyte {#api-0a361fa152fec4d5c988}
 
-源码：`src/stdlib/units/builtins.el:218` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/builtins.el#L218)
+源码：`src/stdlib/units/builtins.el:197` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/builtins.el#L197)
 
 二进制容量单位 TiB，精确等于 1024 GiB。
 
@@ -410,7 +410,7 @@ let bytes = tebibyte.ratioTo(byte)
 
 ## pebibyte {#api-a7969d82566c5f5d72af}
 
-源码：`src/stdlib/units/builtins.el:228` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/builtins.el#L228)
+源码：`src/stdlib/units/builtins.el:206` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/builtins.el#L206)
 
 二进制容量单位 PiB，精确等于 1024 TiB。
 
@@ -428,7 +428,7 @@ let bytes = pebibyte.ratioTo(byte)
 
 ## exbibyte {#api-a3aced9bf128a31504bb}
 
-源码：`src/stdlib/units/builtins.el:238` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/builtins.el#L238)
+源码：`src/stdlib/units/builtins.el:215` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/builtins.el#L215)
 
 二进制容量单位 EiB，精确等于 1024 PiB。
 
@@ -446,7 +446,7 @@ let bytes = exbibyte.ratioTo(byte)
 
 ## kelvinDifference {#api-366de44f588e53ad7f13}
 
-源码：`src/stdlib/units/builtins.el:248` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/builtins.el#L248)
+源码：`src/stdlib/units/builtins.el:224` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/builtins.el#L224)
 
 温差单位开尔文，不表示绝对温度坐标。
 
@@ -465,7 +465,7 @@ let quantity = 1 * kelvinDifference
 
 ## ampere {#api-db3b9a4f750733941c6c}
 
-源码：`src/stdlib/units/builtins.el:258` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/builtins.el#L258)
+源码：`src/stdlib/units/builtins.el:233` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/builtins.el#L233)
 
 电流的国际单位制基本单位，符号 A。
 
@@ -484,7 +484,7 @@ let quantity = 1ampere
 
 ## mole {#api-8f71df0717e044ed6fc1}
 
-源码：`src/stdlib/units/builtins.el:268` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/builtins.el#L268)
+源码：`src/stdlib/units/builtins.el:242` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/builtins.el#L242)
 
 物质的量的国际单位制基本单位摩尔。
 
@@ -503,7 +503,7 @@ let quantity = 1 * mole
 
 ## candela {#api-544922f57082602df48d}
 
-源码：`src/stdlib/units/builtins.el:278` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/builtins.el#L278)
+源码：`src/stdlib/units/builtins.el:251` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/builtins.el#L251)
 
 发光强度的国际单位制基本单位坎德拉。
 

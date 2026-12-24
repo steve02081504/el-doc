@@ -12,7 +12,7 @@
 
 ## nat_arithmetic_rules {#api-6f8677804bdfb5965762}
 
-源码：`src/stdlib/mathematics/arithmetic/natural-affine.el:31` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/arithmetic/natural-affine.el#L31)
+源码：`src/stdlib/mathematics/arithmetic/natural-affine.el:30` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/arithmetic/natural-affine.el#L30)
 
 从此模块导入并启用 naturalOrderNotation 后，裸 arith 使用完整的离散定律组。
 

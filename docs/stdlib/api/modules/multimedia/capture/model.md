@@ -11,7 +11,7 @@
 
 ## 音视频捕获模型 {#api-318c16b07ac1855df25d}
 
-源码：`src/stdlib/multimedia/capture/model.el:11` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/capture/model.el#L11)
+源码：`src/stdlib/multimedia/capture/model.el:12` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/capture/model.el#L12)
 
 定义采集设备、音频格式以及供音频输入输出共用的 PCM 缓冲区。
 
@@ -34,7 +34,7 @@ let mode = CameraOptions(640, 480, 30, 1)
 
 ## AudioFormat {#api-36f185417f0702feae38}
 
-源码：`src/stdlib/multimedia/capture/model.el:90` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/capture/model.el#L90)
+源码：`src/stdlib/multimedia/capture/model.el:89` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/capture/model.el#L89)
 
 声明整数 PCM16 音频的采样率和声道数，并提供每帧字节数。
 
@@ -56,7 +56,7 @@ let format = AudioFormat(48000, 2)
 
 ## PcmAudio {#api-cb1ec5de04201d03778d}
 
-源码：`src/stdlib/multimedia/capture/model.el:141` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/capture/model.el#L141)
+源码：`src/stdlib/multimedia/capture/model.el:139` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/capture/model.el#L139)
 
 拥有交错有符号 PCM16 小端样本的共享缓冲区，可按帧和声道读取或写入。
 
@@ -81,7 +81,7 @@ audio.setSample(0, 0, 12000)
 
 ## PcmAudio.sample {#api-8a550e9ca9ac7d948cde}
 
-源码：`src/stdlib/multimedia/capture/model.el:175` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/capture/model.el#L175)
+源码：`src/stdlib/multimedia/capture/model.el:172` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/capture/model.el#L172)
 
 读取指定帧和声道的有符号 PCM16 整数样本。
 
@@ -105,7 +105,7 @@ let value = audio.sample(0)
 
 ## PcmAudio.setSample {#api-5d599038539e68d30f37}
 
-源码：`src/stdlib/multimedia/capture/model.el:194` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/capture/model.el#L194)
+源码：`src/stdlib/multimedia/capture/model.el:190` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/capture/model.el#L190)
 
 设置指定帧和声道的有符号 PCM16 整数样本。
 

@@ -17,7 +17,7 @@
 打开标准 XLSX 工作簿。工作表按需解压；共享字符串索引按预算使用内存和私有临时文件。
 
 ```el-signature
-export fn openXLSXRows(path: Text, options: XlsxReadOptions = XlsxReadOptions()): XlsxRowReader
+export fn openXLSXRows(path, options: XlsxReadOptions = XlsxReadOptions()): XlsxRowReader
 ```
 
 **返回类型**：[`XlsxRowReader`](../../types.md#api-c7d2cc5410b30868f14e)

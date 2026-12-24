@@ -12,7 +12,7 @@
 
 ## enumerate {#api-b0470098b0916d891bc1}
 
-源码：`src/stdlib/collections/sequences/enumerate.el:77` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sequences/enumerate.el#L77)
+源码：`src/stdlib/collections/sequences/enumerate.el:70` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sequences/enumerate.el#L70)
 
 惰性包装迭代源，为每个产出元素配上从零开始的下标。
 
@@ -31,6 +31,5 @@ import { enumerate } from "el:collections/sequences/enumerate.el"
 let entries = enumerate(@["a", "b"])
 for (let {index, value} in entries) { let pair = @[index, value] }
 ```
-预期结果：迭代依次产生 index 为 0、1 的记录。
 
 **返回值**：惰性可迭代包装器。

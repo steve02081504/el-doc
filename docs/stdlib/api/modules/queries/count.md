@@ -12,7 +12,7 @@
 
 ## count {#api-b010bd01efcf6b524a8b}
 
-源码：`src/stdlib/queries/count.el:15` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/queries/count.el#L15)
+源码：`src/stdlib/queries/count.el:14` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/queries/count.el#L14)
 
 返回行集合中的行数，包括字段值为 nil 的行。
 

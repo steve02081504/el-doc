@@ -12,7 +12,7 @@
 
 ## assign {#api-7df99f92d8ed036a4e2a}
 
-源码：`src/stdlib/language/contracts.el:16` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/language/contracts.el#L16)
+源码：`src/stdlib/language/contracts.el:15` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/language/contracts.el#L15)
 
 声明类型的赋值与所有权模式；这是编译器识别的属性声明，不是运行期函数。
 
@@ -30,7 +30,7 @@ class Point { let x: Number = 0 }
 
 ## sync {#api-dedb92c7de9674b67da2}
 
-源码：`src/stdlib/language/contracts.el:33` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/language/contracts.el#L33)
+源码：`src/stdlib/language/contracts.el:31` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/language/contracts.el#L31)
 
 声明可调用值的同步合同；这是编译器识别的属性声明。
 
@@ -47,7 +47,7 @@ import { sync } from "el:language/contracts.el"
 
 ## logicalModel {#api-4c08eae56d43b160f0d7}
 
-源码：`src/stdlib/language/contracts.el:108` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/language/contracts.el#L108)
+源码：`src/stdlib/language/contracts.el:104` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/language/contracts.el#L104)
 
 声明类型的受检数学逻辑模型投影（K 层）；这是编译器识别的属性声明。
 
@@ -63,9 +63,9 @@ import { logicalModel } from "el:language/contracts.el"
 
 ## factRule {#api-d136c89442b06c3d5b68}
 
-源码：`src/stdlib/language/contracts.el:117` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/language/contracts.el#L117)
+源码：`src/stdlib/language/contracts.el:112` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/language/contracts.el#L112)
 
-声明带显式分层的受检事实推导规则；这是编译器识别的属性声明。
+用 .Logical、.Bridged 或 .Runtime 声明事实推导规则所属的层。
 
 ```el-signature
 export @builtin:qeth:attribute:fact:rule fn factRule()
@@ -76,12 +76,12 @@ export @builtin:qeth:attribute:fact:rule fn factRule()
 ```el
 import { factRule } from "el:language/contracts.el"
 import { FactLayer } from "el:language/representation-plan.el"
-let runtimeLayer = FactLayer.R
+let runtimeLayer: FactLayer = .Runtime
 ```
 
 ## representationPlan {#api-4e8a2d44e4b509166166}
 
-源码：`src/stdlib/language/contracts.el:125` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/language/contracts.el#L125)
+源码：`src/stdlib/language/contracts.el:119` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/language/contracts.el#L119)
 
 登记类型的库级表示规划提供者（KHAZ 固定协议）；这是编译器识别的属性声明。
 

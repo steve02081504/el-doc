@@ -12,7 +12,7 @@
 
 ## EodFormat {#api-b8d623f45ed4a2fff6dc}
 
-源码：`src/stdlib/formats/serialization/file-formats.el:62` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/serialization/file-formats.el#L62)
+源码：`src/stdlib/formats/serialization/file-formats.el:67` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/serialization/file-formats.el#L67)
 
 构造 EOD 数位文件读写器。可显式指定不超过目标基数的 radix。
 

@@ -12,14 +12,14 @@
 
 ## FibonacciHeap {#api-aa6dbe628137e8d81918}
 
-源码：`src/stdlib/collections/trees/fibonacci-heap.el:93` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/trees/fibonacci-heap.el#L93)
+源码：`src/stdlib/collections/trees/fibonacci-heap.el:92` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/trees/fibonacci-heap.el#L92)
 
 键按 < 排序，入堆后只能通过 decreaseKey 改变顺序。等键出堆顺序不保证。
 peek 和 pop 返回只读键值条目。空堆取值、增键、失效或异堆句柄抛出 RangeError。
 meld 清空来源堆并转移句柄。比较和复制期间不得重入修改参与操作的堆。
 
 ```el-signature
-export fn FibonacciHeap(key: type, value: type): type
+export fn FibonacciHeap<key: type, value: type>: type
 ```
 
 **返回类型**：[`type`](../../../../../reference/language/types.md)

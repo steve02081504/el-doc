@@ -12,7 +12,7 @@
 
 ## vf2_subgraph {#api-06e13f5f0cb828ce628c}
 
-源码：`src/stdlib/collections/graphs/subgraph.el:327` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/subgraph.el#L327)
+源码：`src/stdlib/collections/graphs/subgraph.el:326` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/subgraph.el#L326)
 
 用 VF2 的已匹配邻接和边界可行性剪枝找一个子图嵌入；返回按模式顶点编号索引的映射，无解为 nil。
 induced 为真时，两个已映射顶点间的所有边（包括重数及自环）必须完全一致。
@@ -40,7 +40,7 @@ console.stdout.writeLine(vf2_subgraph(path, 3, cycle, 3, induced: f) isnot nil_t
 
 ## vf2pp_subgraph {#api-9c17dbc9e270ee640faa}
 
-源码：`src/stdlib/collections/graphs/subgraph.el:343` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/subgraph.el#L343)
+源码：`src/stdlib/collections/graphs/subgraph.el:341` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/subgraph.el#L341)
 
 VF2++ 搜索策略的有向多重图适配：按颜色稀有度、广度层次、已排序邻边与度选点，并按颜色裁剪剩余邻接。
 

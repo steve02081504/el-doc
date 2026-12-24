@@ -16,7 +16,7 @@
 
 ## PkZipEntryReader {#api-6b8130c0780e41b5f774}
 
-源码：`src/stdlib/archives/pkzip.el:761` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/archives/pkzip.el#L761)
+源码：`src/stdlib/archives/pkzip.el:760` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/archives/pkzip.el#L760)
 
 从一个 PKZIP 条目的数据源读取未压缩字节。读到终点时核对声明大小，以及调用方提供的 CRC。
 
@@ -37,7 +37,7 @@ let rest = reader.read(2)
 
 ## PkZipEntryReader.remainingBytesHint {#api-41f507e16c15c2d85ffa}
 
-源码：`src/stdlib/archives/pkzip.el:800` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/archives/pkzip.el#L800)
+源码：`src/stdlib/archives/pkzip.el:798` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/archives/pkzip.el#L798)
 
 剩余未压缩八位字节数，不是剩余 read 调用次数。不会解压或验证内容。
 

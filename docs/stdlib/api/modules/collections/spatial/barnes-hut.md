@@ -19,7 +19,7 @@
 
 ## BarnesHutParticle {#api-2bf86ba4610ccbbebe5b}
 
-源码：`src/stdlib/collections/spatial/barnes-hut.el:18` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/spatial/barnes-hut.el#L18)
+源码：`src/stdlib/collections/spatial/barnes-hut.el:17` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/spatial/barnes-hut.el#L17)
 
 供三维近似遍历使用的不可变点与权重。权重必须为有限正数。
 
@@ -37,7 +37,7 @@ console.stdout.writeLine(particle.weight)
 
 ## BarnesHut3D {#api-b9f90a3fae375dff6c93}
 
-源码：`src/stdlib/collections/spatial/barnes-hut.el:69` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/spatial/barnes-hut.el#L69)
+源码：`src/stdlib/collections/spatial/barnes-hut.el:67` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/spatial/barnes-hut.el#L67)
 
 非周期三维点集快照。每格保存总权重和加权质心；用户提供实际相互作用。
 
@@ -59,7 +59,7 @@ tree.visitForParticle(0, 0, (point: Vec3, weight: Number, index: Number | nil_t)
 
 ## BarnesHut3D.count {#api-b46b8f68317fe2766053}
 
-源码：`src/stdlib/collections/spatial/barnes-hut.el:114` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/spatial/barnes-hut.el#L114)
+源码：`src/stdlib/collections/spatial/barnes-hut.el:111` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/spatial/barnes-hut.el#L111)
 
 返回快照中包含的粒子总数。
 
@@ -80,7 +80,7 @@ console.stdout.writeLine(tree.count)
 
 ## BarnesHut3D.bounds {#api-45617ff507c0776b28f2}
 
-源码：`src/stdlib/collections/spatial/barnes-hut.el:125` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/spatial/barnes-hut.el#L125)
+源码：`src/stdlib/collections/spatial/barnes-hut.el:121` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/spatial/barnes-hut.el#L121)
 
 返回全体粒子的轴对齐包围盒；空树时返回 `nil`。
 
@@ -101,7 +101,7 @@ console.stdout.writeLine(tree.bounds isnot nil_t)
 
 ## BarnesHut3D.visit {#api-cc6c5fd6ba944baa9c2d}
 
-源码：`src/stdlib/collections/spatial/barnes-hut.el:231` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/spatial/barnes-hut.el#L231)
+源码：`src/stdlib/collections/spatial/barnes-hut.el:226` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/spatial/barnes-hut.el#L226)
 
 尺度 / 质心距离小于 openness 才使用该格；0 禁用近似。
 回调的第三个参数是原粒子编号，格近似时为 nil。
@@ -125,7 +125,7 @@ tree.visit(origin, 0, (point: Vec3, weight: Number, index: Number | nil_t): nil_
 
 ## BarnesHut3D.visitForParticle {#api-e452d2c6a497153c2fb0}
 
-源码：`src/stdlib/collections/spatial/barnes-hut.el:247` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/spatial/barnes-hut.el#L247)
+源码：`src/stdlib/collections/spatial/barnes-hut.el:241` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/spatial/barnes-hut.el#L241)
 
 从粒子自身的位置遍历，不访问该编号，也不把它计入任何合并格。
 

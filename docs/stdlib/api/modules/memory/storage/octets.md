@@ -12,7 +12,7 @@
 
 ## octet_load {#api-d1b93be41d7f3c5e73cb}
 
-源码：`src/stdlib/memory/storage/octets.el:86` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/storage/octets.el#L86)
+源码：`src/stdlib/memory/storage/octets.el:83` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/storage/octets.el#L83)
 
 读取协议缓冲区中指定位置的八位组。
 

@@ -12,7 +12,7 @@
 
 ## lazy {#api-864acf7ffaa705bfbfc8}
 
-源码：`src/stdlib/collections/arrays/lazy.el:32` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/lazy.el#L32)
+源码：`src/stdlib/collections/arrays/lazy.el:31` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/lazy.el#L31)
 
 将数组形状的代码块转为惰性 Sequence；元素表达式在迭代请求时才求值。
 

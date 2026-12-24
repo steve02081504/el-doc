@@ -13,12 +13,12 @@
 
 ## consoleSnapshot {#api-910227c7fc3db0f2df0b}
 
-源码：`src/stdlib/console/inspection.el:39` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/inspection.el#L39)
+源码：`src/stdlib/console/inspection.el:41` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/inspection.el#L41)
 
 在给定节点、深度、字段及字节预算内观察值并生成展示快照。
 
 ```el-signature
-export fn consoleSnapshot(borrow value, maxNodes: Integer = Integer(256), maxDepth: Integer = Integer(8), maxFields: Integer = Integer(1024), maxBytes: Integer = Integer(65536)): ConsoleValueSnapshot
+export fn consoleSnapshot(borrow value, maxNodes: Integer = Integer(256), maxDepth: Integer = Integer(8), maxFields: Integer = Integer(1024), maxBytes: Integer = Integer(defaultSnapshotBytes())): ConsoleValueSnapshot
 ```
 
 **返回类型**：[`ConsoleValueSnapshot`](../../types.md#api-e7de35ba94b9edf48d4d)

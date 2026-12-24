@@ -12,7 +12,7 @@
 
 ## RangeArgminSparseTable {#api-c71fa8fe2f844daa33ce}
 
-源码：`src/stdlib/collections/arrays/sparse-argmin.el:18` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/sparse-argmin.el#L18)
+源码：`src/stdlib/collections/arrays/sparse-argmin.el:17` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/sparse-argmin.el#L17)
 
 从固定数值数组建立区间 argmin 稀疏表。
 

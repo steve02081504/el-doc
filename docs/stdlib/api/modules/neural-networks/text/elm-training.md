@@ -12,7 +12,7 @@
 
 ## ElmTrainingOptions {#api-a1442d0c0bb18ab48cf3}
 
-源码：`src/stdlib/neural-networks/text/elm-training.el:25` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/text/elm-training.el#L25)
+源码：`src/stdlib/neural-networks/text/elm-training.el:24` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/text/elm-training.el#L24)
 
 设置 ELM 训练的候选提案数、可选步长、随机种子与词表额度；不指定基础词表额度时不刷新词表。
 
@@ -30,7 +30,7 @@ console.stdout.writeLine(options.proposals)
 
 ## elmEvaluate {#api-a9e1f3d5ec48e670605d}
 
-源码：`src/stdlib/neural-networks/text/elm-training.el:149` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/text/elm-training.el#L149)
+源码：`src/stdlib/neural-networks/text/elm-training.el:147` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/text/elm-training.el#L147)
 
 像独立的来源归档那样，用全新的自适应会话评估每条原始地址单元记录。
 编码单元按实际 codec 载荷计数。
@@ -53,7 +53,7 @@ console.stdout.writeLine(score.inputUnits)
 
 ## elmRankModels {#api-15f3f84092ae78571b4b}
 
-源码：`src/stdlib/neural-networks/text/elm-training.el:200` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/text/elm-training.el#L200)
+源码：`src/stdlib/neural-networks/text/elm-training.el:197` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/text/elm-training.el#L197)
 
 在同一份留出集上按编码载荷、估算码长依次排名，保留前三个不同模型。
 调用方在训练语料更新时传入 corpusChanged。词表变更也会开始新一轮排名。
@@ -78,7 +78,7 @@ console.stdout.writeLine(ranked.count)
 
 ## elmInitialize {#api-09c04b7152455a6dc29c}
 
-源码：`src/stdlib/neural-networks/text/elm-training.el:255` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/text/elm-training.el#L255)
+源码：`src/stdlib/neural-networks/text/elm-training.el:251` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/text/elm-training.el#L251)
 
 用于拟合的可复现非零初始化。
 未拟合的 codec 可以独立选择零参数，用于冷启动通信。
@@ -100,7 +100,7 @@ console.stdout.writeLine(parameters.embedding().count)
 
 ## elmTrain {#api-c6e3a30cf8a119cbbe36}
 
-源码：`src/stdlib/neural-networks/text/elm-training.el:354` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/text/elm-training.el#L354)
+源码：`src/stdlib/neural-networks/text/elm-training.el:349` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/text/elm-training.el#L349)
 
 拟合精确量化推断模型。
 交替使用联合与单独扰动，使训练能离开零模型并精化参数。
@@ -128,7 +128,7 @@ console.stdout.writeLine(fit.trainedHeldOut.inputUnits)
 
 ## elmTrainStages {#api-86b0bd655e337c135d54}
 
-源码：`src/stdlib/neural-networks/text/elm-training.el:385` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/text/elm-training.el#L385)
+源码：`src/stdlib/neural-networks/text/elm-training.el:379` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/text/elm-training.el#L379)
 
 按调用方给出的顺序接受前置层。
 每一层从前一层的权重开始，并在自己独立的记录上为提议评分。

@@ -13,7 +13,7 @@ Pattern 构造的匹配器优先使用模式搜索；普通文本按所选模式
 
 ## DesktopTextMode {#api-ac2424060216790bfd27}
 
-源码：`src/stdlib/desktop-automation/text-match.el:14` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/desktop-automation/text-match.el#L14)
+源码：`src/stdlib/desktop-automation/text-match.el:13` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/desktop-automation/text-match.el#L13)
 
 选择普通文本比较方式：完整相等、前缀或子串包含。
 
@@ -29,7 +29,7 @@ let mode = DesktopTextMode.Contains
 
 ## DesktopTextMatch {#api-fe2facf317ab6ced099f}
 
-源码：`src/stdlib/desktop-automation/text-match.el:24` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/desktop-automation/text-match.el#L24)
+源码：`src/stdlib/desktop-automation/text-match.el:22` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/desktop-automation/text-match.el#L22)
 
 封装窗口文本条件。文本构造器使用精确/前缀/包含比较；Pattern 构造器在目标文本中查找模式。
 

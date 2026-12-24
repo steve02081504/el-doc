@@ -12,7 +12,7 @@
 
 ## acceleration {#api-9d7415d27b0457c5abb2}
 
-源码：`src/stdlib/physics/mechanics.el:33` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/physics/mechanics.el#L33)
+源码：`src/stdlib/physics/mechanics.el:32` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/physics/mechanics.el#L32)
 
 根据力和质量计算加速度。
 
@@ -41,7 +41,7 @@ let result = acceleration(10newton, 2kilogram)
 
 ## constantForceImpulse~timeDiff {#api-89e259cacb466ab822f4}
 
-源码：`src/stdlib/physics/mechanics.el:58` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/physics/mechanics.el#L58)
+源码：`src/stdlib/physics/mechanics.el:56` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/physics/mechanics.el#L56)
 
 用时间差计算恒力产生的冲量。
 
@@ -69,7 +69,7 @@ let result = constantForceImpulse(3newton, TimeDiff())
 
 ## constantForceImpulse~quantity {#api-d5b5a225382b9ba19b7a}
 
-源码：`src/stdlib/physics/mechanics.el:72` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/physics/mechanics.el#L72)
+源码：`src/stdlib/physics/mechanics.el:69` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/physics/mechanics.el#L69)
 
 用时间量计算恒力产生的冲量。
 

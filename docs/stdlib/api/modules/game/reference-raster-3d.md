@@ -12,7 +12,7 @@
 
 ## Camera3D {#api-1639f5b40c14f3432cab}
 
-源码：`src/stdlib/game/reference-raster-3d.el:45` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/reference-raster-3d.el#L45)
+源码：`src/stdlib/game/reference-raster-3d.el:44` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/reference-raster-3d.el#L44)
 
 相机局部 −Z 朝前，+Y 朝上。垂直视场角以弧度表示。
 

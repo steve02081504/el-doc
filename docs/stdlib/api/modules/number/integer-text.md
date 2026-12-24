@@ -14,7 +14,7 @@
 
 ## parse_integer~decimal {#api-c06d67ac4215f21403f4}
 
-源码：`src/stdlib/number/integer-text.el:67` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/number/integer-text.el#L67)
+源码：`src/stdlib/number/integer-text.el:68` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/number/integer-text.el#L68)
 
 将十进制文本解析为大整数；支持符号和数字分隔符，非法或空文本触发数值诊断。
 

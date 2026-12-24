@@ -12,7 +12,7 @@
 
 ## VirtualTableView {#api-ea6b42054fe4ffa351d7}
 
-源码：`src/stdlib/user-interface/virtual-table-view.el:56` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/virtual-table-view.el#L56)
+源码：`src/stdlib/user-interface/virtual-table-view.el:55` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/virtual-table-view.el#L55)
 
 可挂载且尺寸显式的表格。
 每个可见行与单元格只有一个定义；预取只创建数据页。

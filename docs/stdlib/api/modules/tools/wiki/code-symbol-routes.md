@@ -8,4 +8,4 @@
 
 源码：`src/stdlib/tools/wiki/code-symbol-routes.el:1` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/code-symbol-routes.el#L1)
 
-解析打包在附件清单中的 TSV 路由表，将标准模块符号与语言关键词映射到可见参考页面。
+解析打包在附件清单中的 TSV 路由表，将标准模块符号与语言关键词分别索引并映射到可见参考页面。

@@ -12,12 +12,12 @@
 
 ## NativeComputeFloat {#api-77d57da240b0550691a4}
 
-源码：`src/stdlib/platform/machine/float-codec.el:14` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/platform/machine/float-codec.el#L14)
+源码：`src/stdlib/platform/machine/float-codec.el:13` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/platform/machine/float-codec.el#L13)
 
 用于普通主机计算及精确数值的紧凑存储候选。
 
 ```el-signature
-export @builtin:vome:float:number(exponent: 5) class NativeComputeFloat
+export { Float5Repr as NativeComputeFloat } from "file:../../number/internal/native-float.el"
 ```
 
 ### 示例：选择主机计算载体
@@ -28,12 +28,12 @@ let Carrier: type = NativeComputeFloat
 
 ## NativeAccumulationFloat {#api-62867ef04f262ea82a56}
 
-源码：`src/stdlib/platform/machine/float-codec.el:22` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/platform/machine/float-codec.el#L22)
+源码：`src/stdlib/platform/machine/float-codec.el:20` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/platform/machine/float-codec.el#L20)
 
 用于较宽的主机累加和主模型存储。使用前核对目标精度和范围。
 
 ```el-signature
-export @builtin:vome:float:number(exponent: 6) class NativeAccumulationFloat
+export { Float6Repr as NativeAccumulationFloat } from "file:../../number/internal/native-float.el"
 ```
 
 ### 示例：选择累加载体

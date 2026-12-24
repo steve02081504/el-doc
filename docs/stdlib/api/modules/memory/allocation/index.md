@@ -12,7 +12,7 @@
 
 ## allocate_language_storage {#api-c430ee85d47ae6953bce}
 
-源码：`src/stdlib/memory/allocation/index.el:53` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/index.el#L53)
+源码：`src/stdlib/memory/allocation/index.el:52` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/index.el#L52)
 
 通过当前资源分配语言存储，零大小实际请求至少一个字节。
 
@@ -49,7 +49,7 @@ if (block != null_pointer()) {
 
 ## release_language_storage {#api-6d666a4c8607cbf1aed6}
 
-源码：`src/stdlib/memory/allocation/index.el:95` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/index.el#L95)
+源码：`src/stdlib/memory/allocation/index.el:93` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/index.el#L93)
 
 按分配时的原始来源释放语言存储。
 
@@ -84,7 +84,7 @@ if (block != null_pointer()) {
 
 ## resize_language_storage {#api-9bc40f7cd2a0908eb370}
 
-源码：`src/stdlib/memory/allocation/index.el:127` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/index.el#L127)
+源码：`src/stdlib/memory/allocation/index.el:124` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/index.el#L124)
 
 调整存储大小；新大小为零时实际请求至少一个字节。失败时原块仍归调用者，成功时改用返回指针。
 
@@ -125,7 +125,7 @@ if (block != null_pointer()) {
 
 ## allocate_language_base_storage {#api-8c56a155720c90622dcd}
 
-源码：`src/stdlib/memory/allocation/index.el:174` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/index.el#L174)
+源码：`src/stdlib/memory/allocation/index.el:170` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/index.el#L170)
 
 绕过用户资源链从基础资源分配，保留来源释放和调试登记。
 

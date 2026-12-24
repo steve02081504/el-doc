@@ -12,7 +12,7 @@
 
 ## GraphCorrespondence {#api-bd4fbaba2f1c68614e2f}
 
-源码：`src/stdlib/collections/graphs/rewrite.el:15` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/rewrite.el#L15)
+源码：`src/stdlib/collections/graphs/rewrite.el:14` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/rewrite.el#L14)
 
 对应重写规则左右图中保留的同一个顶点或同一条边。两个编号分别属于各自的图。
 
@@ -31,7 +31,7 @@ console.stdout.writeLine(vertex.right)
 
 ## GraphRewriteRule {#api-53a214865b885e044b5d}
 
-源码：`src/stdlib/collections/graphs/rewrite.el:35` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/rewrite.el#L35)
+源码：`src/stdlib/collections/graphs/rewrite.el:33` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/rewrite.el#L33)
 
 给出重写前后的有向图，以及两侧保留项的编号对应。边的编号是各自输入数组中的位置。
 
@@ -51,7 +51,7 @@ console.stdout.writeLine(rule.kept_vertices.count)
 
 ## graph_rewrite_dpo {#api-63c193ad0e0b68b9532c}
 
-源码：`src/stdlib/collections/graphs/rewrite.el:201` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/rewrite.el#L201)
+源码：`src/stdlib/collections/graphs/rewrite.el:198` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/rewrite.el#L198)
 
 对指定单射匹配应用双推出规则；存在悬挂边时返回 nil，不修改输入。
 匹配数组分别按左图顶点和边的编号索引。无效对应、越界及非单射匹配抛出 RangeError。
@@ -81,7 +81,7 @@ console.stdout.writeLine(rewritten is nil_t)
 
 ## graph_rewrite_spo {#api-030402eb01923335d1b0}
 
-源码：`src/stdlib/collections/graphs/rewrite.el:219` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/rewrite.el#L219)
+源码：`src/stdlib/collections/graphs/rewrite.el:215` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/rewrite.el#L215)
 
 对指定单射匹配应用单推出规则；自动删除原图中连接到被删顶点的悬挂边。
 结果给出宿主和右图的重编号，宿主中已删除的项映射到 nil。

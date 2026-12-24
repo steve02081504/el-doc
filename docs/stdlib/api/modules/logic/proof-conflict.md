@@ -12,7 +12,7 @@
 
 ## checkProofConflict {#api-ec7f2befb75a09d9dd76}
 
-源码：`src/stdlib/logic/proof-conflict.el:68` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/proof-conflict.el#L68)
+源码：`src/stdlib/logic/proof-conflict.el:67` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/proof-conflict.el#L67)
 
 对传入的正反证据做核检查并分别报告依赖。不自动搜索，也不把搜不到证据当成反证。
 

@@ -27,7 +27,7 @@
 
 ## Set.isSubsetOf {#api-5dd01f2e69fa12046ef8}
 
-源码：`src/stdlib/collections/sets/hash-set.el:32` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/hash-set.el#L32)
+源码：`src/stdlib/collections/sets/hash-set.el:31` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/hash-set.el#L31)
 
 判断当前集合是否为另一个集合的子集。
 
@@ -52,7 +52,7 @@ console.stdout.writeLine(required.isSubsetOf(granted))
 
 ## Set.isSupersetOf {#api-01377dfbc1aa88307fa5}
 
-源码：`src/stdlib/collections/sets/hash-set.el:44` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/hash-set.el#L44)
+源码：`src/stdlib/collections/sets/hash-set.el:42` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/hash-set.el#L42)
 
 判断当前集合是否包含另一个集合的全部元素。
 
@@ -77,7 +77,7 @@ console.stdout.writeLine(granted.isSupersetOf(required))
 
 ## Set.isDisjointFrom {#api-dcb2b454234c09158e47}
 
-源码：`src/stdlib/collections/sets/hash-set.el:56` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/hash-set.el#L56)
+源码：`src/stdlib/collections/sets/hash-set.el:53` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/hash-set.el#L53)
 
 判断两个集合是否没有共同元素。
 
@@ -102,13 +102,13 @@ console.stdout.writeLine(first.isDisjointFrom(second))
 
 ## Set {#api-d0e70967a499a59ddcdc}
 
-源码：`src/stdlib/collections/sets/hash-set.el:70` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/hash-set.el#L70)
+源码：`src/stdlib/collections/sets/hash-set.el:65` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/hash-set.el#L65)
 
 创建按元素去重的哈希集合类型。
 
 ```el-signature
 @inferConstruction
-export fn Set(element: type): type
+export fn Set<element: type>: type
 ```
 
 **返回类型**：[`type`](../../../../../reference/language/types.md)
@@ -127,15 +127,15 @@ console.stdout.writeLine(tags.has("el"))
 
 ## Set.count {#api-7dcae9213eb8c6bddb8d}
 
-源码：`src/stdlib/collections/sets/hash-set.el:90` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/hash-set.el#L90)
+源码：`src/stdlib/collections/sets/hash-set.el:84` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/hash-set.el#L84)
 
 返回集合中不同元素的数量。
 
 ```el-signature
-override get count(): Number
+override get count(): NativeStorageSize
 ```
 
-**返回类型**：[`Number`](../../number/number.md#api-3cc24d3ef702e8652fb4)
+**返回类型**：[`NativeStorageSize`](../../../types.md#api-5cf6bd5ee78fdce6d0c6)
 
 **返回值**：不重复元素数。
 
@@ -150,7 +150,7 @@ console.stdout.writeLine(tags.count)
 
 ## Set.has {#api-8c4967d005886141d35a}
 
-源码：`src/stdlib/collections/sets/hash-set.el:101` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/hash-set.el#L101)
+源码：`src/stdlib/collections/sets/hash-set.el:94` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/hash-set.el#L94)
 
 判断集合中是否已有给定元素。
 
@@ -174,7 +174,7 @@ console.stdout.writeLine(tags.has("el"))
 
 ## Set.add {#api-19526eaad9f7ef5a50cf}
 
-源码：`src/stdlib/collections/sets/hash-set.el:113` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/hash-set.el#L113)
+源码：`src/stdlib/collections/sets/hash-set.el:105` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/hash-set.el#L105)
 
 将元素加入集合；集合已有该元素时不产生重复项。
 
@@ -199,7 +199,7 @@ console.stdout.writeLine(tags.count)
 
 ## Set.remove {#api-cec6fa071bc6bf0b9a95}
 
-源码：`src/stdlib/collections/sets/hash-set.el:124` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/hash-set.el#L124)
+源码：`src/stdlib/collections/sets/hash-set.el:115` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/hash-set.el#L115)
 
 从集合中删除给定元素（如果存在）。
 
@@ -223,7 +223,7 @@ tags.remove("el")
 
 ## Set.values {#api-08e9c0e43ab2da7101aa}
 
-源码：`src/stdlib/collections/sets/hash-set.el:136` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/hash-set.el#L136)
+源码：`src/stdlib/collections/sets/hash-set.el:126` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/hash-set.el#L126)
 
 返回集合中元素组成的数组快照。
 
@@ -231,7 +231,9 @@ tags.remove("el")
 override fn values(): element[]
 ```
 
-**返回类型**：[`element`](../../../types.md#api-b5da8098f4a2f81f4c4f)[]
+**返回类型**：`element`[]
+
+未解析：`element`
 
 **返回值**：含当前集合元素的数组。
 
@@ -245,7 +247,7 @@ console.stdout.writeLine(tags.values().join(", "))
 
 ## Set.union {#api-6fc99da40e2de7ac073d}
 
-源码：`src/stdlib/collections/sets/hash-set.el:152` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/hash-set.el#L152)
+源码：`src/stdlib/collections/sets/hash-set.el:141` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/hash-set.el#L141)
 
 返回包含当前集合和另一个集合全部元素的新集合。
 
@@ -253,7 +255,9 @@ console.stdout.writeLine(tags.values().join(", "))
 fn union(other): Set<element: element>
 ```
 
-**返回类型**：[`Set`](hash-set.md#api-d0e70967a499a59ddcdc)<element: [`element`](../../../types.md#api-b5da8098f4a2f81f4c4f)>
+**返回类型**：[`Set`](hash-set.md#api-d0e70967a499a59ddcdc)<element: `element`>
+
+未解析：`element`
 
 **参数**：other 参与并集的集合。
 
@@ -271,7 +275,7 @@ console.stdout.writeLine(allTags.union(more).count)
 
 ## Set.intersection {#api-b7027b62e6689eb23a7f}
 
-源码：`src/stdlib/collections/sets/hash-set.el:164` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/hash-set.el#L164)
+源码：`src/stdlib/collections/sets/hash-set.el:152` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/hash-set.el#L152)
 
 返回仅包含同时存在于两个集合中的元素的新集合。
 
@@ -279,7 +283,9 @@ console.stdout.writeLine(allTags.union(more).count)
 fn intersection(other): Set<element: element>
 ```
 
-**返回类型**：[`Set`](hash-set.md#api-d0e70967a499a59ddcdc)<element: [`element`](../../../types.md#api-b5da8098f4a2f81f4c4f)>
+**返回类型**：[`Set`](hash-set.md#api-d0e70967a499a59ddcdc)<element: `element`>
+
+未解析：`element`
 
 **参数**：other 参与交集的集合。
 
@@ -296,7 +302,7 @@ let common = first.intersection(second)
 
 ## Set.difference {#api-374a5786f13d6e5ba4d3}
 
-源码：`src/stdlib/collections/sets/hash-set.el:176` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/hash-set.el#L176)
+源码：`src/stdlib/collections/sets/hash-set.el:163` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/hash-set.el#L163)
 
 返回存在于当前集合但不在另一个集合中的元素。
 
@@ -304,7 +310,9 @@ let common = first.intersection(second)
 fn difference(other): Set<element: element>
 ```
 
-**返回类型**：[`Set`](hash-set.md#api-d0e70967a499a59ddcdc)<element: [`element`](../../../types.md#api-b5da8098f4a2f81f4c4f)>
+**返回类型**：[`Set`](hash-set.md#api-d0e70967a499a59ddcdc)<element: `element`>
+
+未解析：`element`
 
 **参数**：other 用于排除元素的集合。
 
@@ -321,7 +329,7 @@ let remaining = all.difference(done)
 
 ## Set.symmetricDifference {#api-84114d3fe59c80193055}
 
-源码：`src/stdlib/collections/sets/hash-set.el:188` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/hash-set.el#L188)
+源码：`src/stdlib/collections/sets/hash-set.el:174` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/hash-set.el#L174)
 
 返回只出现在其中一个集合中的元素。
 
@@ -329,7 +337,9 @@ let remaining = all.difference(done)
 fn symmetricDifference(other): Set<element: element>
 ```
 
-**返回类型**：[`Set`](hash-set.md#api-d0e70967a499a59ddcdc)<element: [`element`](../../../types.md#api-b5da8098f4a2f81f4c4f)>
+**返回类型**：[`Set`](hash-set.md#api-d0e70967a499a59ddcdc)<element: `element`>
+
+未解析：`element`
 
 **参数**：other 参与对称差运算的集合。
 

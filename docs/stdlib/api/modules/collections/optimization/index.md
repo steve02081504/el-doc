@@ -12,7 +12,7 @@
 
 ## KnapsackItem {#api-4b4ed11dc96d12e0c7b2}
 
-源码：`src/stdlib/collections/optimization/index.el:21` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/optimization/index.el#L21)
+源码：`src/stdlib/collections/optimization/index.el:20` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/optimization/index.el#L20)
 
 背包问题中的物品，重量是非负整数，价值是有限数。
 
@@ -31,7 +31,7 @@ console.stdout.writeLine(item.value)
 
 ## knapsack01 {#api-8e3e5fb582d7fc9b4689}
 
-源码：`src/stdlib/collections/optimization/index.el:85` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/optimization/index.el#L85)
+源码：`src/stdlib/collections/optimization/index.el:83` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/optimization/index.el#L83)
 
 总重不超过 capacity，每件物品最多取一次，返回最大总价值。
 正价值零重物品各取一次；空选项的价值为零。
@@ -58,7 +58,7 @@ console.stdout.writeLine(knapsack01(items, 4))
 
 ## knapsackUnbounded {#api-e50da1e4e3a43d56e6a9}
 
-源码：`src/stdlib/collections/optimization/index.el:100` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/optimization/index.el#L100)
+源码：`src/stdlib/collections/optimization/index.el:97` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/optimization/index.el#L97)
 
 总重不超过 capacity，每种物品可重复取，返回最大总价值。
 
@@ -87,7 +87,7 @@ console.stdout.writeLine(knapsackUnbounded(items, 4))
 
 ## WeightedInterval {#api-4f6b4b5b35822b9b04cd}
 
-源码：`src/stdlib/collections/optimization/index.el:113` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/optimization/index.el#L113)
+源码：`src/stdlib/collections/optimization/index.el:109` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/optimization/index.el#L109)
 
 带收益的区间。起止和收益必须有限，起点必须早于终点。调度时一个区间的终点可以与下一段的起点相接。
 
@@ -106,7 +106,7 @@ console.stdout.writeLine(interval.value)
 
 ## weightedIntervalSchedule {#api-8429e9f3031f4390a289}
 
-源码：`src/stdlib/collections/optimization/index.el:161` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/optimization/index.el#L161)
+源码：`src/stdlib/collections/optimization/index.el:156` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/optimization/index.el#L156)
 
 从非空半开区间中选互不重叠者，使总价值最大。首尾相接允许。
 返回总价值和按时间排序的原输入下标。同收益时跳过当前区间。

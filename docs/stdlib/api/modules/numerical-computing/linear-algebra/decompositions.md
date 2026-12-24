@@ -12,7 +12,7 @@
 
 ## leastSquaresMinimumNorm {#api-774a72f5037391eb7447}
 
-源码：`src/stdlib/numerical-computing/linear-algebra/decompositions.el:213` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/linear-algebra/decompositions.el#L213)
+源码：`src/stdlib/numerical-computing/linear-algebra/decompositions.el:212` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/linear-algebra/decompositions.el#L212)
 
 用截断奇异值分解求实数矩阵的最小范数最小二乘解。每列右端项独立求解。
 
@@ -45,4 +45,3 @@ let design = matrix(WorkingFloat) { 1, 1 }
 let target = col<element: WorkingFloat>(@[2])
 let fit = leastSquaresMinimumNorm(design, target)
 ```
-拟合解的两项均近似为 1，保留秩为 1。

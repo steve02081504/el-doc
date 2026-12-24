@@ -12,7 +12,7 @@
 
 ## ordered {#api-6f698621dbbade2900eb}
 
-源码：`src/stdlib/execution/plans/policy.el:23` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/execution/plans/policy.el#L23)
+源码：`src/stdlib/execution/plans/policy.el:22` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/execution/plans/policy.el#L22)
 
 按传入顺序拼接多个策略中的执行候选。
 
@@ -34,7 +34,7 @@ let policy = ordered(@[native, normal])
 
 ## normal {#api-6cb84250e3385e250faf}
 
-源码：`src/stdlib/execution/plans/policy.el:35` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/execution/plans/policy.el#L35)
+源码：`src/stdlib/execution/plans/policy.el:33` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/execution/plans/policy.el#L33)
 
 选择普通 EL 执行候选。
 
@@ -50,7 +50,7 @@ let policy = normal
 
 ## native {#api-ead5f19b82668f54a168}
 
-源码：`src/stdlib/execution/plans/policy.el:42` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/execution/plans/policy.el#L42)
+源码：`src/stdlib/execution/plans/policy.el:39` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/execution/plans/policy.el#L39)
 
 选择原生执行候选。
 
@@ -66,7 +66,7 @@ let policy = native
 
 ## simd {#api-4c151a1c2a977576eed9}
 
-源码：`src/stdlib/execution/plans/policy.el:50` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/execution/plans/policy.el#L50)
+源码：`src/stdlib/execution/plans/policy.el:46` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/execution/plans/policy.el#L46)
 
 选择 SIMD 执行候选。
 

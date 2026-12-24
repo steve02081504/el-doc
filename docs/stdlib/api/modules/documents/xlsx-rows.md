@@ -16,7 +16,7 @@
 
 ## XlsxSheetReader {#api-e9fade9269ea31e29840}
 
-源码：`src/stdlib/documents/xlsx-rows.el:72` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/documents/xlsx-rows.el#L72)
+源码：`src/stdlib/documents/xlsx-rows.el:71` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/documents/xlsx-rows.el#L71)
 
 从 XML 事件逐行读取一个 XLSX 工作表部件，拥有传入的事件源。需要读取共享字符串时，调用方可提供接收零基索引的解析函数。
 
@@ -37,7 +37,7 @@ try { let row = sheet.next() } finally { sheet.close() }
 
 ## XlsxSheetReader.remainingHint {#api-51ca99321356fd55737c}
 
-源码：`src/stdlib/documents/xlsx-rows.el:203` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/documents/xlsx-rows.el#L203)
+源码：`src/stdlib/documents/xlsx-rows.el:201` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/documents/xlsx-rows.el#L201)
 
 剩余实际输出行数的上界，不将工作表坐标范围当作行数，也不会解压/读入数据。
 

@@ -6,7 +6,7 @@
 
 ## 值操作 {#api-280ebc2abd7e81d204df}
 
-源码：`src/stdlib/language/value-operations.el:3` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/language/value-operations.el#L3)
+源码：`src/stdlib/language/value-operations.el:4` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/language/value-operations.el#L4)
 
 提供移动值、丢弃结果、交换与替换值的操作。
 

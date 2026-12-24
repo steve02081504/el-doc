@@ -4,7 +4,7 @@
 
 [库分类](../../categories/filesystem.md) · [模块索引](../../modules.md) · [符号索引](../../symbols.md)
 
-## 原生文件与目录变更通知 {#api-0fe863be5f45295afa65}
+## 逻辑与原生文件变更通知 {#api-0fe863be5f45295afa65}
 
 源码：`src/stdlib/filesystem/watch.el:1` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/watch.el#L1)
 
@@ -12,7 +12,7 @@
 
 ## FileWatcher {#api-84c897f8754d0ba968f3}
 
-源码：`src/stdlib/filesystem/watch.el:38` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/watch.el#L38)
+源码：`src/stdlib/filesystem/watch.el:92` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/watch.el#L92)
 
 单消费者会话。poll 取一批事件，listen 在当前活动内串行分发，回调可调用 close 停止。
 
@@ -30,7 +30,7 @@ watcher.close()
 
 ## watch {#api-1a7757ee88a542ed7229}
 
-源码：`src/stdlib/filesystem/watch.el:123` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/watch.el#L123)
+源码：`src/stdlib/filesystem/watch.el:189` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/watch.el#L189)
 
 订阅已存在的文件或目录。单文件按父目录中的名称跟踪，支持原子替换。
 

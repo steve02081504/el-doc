@@ -12,7 +12,7 @@
 
 ## ProofBudget {#api-294098eebbd742684492}
 
-源码：`src/stdlib/compiler/proof/work.el:42` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/proof/work.el#L42)
+源码：`src/stdlib/compiler/proof/work.el:41` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/compiler/proof/work.el#L41)
 
 证明核共享的工作预算，可选限制步数和取消令牌；耗尽或取消表示检查未决。
 

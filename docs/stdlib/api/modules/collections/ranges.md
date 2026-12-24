@@ -12,12 +12,12 @@
 
 ## rangeFrom {#api-4bb17c34efec59b88f0c}
 
-源码：`src/stdlib/collections/ranges.el:151` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/ranges.el#L151)
+源码：`src/stdlib/collections/ranges.el:148` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/ranges.el#L148)
 
 用起点和元素数量构造左闭右开下标区间，保留静态已知的数量。
 
 ```el-signature
-export fn rangeFrom(offset: Number, count: Number)
+export fn rangeFrom(offset: Digital, count: Digital)
 ```
 
 **参数**：offset 非负起始下标。
@@ -32,6 +32,7 @@ export fn rangeFrom(offset: Number, count: Number)
 import { rangeFrom } from "el:collections/ranges.el"
 console.stdout.writeLine(@[10, 20, 30, 40].slice(rangeFrom(1, count: 2)).join(", "))
 ```
+
 ```text
 20, 30
 ```

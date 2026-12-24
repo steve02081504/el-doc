@@ -6,7 +6,7 @@
 
 ## 原生窗口 {#api-1c0e1a4b5f5d4b810589}
 
-源码：`src/stdlib/user-interface/window.el:17` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/window.el#L17)
+源码：`src/stdlib/user-interface/window.el:18` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/window.el#L18)
 
 将界面定义或数据视图挂接到宿主窗口，并提供事件循环入口；具体绘制由当前平台后端完成。
 
@@ -43,12 +43,12 @@ runWindow(window)
 
 ## showWindow {#api-3906d489e4796caf3b0c}
 
-源码：`src/stdlib/user-interface/window.el:222` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/window.el#L222)
+源码：`src/stdlib/user-interface/window.el:220` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/window.el#L220)
 
 显示本地化内容、界面定义或二维数据。
 
 ```el-signature
-export fn showWindow(content = nil, title: Text | LocalizedMessage | LocalizedContent | UnlocalizedTextContent = literal("EL"), width: Number = 480, height: Number = 360)
+export fn showWindow(content = nil, title: Text | LocalizedMessage | LocalizedContent | UnlocalizedTextContent = literal("EL"), width: Number = 480, height: Number = 360, motion: MotionPolicy | nil_t = nil)
 ```
 
 **参数**：content 窗口内容，省略时使用空列。
@@ -80,12 +80,12 @@ runWindow(window)
 
 ## runWindow~definition {#api-95c50f058a1ef0f4b539}
 
-源码：`src/stdlib/user-interface/window.el:268` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/window.el#L268)
+源码：`src/stdlib/user-interface/window.el:267` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/window.el#L267)
 
 打开根定义，安装主题并运行事件循环，退出时关闭窗口。
 
 ```el-signature
-export fn runWindow(root, title: Text | LocalizedMessage | LocalizedContent | UnlocalizedTextContent = literal("EL"), width: Number = 480, height: Number = 360)
+export fn runWindow(root, title: Text | LocalizedMessage | LocalizedContent | UnlocalizedTextContent = literal("EL"), width: Number = 480, height: Number = 360, motion: MotionPolicy | nil_t = nil)
 ```
 
 ### 示例：在单个窗口显示标签

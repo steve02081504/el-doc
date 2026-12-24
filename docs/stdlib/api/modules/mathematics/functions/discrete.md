@@ -6,7 +6,7 @@
 
 ## 离散数学函数 {#api-f2c13b25cd31a256e9f9}
 
-源码：`src/stdlib/mathematics/functions/discrete.el:14` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/functions/discrete.el#L14)
+源码：`src/stdlib/mathematics/functions/discrete.el:15` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/functions/discrete.el#L15)
 
 提供整数、取整、数论与插值等常用离散数值操作。
 
@@ -28,7 +28,7 @@ let distance = abs(2 - 9)
 
 ## min {#api-f3ff61e2646083d63650}
 
-源码：`src/stdlib/mathematics/functions/discrete.el:32` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/functions/discrete.el#L32)
+源码：`src/stdlib/mathematics/functions/discrete.el:31` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/functions/discrete.el#L31)
 
 返回一个或多个可比较值中的最小值。
 
@@ -46,7 +46,7 @@ let result = min(3, 1, 2)
 
 ## max {#api-041f3b472602a39a94ee}
 
-源码：`src/stdlib/mathematics/functions/discrete.el:40` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/functions/discrete.el#L40)
+源码：`src/stdlib/mathematics/functions/discrete.el:38` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/functions/discrete.el#L38)
 
 返回一个或多个可比较值中的最大值。
 
@@ -64,15 +64,17 @@ let result = max(3, 1, 2)
 
 ## floor {#api-bd10102e4c50e2f82d0e}
 
-源码：`src/stdlib/mathematics/functions/discrete.el:56` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/functions/discrete.el#L56)
+源码：`src/stdlib/mathematics/functions/discrete.el:53` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/functions/discrete.el#L53)
 
-返回不大于输入值的最大整数，并保留输入数值类型。
+返回不大于输入值的最大整数。
 
 ```el-signature
-export fn floor(value)
+export fn floor(value: Digital): Integer
 ```
 
-**参数**：value 有限 Number 数值。
+**返回类型**：[`Integer`](../../number/integer-types.md#api-e6464852a41e557da275)
+
+**参数**：value Digital 数值。
 
 **返回值**：向负无穷取整后的值。
 
@@ -84,12 +86,12 @@ let whole = floor(-1.25)
 
 ## is_odd {#api-f356bdc35f869e0f6ca1}
 
-源码：`src/stdlib/mathematics/functions/discrete.el:103` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/functions/discrete.el#L103)
+源码：`src/stdlib/mathematics/functions/discrete.el:82` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/functions/discrete.el#L82)
 
-判断整数是否为奇数。传入非整数时抛出 DomainError。
+判断整数是否为奇数。
 
 ```el-signature
-export fn is_odd(value): Bool
+export fn is_odd(value: Integer): Bool
 ```
 
 **返回类型**：[`Bool`](../../language/values.md#api-3f0af31783849ef30c6e)
@@ -102,12 +104,12 @@ let odd = is_odd(-7)
 
 ## is_even {#api-b1c151da32247d230edd}
 
-源码：`src/stdlib/mathematics/functions/discrete.el:115` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/functions/discrete.el#L115)
+源码：`src/stdlib/mathematics/functions/discrete.el:88` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/functions/discrete.el#L88)
 
-判断整数是否为偶数。传入非整数时抛出 DomainError。
+判断整数是否为偶数。
 
 ```el-signature
-export fn is_even(value): Bool
+export fn is_even(value: Integer): Bool
 ```
 
 **返回类型**：[`Bool`](../../language/values.md#api-3f0af31783849ef30c6e)
@@ -120,14 +122,14 @@ let even = is_even(8)
 
 ## divmod {#api-f352d56d4c097d7eb79a}
 
-源码：`src/stdlib/mathematics/functions/discrete.el:125` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/functions/discrete.el#L125)
+源码：`src/stdlib/mathematics/functions/discrete.el:97` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/functions/discrete.el#L97)
 
-同时求向零取整的商和余数。结果的第 0 项是商，第 1 项是余数。除数为零时抛出 DomainError。
+同时求向零取整的商和余数。结果的第 0 项是商，第 1 项是余数。除数须非零。
 
 ```el-signature
 @pure
 @optimize(data: @{ operation: "divmod", division: "truncated", quotient: 0, remainder: 1 })
-export fn divmod(left, right)
+export fn divmod(left: Digital, right: NonZeroDigital)
 ```
 
 ### 示例：分解负数
@@ -140,13 +142,15 @@ let remainder = parts[1] // -2
 
 ## mod {#api-454eafdf574902cd4718}
 
-源码：`src/stdlib/mathematics/functions/discrete.el:141` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/functions/discrete.el#L141)
+源码：`src/stdlib/mathematics/functions/discrete.el:108` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/functions/discrete.el#L108)
 
 取向零截断除法的余数。非零余数与被除数同号。
 
 ```el-signature
-export fn mod(left, right)
+export fn mod(left: Digital, right: NonZeroDigital): Digital
 ```
+
+**返回类型**：[`Digital`](../../number/number.md#api-93327261a4bbd3d43fa0)
 
 ### 示例：求负数的余数
 
@@ -156,13 +160,15 @@ let remainder = mod(-17, 5) // -2
 
 ## gcd {#api-9f02b3e09b2061064702}
 
-源码：`src/stdlib/mathematics/functions/discrete.el:155` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/functions/discrete.el#L155)
+源码：`src/stdlib/mathematics/functions/discrete.el:116` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/functions/discrete.el#L116)
 
 求两个整数的非负最大公约数。两个输入都为零时返回零。
 
 ```el-signature
-export fn gcd(left, right)
+export fn gcd(left: Integer, right: Integer): Natural
 ```
+
+**返回类型**：[`Natural`](../../number/integer-types.md#api-463502a3ebd53d95a880)
 
 ### 示例：求最大公约数
 

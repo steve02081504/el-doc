@@ -12,12 +12,12 @@
 
 ## RunArray {#api-cdad23305a79ac2e1a50}
 
-源码：`src/stdlib/collections/arrays/run-array.el:33` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/run-array.el#L33)
+源码：`src/stdlib/collections/arrays/run-array.el:31` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/run-array.el#L31)
 
 固定长度的分段数组。相邻段按 == 合并，要求相等值可互换且相等关系稳定。
 
 ```el-signature
-export fn RunArray(element: type): type
+export fn RunArray<element: type>: type
 ```
 
 **返回类型**：[`type`](../../../../../reference/language/types.md)

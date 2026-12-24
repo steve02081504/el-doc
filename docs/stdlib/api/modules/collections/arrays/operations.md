@@ -12,7 +12,7 @@
 
 ## any {#api-1fff05563d7e913b33e0}
 
-源码：`src/stdlib/collections/arrays/operations.el:30` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/operations.el#L30)
+源码：`src/stdlib/collections/arrays/operations.el:29` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/operations.el#L29)
 
 判断序列中是否有元素满足谓词。
 
@@ -33,7 +33,6 @@ export fn any(values, predicate = => it): Bool
 import { any } from "el:collections/arrays/operations.el"
 any(@[-2, 0, 5], => it > 0)
 ```
-预期结果：真。
 
 **返回值**：Bool；空来源返回 f。
 
@@ -46,7 +45,7 @@ let result = any(a == b for let a in ..2 for let b in ..2) // t
 
 ## none {#api-1e145e1a1577e85ae421}
 
-源码：`src/stdlib/collections/arrays/operations.el:47` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/operations.el#L47)
+源码：`src/stdlib/collections/arrays/operations.el:45` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/operations.el#L45)
 
 判断序列中没有元素满足谓词。
 
@@ -67,13 +66,12 @@ export fn none(values, predicate = => it): Bool
 import { none } from "el:collections/arrays/operations.el"
 none(@[1, 2, 3], => it < 0)
 ```
-预期结果：真。
 
 **返回值**：Bool；空来源返回 t。
 
 ## all {#api-aac2646339bc62f9f5a9}
 
-源码：`src/stdlib/collections/arrays/operations.el:68` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/operations.el#L68)
+源码：`src/stdlib/collections/arrays/operations.el:64` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/operations.el#L64)
 
 判断所有元素是否满足谓词；遇到首个不满足项时停止。
 
@@ -94,7 +92,6 @@ export fn all(values, predicate = => it): Bool
 import { all } from "el:collections/arrays/operations.el"
 all(@[1, 2, 3], => it > 0)
 ```
-预期结果：真。
 
 **返回值**：Bool；空来源返回 t。
 
@@ -107,7 +104,7 @@ let result = all(a == b for let a in ..2 for let b in ..2) // f
 
 ## concat {#api-719bd5f02346e2576f74}
 
-源码：`src/stdlib/collections/arrays/operations.el:85` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/operations.el#L85)
+源码：`src/stdlib/collections/arrays/operations.el:80` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/operations.el#L80)
 
 依次把两个序列的元素复制到新数组。
 
@@ -127,18 +124,17 @@ export fn concat(left, right)
 import { concat } from "el:collections/arrays/operations.el"
 concat(@[1, 2], @[3])
 ```
-预期结果：[1, 2, 3]。
 
 **返回值**：新数组。
 
 ## sorted {#api-6e3ba81e5d651be3b8d2}
 
-源码：`src/stdlib/collections/arrays/operations.el:101` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/operations.el#L101)
+源码：`src/stdlib/collections/arrays/operations.el:95` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/operations.el#L95)
 
 对输入副本排序并返回排序结果，输入保持不变。
 
 ```el-signature
-@optimize(using: optimize_sort, data: @{ receiver: "argument", independent: t, workspace: stable_memory_sort, workspaceSample: @[0], copy: copy_sort_input, dispatch: automatic_sort_with, pass: insertion_pass, tail: insertion_tail, ascending: ascending, merge: merge_sort, adaptive: adaptive_number_sort, insertion: insertion_sort, bucket: bounded_number_sort })
+@optimize(using: optimize_sort, data: @{ receiver: "argument", independent: t, equivalence: sortRewriteEquivalent, workspace: stable_memory_sort, workspaceSample: @[0], copy: copy_sort_input, dispatch: automatic_sort_with, pass: insertion_pass, tail: insertion_tail, ascending: ascending, merge: merge_sort, adaptive: adaptive_number_sort, insertion: insertion_sort, bucket: bounded_number_sort })
 export fn sorted(values, less = (left, right) => left < right, strategy = nil)
 ```
 
@@ -156,11 +152,10 @@ export fn sorted(values, less = (left, right) => left < right, strategy = nil)
 import { sorted } from "el:collections/arrays/operations.el"
 sorted(@[3, 1, 2])
 ```
-预期结果：[1, 2, 3]。
 
 ## sortedBy {#api-d399127a79081b331b88}
 
-源码：`src/stdlib/collections/arrays/operations.el:121` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/operations.el#L121)
+源码：`src/stdlib/collections/arrays/operations.el:113` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/operations.el#L113)
 
 先浅复制全部元素，再按来源顺序为每个槽调用一次 key，稳定地按缓存键升序排列。
 
@@ -182,6 +177,7 @@ export fn sortedBy(values, key)
 import { sortedBy } from "el:collections/arrays/operations.el"
 console.stdout.writeLine(sortedBy(@[4, 1, 3, 2], value => value % 2).join(", "))
 ```
+
 ```text
 4, 2, 1, 3
 ```

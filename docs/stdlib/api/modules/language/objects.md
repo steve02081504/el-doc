@@ -31,7 +31,7 @@ console.stdout.writeLine(ownKeyCount(@{ name: "EL", version: "1" }))
 
 ## ownKeys {#api-12024a4a58f585d748ad}
 
-源码：`src/stdlib/language/objects.el:30` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/language/objects.el#L30)
+源码：`src/stdlib/language/objects.el:29` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/language/objects.el#L29)
 
 返回对象自身字段名的数组。
 
@@ -50,7 +50,7 @@ const keys = ownKeys(@{ name: "EL", version: "1" })
 
 ## readField {#api-66d9ccc870e53273b8e2}
 
-源码：`src/stdlib/language/objects.el:56` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/language/objects.el#L56)
+源码：`src/stdlib/language/objects.el:54` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/language/objects.el#L54)
 
 按运行时文本键读取对象字段。动态对象中缺失的字段返回 nil。
 
@@ -67,7 +67,7 @@ const name = readField(@{ name: "EL" }, "name")
 
 ## DynamicObject {#api-e3d29af11f62e4970b53}
 
-源码：`src/stdlib/language/objects.el:93` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/language/objects.el#L93)
+源码：`src/stdlib/language/objects.el:91` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/language/objects.el#L91)
 
 可在运行时添加动态字段的开放存储对象。
 

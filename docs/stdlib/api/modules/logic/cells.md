@@ -12,7 +12,7 @@
 
 ## cells {#api-ee38b3806841246b092d}
 
-源码：`src/stdlib/logic/cells.el:34` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/cells.el#L34)
+源码：`src/stdlib/logic/cells.el:33` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/cells.el#L33)
 
 快照有限二维源，按行优先顺序返回零基 [row, column, value] 逻辑事实。
 
@@ -41,7 +41,7 @@ let facts = cells(source)
 
 ## indexed {#api-9579fa3a10ddeaf51a8a}
 
-源码：`src/stdlib/logic/cells.el:117` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/cells.el#L117)
+源码：`src/stdlib/logic/cells.el:116` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/cells.el#L116)
 
 取得可由 rules/use 或 search 调用的有限坐标关系。快照与 cells 相同，
 查询由普通事实索引和合一完成；越界整数没有对应事实。

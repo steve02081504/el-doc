@@ -8,6 +8,7 @@
 | --- | --- |
 | [text/ascii.el](../modules/text/ascii.md) | 模块说明 |
 | [text/char-code-domain.el](../modules/text/char-code-domain.md) | [charCodes](../modules/text/char-code-domain.md#api-9c6be49dfdc7902f40c7) |
+| [text/character-references.el](../modules/text/character-references.md) | [lookupNamedCharacterReference](../modules/text/character-references.md#api-f5bc6fa26028f019881f) |
 | [text/character.el](../modules/text/character.md) | [Char~type](../modules/text/character.md#api-f77d02dfef333b10f57f)、[Char~width](../modules/text/character.md#api-5b7e35c8d6bfa741ca9d) |
 | [text/encoding/base64.el](../modules/text/encoding/base64.md) | 模块说明 |
 | [text/encoding/hex.el](../modules/text/encoding/hex.md) | [is_lower_hex](../modules/text/encoding/hex.md#api-d17f8da2721364f97183)、[hex_of](../modules/text/encoding/hex.md#api-975da127782d4897dfeb)、[hex_bytes](../modules/text/encoding/hex.md#api-56dd94f4a57641f15696) |

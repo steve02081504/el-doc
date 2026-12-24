@@ -12,7 +12,7 @@
 
 ## naturalNotation {#api-04468304dfcfd127cef5}
 
-源码：`src/stdlib/mathematics/notation/natural.el:16` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/notation/natural.el#L16)
+源码：`src/stdlib/mathematics/notation/natural.el:15` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/notation/natural.el#L15)
 
 在注解和证明中用自然数字面量、后继、加法、乘法和乘方记号。
 

@@ -12,7 +12,7 @@
 
 ## decodeParquetChunk {#api-7a2a75a3bad00a0ea7ca}
 
-源码：`src/stdlib/formats/parquet/pages.el:204` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/parquet/pages.el#L204)
+源码：`src/stdlib/formats/parquet/pages.el:203` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/parquet/pages.el#L203)
 
 校验并逐值解码一个列块。后续页面无效时已交付的值不会撤回。调用方拥有输入字节，并负责分配与释放预算回调。
 

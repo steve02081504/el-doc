@@ -23,10 +23,8 @@
 创建 N 位目标基数数位序列；每个数位是 `0..R-1` 的精确整数，R 由目标事实给出。
 
 ```el-signature
-export fn DitSet(size: Number): type
+export @assign(mode: "shared") class DitSet<size: Number>
 ```
-
-**返回类型**：[`type`](../../../../../reference/language/types.md)
 
 **参数**：size 固定数位数，可为零。
 
@@ -43,7 +41,7 @@ console.stdout.writeLine(flags.toNumber())
 
 ## DitSet.toNumber {#api-282ea6306ccd98aa7377}
 
-源码：`src/stdlib/collections/sets/dit-set.el:219` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/dit-set.el#L219)
+源码：`src/stdlib/collections/sets/dit-set.el:220` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/dit-set.el#L220)
 
 将数位序列按目标基数解释为精确数值。
 
@@ -64,16 +62,18 @@ console.stdout.writeLine(flags.toNumber())
 
 ## DitSet.rotateLeft {#api-4cc991b5ddecd4c72186}
 
-源码：`src/stdlib/collections/sets/dit-set.el:252` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/dit-set.el#L252)
+源码：`src/stdlib/collections/sets/dit-set.el:259` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/dit-set.el#L259)
 
 将数位序列循环左移指定位数；移出的高位绕回低位。
 
 ```el-signature
 @optimize(using: optimizeDigits, data: @{ work: digitWork, step: rotateDigitsLeft })
-		fn rotateLeft(count: Natural): DitSet<size: size>
+	fn rotateLeft(count: Natural): DitSet<size: size>
 ```
 
-**返回类型**：[`DitSet`](dit-set.md#api-6b020efe38e03cdb8638)<size: [`size`](../../../types.md#api-2cb695880a9303eda132)>
+**返回类型**：[`DitSet`](dit-set.md#api-6b020efe38e03cdb8638)<size: `size`>
+
+未解析：`size`
 
 **参数**：count 非负整数移位数。
 
@@ -88,16 +88,18 @@ console.stdout.writeLine(flags.rotateLeft(1).toNumber())
 
 ## DitSet.rotateRight {#api-5e7bb9d8fb8dbd3d8cfa}
 
-源码：`src/stdlib/collections/sets/dit-set.el:263` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/dit-set.el#L263)
+源码：`src/stdlib/collections/sets/dit-set.el:269` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/dit-set.el#L269)
 
 将数位序列循环右移指定位数；移出的低位绕回高位。
 
 ```el-signature
 @optimize(using: optimizeDigits, data: @{ work: digitWork, step: rotateDigitsRight })
-		fn rotateRight(count: Natural): DitSet<size: size>
+	fn rotateRight(count: Natural): DitSet<size: size>
 ```
 
-**返回类型**：[`DitSet`](dit-set.md#api-6b020efe38e03cdb8638)<size: [`size`](../../../types.md#api-2cb695880a9303eda132)>
+**返回类型**：[`DitSet`](dit-set.md#api-6b020efe38e03cdb8638)<size: `size`>
+
+未解析：`size`
 
 **参数**：count 非负整数移位数。
 

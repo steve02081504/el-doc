@@ -12,7 +12,7 @@
 
 ## canRepresentExactly {#api-4ba6311e8edff7e59788}
 
-源码：`src/stdlib/number/native-float.el:87` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/number/native-float.el#L87)
+源码：`src/stdlib/number/native-float.el:84` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/number/native-float.el#L84)
 
 判断目标原生浮点类型能否无舍入地表达该有限有理数；目标没有可用的数值编解码器时报 NativeFloatCodecUnavailable。
 
@@ -30,6 +30,7 @@ import { NumericRatio } from "el:number/index.el"
 let exact = canRepresentExactly<NativeComputeFloat>(NumericRatio(1, 2))
 console.stdout.writeLine(if (exact) "exact" else "rounded")
 ```
+
 ```text
 exact
 ```

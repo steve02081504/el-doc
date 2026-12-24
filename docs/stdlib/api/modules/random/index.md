@@ -24,13 +24,13 @@
 
 ## 随机数 {#api-dc3aa6c88fb0f8bdec24}
 
-源码：`src/stdlib/random/index.el:22` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/index.el#L22)
+源码：`src/stdlib/random/index.el:25` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/index.el#L25)
 
 提供可播种的随机数生成器，以及由共享随机流支持的 rand 入口。
 
 ## Random {#api-b2206be230690600dd8e}
 
-源码：`src/stdlib/random/index.el:37` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/index.el#L37)
+源码：`src/stdlib/random/index.el:39` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/index.el#L39)
 
 创建独立的可播种伪随机数流；复制实例会复制当前生成状态。
 
@@ -52,11 +52,10 @@ import { Random } from "el:random/index.el"
 let random = Random(72)
 let value = random(1..|6)
 ```
-示例展示接口用法；未运行验证。
 
 ## Random.seed {#api-f67e41d7ecf4e4cd8c79}
 
-源码：`src/stdlib/random/index.el:59` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/index.el#L59)
+源码：`src/stdlib/random/index.el:60` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/index.el#L60)
 
 返回构造或最近一次 reseed 使用的原始种子。
 
@@ -95,7 +94,7 @@ random.reseed(72)
 
 ## Random.nextWord {#api-792c160b0802c5d93977}
 
-源码：`src/stdlib/random/index.el:79` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/index.el#L79)
+源码：`src/stdlib/random/index.el:78` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/index.el#L78)
 
 显式二进制接口：抽取一个 8、16 或 32 位无符号字值。
 
@@ -114,7 +113,7 @@ const word = Random(72).nextWord(16)
 
 ## Random.nextBits {#api-dc108d59626669d79b43}
 
-源码：`src/stdlib/random/index.el:91` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/index.el#L91)
+源码：`src/stdlib/random/index.el:89` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/index.el#L89)
 
 显式二进制接口：抽取 [0, 2^bitCount) 中的整数；零位不推进状态。
 
@@ -133,7 +132,7 @@ const bits = Random(72).nextBits(3)
 
 ## Random.nextDits {#api-ed87a427d26253de62d3}
 
-源码：`src/stdlib/random/index.el:102` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/index.el#L102)
+源码：`src/stdlib/random/index.el:99` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/index.el#L99)
 
 抽取 [0, dit_radix()^ditCount) 中的整数；零数位不推进状态。
 
@@ -152,7 +151,7 @@ const digit = Random(72).nextDits(1)
 
 ## Random.integer {#api-87503f9259a2b8a985ca}
 
-源码：`src/stdlib/random/index.el:120` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/index.el#L120)
+源码：`src/stdlib/random/index.el:116` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/index.el#L116)
 
 等概率抽取从零到 limit 之前的整数。
 
@@ -174,7 +173,7 @@ let index = random.integer(6)
 
 ## Random.integer~range {#api-090b236e914000b8257e}
 
-源码：`src/stdlib/random/index.el:130` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/index.el#L130)
+源码：`src/stdlib/random/index.el:125` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/index.el#L125)
 
 端点和步长必须是有限整数。空区间抛出 RangeError。
 
@@ -193,7 +192,7 @@ let die = Random(72).integer(1..|6)
 
 ## Random.real {#api-838570539a02b91c3581}
 
-源码：`src/stdlib/random/index.el:151` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/index.el#L151)
+源码：`src/stdlib/random/index.el:145` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/index.el#L145)
 
 在 [0, limit) 上的目标基数网格抽样，默认上界为 1。
 
@@ -212,7 +211,7 @@ let fraction = random.real()
 
 ## Random.real~range {#api-ca961a2944b3603b787a}
 
-源码：`src/stdlib/random/index.el:160` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/index.el#L160)
+源码：`src/stdlib/random/index.el:153` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/index.el#L153)
 
 开闭性由范围决定，ditCount 指定网格精度。
 
@@ -230,7 +229,7 @@ let sample = Random(72).real(-1..|1)
 
 ## Random.boolean {#api-6e4a27bee2d63ff38225}
 
-源码：`src/stdlib/random/index.el:180` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/index.el#L180)
+源码：`src/stdlib/random/index.el:172` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/index.el#L172)
 
 从随机流抽取一个布尔值。
 
@@ -250,7 +249,7 @@ let heads = Random(72).boolean()
 
 ## Random.sample {#api-90d0a69805d7f1988197}
 
-源码：`src/stdlib/random/index.el:190` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/index.el#L190)
+源码：`src/stdlib/random/index.el:181` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/index.el#L181)
 
 依 distribution 的抽样规则消费当前随机流。自定义分布实现 sample(drawBelow)；
 drawBelow 接受正整数上界，返回小于该上界的均匀整数，不能保留到调用结束后。
@@ -265,11 +264,10 @@ fn sample(distribution)
 import { Random, Categorical } from "el:random/index.el"
 let choice = Random(72).sample(Categorical<element: Text>(@["red", "blue"], @[1, 2]))
 ```
-预期结果：`choice` 为 `"red"` 或 `"blue"`。
 
 ## Random.pick {#api-3277706d087c8d369660}
 
-源码：`src/stdlib/random/index.el:205` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/index.el#L205)
+源码：`src/stdlib/random/index.el:196` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/index.el#L196)
 
 从非空范围、步长序列或可按整数索引读取的集合中均匀选择一个元素。
 
@@ -293,7 +291,7 @@ let choice = Random(72).pick(@["red", "blue"])
 
 ## Random.bytes {#api-ced6c72398fdb237f1e5}
 
-源码：`src/stdlib/random/index.el:222` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/index.el#L222)
+源码：`src/stdlib/random/index.el:214` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/index.el#L214)
 
 生成指定长度、每项取值 0 到 255 的随机字节数组。
 
@@ -318,7 +316,7 @@ let data = Random(72).bytes(4)
 
 ## Random.shuffle {#api-2622caa6ab97ff7091e9}
 
-源码：`src/stdlib/random/index.el:237` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/index.el#L237)
+源码：`src/stdlib/random/index.el:228` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/index.el#L228)
 
 原地随机打乱可读写、支持 count 和整数索引的集合。
 
@@ -339,7 +337,7 @@ Random(72).shuffle(values)
 
 ## rand.shuffledIndices {#api-91c9072a9c71ddebd990}
 
-源码：`src/stdlib/random/index.el:339` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/index.el#L339)
+源码：`src/stdlib/random/index.el:374` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/index.el#L374)
 
 使用显式或自动种子，为半开区间创建不放回的洗牌游标。
 
@@ -365,13 +363,12 @@ let itemCount = 1000000
 let indices = rand.shuffledIndices(itemCount)
 let first = indices.next()
 ```
-预期结果：`first` 是 0 到 999999 的编号。
 
 ## rand {#api-0e70a2dfa7186c77e160}
 
-源码：`src/stdlib/random/index.el:361` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/index.el#L361)
+源码：`src/stdlib/random/index.el:399` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/index.el#L399)
 
-共享的线程安全随机数流；直接抽样按同一状态序列消耗随机值。不放回洗牌缺省时抽一个种子，之后游标不消耗这个随机流。
+真实执行共享线程安全随机流，模拟执行按域和活动分流。不放回洗牌缺省时抽一个种子，之后游标不消耗这个随机流。
 
 ```el-signature
 export lazy let rand: SharedRandom = SharedRandom()
@@ -385,4 +382,28 @@ export lazy let rand: SharedRandom = SharedRandom()
 import { rand } from "el:random/index.el"
 let value = rand(1..|6)
 ```
-示例展示接口用法；未运行验证。
+
+## roll {#api-8bc396f126166343d365}
+
+源码：`src/stdlib/random/index.el:410` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/index.el#L410)
+
+从共享随机流逐枚掷骰，返回点数之和。单面骰直接返回骰数，不消耗随机数。
+
+```el-signature
+export fn roll(count: PositiveInteger, sides: PositiveInteger): PositiveInteger
+```
+
+**返回类型**：[`PositiveInteger`](../number/integer-types.md#api-5985f4087d6c9dc406e8)
+
+**参数**：count 骰子数量，须为正整数。
+
+**参数**：sides 每枚骰子的面数，须为正整数。点数从 1 到 sides，两端均包含。
+
+**失败与异常**：RangeError 动态参数不满足正整数约束。
+
+### 示例：掷三枚十五面骰并加四
+
+```el
+import { roll } from "el:random/index.el"
+let attack = roll(3, 15) + 4
+```

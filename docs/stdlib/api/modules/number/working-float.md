@@ -12,7 +12,7 @@
 
 ## WorkingFloat {#api-c2c00a6f77d95afbdb5e}
 
-源码：`src/stdlib/number/working-float.el:28` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/number/working-float.el#L28)
+源码：`src/stdlib/number/working-float.el:27` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/number/working-float.el#L27)
 
 根据目标数位基数配置的工作浮点类型，其精度和指数范围由同模块常量确定。
 

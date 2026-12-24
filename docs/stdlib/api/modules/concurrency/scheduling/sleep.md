@@ -12,7 +12,7 @@
 
 ## sleep {#api-12b07b6e7e15e3ac71c1}
 
-源码：`src/stdlib/concurrency/scheduling/sleep.el:17` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/scheduling/sleep.el#L17)
+源码：`src/stdlib/concurrency/scheduling/sleep.el:16` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/scheduling/sleep.el#L16)
 
 挂起当前活动指定的固定时长。时长须非负且有限，调度使用单调时钟。
 

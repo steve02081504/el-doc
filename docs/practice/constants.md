@@ -37,7 +37,7 @@
 | 定义值／约定值 | `speedOfLight`、`standardGravity` | 按定义固定，换算和基准可以复现 |
 | 测量参考值 | `gravitationalConstant` | 带标准不确定度，多打小数位不会更准 |
 | 公式计算值 | `planckLength` | 由公式导出，受输入量的不确定度影响 |
-| 数学近似值 | `eulerNumber(epsilon)` | 返回包围区间，半宽至多为 `epsilon` |
+| 数学近似值 | `exp(1, epsilon: epsilon)` | 返回包围区间，半宽至多为 `epsilon` |
 
 ### 定义值与约定值
 
@@ -53,15 +53,15 @@
 
 ### 数学常量与近似区间
 
-看声明就能判断怎么用。名为 `tau`、`goldenRatio`、`standardNormalDensityAtZero` 和 `equalTemperedSemitoneRatio` 的值可以直接读取。例如半周的弧度数是 `tau / 2`。要给自然对数的底指定精度，调用 `eulerNumber(epsilon)`，它返回包含真值的区间。完整列表见[数学常量 API](../stdlib/api/modules/mathematics/functions/constants.md)。
+看声明就能判断怎么用。名为 `tau`、`goldenRatio`、`standardNormalDensityAtZero` 和 `equalTemperedSemitoneRatio` 的值可以直接读取。例如半周的弧度数是 `tau / 2`。要给自然对数的底指定精度，调用 `exp(1, epsilon: epsilon)`，它返回包含真值的区间。完整列表见[数学常量 API](../stdlib/api/modules/mathematics/functions/constants.md)。
 
 ## 用区间检查精度
 
 ```el
-import { eulerNumber, sqrt } from "el:mathematics/"
+import { exp, sqrt } from "el:mathematics/"
 
-let loose = eulerNumber(1e-6)
-let tight = eulerNumber(1e-12)
+let loose = exp(1, epsilon: 1e-6)
+let tight = exp(1, epsilon: 1e-12)
 let diagonal = sqrt(2, epsilon: 1e-12)
 console.stdout.writeLine(loose.upper - loose.lower <= 2e-6)
 console.stdout.writeLine(tight.upper - tight.lower <= 2e-12)

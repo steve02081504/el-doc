@@ -17,6 +17,7 @@
 读取并保存可写位置的值，然后求右侧、普通赋值并返回保存的值。
 
 ```el-signature
+@lint(using: registerReplace)
 export syntax replace
 ```
 

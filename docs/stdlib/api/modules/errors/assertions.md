@@ -16,7 +16,7 @@
 
 ## AssertionError {#api-2e44ae11e3d03832b03e}
 
-源码：`src/stdlib/errors/assertions.el:12` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/errors/assertions.el#L12)
+源码：`src/stdlib/errors/assertions.el:11` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/errors/assertions.el#L11)
 
 表示 assert 条件失败的异常，并保留调用方提供的失败原因。
 
@@ -33,7 +33,7 @@ catch (error: AssertionError) { console.stderr.writeLine(error.reason) }
 
 ## AssertionError.reason {#api-870d60eb5f4f1d987a9e}
 
-源码：`src/stdlib/errors/assertions.el:20` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/errors/assertions.el#L20)
+源码：`src/stdlib/errors/assertions.el:18` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/errors/assertions.el#L18)
 
 断言失败时提供的说明文本。
 
@@ -50,7 +50,7 @@ console.stderr.writeLine(error.reason)
 
 ## assert {#api-e12e696f440288d77038}
 
-源码：`src/stdlib/errors/assertions.el:41` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/errors/assertions.el#L41)
+源码：`src/stdlib/errors/assertions.el:37` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/errors/assertions.el#L37)
 
 检查条件为真；条件为假时以给定原因抛出 AssertionError。
 

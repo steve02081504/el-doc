@@ -16,7 +16,7 @@
 
 ## SearchInterrupted {#api-f2eed514e7ad72951f31}
 
-源码：`src/stdlib/logic/control.el:74` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/control.el#L74)
+源码：`src/stdlib/logic/control.el:73` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/control.el#L73)
 
 搜索因预算耗尽或主动取消而中断时抛出的信息对象。
 
@@ -36,7 +36,7 @@ catch (error: SearchInterrupted) {
 
 ## SearchInterrupted.status {#api-98221e74d6e460844769}
 
-源码：`src/stdlib/logic/control.el:88` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/control.el#L88)
+源码：`src/stdlib/logic/control.el:86` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/control.el#L86)
 
 预算耗尽时为 .Limited，主动取消时为 .Cancelled。
 

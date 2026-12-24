@@ -12,7 +12,7 @@
 
 ## generateSeed {#api-36d3ff723851611bfabb}
 
-源码：`src/stdlib/random/seed.el:30` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/seed.el#L30)
+源码：`src/stdlib/random/seed.el:31` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/seed.el#L31)
 
 从当前平台的系统熵来源取得随机种子。
 
@@ -28,15 +28,14 @@ export fn generateSeed(): Natural
 import { generateSeed } from "el:random/seed.el"
 let seed = generateSeed()
 ```
-预期结果：取得一个种子数值；系统熵不可用时抛 EntropyUnavailable。
 
 **返回值**：Number。
 
 ## automaticSeed {#api-4425691b7b12732b9f8a}
 
-源码：`src/stdlib/random/seed.el:42` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/seed.el#L42)
+源码：`src/stdlib/random/seed.el:45` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/seed.el#L45)
 
-优先取得系统随机种子；熵不可用时使用当前墙上时间纳秒构造种子。
+模拟中从活动子流派生。真实执行优先取得系统熵，熵不可用时使用墙上时间。
 
 ```el-signature
 export fn automaticSeed(): Natural
@@ -50,7 +49,6 @@ export fn automaticSeed(): Natural
 import { automaticSeed } from "el:random/seed.el"
 let seed = automaticSeed()
 ```
-预期结果：取得一个种子数值。
 
 **返回值**：Number。
 

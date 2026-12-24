@@ -12,12 +12,12 @@
 
 ## DitFloat {#api-3bf2f5b6b8ccdfc86851}
 
-源码：`src/stdlib/number/dit-float.el:266` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/number/dit-float.el#L266)
+源码：`src/stdlib/number/dit-float.el:257` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/number/dit-float.el#L257)
 
 用目标基数创建软件浮点类型，支持有符号零、无穷和 NaN。`sign_dits: 0` 是不带符号数位的无符号布局。
 
 ```el-signature
-export fn DitFloat(sign_dits = 1, fraction_dits = 0, exponent_dits = 0, exponent_bias = 0, epsilon = nil, overflow = "ub"): type
+export fn DitFloat<sign_dits = 1, fraction_dits = 0, exponent_dits = 0, exponent_bias = 0, epsilon = nil, overflow = "ub">: type
 ```
 
 **返回类型**：[`type`](../../../../reference/language/types.md)
@@ -44,6 +44,7 @@ export fn DitFloat(sign_dits = 1, fraction_dits = 0, exponent_dits = 0, exponent
 let Small = DitFloat<sign_dits: 1, fraction_dits: 3, exponent_dits: 3, exponent_bias: 3>
 console.stdout.writeLine(Small(4).sqrt().toNumber())
 ```
+
 ```text
 2
 ```

@@ -12,7 +12,7 @@
 
 ## SchedulePlan {#api-f462302d675edaae8bc3}
 
-源码：`src/stdlib/concurrency/scheduling/plans.el:17` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/scheduling/plans.el#L17)
+源码：`src/stdlib/concurrency/scheduling/plans.el:16` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/scheduling/plans.el#L16)
 
 可复用的定时任务描述；构造时不创建计时器或注册任务。
 每次运行是独立实例，属于发起运行的活动。
@@ -30,7 +30,7 @@ const plan = SchedulePlan(10s, f, () => console.stdout.writeLine("ready"))
 
 ## after {#api-7f2ab86b606567987bbf}
 
-源码：`src/stdlib/concurrency/scheduling/plans.el:56` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/scheduling/plans.el#L56)
+源码：`src/stdlib/concurrency/scheduling/plans.el:54` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/scheduling/plans.el#L54)
 
 描述一次延迟动作。将描述作为参数传入时，由接收方决定何时在哪个活动运行。
 
@@ -48,7 +48,7 @@ after(10s, () => console.log.value("ready"))
 
 ## every {#api-ac666f916b8a89c6533b}
 
-源码：`src/stdlib/concurrency/scheduling/plans.el:64` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/scheduling/plans.el#L64)
+源码：`src/stdlib/concurrency/scheduling/plans.el:61` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/scheduling/plans.el#L61)
 
 描述周期动作，首次执行发生在首个周期之后。每周期串行运行，不补跑错过的周期。
 

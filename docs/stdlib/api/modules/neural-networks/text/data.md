@@ -12,7 +12,7 @@
 
 ## LanguageModelWindows {#api-0a1a45f6971031715620}
 
-源码：`src/stdlib/neural-networks/text/data.el:49` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/text/data.el#L49)
+源码：`src/stdlib/neural-networks/text/data.el:48` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/text/data.el#L48)
 
 将单个文档的令牌序列按上下文长度切分为语言模型批次。构造时复制并校验令牌；不读取文件、不拼接文档，也不自动添加 BOS/EOS。默认步幅等于上下文长度，末尾不足的窗口会用 `padId` 填充并将对应 `lossMask` 置零。
 
@@ -41,4 +41,3 @@ import { LanguageModelWindows } from "el:neural-networks/index.el"
 let windows = LanguageModelWindows(@[10, 11, 12, 13], context: 2, vocabularySize: 20)
 let first = windows.batch(0, 1)
 ```
-`batch` 的参数是窗口索引和批大小；示例未运行验证。

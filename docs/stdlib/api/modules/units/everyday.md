@@ -12,7 +12,7 @@
 
 ## litre {#api-94b4de3d559c7f2226b9}
 
-源码：`src/stdlib/units/everyday.el:18` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/everyday.el#L18)
+源码：`src/stdlib/units/everyday.el:17` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/everyday.el#L17)
 
 容积单位升，精确等于千分之一立方米。
 
@@ -31,7 +31,7 @@ let quantity = 1 * litre
 
 ## millilitre {#api-9cb0c240ac35063ce389}
 
-源码：`src/stdlib/units/everyday.el:28` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/everyday.el#L28)
+源码：`src/stdlib/units/everyday.el:26` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/everyday.el#L26)
 
 容积单位毫升，精确等于千分之一升。
 
@@ -50,7 +50,7 @@ let quantity = 1 * millilitre
 
 ## hectare {#api-0d77f9a0ab018c1d9bb0}
 
-源码：`src/stdlib/units/everyday.el:38` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/everyday.el#L38)
+源码：`src/stdlib/units/everyday.el:35` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/everyday.el#L35)
 
 面积单位公顷，精确等于一万平方米。
 
@@ -69,7 +69,7 @@ let quantity = 1 * hectare
 
 ## tonne {#api-395a16a1d435905a2e50}
 
-源码：`src/stdlib/units/everyday.el:48` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/everyday.el#L48)
+源码：`src/stdlib/units/everyday.el:44` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/everyday.el#L44)
 
 质量单位吨，精确等于一千千克。
 
@@ -88,7 +88,7 @@ let quantity = 1 * tonne
 
 ## nauticalMile {#api-2e24a8709ef89f1ff3eb}
 
-源码：`src/stdlib/units/everyday.el:58` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/everyday.el#L58)
+源码：`src/stdlib/units/everyday.el:53` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/everyday.el#L53)
 
 国际海里，精确等于 1852 米。
 
@@ -107,7 +107,7 @@ let quantity = 1 * nauticalMile
 
 ## knot {#api-abe9115f4498e01773ab}
 
-源码：`src/stdlib/units/everyday.el:68` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/everyday.el#L68)
+源码：`src/stdlib/units/everyday.el:62` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/everyday.el#L62)
 
 速度单位节，精确等于每小时一海里。
 
@@ -126,7 +126,7 @@ let quantity = 1 * knot
 
 ## yard {#api-ed27a65c20d5dc42a7fe}
 
-源码：`src/stdlib/units/everyday.el:78` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/everyday.el#L78)
+源码：`src/stdlib/units/everyday.el:71` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/everyday.el#L71)
 
 国际码，精确等于 3 英尺。
 
@@ -145,7 +145,7 @@ let quantity = 1 * yard
 
 ## mile {#api-eca8dc38ce19ba79e384}
 
-源码：`src/stdlib/units/everyday.el:88` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/everyday.el#L88)
+源码：`src/stdlib/units/everyday.el:80` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/everyday.el#L80)
 
 国际英里，精确等于 1760 码。
 
@@ -164,7 +164,7 @@ let quantity = 1 * mile
 
 ## pound {#api-925b50d763f3a9fa0b71}
 
-源码：`src/stdlib/units/everyday.el:98` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/everyday.el#L98)
+源码：`src/stdlib/units/everyday.el:89` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/everyday.el#L89)
 
 国际常衡磅，精确等于 0.45359237 千克。
 
@@ -183,7 +183,7 @@ let quantity = 1 * pound
 
 ## ounce {#api-d790c31af11e19888cc0}
 
-源码：`src/stdlib/units/everyday.el:108` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/everyday.el#L108)
+源码：`src/stdlib/units/everyday.el:98` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/everyday.el#L98)
 
 常衡盎司，精确等于十六分之一磅。
 
@@ -202,7 +202,7 @@ let quantity = 1 * ounce
 
 ## usLiquidGallon {#api-1f7108862329d38adf64}
 
-源码：`src/stdlib/units/everyday.el:118` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/everyday.el#L118)
+源码：`src/stdlib/units/everyday.el:107` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/everyday.el#L107)
 
 美制液体加仑，精确等于 231 立方国际英寸。
 
@@ -221,7 +221,7 @@ let quantity = 1 * usLiquidGallon
 
 ## usFluidOunce {#api-fa2da697bd1a596ef3b6}
 
-源码：`src/stdlib/units/everyday.el:128` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/everyday.el#L128)
+源码：`src/stdlib/units/everyday.el:116` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/everyday.el#L116)
 
 美制液量盎司，精确等于 128 分之一美制液体加仑。
 
@@ -240,7 +240,7 @@ let quantity = 1 * usFluidOunce
 
 ## thermochemicalKilocalorie {#api-58a2277daa9fd2386b77}
 
-源码：`src/stdlib/units/everyday.el:138` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/everyday.el#L138)
+源码：`src/stdlib/units/everyday.el:125` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/everyday.el#L125)
 
 热化学千卡，精确等于 4184 焦耳。
 
@@ -259,7 +259,7 @@ let quantity = 1 * thermochemicalKilocalorie
 
 ## percent {#api-062b65f4244b4570d6bb}
 
-源码：`src/stdlib/units/everyday.el:148` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/everyday.el#L148)
+源码：`src/stdlib/units/everyday.el:134` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/everyday.el#L134)
 
 无量纲百分比，等于百分之一。
 
@@ -278,7 +278,7 @@ let quantity = 1 * percent
 
 ## perMille {#api-74597eb92c11583b2659}
 
-源码：`src/stdlib/units/everyday.el:158` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/everyday.el#L158)
+源码：`src/stdlib/units/everyday.el:143` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/everyday.el#L143)
 
 无量纲千分比，等于千分之一。
 
@@ -297,7 +297,7 @@ let quantity = 1 * perMille
 
 ## ppm {#api-9e779bd2fcc62ace8e3d}
 
-源码：`src/stdlib/units/everyday.el:168` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/everyday.el#L168)
+源码：`src/stdlib/units/everyday.el:152` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/everyday.el#L152)
 
 无量纲百万分比，等于百万分之一。
 
@@ -316,7 +316,7 @@ let quantity = 1 * ppm
 
 ## basisPoint {#api-e3bc803bf5ac79415119}
 
-源码：`src/stdlib/units/everyday.el:178` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/everyday.el#L178)
+源码：`src/stdlib/units/everyday.el:161` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/everyday.el#L161)
 
 无量纲基点，等于万分之一。
 
@@ -335,7 +335,7 @@ let quantity = 1 * basisPoint
 
 ## micrometre {#api-d49f33a9990af85e2953}
 
-源码：`src/stdlib/units/everyday.el:189` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/everyday.el#L189)
+源码：`src/stdlib/units/everyday.el:171` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/everyday.el#L171)
 
 长度单位微米，精确等于一百万分之一米。
 
@@ -354,7 +354,7 @@ let quantity = 1 * micrometre
 
 ## nanometre {#api-784e203f2c37bf56db3d}
 
-源码：`src/stdlib/units/everyday.el:200` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/everyday.el#L200)
+源码：`src/stdlib/units/everyday.el:181` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/everyday.el#L181)
 
 长度单位纳米，精确等于十亿分之一米。
 
@@ -373,7 +373,7 @@ let quantity = 1 * nanometre
 
 ## angstrom {#api-6ed4655d69eeb98112f8}
 
-源码：`src/stdlib/units/everyday.el:211` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/everyday.el#L211)
+源码：`src/stdlib/units/everyday.el:191` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/everyday.el#L191)
 
 长度单位埃，精确等于 0.1 纳米。
 
@@ -392,7 +392,7 @@ let quantity = 1 * angstrom
 
 ## milligram {#api-8186f44f947e86248b0a}
 
-源码：`src/stdlib/units/everyday.el:222` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/everyday.el#L222)
+源码：`src/stdlib/units/everyday.el:201` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/everyday.el#L201)
 
 质量单位毫克，精确等于千分之一克。
 
@@ -411,7 +411,7 @@ let quantity = 1 * milligram
 
 ## microgram {#api-19a25337080602a7bd46}
 
-源码：`src/stdlib/units/everyday.el:233` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/everyday.el#L233)
+源码：`src/stdlib/units/everyday.el:211` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/everyday.el#L211)
 
 质量单位微克，精确等于千分之一毫克。
 
@@ -430,7 +430,7 @@ let quantity = 1 * microgram
 
 ## decilitre {#api-0b445a3df08840e7be6f}
 
-源码：`src/stdlib/units/everyday.el:244` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/everyday.el#L244)
+源码：`src/stdlib/units/everyday.el:221` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/everyday.el#L221)
 
 容积单位分升，精确等于十分之一升。
 
@@ -449,7 +449,7 @@ let quantity = 1 * decilitre
 
 ## imperialGallon {#api-5233f462623c9b144dcb}
 
-源码：`src/stdlib/units/everyday.el:255` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/everyday.el#L255)
+源码：`src/stdlib/units/everyday.el:231` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/everyday.el#L231)
 
 英制加仑，精确等于 4.54609 升。
 
@@ -468,7 +468,7 @@ let quantity = 1 * imperialGallon
 
 ## acre {#api-615258a2a73c66ae2c3d}
 
-源码：`src/stdlib/units/everyday.el:266` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/everyday.el#L266)
+源码：`src/stdlib/units/everyday.el:241` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/everyday.el#L241)
 
 国际英亩，精确等于 43560 平方国际英尺。
 
@@ -487,7 +487,7 @@ let quantity = 1 * acre
 
 ## bar {#api-f40b8b292605276beb9d}
 
-源码：`src/stdlib/units/everyday.el:277` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/everyday.el#L277)
+源码：`src/stdlib/units/everyday.el:251` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/everyday.el#L251)
 
 压力单位巴，精确等于 100000 帕。
 
@@ -506,7 +506,7 @@ let quantity = 1 * bar
 
 ## millibar {#api-489e7cd826bf2c123d42}
 
-源码：`src/stdlib/units/everyday.el:288` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/everyday.el#L288)
+源码：`src/stdlib/units/everyday.el:261` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/everyday.el#L261)
 
 压力单位毫巴，精确等于 100 帕。
 
@@ -525,7 +525,7 @@ let quantity = 1 * millibar
 
 ## atmosphere {#api-329750289233e413fbe3}
 
-源码：`src/stdlib/units/everyday.el:299` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/everyday.el#L299)
+源码：`src/stdlib/units/everyday.el:271` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/everyday.el#L271)
 
 标准大气压单位，精确等于 101325 帕。
 
@@ -544,7 +544,7 @@ let quantity = 1 * atmosphere
 
 ## torr {#api-2fba6013b239d6909632}
 
-源码：`src/stdlib/units/everyday.el:310` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/everyday.el#L310)
+源码：`src/stdlib/units/everyday.el:281` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/everyday.el#L281)
 
 压力单位托，精确等于标准大气压的 1/760。
 
@@ -563,7 +563,7 @@ let quantity = 1 * torr
 
 ## celsiusDifference {#api-8660e7feb9dc891736dd}
 
-源码：`src/stdlib/units/everyday.el:321` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/everyday.el#L321)
+源码：`src/stdlib/units/everyday.el:291` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/everyday.el#L291)
 
 摄氏温差单位，每摄氏度的温差等于 1 K。
 
@@ -582,7 +582,7 @@ let quantity = 1 * celsiusDifference
 
 ## fahrenheitDifference {#api-97f03c47f48ea17b290a}
 
-源码：`src/stdlib/units/everyday.el:332` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/everyday.el#L332)
+源码：`src/stdlib/units/everyday.el:301` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/everyday.el#L301)
 
 华氏温差单位，每华氏度的温差等于 5/9 K。
 
@@ -601,7 +601,7 @@ let quantity = 1 * fahrenheitDifference
 
 ## desktopPublishingPoint {#api-8f4637841c95efc65d15}
 
-源码：`src/stdlib/units/everyday.el:343` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/everyday.el#L343)
+源码：`src/stdlib/units/everyday.el:311` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/everyday.el#L311)
 
 桌面排版点，精确等于 1/72 国际英寸。
 

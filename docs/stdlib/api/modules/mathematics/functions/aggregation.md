@@ -12,7 +12,7 @@
 
 ## sum {#api-6e9b4c8195eebb551a52}
 
-源码：`src/stdlib/mathematics/functions/aggregation.el:15` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/functions/aggregation.el#L15)
+源码：`src/stdlib/mathematics/functions/aggregation.el:14` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/functions/aggregation.el#L14)
 
 从左到右累加所有输入；单个输入原样返回，零输入返回 Number 的零。
 

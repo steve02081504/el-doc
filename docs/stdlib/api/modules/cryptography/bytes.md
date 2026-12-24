@@ -12,7 +12,7 @@
 
 ## constant_time_equal {#api-8d93c2aef9939ebe4a96}
 
-源码：`src/stdlib/cryptography/bytes.el:21` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/cryptography/bytes.el#L21)
+源码：`src/stdlib/cryptography/bytes.el:20` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/cryptography/bytes.el#L20)
 
 比较字节数组；长度不同立即返回，等长内容累积差异。
 
@@ -33,7 +33,7 @@ let equal = constant_time_equal(@[1, 2], @[1, 2])
 
 ## zeroize_bytes {#api-0affb2db7e102aabf8fa}
 
-源码：`src/stdlib/cryptography/bytes.el:42` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/cryptography/bytes.el#L42)
+源码：`src/stdlib/cryptography/bytes.el:40` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/cryptography/bytes.el#L40)
 
 将给定数组的元素覆写成零。仅尽力而为，不保证清理副本、寄存器或分配器保留的存储。
 

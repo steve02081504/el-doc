@@ -12,7 +12,7 @@
 
 ## Prop {#api-a376131941dc82f3eb3f}
 
-源码：`src/stdlib/language/proofs.el:14` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/language/proofs.el#L14)
+源码：`src/stdlib/language/proofs.el:13` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/language/proofs.el#L13)
 
 命题的 sort；命题类型中的证明由证明内核检查，不作为普通运行时数据使用。
 
@@ -29,7 +29,7 @@ let proposition: Prop = Eq(Natural, Natural.zero(), Natural.zero())
 
 ## Type {#api-2c69e2f6858e85964893}
 
-源码：`src/stdlib/language/proofs.el:22` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/language/proofs.el#L22)
+源码：`src/stdlib/language/proofs.el:20` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/language/proofs.el#L20)
 
 表示给定 universe 层级的类型 sort。
 
@@ -48,7 +48,7 @@ let naturalType: type = Type(0)
 
 ## Eq {#api-d323fe4b5742a94294fc}
 
-源码：`src/stdlib/language/proofs.el:39` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/language/proofs.el#L39)
+源码：`src/stdlib/language/proofs.el:36` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/language/proofs.el#L36)
 
 构造载体类型上两个项相等的命题；载体参数明确指定被比较项的类型。
 
@@ -75,7 +75,7 @@ let same: type = Eq(Natural, Natural.zero(), Natural.zero())
 
 ## refl {#api-216f2c238f4488e3dbb6}
 
-源码：`src/stdlib/language/proofs.el:49` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/language/proofs.el#L49)
+源码：`src/stdlib/language/proofs.el:45` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/language/proofs.el#L45)
 
 为定义上相等的两端构造反身性证据；内核会检查载体与项的一致性。
 

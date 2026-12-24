@@ -12,7 +12,7 @@
 
 ## parseTime {#api-d1e2465e19b2276f6ee0}
 
-源码：`src/stdlib/time/parse.el:90` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/time/parse.el#L90)
+源码：`src/stdlib/time/parse.el:89` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/time/parse.el#L89)
 
 解析时间文本并返回字段、偏移和解析状态。
 
@@ -34,6 +34,5 @@ export fn parseTime(source: Text, mode: TimeParseMode): ParsedTime
 import { parseTime } from "el:time/parse.el"
 parseTime("1970-01-01T00:00:00Z", .RFC3339).calendar.year
 ```
-预期结果：1970。
 
 **返回值**：ParsedTime，包含解析所得的 calendar 和 hasOffset。

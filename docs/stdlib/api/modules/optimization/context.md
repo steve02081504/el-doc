@@ -12,7 +12,7 @@
 
 ## OptimizationInput {#api-1e9a091adfd266480b0b}
 
-源码：`src/stdlib/optimization/context.el:26` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/optimization/context.el#L26)
+源码：`src/stdlib/optimization/context.el:25` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/optimization/context.el#L25)
 
 表示交给优化器的表达式，并提供识别优化区域的查询。
 
@@ -29,7 +29,7 @@ let expression = input.expression()
 
 ## OptimizationContext {#api-9f36e53c073598aafc53}
 
-源码：`src/stdlib/optimization/context.el:42` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/optimization/context.el#L42)
+源码：`src/stdlib/optimization/context.el:40` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/optimization/context.el#L40)
 
 在优化区域内构造替换、调用、成员访问、绑定和控制流语法。
 
@@ -45,7 +45,7 @@ let context = OptimizationContext()
 
 ## unchanged {#api-ca19d040014517ecd1ed}
 
-源码：`src/stdlib/optimization/context.el:91` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/optimization/context.el#L91)
+源码：`src/stdlib/optimization/context.el:88` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/optimization/context.el#L88)
 
 返回优化输入中的原表达式，作为不改写输入的优化器实现。
 

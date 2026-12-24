@@ -12,12 +12,12 @@
 
 ## TensorFileFormat {#api-4cd178cbcee51ab32c4a}
 
-源码：`src/stdlib/numerical-computing/tensor-file.el:33` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/tensor-file.el#L33)
+源码：`src/stdlib/numerical-computing/tensor-file.el:32` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/tensor-file.el#L32)
 
 构造可传给 readFileAs 和 writeFileAs 的稠密张量文件格式，默认使用目标数位基数。
 
 ```el-signature
-export fn TensorFileFormat(element: type): type
+export fn TensorFileFormat<element: type>: type
 ```
 
 **返回类型**：[`type`](../../../../reference/language/types.md)

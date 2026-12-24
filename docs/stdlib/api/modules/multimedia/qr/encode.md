@@ -12,7 +12,7 @@
 
 ## encodeQrImage {#api-47b93c43343b402a7dd5}
 
-源码：`src/stdlib/multimedia/qr/encode.el:120` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/qr/encode.el#L120)
+源码：`src/stdlib/multimedia/qr/encode.el:119` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/qr/encode.el#L119)
 
 把二维码渲染为使用所选基数的数位 PNG 图像。
 

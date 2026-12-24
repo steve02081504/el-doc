@@ -27,7 +27,7 @@
 
 ## Aabb3D {#api-d56c3eb2cccec12ad88b}
 
-源码：`src/stdlib/geometry/aabb-3d.el:22` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/geometry/aabb-3d.el#L22)
+源码：`src/stdlib/geometry/aabb-3d.el:21` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/geometry/aabb-3d.el#L21)
 
 三维轴对齐包围盒，要求每个坐标轴上 `min <= max`。
 
@@ -48,7 +48,7 @@ console.stdout.writeLine(a.union(b).volume())
 
 ## Aabb3D.fromPoint {#api-9f703af364295f371a84}
 
-源码：`src/stdlib/geometry/aabb-3d.el:42` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/geometry/aabb-3d.el#L42)
+源码：`src/stdlib/geometry/aabb-3d.el:40` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/geometry/aabb-3d.el#L40)
 
 构造仅包含单个点的零跨度包围盒。
 
@@ -62,14 +62,14 @@ static fn fromPoint(point: Vec3): Aabb3D
 
 ```el
 import { Aabb3D } from "el:geometry/aabb-3d.el"
-import { Vec3 } from "el:geometry/vector-3d.el"
+import { Vec3 } from "el:geometry/vector.el"
 let box = Aabb3D.fromPoint(Vec3(1, 2, 3))
 console.stdout.writeLine(box.volume())
 ```
 
 ## Aabb3D.center {#api-43253067f2efa7ddeb90}
 
-源码：`src/stdlib/geometry/aabb-3d.el:59` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/geometry/aabb-3d.el#L59)
+源码：`src/stdlib/geometry/aabb-3d.el:56` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/geometry/aabb-3d.el#L56)
 
 返回包围盒的几何中心点。
 
@@ -77,20 +77,20 @@ console.stdout.writeLine(box.volume())
 fn center(): Vec3
 ```
 
-**返回类型**：[`Vec3`](vector-3d.md#api-eeac39eabda6a59469ff)
+**返回类型**：[`Vec3`](vector.md#api-756b4edad6c182608a9a)
 
 ### 示例：计算包围盒中心点
 
 ```el
 import { Aabb3D } from "el:geometry/aabb-3d.el"
-import { Vec3 } from "el:geometry/vector-3d.el"
+import { Vec3 } from "el:geometry/vector.el"
 let box = Aabb3D(Vec3(0, 0, 0), Vec3(2, 4, 6))
 let mid = box.center()
 ```
 
 ## Aabb3D.extent {#api-9098cf49ddb4957039ec}
 
-源码：`src/stdlib/geometry/aabb-3d.el:72` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/geometry/aabb-3d.el#L72)
+源码：`src/stdlib/geometry/aabb-3d.el:68` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/geometry/aabb-3d.el#L68)
 
 返回包围盒沿三个坐标轴的跨度向量。
 
@@ -98,20 +98,20 @@ let mid = box.center()
 fn extent(): Vec3
 ```
 
-**返回类型**：[`Vec3`](vector-3d.md#api-eeac39eabda6a59469ff)
+**返回类型**：[`Vec3`](vector.md#api-756b4edad6c182608a9a)
 
 ### 示例：计算包围盒三轴跨度
 
 ```el
 import { Aabb3D } from "el:geometry/aabb-3d.el"
-import { Vec3 } from "el:geometry/vector-3d.el"
+import { Vec3 } from "el:geometry/vector.el"
 let box = Aabb3D(Vec3(1, 2, 3), Vec3(4, 6, 9))
 let size = box.extent()
 ```
 
 ## Aabb3D.maxExtent {#api-af3aec73520ac619b27c}
 
-源码：`src/stdlib/geometry/aabb-3d.el:85` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/geometry/aabb-3d.el#L85)
+源码：`src/stdlib/geometry/aabb-3d.el:80` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/geometry/aabb-3d.el#L80)
 
 返回包围盒在三个坐标轴上的最大跨度。
 
@@ -125,14 +125,14 @@ fn maxExtent(): Number
 
 ```el
 import { Aabb3D } from "el:geometry/aabb-3d.el"
-import { Vec3 } from "el:geometry/vector-3d.el"
+import { Vec3 } from "el:geometry/vector.el"
 let box = Aabb3D(Vec3(0, 0, 0), Vec3(2, 5, 3))
 console.stdout.writeLine(box.maxExtent())
 ```
 
 ## Aabb3D.surfaceArea {#api-202f623b33f812beffda}
 
-源码：`src/stdlib/geometry/aabb-3d.el:100` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/geometry/aabb-3d.el#L100)
+源码：`src/stdlib/geometry/aabb-3d.el:94` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/geometry/aabb-3d.el#L94)
 
 返回包围盒的表面积。
 
@@ -146,14 +146,14 @@ fn surfaceArea(): Number
 
 ```el
 import { Aabb3D } from "el:geometry/aabb-3d.el"
-import { Vec3 } from "el:geometry/vector-3d.el"
+import { Vec3 } from "el:geometry/vector.el"
 let box = Aabb3D(Vec3(0, 0, 0), Vec3(1, 2, 3))
 console.stdout.writeLine(box.surfaceArea())
 ```
 
 ## Aabb3D.volume {#api-54b9a21431235805e0e5}
 
-源码：`src/stdlib/geometry/aabb-3d.el:114` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/geometry/aabb-3d.el#L114)
+源码：`src/stdlib/geometry/aabb-3d.el:107` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/geometry/aabb-3d.el#L107)
 
 返回包围盒的体积。
 
@@ -167,14 +167,14 @@ fn volume(): Number
 
 ```el
 import { Aabb3D } from "el:geometry/aabb-3d.el"
-import { Vec3 } from "el:geometry/vector-3d.el"
+import { Vec3 } from "el:geometry/vector.el"
 let box = Aabb3D(Vec3(0, 0, 0), Vec3(2, 3, 4))
 console.stdout.writeLine(box.volume())
 ```
 
 ## Aabb3D.includePoint {#api-a6287dbd88670f90c594}
 
-源码：`src/stdlib/geometry/aabb-3d.el:128` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/geometry/aabb-3d.el#L128)
+源码：`src/stdlib/geometry/aabb-3d.el:120` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/geometry/aabb-3d.el#L120)
 
 返回同时包含当前包围盒与 `point` 的最小包围盒。
 
@@ -188,14 +188,14 @@ fn includePoint(point: Vec3): Aabb3D
 
 ```el
 import { Aabb3D } from "el:geometry/aabb-3d.el"
-import { Vec3 } from "el:geometry/vector-3d.el"
+import { Vec3 } from "el:geometry/vector.el"
 let box = Aabb3D(Vec3(0, 0, 0), Vec3(1, 1, 1))
 let grown = box.includePoint(Vec3(3, 1, 2))
 ```
 
 ## Aabb3D.union {#api-b6ca001f3ea49041883a}
 
-源码：`src/stdlib/geometry/aabb-3d.el:142` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/geometry/aabb-3d.el#L142)
+源码：`src/stdlib/geometry/aabb-3d.el:133` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/geometry/aabb-3d.el#L133)
 
 返回同时包含当前包围盒与 `other` 的最小包围盒。
 
@@ -209,7 +209,7 @@ fn union(other: Aabb3D): Aabb3D
 
 ```el
 import { Aabb3D } from "el:geometry/aabb-3d.el"
-import { Vec3 } from "el:geometry/vector-3d.el"
+import { Vec3 } from "el:geometry/vector.el"
 let left = Aabb3D(Vec3(0, 0, 0), Vec3(1, 1, 1))
 let right = Aabb3D(Vec3(1, 0, 0), Vec3(2, 2, 1))
 let merged = left.union(right)
@@ -217,7 +217,7 @@ let merged = left.union(right)
 
 ## Aabb3D.containsPoint {#api-f703247bb01451108c93}
 
-源码：`src/stdlib/geometry/aabb-3d.el:155` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/geometry/aabb-3d.el#L155)
+源码：`src/stdlib/geometry/aabb-3d.el:145` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/geometry/aabb-3d.el#L145)
 
 判断点是否位于闭包围盒内（含边界）。
 
@@ -231,14 +231,14 @@ fn containsPoint(point: Vec3): Bool
 
 ```el
 import { Aabb3D } from "el:geometry/aabb-3d.el"
-import { Vec3 } from "el:geometry/vector-3d.el"
+import { Vec3 } from "el:geometry/vector.el"
 let box = Aabb3D(Vec3(0, 0, 0), Vec3(2, 2, 2))
 console.stdout.writeLine(box.containsPoint(Vec3(1, 2, 0)))
 ```
 
 ## Aabb3D.intersects {#api-205151e5f525963badae}
 
-源码：`src/stdlib/geometry/aabb-3d.el:171` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/geometry/aabb-3d.el#L171)
+源码：`src/stdlib/geometry/aabb-3d.el:160` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/geometry/aabb-3d.el#L160)
 
 判断两个闭包围盒是否相交（含边界接触）。
 
@@ -252,7 +252,7 @@ fn intersects(other: Aabb3D): Bool
 
 ```el
 import { Aabb3D } from "el:geometry/aabb-3d.el"
-import { Vec3 } from "el:geometry/vector-3d.el"
+import { Vec3 } from "el:geometry/vector.el"
 let a = Aabb3D(Vec3(0, 0, 0), Vec3(2, 2, 2))
 let b = Aabb3D(Vec3(1, 1, 1), Vec3(3, 3, 3))
 console.stdout.writeLine(a.intersects(b))
@@ -260,7 +260,7 @@ console.stdout.writeLine(a.intersects(b))
 
 ## Aabb3D.squaredDistanceToPoint {#api-4c95c96c80b78fdc4aa3}
 
-源码：`src/stdlib/geometry/aabb-3d.el:186` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/geometry/aabb-3d.el#L186)
+源码：`src/stdlib/geometry/aabb-3d.el:174` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/geometry/aabb-3d.el#L174)
 
 计算点到闭包围盒的最小欧氏距离平方；点在盒内时返回 0。
 
@@ -274,14 +274,14 @@ fn squaredDistanceToPoint(point: Vec3): Number
 
 ```el
 import { Aabb3D } from "el:geometry/aabb-3d.el"
-import { Vec3 } from "el:geometry/vector-3d.el"
+import { Vec3 } from "el:geometry/vector.el"
 let box = Aabb3D(Vec3(0, 0, 0), Vec3(1, 1, 1))
 console.stdout.writeLine(box.squaredDistanceToPoint(Vec3(4, 1, 1)))
 ```
 
 ## Aabb3D.rayHitDistance {#api-8d10769fb2cb6618c923}
 
-源码：`src/stdlib/geometry/aabb-3d.el:203` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/geometry/aabb-3d.el#L203)
+源码：`src/stdlib/geometry/aabb-3d.el:190` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/geometry/aabb-3d.el#L190)
 
 使用 Slab 方法计算射线与包围盒的最近非负命中参数；未命中返回 `nil`。
 `maxDistance` 为 `nil` 时不设距离上限；射线起点位于包围盒内时返回 `0`。
@@ -296,7 +296,7 @@ fn rayHitDistance(origin: Vec3, direction: Vec3, maxDistance: Number | nil_t = n
 
 ```el
 import { Aabb3D } from "el:geometry/aabb-3d.el"
-import { Vec3 } from "el:geometry/vector-3d.el"
+import { Vec3 } from "el:geometry/vector.el"
 let box = Aabb3D(Vec3(2, -1, -1), Vec3(4, 1, 1))
 let hit = box.rayHitDistance(Vec3(0, 0, 0), Vec3(1, 0, 0))
 ```

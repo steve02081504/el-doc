@@ -36,10 +36,8 @@
 持久化 AVL 映射中的不可变键值对条目。
 
 ```el-signature
-export fn PersistentAvlEntry(key: type, value: type): type
+export @assign(mode: "shared") class PersistentAvlEntry<key: type, value: type>
 ```
-
-**返回类型**：[`type`](../../../../../reference/language/types.md)
 
 **参数**：key 键类型。
 
@@ -57,7 +55,7 @@ console.stdout.writeLine(entry.value)
 
 ## PersistentAvlMap {#api-2d408179cca83a140c0b}
 
-源码：`src/stdlib/collections/maps/persistent-avl.el:106` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/persistent-avl.el#L106)
+源码：`src/stdlib/collections/maps/persistent-avl.el:103` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/persistent-avl.el#L103)
 
 创建以键和值类型参数化的持久化平衡 AVL 映射类型。
 快照共享树根，插入与删除仅路径复制从根到叶的受影响节点，原映射完全不可变。
@@ -65,7 +63,7 @@ console.stdout.writeLine(entry.value)
 
 ```el-signature
 @inferConstruction
-export fn PersistentAvlMap(key: type, value: type): type
+export fn PersistentAvlMap<key: type, value: type>: type
 ```
 
 **返回类型**：[`type`](../../../../../reference/language/types.md)
@@ -87,7 +85,7 @@ console.stdout.writeLine((next.get("ada") ? 0))
 
 ## PersistentAvlMap.empty {#api-3ba776c821459bc6b9f3}
 
-源码：`src/stdlib/collections/maps/persistent-avl.el:146` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/persistent-avl.el#L146)
+源码：`src/stdlib/collections/maps/persistent-avl.el:142` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/persistent-avl.el#L142)
 
 返回一个空的持久化 AVL 映射实例。
 
@@ -95,7 +93,9 @@ console.stdout.writeLine((next.get("ada") ? 0))
 static fn empty(): PersistentAvlMap<key: key, value: value>
 ```
 
-**返回类型**：[`PersistentAvlMap`](persistent-avl.md#api-2d408179cca83a140c0b)<key: [`key`](../../../types.md#api-a7ace77f972373517f18), value: [`value`](../../../types.md#api-df0dd215bf76a1ddae61)>
+**返回类型**：[`PersistentAvlMap`](persistent-avl.md#api-2d408179cca83a140c0b)<key: `key`, value: `value`>
+
+未解析：`key`、`value`
 
 **返回值**：空的持久化映射。
 
@@ -109,7 +109,7 @@ console.stdout.writeLine(map.isEmpty)
 
 ## PersistentAvlMap.createValueCache {#api-4caa148fedd854161f09}
 
-源码：`src/stdlib/collections/maps/persistent-avl.el:161` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/persistent-avl.el#L161)
+源码：`src/stdlib/collections/maps/persistent-avl.el:156` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/persistent-avl.el#L156)
 
 创建一个可跨多次 `mapValues` 调用复用的 DAG 身份记忆化缓存。
 对共享子树的多个历史快照依次调用 `mapValues(transform, cache)` 时，公共子树与条目只会被变换一次。
@@ -118,7 +118,9 @@ console.stdout.writeLine(map.isEmpty)
 static fn createValueCache(): ValueMapCache
 ```
 
-**返回类型**：[`ValueMapCache`](../../../types.md#api-cd10d0b385f3ed4a6ab9)
+**返回类型**：`ValueMapCache`
+
+未解析：`ValueMapCache`
 
 **返回值**：可传递给 `mapValues` 的记忆化缓存对象。
 
@@ -133,15 +135,15 @@ let mapped = base.mapValues((v) => v + 1, cache)
 
 ## PersistentAvlMap.count {#api-cf47c4940424d7ae69a1}
 
-源码：`src/stdlib/collections/maps/persistent-avl.el:220` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/persistent-avl.el#L220)
+源码：`src/stdlib/collections/maps/persistent-avl.el:214` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/persistent-avl.el#L214)
 
 返回当前映射中的键值对数量。
 
 ```el-signature
-get count(): Number
+get count(): NativeStorageSize
 ```
 
-**返回类型**：[`Number`](../../number/number.md#api-3cc24d3ef702e8652fb4)
+**返回类型**：[`NativeStorageSize`](../../../types.md#api-5cf6bd5ee78fdce6d0c6)
 
 **返回值**：条目数量。
 
@@ -155,7 +157,7 @@ console.stdout.writeLine(map.count)
 
 ## PersistentAvlMap.isEmpty {#api-4c668c84c3bc75eceb7d}
 
-源码：`src/stdlib/collections/maps/persistent-avl.el:231` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/persistent-avl.el#L231)
+源码：`src/stdlib/collections/maps/persistent-avl.el:224` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/persistent-avl.el#L224)
 
 返回当前映射是否为空。
 
@@ -177,15 +179,15 @@ console.stdout.writeLine(map.isEmpty)
 
 ## PersistentAvlMap.height {#api-db5b8747f58238c0a9f2}
 
-源码：`src/stdlib/collections/maps/persistent-avl.el:242` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/persistent-avl.el#L242)
+源码：`src/stdlib/collections/maps/persistent-avl.el:234` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/persistent-avl.el#L234)
 
 返回当前 AVL 树的高度，空树为 0。
 
 ```el-signature
-get height(): Number
+get height(): NativeStorageSize
 ```
 
-**返回类型**：[`Number`](../../number/number.md#api-3cc24d3ef702e8652fb4)
+**返回类型**：[`NativeStorageSize`](../../../types.md#api-5cf6bd5ee78fdce6d0c6)
 
 **返回值**：树高度。
 
@@ -199,7 +201,7 @@ console.stdout.writeLine(map.height)
 
 ## PersistentAvlMap.sameSnapshot {#api-51ad1ef9ff39f18307e8}
 
-源码：`src/stdlib/collections/maps/persistent-avl.el:255` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/persistent-avl.el#L255)
+源码：`src/stdlib/collections/maps/persistent-avl.el:246` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/persistent-avl.el#L246)
 
 以 O(1) 身份比较检查两个持久化映射是否共享同一个根节点快照。
 
@@ -224,7 +226,7 @@ console.stdout.writeLine(map.sameSnapshot(same))
 
 ## PersistentAvlMap.get {#api-eef0024cf582925a5a51}
 
-源码：`src/stdlib/collections/maps/persistent-avl.el:364` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/persistent-avl.el#L364)
+源码：`src/stdlib/collections/maps/persistent-avl.el:354` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/persistent-avl.el#L354)
 
 按键查找关联值，未找到时返回 `nil`。
 
@@ -232,7 +234,9 @@ console.stdout.writeLine(map.sameSnapshot(same))
 fn get(k: key): value | nil_t
 ```
 
-**返回类型**：[`value`](../../../types.md#api-df0dd215bf76a1ddae61) | [`nil_t`](../../language/values.md#api-86357ad50ef0535f6333)
+**返回类型**：`value` | [`nil_t`](../../language/values.md#api-86357ad50ef0535f6333)
+
+未解析：`value`
 
 **参数**：k 要查找的键。
 
@@ -248,7 +252,7 @@ let score = map.get("ada")
 
 ## PersistentAvlMap.has {#api-619d984a3e1965f5b879}
 
-源码：`src/stdlib/collections/maps/persistent-avl.el:380` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/persistent-avl.el#L380)
+源码：`src/stdlib/collections/maps/persistent-avl.el:369` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/persistent-avl.el#L369)
 
 检查给定键是否存在于映射中。
 
@@ -272,7 +276,7 @@ console.stdout.writeLine(map.has("ada"))
 
 ## PersistentAvlMap.set {#api-0b302447b47f9fa734e4}
 
-源码：`src/stdlib/collections/maps/persistent-avl.el:396` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/persistent-avl.el#L396)
+源码：`src/stdlib/collections/maps/persistent-avl.el:384` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/persistent-avl.el#L384)
 
 返回包含新键值对或更新后键值对的新映射，原映射保持不变。
 
@@ -280,7 +284,9 @@ console.stdout.writeLine(map.has("ada"))
 fn set(k: key, val: value): PersistentAvlMap<key: key, value: value>
 ```
 
-**返回类型**：[`PersistentAvlMap`](persistent-avl.md#api-2d408179cca83a140c0b)<key: [`key`](../../../types.md#api-a7ace77f972373517f18), value: [`value`](../../../types.md#api-df0dd215bf76a1ddae61)>
+**返回类型**：[`PersistentAvlMap`](persistent-avl.md#api-2d408179cca83a140c0b)<key: `key`, value: `value`>
+
+未解析：`key`、`value`
 
 **参数**：k 要写入的键。
 
@@ -299,7 +305,7 @@ console.stdout.writeLine(next.count)
 
 ## PersistentAvlMap.remove {#api-f1f2f866b55c17f0397d}
 
-源码：`src/stdlib/collections/maps/persistent-avl.el:413` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/persistent-avl.el#L413)
+源码：`src/stdlib/collections/maps/persistent-avl.el:400` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/persistent-avl.el#L400)
 
 返回移除给定键后的新映射；键不存在时直接返回当前映射，原映射保持不变。
 
@@ -307,7 +313,9 @@ console.stdout.writeLine(next.count)
 fn remove(k: key): PersistentAvlMap<key: key, value: value>
 ```
 
-**返回类型**：[`PersistentAvlMap`](persistent-avl.md#api-2d408179cca83a140c0b)<key: [`key`](../../../types.md#api-a7ace77f972373517f18), value: [`value`](../../../types.md#api-df0dd215bf76a1ddae61)>
+**返回类型**：[`PersistentAvlMap`](persistent-avl.md#api-2d408179cca83a140c0b)<key: `key`, value: `value`>
+
+未解析：`key`、`value`
 
 **参数**：k 要删除的键。
 
@@ -324,7 +332,7 @@ console.stdout.writeLine(after.isEmpty)
 
 ## PersistentAvlMap.forEach {#api-4e3831d2c3bb9b01036c}
 
-源码：`src/stdlib/collections/maps/persistent-avl.el:429` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/persistent-avl.el#L429)
+源码：`src/stdlib/collections/maps/persistent-avl.el:415` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/persistent-avl.el#L415)
 
 按键升序遍历映射中的每个键值对条目并调用回调函数。
 
@@ -344,7 +352,7 @@ map.forEach((entry) => console.stdout.writeLine(entry.key))
 
 ## PersistentAvlMap.entries {#api-f12b50f65613a3975fec}
 
-源码：`src/stdlib/collections/maps/persistent-avl.el:443` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/persistent-avl.el#L443)
+源码：`src/stdlib/collections/maps/persistent-avl.el:428` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/persistent-avl.el#L428)
 
 返回按键升序排列的所有键值对条目数组。
 
@@ -352,7 +360,9 @@ map.forEach((entry) => console.stdout.writeLine(entry.key))
 fn entries(): Entry[]
 ```
 
-**返回类型**：[`Entry`](../../../types.md#api-72bf54f6d64ee74b5a0e)[]
+**返回类型**：`Entry`[]
+
+未解析：`Entry`
 
 **返回值**：有序条目数组。
 
@@ -367,7 +377,7 @@ console.stdout.writeLine(items.count)
 
 ## PersistentAvlMap.keys {#api-9a591f4a74882a5c8c18}
 
-源码：`src/stdlib/collections/maps/persistent-avl.el:459` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/persistent-avl.el#L459)
+源码：`src/stdlib/collections/maps/persistent-avl.el:443` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/persistent-avl.el#L443)
 
 返回按键升序排列的所有键数组。
 
@@ -375,7 +385,9 @@ console.stdout.writeLine(items.count)
 fn keys(): key[]
 ```
 
-**返回类型**：[`key`](../../../types.md#api-a7ace77f972373517f18)[]
+**返回类型**：`key`[]
+
+未解析：`key`
 
 **返回值**：有序键数组。
 
@@ -390,7 +402,7 @@ console.stdout.writeLine(keys.count)
 
 ## PersistentAvlMap.range {#api-43e68fb20cb7f1cff46a}
 
-源码：`src/stdlib/collections/maps/persistent-avl.el:477` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/persistent-avl.el#L477)
+源码：`src/stdlib/collections/maps/persistent-avl.el:460` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/persistent-avl.el#L460)
 
 返回键落在闭区间 `[minKey, maxKey]` 内的所有有序条目。
 
@@ -398,7 +410,9 @@ console.stdout.writeLine(keys.count)
 fn range(minKey: key, maxKey: key): Entry[]
 ```
 
-**返回类型**：[`Entry`](../../../types.md#api-72bf54f6d64ee74b5a0e)[]
+**返回类型**：`Entry`[]
+
+未解析：`Entry`
 
 **参数**：minKey 范围下界（含）。
 
@@ -417,7 +431,7 @@ console.stdout.writeLine(slice.count)
 
 ## PersistentAvlMap.merge {#api-e7eaad1d17fd7acca0e9}
 
-源码：`src/stdlib/collections/maps/persistent-avl.el:496` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/persistent-avl.el#L496)
+源码：`src/stdlib/collections/maps/persistent-avl.el:478` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/persistent-avl.el#L478)
 
 合并另一个持久化 AVL 映射，重复键以 `other` 的值为准，原映射均保持不变。
 
@@ -425,7 +439,9 @@ console.stdout.writeLine(slice.count)
 fn merge(other: PersistentAvlMap<key: key, value: value>): PersistentAvlMap<key: key, value: value>
 ```
 
-**返回类型**：[`PersistentAvlMap`](persistent-avl.md#api-2d408179cca83a140c0b)<key: [`key`](../../../types.md#api-a7ace77f972373517f18), value: [`value`](../../../types.md#api-bcabe68f273a3b049ab8)>
+**返回类型**：[`PersistentAvlMap`](persistent-avl.md#api-2d408179cca83a140c0b)<key: `key`, value: [`value`](../../../types.md#api-23beefb393b1fd05c986)>
+
+未解析：`key`
 
 **参数**：other 要合并进来的映射。
 
@@ -443,7 +459,7 @@ console.stdout.writeLine(merged.count)
 
 ## PersistentAvlMap.mapValues {#api-fd44c31f48e7f9025c3b}
 
-源码：`src/stdlib/collections/maps/persistent-avl.el:520` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/persistent-avl.el#L520)
+源码：`src/stdlib/collections/maps/persistent-avl.el:501` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/persistent-avl.el#L501)
 
 对映射中的每个值应用变换函数并返回保持相同树形结构的新映射。
 使用基于对象身份（`===`）的 DAG 记忆化缓存，使共享子树与共享条目在结果中继续共享。
@@ -452,7 +468,9 @@ console.stdout.writeLine(merged.count)
 fn mapValues(transform, cache: ValueMapCache | nil_t = nil): PersistentAvlMap<key: key, value: value>
 ```
 
-**返回类型**：[`PersistentAvlMap`](persistent-avl.md#api-2d408179cca83a140c0b)<key: [`key`](../../../types.md#api-a7ace77f972373517f18), value: [`value`](../../../types.md#api-df0dd215bf76a1ddae61)>
+**返回类型**：[`PersistentAvlMap`](persistent-avl.md#api-2d408179cca83a140c0b)<key: `key`, value: `value`>
+
+未解析：`key`、`value`
 
 **参数**：transform 值变换函数 `(val) => newVal`。
 

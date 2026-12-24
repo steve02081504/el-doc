@@ -12,7 +12,7 @@
 
 ## Execution {#api-e2ad4bd72f4ec7c53a3a}
 
-源码：`src/stdlib/database/execution.el:175` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/execution.el#L175)
+源码：`src/stdlib/database/execution.el:174` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/execution.el#L174)
 
 一次执行的资源上下文。配置工作线程数量、默认批大小及内存预算，用完后调用 close。
 

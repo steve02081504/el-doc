@@ -12,7 +12,7 @@
 
 ## ManualSortClosed {#api-9ab7be0dd5138b1347c5}
 
-源码：`src/stdlib/collections/sorting/errors.el:14` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sorting/errors.el#L14)
+源码：`src/stdlib/collections/sorting/errors.el:13` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sorting/errors.el#L13)
 
 人工排序窗口在排序完成前关闭。
 

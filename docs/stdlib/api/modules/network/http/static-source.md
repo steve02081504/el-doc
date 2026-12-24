@@ -12,7 +12,7 @@
 
 ## HttpStaticRoot {#api-0e67efb27300106513dd}
 
-源码：`src/stdlib/network/http/static-source.el:25` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/static-source.el#L25)
+源码：`src/stdlib/network/http/static-source.el:24` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/static-source.el#L24)
 
 调用方拥有此根目录。每次打开由实现负责维持同一目录身份。
 

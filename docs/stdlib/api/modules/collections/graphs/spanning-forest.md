@@ -12,7 +12,7 @@
 
 ## prim_forest {#api-b180f1b43c95c88d474a}
 
-源码：`src/stdlib/collections/graphs/spanning-forest.el:40` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/spanning-forest.el#L40)
+源码：`src/stdlib/collections/graphs/spanning-forest.el:39` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/spanning-forest.el#L39)
 
 沿最轻的边扩展每个连通分量；结果按原始输入下标标识边，孤立顶点也计作分量。
 
@@ -38,7 +38,7 @@ console.stdout.writeLine(forest.component_count)
 
 ## kruskal_forest {#api-d7efd917d85e7b248d00}
 
-源码：`src/stdlib/collections/graphs/spanning-forest.el:84` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/spanning-forest.el#L84)
+源码：`src/stdlib/collections/graphs/spanning-forest.el:82` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/spanning-forest.el#L82)
 
 以稳定的权重排序配合并查集构造最小生成森林；不修改输入边表。
 

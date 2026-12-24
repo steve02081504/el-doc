@@ -17,7 +17,7 @@
 Linux x86-64 libc 使用的有符号 32 位整数载体；原生 ABI 数值须显式转换到此类型。
 
 ```el-signature
-export @builtin:vome:signed:integer(format: "digits(5)") class NativeInt
+export { SignedDigits5Repr as NativeInt, UnsignedDigits5Repr as NativeUnsigned, SignedDigits6Repr as NativeLong } from "file:../../number/internal/fixed-integer.el"
 ```
 
 ### 示例：构造原生整数参数

@@ -12,7 +12,7 @@
 
 ## xmlRecord {#api-2073e4d18418138e3e48}
 
-源码：`src/stdlib/formats/xml/index.el:255` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/xml/index.el#L255)
+源码：`src/stdlib/formats/xml/index.el:254` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/xml/index.el#L254)
 
 显式选择根元素、属性、直接文本、单个或重复子元素，再用 .of 绑定结果。
 

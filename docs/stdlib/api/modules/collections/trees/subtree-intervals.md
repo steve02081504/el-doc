@@ -12,7 +12,7 @@
 
 ## SubtreeIntervalIndex {#api-1eb0061b759a5fb3e533}
 
-源码：`src/stdlib/collections/trees/subtree-intervals.el:25` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/trees/subtree-intervals.el#L25)
+源码：`src/stdlib/collections/trees/subtree-intervals.el:24` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/trees/subtree-intervals.el#L24)
 
 从根键和直接子键遍历构建子树区间索引。
 
@@ -41,7 +41,7 @@ console.stdout.writeLine(index.contains(0, 2))
 
 ## subtreeIntervalBounds {#api-0bf33e80c12d2d598be0}
 
-源码：`src/stdlib/collections/trees/subtree-intervals.el:71` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/trees/subtree-intervals.el#L71)
+源码：`src/stdlib/collections/trees/subtree-intervals.el:69` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/trees/subtree-intervals.el#L69)
 
 直接构建调用方拥有的稠密子树区间表，不经索引包装和数组复制。
 
@@ -68,6 +68,7 @@ let children: Number[][] = @[@[1], @[]]
 let bounds = subtreeIntervalBounds(2, 0, (key: Number): Number[] => children[key])
 console.stdout.writeLine(bounds[0], ", ", bounds[1])
 ```
+
 ```text
 0, 2
 ```

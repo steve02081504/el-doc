@@ -12,7 +12,7 @@
 
 ## TextStyleSpan {#api-dccbb4a2ddbad7e58592}
 
-源码：`src/stdlib/user-interface/text-style-span.el:12` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/text-style-span.el#L12)
+源码：`src/stdlib/user-interface/text-style-span.el:11` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/text-style-span.el#L11)
 
 为文本的半开区间指定样式角色。起点从 0 开始，终点不包含在区间内。
 

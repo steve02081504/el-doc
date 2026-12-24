@@ -13,7 +13,7 @@
 
 ## DitWriter {#api-5c4c114e1c952f5feb45}
 
-源码：`src/stdlib/streams/dit-stream.el:36` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/streams/dit-stream.el#L36)
+源码：`src/stdlib/streams/dit-stream.el:35` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/streams/dit-stream.el#L35)
 
 低位优先（LSD-first）把 dit 序列紧凑写入 `Buffer`。
 
@@ -34,7 +34,7 @@ buffer.close()
 
 ## DitReader {#api-827949fb9ec2fd6b2aa7}
 
-源码：`src/stdlib/streams/dit-stream.el:117` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/streams/dit-stream.el#L117)
+源码：`src/stdlib/streams/dit-stream.el:115` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/streams/dit-stream.el#L115)
 
 从 `Buffer` 或 `BufferSlice` 低位优先（LSD-first）读取任意长度的 dit 序列。
 

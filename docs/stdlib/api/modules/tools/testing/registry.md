@@ -16,7 +16,7 @@
 
 ## TestRegistrar.each {#api-e087607adc055d5b5e61}
 
-源码：`src/stdlib/tools/testing/registry.el:92` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/testing/registry.el#L92)
+源码：`src/stdlib/tools/testing/registry.el:91` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/testing/registry.el#L91)
 
 为具有稳定名称的行逐条注册测试用例。
 
@@ -46,7 +46,7 @@ test.each("double", @[
 
 ## test {#api-4c6c984c48f4dee1a8af}
 
-源码：`src/stdlib/tools/testing/registry.el:113` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/testing/registry.el#L113)
+源码：`src/stdlib/tools/testing/registry.el:111` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/testing/registry.el#L111)
 
 注册一个测试用例；用例主体在测试执行阶段调用，可选择接收 TestContext。
 

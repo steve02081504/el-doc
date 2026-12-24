@@ -12,7 +12,7 @@
 
 ## CausalStream {#api-838bee1535b0bf668f24}
 
-源码：`src/stdlib/causal-data/journal.el:51` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/causal-data/journal.el#L51)
+源码：`src/stdlib/causal-data/journal.el:50` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/causal-data/journal.el#L50)
 
 标识一个分区中的事件流及其代次。不同流实例各自维护序号。
 
@@ -29,7 +29,7 @@ let events = CausalStream("quotes", 1)
 
 ## CausalJournal {#api-61c168f531c22498f8fc}
 
-源码：`src/stdlib/causal-data/journal.el:135` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/causal-data/journal.el#L135)
+源码：`src/stdlib/causal-data/journal.el:131` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/causal-data/journal.el#L131)
 
 建立类型化的因果日志。可变载荷可提供 `snapshot` 回调在写入和交付时分离副本，默认直接返回原值。
 

@@ -12,7 +12,7 @@
 
 ## NumericallySingular {#api-99d3f54ceeeb870fa5cb}
 
-源码：`src/stdlib/numerical-computing/errors.el:15` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/errors.el#L15)
+源码：`src/stdlib/numerical-computing/errors.el:14` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/errors.el#L14)
 
 表示数值求解遇到奇异或无法稳定求解的系统。
 

@@ -12,7 +12,7 @@
 
 ## robustCutRankBound {#api-4724f3734deab4eef721}
 
-源码：`src/stdlib/mathematics/geometry/tensors/robust-rank.el:20` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/robust-rank.el#L20)
+源码：`src/stdlib/mathematics/geometry/tensors/robust-rank.el:19` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/robust-rank.el#L19)
 
 参数依次为目标切割秩 r、相对误差平方 u、近似张量的网格高度 b、整倍数误差精度 q。
 要求 0 ≤ u < 1 且 q ≥ 1。输入摘要与张量的对应关系由调用者提供。
@@ -32,7 +32,7 @@ let bound = robustCutRankBound(16, Number(1) / 16, 2, 4)
 
 ## SharedIndexRankEstimate {#api-8c38e7528c7e553578ad}
 
-源码：`src/stdlib/mathematics/geometry/tensors/robust-rank.el:47` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/robust-rank.el#L47)
+源码：`src/stdlib/mathematics/geometry/tensors/robust-rank.el:45` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/robust-rank.el#L45)
 
 由紧凑的共享指标乘积 Y 和稠密近似 Z 重算 Y = Z + G + E，估计 Z 在指定切割上的秩。
 自动取 Z 所需的最小网格高度。要求 Z 的分母为二的幂并且 ‖E‖² < ‖Y‖²。空格式的秩直接取零。

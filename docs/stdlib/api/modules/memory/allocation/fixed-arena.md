@@ -22,7 +22,7 @@
 
 ## ArenaBusyError {#api-3cd6fa5d89fa1add4d6d}
 
-源码：`src/stdlib/memory/allocation/fixed-arena.el:78` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/fixed-arena.el#L78)
+源码：`src/stdlib/memory/allocation/fixed-arena.el:77` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/fixed-arena.el#L77)
 
 arena 已在使用或仍在等待原生访问退役。
 
@@ -46,7 +46,7 @@ try {
 
 ## ArenaCapacityError {#api-0cd0410ce1f316e735a2}
 
-源码：`src/stdlib/memory/allocation/fixed-arena.el:101` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/fixed-arena.el#L101)
+源码：`src/stdlib/memory/allocation/fixed-arena.el:99` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/fixed-arena.el#L99)
 
 固定后备容量不足。记录失败请求的原始大小和对齐。
 
@@ -71,7 +71,7 @@ try {
 
 ## ArenaOctets {#api-7141ab0b7947f3bf04c2}
 
-源码：`src/stdlib/memory/allocation/fixed-arena.el:129` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/fixed-arena.el#L129)
+源码：`src/stdlib/memory/allocation/fixed-arena.el:126` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/fixed-arena.el#L126)
 
 固定 arena 中的暂存八位组。回调退出后，保留的视图不能继续读写。
 
@@ -97,7 +97,7 @@ try {
 
 ## ArenaOctets.copy_into {#api-ee2dc381f799064dd730}
 
-源码：`src/stdlib/memory/allocation/fixed-arena.el:181` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/fixed-arena.el#L181)
+源码：`src/stdlib/memory/allocation/fixed-arena.el:177` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/fixed-arena.el#L177)
 
 将八位组按顺序复制到指定资源的新数组。结果可在使用期结束后继续使用。
 调用方应在复制期间协调写入。若借用在读取完成前撤销，复制失败。
@@ -129,7 +129,7 @@ try {
 
 ## ArenaOctets.with_pinned_raw {#api-5fe8f23076fb7036ab23}
 
-源码：`src/stdlib/memory/allocation/fixed-arena.el:221` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/fixed-arena.el#L221)
+源码：`src/stdlib/memory/allocation/fixed-arena.el:216` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/fixed-arena.el#L216)
 
 借用八位组的原生存储，直至回调及其提交的访问全部退役。count 是八位组数。
 调用方协调并发访问，在返回或抛错前完成原生访问，且不得把地址或释放权带出回调。
@@ -161,7 +161,7 @@ try {
 
 ## ArenaScope {#api-137949e7fe3aedb0745f}
 
-源码：`src/stdlib/memory/allocation/fixed-arena.el:314` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/fixed-arena.el#L314)
+源码：`src/stdlib/memory/allocation/fixed-arena.el:308` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/fixed-arena.el#L308)
 
 一个经过身份检查的 arena 使用期。保存此句柄不会延长该使用期。
 
@@ -187,7 +187,7 @@ try {
 
 ## ArenaScope.with_raw {#api-80c9a54a47571f5f6925}
 
-源码：`src/stdlib/memory/allocation/fixed-arena.el:347` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/fixed-arena.el#L347)
+源码：`src/stdlib/memory/allocation/fixed-arena.el:340` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/fixed-arena.el#L340)
 
 在回调期间持有一块固定后备中的原生存储，回调退出时自动归还。
 调用方须在回调退出前完成所有字节访问和异步退役，不能转交释放权或把地址带出回调。
@@ -218,7 +218,7 @@ try {
 
 ## ArenaScope.with_octets {#api-c12c39911804397cef84}
 
-源码：`src/stdlib/memory/allocation/fixed-arena.el:366` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/fixed-arena.el#L366)
+源码：`src/stdlib/memory/allocation/fixed-arena.el:358` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/fixed-arena.el#L358)
 
 在固定后备中借用一段零初始化的八位组。读写受边界和借用期检查。
 
@@ -244,7 +244,7 @@ try {
 
 ## FixedArena {#api-19fe24fa481d40356e56}
 
-源码：`src/stdlib/memory/allocation/fixed-arena.el:387` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/fixed-arena.el#L387)
+源码：`src/stdlib/memory/allocation/fixed-arena.el:378` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/fixed-arena.el#L378)
 
 持有固定后备的共享控制器。run 独占一个使用期，回调退出后重新使用游标。
 
@@ -270,7 +270,7 @@ try {
 
 ## FixedArena.run {#api-d70c5195a80e0abd15bf}
 
-源码：`src/stdlib/memory/allocation/fixed-arena.el:503` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/fixed-arena.el#L503)
+源码：`src/stdlib/memory/allocation/fixed-arena.el:493` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/fixed-arena.el#L493)
 
 独占一个使用期，调用 body 并返回其结果。在取消和异常路径同样关闭本期。
 
@@ -294,7 +294,7 @@ try {
 
 ## FixedArena.high_water {#api-4b6bae98a04627ed882a}
 
-源码：`src/stdlib/memory/allocation/fixed-arena.el:600` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/fixed-arena.el#L600)
+源码：`src/stdlib/memory/allocation/fixed-arena.el:589` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/fixed-arena.el#L589)
 
 读取创建以来的历史最高用量，包括分配头和对齐填充。关闭后仍可读取。
 
@@ -318,7 +318,7 @@ console.stdout.writeLine(arena.high_water().totalAddressUnits)
 
 ## FixedArena.close {#api-df45031dca99802832ca}
 
-源码：`src/stdlib/memory/allocation/fixed-arena.el:614` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/fixed-arena.el#L614)
+源码：`src/stdlib/memory/allocation/fixed-arena.el:602` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/fixed-arena.el#L602)
 
 归还后备。已关闭时可重复调用；使用期或退役工作仍活跃时抛出 ArenaBusyError。
 
@@ -339,7 +339,7 @@ arena.close()
 
 ## fixed_arena {#api-f280fee801f223e7f586}
 
-源码：`src/stdlib/memory/allocation/fixed-arena.el:644` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/fixed-arena.el#L644)
+源码：`src/stdlib/memory/allocation/fixed-arena.el:631` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/fixed-arena.el#L631)
 
 创建固定容量的 arena。默认使用当前分配资源作为后备来源。
 

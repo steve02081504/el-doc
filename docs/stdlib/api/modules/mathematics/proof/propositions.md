@@ -12,7 +12,7 @@
 
 ## Not {#api-e16c408c9adec6467f0b}
 
-源码：`src/stdlib/mathematics/proof/propositions.el:16` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/proof/propositions.el#L16)
+源码：`src/stdlib/mathematics/proof/propositions.el:15` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/proof/propositions.el#L15)
 
 把命题映射为从该命题的证据推出矛盾的函数类型。
 

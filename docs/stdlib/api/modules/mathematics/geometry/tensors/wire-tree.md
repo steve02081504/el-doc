@@ -12,7 +12,7 @@
 
 ## minimumTensorWireTree {#api-e6b18070ddf2bca0481f}
 
-源码：`src/stdlib/mathematics/geometry/tensors/wire-tree.el:79` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/wire-tree.el#L79)
+源码：`src/stdlib/mathematics/geometry/tensors/wire-tree.el:78` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/wire-tree.el#L78)
 
 给定全站点伪距离矩阵及非空支持集，求诱导支持上的最小生成树，不加入其他站点。
 Prim 算法以支持集首项为根，同代价时优先编号小的站点；边按逆添加顺序输出。
@@ -35,7 +35,7 @@ let cost = tree.cost
 
 ## replayTensorWireTree {#api-ae29caaef556660604e4}
 
-源码：`src/stdlib/mathematics/geometry/tensors/wire-tree.el:149` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/wire-tree.el#L149)
+源码：`src/stdlib/mathematics/geometry/tensors/wire-tree.el:147` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/wire-tree.el#L147)
 
 根据原伪距离矩阵重新核对树的每条边及总代价，按局部限制重放 D_support(q)，要求 q >= 1。
 每一步比较压缩共享标签输入经局部映射得到的实际结果与扩展支持的目标张量。

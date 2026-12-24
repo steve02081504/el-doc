@@ -30,17 +30,15 @@
 
 ## WorkStealingDeque {#api-5c0375f21d7b6f27b10e}
 
-源码：`src/stdlib/concurrency/scheduling/work-stealing-deque.el:31` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/scheduling/work-stealing-deque.el#L31)
+源码：`src/stdlib/concurrency/scheduling/work-stealing-deque.el:30` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/scheduling/work-stealing-deque.el#L30)
 
 Chase-Lev 风格工作窃取双端队列类型工厂。
 所有者在底部以 LIFO 顺序执行 `push` / `pop` 以提升缓存局部性，窃取者在顶部以 FIFO 顺序执行 `steal` / `stealBatch` 以降低竞争。
 内部使用 2 倍扩容环形缓冲区并由 `NativeMutex` 保护并发边界；调用 `close()` 可显式释放原生锁资源。
 
 ```el-signature
-export fn WorkStealingDeque(element: type): type
+export @assign(mode: "shared") class WorkStealingDeque<element: type>
 ```
-
-**返回类型**：[`type`](../../../../../reference/language/types.md)
 
 ### 示例：创建队列并执行推入、弹出与窃取
 
@@ -56,7 +54,7 @@ deque.close()
 
 ## WorkStealingDeque.push {#api-2f16852b2b4a7acefdf8}
 
-源码：`src/stdlib/concurrency/scheduling/work-stealing-deque.el:69` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/scheduling/work-stealing-deque.el#L69)
+源码：`src/stdlib/concurrency/scheduling/work-stealing-deque.el:66` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/scheduling/work-stealing-deque.el#L66)
 
 所有者在队列底部压入一个元素；缓冲区满时自动按 2 倍扩容并重排。
 
@@ -75,7 +73,7 @@ deque.close()
 
 ## WorkStealingDeque.pop {#api-106b6708f29d000b4c2f}
 
-源码：`src/stdlib/concurrency/scheduling/work-stealing-deque.el:92` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/scheduling/work-stealing-deque.el#L92)
+源码：`src/stdlib/concurrency/scheduling/work-stealing-deque.el:88` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/scheduling/work-stealing-deque.el#L88)
 
 所有者从队列底部弹出最近压入的元素（LIFO）；队列为空时返回 `nil`。
 
@@ -83,7 +81,9 @@ deque.close()
 fn pop(): element | nil_t
 ```
 
-**返回类型**：[`element`](../../../types.md#api-cbbd43d8626bed985fbd) | [`nil_t`](../../language/values.md#api-86357ad50ef0535f6333)
+**返回类型**：`element` | [`nil_t`](../../language/values.md#api-86357ad50ef0535f6333)
+
+未解析：`element`
 
 ### 示例：从底部弹出最近任务
 
@@ -98,7 +98,7 @@ deque.close()
 
 ## WorkStealingDeque.steal {#api-6ebe78ed8599b8064c69}
 
-源码：`src/stdlib/concurrency/scheduling/work-stealing-deque.el:117` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/scheduling/work-stealing-deque.el#L117)
+源码：`src/stdlib/concurrency/scheduling/work-stealing-deque.el:112` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/scheduling/work-stealing-deque.el#L112)
 
 窃取者从队列顶部窃取最早压入的元素（FIFO）；队列为空时返回 `nil`。
 
@@ -106,7 +106,9 @@ deque.close()
 fn steal(): element | nil_t
 ```
 
-**返回类型**：[`element`](../../../types.md#api-cbbd43d8626bed985fbd) | [`nil_t`](../../language/values.md#api-86357ad50ef0535f6333)
+**返回类型**：`element` | [`nil_t`](../../language/values.md#api-86357ad50ef0535f6333)
+
+未解析：`element`
 
 ### 示例：从顶部窃取最早任务
 
@@ -121,7 +123,7 @@ deque.close()
 
 ## WorkStealingDeque.stealBatch {#api-86b120f18b69f061a730}
 
-源码：`src/stdlib/concurrency/scheduling/work-stealing-deque.el:145` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/scheduling/work-stealing-deque.el#L145)
+源码：`src/stdlib/concurrency/scheduling/work-stealing-deque.el:139` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/scheduling/work-stealing-deque.el#L139)
 
 窃取者从队列顶部批量窃取元素，数量不超过当前队列一半（单元素队列可窃取 1 个）与 `maxCount` 的较小值。
 `maxCount` 不是正有限整数时抛出 `RangeError`。
@@ -130,7 +132,9 @@ deque.close()
 fn stealBatch(maxCount: Number): element[]
 ```
 
-**返回类型**：[`element`](../../../types.md#api-cbbd43d8626bed985fbd)[]
+**返回类型**：`element`[]
+
+未解析：`element`
 
 ### 示例：批量窃取任务
 
@@ -147,7 +151,7 @@ deque.close()
 
 ## WorkStealingDeque.count {#api-015caa770e6e17fb427e}
 
-源码：`src/stdlib/concurrency/scheduling/work-stealing-deque.el:178` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/scheduling/work-stealing-deque.el#L178)
+源码：`src/stdlib/concurrency/scheduling/work-stealing-deque.el:171` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/scheduling/work-stealing-deque.el#L171)
 
 返回当前队列中的元素数量。
 
@@ -169,7 +173,7 @@ deque.close()
 
 ## WorkStealingDeque.isEmpty {#api-0d1e044fc16c549acdd8}
 
-源码：`src/stdlib/concurrency/scheduling/work-stealing-deque.el:196` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/scheduling/work-stealing-deque.el#L196)
+源码：`src/stdlib/concurrency/scheduling/work-stealing-deque.el:188` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/scheduling/work-stealing-deque.el#L188)
 
 返回当前队列是否为空。
 
@@ -190,7 +194,7 @@ deque.close()
 
 ## WorkStealingDeque.capacity {#api-2eb1deeab754045f1c9a}
 
-源码：`src/stdlib/concurrency/scheduling/work-stealing-deque.el:214` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/scheduling/work-stealing-deque.el#L214)
+源码：`src/stdlib/concurrency/scheduling/work-stealing-deque.el:205` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/scheduling/work-stealing-deque.el#L205)
 
 返回当前底层环形缓冲区的容量。
 
@@ -211,7 +215,7 @@ deque.close()
 
 ## WorkStealingDeque.close {#api-e3f3445a596c8a29d2bf}
 
-源码：`src/stdlib/concurrency/scheduling/work-stealing-deque.el:231` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/scheduling/work-stealing-deque.el#L231)
+源码：`src/stdlib/concurrency/scheduling/work-stealing-deque.el:221` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/scheduling/work-stealing-deque.el#L221)
 
 清空缓冲引用并释放内部 `NativeMutex` 资源；重复调用安全。
 
@@ -229,16 +233,14 @@ deque.close()
 
 ## WorkStealingPool {#api-087b4533ea240f56928d}
 
-源码：`src/stdlib/concurrency/scheduling/work-stealing-deque.el:256` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/scheduling/work-stealing-deque.el#L256)
+源码：`src/stdlib/concurrency/scheduling/work-stealing-deque.el:244` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/scheduling/work-stealing-deque.el#L244)
 
 管理多个工作线程本地 `WorkStealingDeque` 的工作窃取池类型工厂。
 每个工作线程优先从本地队列 `pop`（LIFO），本地为空时按轮询顺序从其他工作线程队列顶部窃取任务（FIFO）。
 
 ```el-signature
-export fn WorkStealingPool(element: type): type
+export @assign(mode: "shared") class WorkStealingPool<element: type>
 ```
-
-**返回类型**：[`type`](../../../../../reference/language/types.md)
 
 ### 示例：创建双工作线程窃取池
 
@@ -253,7 +255,7 @@ pool.close()
 
 ## WorkStealingPool.workerCount {#api-518c25406b7e291636bc}
 
-源码：`src/stdlib/concurrency/scheduling/work-stealing-deque.el:283` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/scheduling/work-stealing-deque.el#L283)
+源码：`src/stdlib/concurrency/scheduling/work-stealing-deque.el:269` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/scheduling/work-stealing-deque.el#L269)
 
 返回池中的工作线程队列数量。
 
@@ -274,7 +276,7 @@ pool.close()
 
 ## WorkStealingPool.push {#api-83a6035048c68e789391}
 
-源码：`src/stdlib/concurrency/scheduling/work-stealing-deque.el:294` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/scheduling/work-stealing-deque.el#L294)
+源码：`src/stdlib/concurrency/scheduling/work-stealing-deque.el:279` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/scheduling/work-stealing-deque.el#L279)
 
 向指定工作线程的本地队列底部压入任务。
 
@@ -287,13 +289,13 @@ fn push(workerIndex: Number, item: element)
 ```el
 import { WorkStealingPool } from "el:concurrency/scheduling/work-stealing-deque.el"
 let pool = WorkStealingPool<element: Number>(2)
-pool.push(0, 42)
+pool.push(0, 72)
 pool.close()
 ```
 
 ## WorkStealingPool.pop {#api-c2d8766d37d302eb8aa2}
 
-源码：`src/stdlib/concurrency/scheduling/work-stealing-deque.el:310` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/scheduling/work-stealing-deque.el#L310)
+源码：`src/stdlib/concurrency/scheduling/work-stealing-deque.el:294` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/scheduling/work-stealing-deque.el#L294)
 
 从指定工作线程的本地队列底部弹出任务；为空时返回 `nil`。
 
@@ -301,21 +303,23 @@ pool.close()
 fn pop(workerIndex: Number): element | nil_t
 ```
 
-**返回类型**：[`element`](../../../types.md#api-cf4ae9ef04ce248db0e5) | [`nil_t`](../../language/values.md#api-86357ad50ef0535f6333)
+**返回类型**：`element` | [`nil_t`](../../language/values.md#api-86357ad50ef0535f6333)
+
+未解析：`element`
 
 ### 示例：从本地队列弹出任务
 
 ```el
 import { WorkStealingPool } from "el:concurrency/scheduling/work-stealing-deque.el"
 let pool = WorkStealingPool<element: Number>(2)
-pool.push(0, 42)
+pool.push(0, 72)
 let item = pool.pop(0)
 pool.close()
 ```
 
 ## WorkStealingPool.stealFor {#api-8e768ec5c42b71aab153}
 
-源码：`src/stdlib/concurrency/scheduling/work-stealing-deque.el:326` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/scheduling/work-stealing-deque.el#L326)
+源码：`src/stdlib/concurrency/scheduling/work-stealing-deque.el:309` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/scheduling/work-stealing-deque.el#L309)
 
 为指定工作线程轮询扫描其他工作线程队列并从顶部窃取一个任务；全部为空时返回 `nil`。
 
@@ -323,7 +327,9 @@ pool.close()
 fn stealFor(workerIndex: Number): element | nil_t
 ```
 
-**返回类型**：[`element`](../../../types.md#api-cf4ae9ef04ce248db0e5) | [`nil_t`](../../language/values.md#api-86357ad50ef0535f6333)
+**返回类型**：`element` | [`nil_t`](../../language/values.md#api-86357ad50ef0535f6333)
+
+未解析：`element`
 
 ### 示例：为空闲工作线程窃取任务
 
@@ -337,7 +343,7 @@ pool.close()
 
 ## WorkStealingPool.nextTask {#api-88f2c9b387fbf6b16751}
 
-源码：`src/stdlib/concurrency/scheduling/work-stealing-deque.el:355` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/scheduling/work-stealing-deque.el#L355)
+源码：`src/stdlib/concurrency/scheduling/work-stealing-deque.el:337` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/scheduling/work-stealing-deque.el#L337)
 
 优先从指定工作线程的本地队列弹出任务；本地为空时尝试从其他队列窃取。
 
@@ -345,7 +351,9 @@ pool.close()
 fn nextTask(workerIndex: Number): element | nil_t
 ```
 
-**返回类型**：[`element`](../../../types.md#api-cf4ae9ef04ce248db0e5) | [`nil_t`](../../language/values.md#api-86357ad50ef0535f6333)
+**返回类型**：`element` | [`nil_t`](../../language/values.md#api-86357ad50ef0535f6333)
+
+未解析：`element`
 
 ### 示例：获取下一个可执行任务
 
@@ -359,7 +367,7 @@ pool.close()
 
 ## WorkStealingPool.totalCount {#api-32bfd24bfdd7a6dc53d5}
 
-源码：`src/stdlib/concurrency/scheduling/work-stealing-deque.el:374` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/scheduling/work-stealing-deque.el#L374)
+源码：`src/stdlib/concurrency/scheduling/work-stealing-deque.el:355` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/scheduling/work-stealing-deque.el#L355)
 
 返回池中所有工作线程队列当前任务总数快照。
 
@@ -382,7 +390,7 @@ pool.close()
 
 ## WorkStealingPool.close {#api-063ab8c44f60b2bc5ddb}
 
-源码：`src/stdlib/concurrency/scheduling/work-stealing-deque.el:389` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/scheduling/work-stealing-deque.el#L389)
+源码：`src/stdlib/concurrency/scheduling/work-stealing-deque.el:369` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/scheduling/work-stealing-deque.el#L369)
 
 关闭并释放池内所有队列的原生锁资源；重复调用安全。
 

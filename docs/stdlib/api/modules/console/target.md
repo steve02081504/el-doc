@@ -16,7 +16,7 @@
 
 ## ConsoleTarget.acceptText {#api-013b5f2fb691d685bab9}
 
-源码：`src/stdlib/console/target.el:66` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/target.el#L66)
+源码：`src/stdlib/console/target.el:65` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/target.el#L65)
 
 逐段接纳普通文本。记录目标保留 Data 记录、时间戳和通道，纯字节流可直接完成最终投影。
 
@@ -38,7 +38,7 @@ currentConsoleTarget().acceptText("ready", stdoutChannel)
 
 ## currentConsoleTarget {#api-789610037c54b1d74f7b}
 
-源码：`src/stdlib/console/target.el:233` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/target.el#L233)
+源码：`src/stdlib/console/target.el:231` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/console/target.el#L231)
 
 返回当前接收控制台输出的目标。没有另设目标时返回默认流目标。
 

@@ -12,7 +12,7 @@
 
 ## MouseButton {#api-8eb8f4fe774aebc0fe04}
 
-源码：`src/stdlib/desktop-automation/input-backend.el:18` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/desktop-automation/input-backend.el#L18)
+源码：`src/stdlib/desktop-automation/input-backend.el:17` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/desktop-automation/input-backend.el#L17)
 
 桌面鼠标的按钮种类，包括左、中、右键和前进、后退键。
 
@@ -29,7 +29,7 @@ let button = MouseButton.Left
 
 ## InputBackend {#api-0d5aa996ef9589f93690}
 
-源码：`src/stdlib/desktop-automation/input-backend.el:28` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/desktop-automation/input-backend.el#L28)
+源码：`src/stdlib/desktop-automation/input-backend.el:26` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/desktop-automation/input-backend.el#L26)
 
 桌面输入的可扩展后端。缺省实现不发送事件；平台后端或测试后端可覆写所需操作。
 

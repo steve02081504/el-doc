@@ -12,7 +12,7 @@
 
 ## resolveTheme {#api-5476c321d4252c83869a}
 
-源码：`src/stdlib/user-interface/theme/resolve.el:36` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/theme/resolve.el#L36)
+源码：`src/stdlib/user-interface/theme/resolve.el:35` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/theme/resolve.el#L35)
 
 根据主题及可选父级上下文生成完整的解析主题，缺失角色使用生成值或基线值补齐。
 

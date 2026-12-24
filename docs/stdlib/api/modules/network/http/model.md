@@ -39,7 +39,7 @@
 
 ## HttpHeader {#api-de461259064c77488732}
 
-源码：`src/stdlib/network/http/model.el:36` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/model.el#L36)
+源码：`src/stdlib/network/http/model.el:35` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/model.el#L35)
 
 表示一个经校验的 HTTP 请求或响应头名称和值。
 
@@ -62,7 +62,7 @@ let header = HttpHeader("Content-Type", "application/json")
 
 ## HttpHeader.constructor {#api-0549edb36255a79d2ca5}
 
-源码：`src/stdlib/network/http/model.el:48` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/model.el#L48)
+源码：`src/stdlib/network/http/model.el:46` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/model.el#L46)
 
 创建并校验一条 HTTP 头。
 
@@ -84,7 +84,7 @@ let header = HttpHeader("Accept", "application/json")
 
 ## HttpOptions {#api-5047f246ebfdff685043}
 
-源码：`src/stdlib/network/http/model.el:72` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/model.el#L72)
+源码：`src/stdlib/network/http/model.el:69` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/model.el#L69)
 
 配置 HTTP 请求方法、头、请求体、资源上限与 TLS 行为。
 
@@ -101,7 +101,7 @@ let options = HttpOptions(@{ timeout: 5s })
 
 ## HttpOptions.method {#api-475f97593e614073ed6d}
 
-源码：`src/stdlib/network/http/model.el:79` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/model.el#L79)
+源码：`src/stdlib/network/http/model.el:75` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/model.el#L75)
 
 请求使用的 HTTP 方法，默认是 GET。
 
@@ -119,7 +119,7 @@ let options = HttpOptions(@{ method: "POST" })
 
 ## HttpOptions.headers {#api-b62e4b8b5709bbc9f08c}
 
-源码：`src/stdlib/network/http/model.el:86` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/model.el#L86)
+源码：`src/stdlib/network/http/model.el:81` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/model.el#L81)
 
 要发送的请求头数组。
 
@@ -137,7 +137,7 @@ let options = HttpOptions(@{ headers: @[HttpHeader("Accept", "application/json")
 
 ## HttpOptions.body {#api-2423c7ff209b593cab3b}
 
-源码：`src/stdlib/network/http/model.el:93` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/model.el#L93)
+源码：`src/stdlib/network/http/model.el:87` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/model.el#L87)
 
 要发送的请求体字节；GET 与 HEAD 不接受非空请求体。
 
@@ -155,7 +155,7 @@ let options = HttpOptions(@{ method: "POST", body: @[65, 66] })
 
 ## HttpOptions.timeout {#api-144a9e027290b0df45e4}
 
-源码：`src/stdlib/network/http/model.el:100` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/model.el#L100)
+源码：`src/stdlib/network/http/model.el:93` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/model.el#L93)
 
 请求超时，默认 30s，必须为正的固定时长。
 
@@ -173,7 +173,7 @@ let options = HttpOptions(@{ timeout: 5s })
 
 ## HttpOptions.maximumBodyBytes {#api-63fa6a530786b3e21d04}
 
-源码：`src/stdlib/network/http/model.el:108` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/model.el#L108)
+源码：`src/stdlib/network/http/model.el:100` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/model.el#L100)
 
 请求或响应消息体字节上限；nil 表示不设显式上限。
 
@@ -191,7 +191,7 @@ let options = HttpOptions(@{ maximumBodyBytes: 8md })
 
 ## HttpOptions.maximumHeaderBytes {#api-0adac10b091b2a26a25c}
 
-源码：`src/stdlib/network/http/model.el:115` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/model.el#L115)
+源码：`src/stdlib/network/http/model.el:106` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/model.el#L106)
 
 请求与响应头的最大字节数。
 
@@ -209,7 +209,7 @@ let options = HttpOptions(@{ maximumHeaderBytes: 128kd })
 
 ## HttpOptions.maximumRedirects {#api-1114afde4fc20fb2667e}
 
-源码：`src/stdlib/network/http/model.el:122` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/model.el#L122)
+源码：`src/stdlib/network/http/model.el:112` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/model.el#L112)
 
 允许跟随的最大重定向次数。
 
@@ -227,7 +227,7 @@ let options = HttpOptions(@{ maximumRedirects: 0 })
 
 ## HttpOptions.maximumRetries {#api-b112aa2e634bf417115b}
 
-源码：`src/stdlib/network/http/model.el:129` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/model.el#L129)
+源码：`src/stdlib/network/http/model.el:118` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/model.el#L118)
 
 缓冲 GET 与 HEAD 请求可重试的次数。默认零；重试与等待共享超时。
 
@@ -245,7 +245,7 @@ let options = HttpOptions(@{ maximumRetries: 1 })
 
 ## HttpOptions.forceRefresh {#api-9a787364b17ad804ed35}
 
-源码：`src/stdlib/network/http/model.el:136` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/model.el#L136)
+源码：`src/stdlib/network/http/model.el:124` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/model.el#L124)
 
 请求是否绕过可复用的缓存响应。
 
@@ -263,7 +263,7 @@ let options = HttpOptions(@{ forceRefresh: t })
 
 ## HttpOptions.staleCacheRetention {#api-9739c678180249a1ab77}
 
-源码：`src/stdlib/network/http/model.el:144` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/model.el#L144)
+源码：`src/stdlib/network/http/model.el:131` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/model.el#L131)
 
 fetchAs 写入带验证器的缓存后，允许其在新鲜期结束后保留的固定时长。默认 0s。
 过期正文必须取得条件响应确认后才可复用。
@@ -282,7 +282,7 @@ let options = HttpOptions(@{ staleCacheRetention: 1min })
 
 ## HttpOptions.tls {#api-d641795490ee1d451170}
 
-源码：`src/stdlib/network/http/model.el:151` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/model.el#L151)
+源码：`src/stdlib/network/http/model.el:137` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/model.el#L137)
 
 HTTPS 请求使用的 TLS 配置。
 
@@ -300,7 +300,7 @@ let options = HttpOptions(@{ tls: TlsOptions() })
 
 ## HttpOptions.constructor {#api-98d4531c02450c1b7eb2}
 
-源码：`src/stdlib/network/http/model.el:160` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/model.el#L160)
+源码：`src/stdlib/network/http/model.el:145` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/model.el#L145)
 
 用字段对象覆盖默认请求配置，并在创建时校验字段范围和组合。
 
@@ -320,7 +320,7 @@ let options = HttpOptions(@{ timeout: 5s, maximumRedirects: 3 })
 
 ## HttpResponse {#api-e49096dfd951764c068f}
 
-源码：`src/stdlib/network/http/model.el:214` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/model.el#L214)
+源码：`src/stdlib/network/http/model.el:198` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/model.el#L198)
 
 保存 HTTP 状态码、响应头、响应体和最终 URL，并提供常用解码操作。
 
@@ -337,7 +337,7 @@ console.stdout.writeLine(response.status, " ", response.ok)
 
 ## HttpResponse.status {#api-94a7ee2eb19c23484254}
 
-源码：`src/stdlib/network/http/model.el:222` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/model.el#L222)
+源码：`src/stdlib/network/http/model.el:205` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/model.el#L205)
 
 HTTP 状态码。
 
@@ -356,7 +356,7 @@ console.stdout.writeLine(response.status)
 
 ## HttpResponse.headers {#api-13457e67b9172ccbf05d}
 
-源码：`src/stdlib/network/http/model.el:230` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/model.el#L230)
+源码：`src/stdlib/network/http/model.el:212` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/model.el#L212)
 
 响应头列表。
 
@@ -375,7 +375,7 @@ console.stdout.writeLine(response.headers.count)
 
 ## HttpResponse.body {#api-c6cdd2d8c232982199d4}
 
-源码：`src/stdlib/network/http/model.el:238` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/model.el#L238)
+源码：`src/stdlib/network/http/model.el:219` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/model.el#L219)
 
 响应体的原始字节。
 
@@ -394,7 +394,7 @@ console.stdout.writeLine(response.body.count)
 
 ## HttpResponse.url {#api-c72aa9a6acb07d01133a}
 
-源码：`src/stdlib/network/http/model.el:246` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/model.el#L246)
+源码：`src/stdlib/network/http/model.el:226` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/model.el#L226)
 
 请求跟随重定向后的最终 URL。
 
@@ -413,7 +413,7 @@ console.stdout.writeLine(response.url)
 
 ## HttpResponse.ok {#api-833651302d6ba4264de8}
 
-源码：`src/stdlib/network/http/model.el:256` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/model.el#L256)
+源码：`src/stdlib/network/http/model.el:235` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/model.el#L235)
 
 判断状态码是否位于 200 到 299 的成功范围。
 
@@ -434,7 +434,7 @@ if (response.ok) console.stdout.writeLine("success")
 
 ## HttpResponse.text {#api-6cda717c77ed293047df}
 
-源码：`src/stdlib/network/http/model.el:266` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/model.el#L266)
+源码：`src/stdlib/network/http/model.el:244` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/model.el#L244)
 
 将响应体按 UTF-8 解码为文本；拒绝未解码的非 identity 内容编码。
 
@@ -457,7 +457,7 @@ console.stdout.writeLine(response.text())
 
 ## HttpResponse.parseAs {#api-f162e2ef6a286b813809}
 
-源码：`src/stdlib/network/http/model.el:287` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/model.el#L287)
+源码：`src/stdlib/network/http/model.el:264` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/model.el#L264)
 
 将符合约定格式的正文交给 format.parse。调用者检查 HTTP 状态与业务字段，需验证格式时使用 validateAndParseAs。
 
@@ -482,7 +482,7 @@ if (response.ok) {
 
 ## HttpResponse.validateAndParseAs {#api-bd3e7ed5a06d1959c6da}
 
-源码：`src/stdlib/network/http/model.el:298` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/model.el#L298)
+源码：`src/stdlib/network/http/model.el:274` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/model.el#L274)
 
 使用指定格式对象解码响应体。
 
@@ -505,7 +505,7 @@ let config = response.validateAndParseAs(formats.JSON)
 
 ## HttpResponse.header {#api-af4458df84318ed403f0}
 
-源码：`src/stdlib/network/http/model.el:308` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/model.el#L308)
+源码：`src/stdlib/network/http/model.el:283` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/model.el#L283)
 
 按大小写无关的名称查找首个响应头。
 
@@ -528,7 +528,7 @@ let contentType = response.header("Content-Type")
 
 ## HttpStatusError {#api-b0c306dbfe7c9ba3158d}
 
-源码：`src/stdlib/network/http/model.el:320` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/model.el#L320)
+源码：`src/stdlib/network/http/model.el:294` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/model.el#L294)
 
 表示 HTTP 响应状态不成功；异常保留原始响应供调用方检查。
 
@@ -546,7 +546,7 @@ catch (error: HttpStatusError) { console.stderr.writeLine(error.response.status)
 
 ## HttpStatusError.response {#api-84ea870701b770626b47}
 
-源码：`src/stdlib/network/http/model.el:328` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/model.el#L328)
+源码：`src/stdlib/network/http/model.el:301` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/model.el#L301)
 
 引发状态错误的完整 HTTP 响应。
 
@@ -565,7 +565,7 @@ console.stderr.writeLine(error.response.status)
 
 ## HttpStatusError.constructor {#api-8cd621216a6f8df9a3be}
 
-源码：`src/stdlib/network/http/model.el:337` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/model.el#L337)
+源码：`src/stdlib/network/http/model.el:309` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/model.el#L309)
 
 将不成功的 HTTP 响应封装为状态异常。
 

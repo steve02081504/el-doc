@@ -6,6 +6,7 @@
 
 | 模块 | 接口 |
 | --- | --- |
+| [language/abstract-fact.el](../modules/language/abstract-fact.md) | 模块说明 |
 | [language/callback-contracts.el](../modules/language/callback-contracts.md) | 模块说明 |
 | [language/contracts.el](../modules/language/contracts.md) | [assign](../modules/language/contracts.md#api-7df99f92d8ed036a4e2a)、[sync](../modules/language/contracts.md#api-dedb92c7de9674b67da2)、[logicalModel](../modules/language/contracts.md#api-4c08eae56d43b160f0d7)、[factRule](../modules/language/contracts.md#api-d136c89442b06c3d5b68)、[representationPlan](../modules/language/contracts.md#api-4e8a2d44e4b509166166) |
 | [language/layout/index.el](../modules/language/layout/index.md) | [LayoutInput](../modules/language/layout/index.md#api-e3db0b318c805d3389ea)、[LayoutPlan](../modules/language/layout/index.md#api-61af6e4750ca6adb4921)、[LayoutContext](../modules/language/layout/index.md#api-fee883c2b432dd442f03)、[compact](../modules/language/layout/index.md#api-e36b00d5690e57627642)、[layouts~field-order](../modules/language/layout/index.md#api-4c46acc4d1f39e4c3b74)、[layouts~delegate](../modules/language/layout/index.md#api-473c732a320e5d20faa5) |

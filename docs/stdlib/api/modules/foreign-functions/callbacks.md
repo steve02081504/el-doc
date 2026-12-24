@@ -12,7 +12,7 @@
 
 ## callback_address {#api-6c8eb6ba08fe56146d8b}
 
-源码：`src/stdlib/foreign-functions/callbacks.el:55` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/foreign-functions/callbacks.el#L55)
+源码：`src/stdlib/foreign-functions/callbacks.el:54` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/foreign-functions/callbacks.el#L54)
 
 为同步外部回调创建原生入口。入口借用闭包，调用方须使闭包在所有调用及释放期间存活，并在调用结束后释放入口。
 
@@ -35,7 +35,7 @@ fn useCallback(callback, invoke) {
 
 ## release_callback {#api-39ecd01aada00cdb72ee}
 
-源码：`src/stdlib/foreign-functions/callbacks.el:133` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/foreign-functions/callbacks.el#L133)
+源码：`src/stdlib/foreign-functions/callbacks.el:131` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/foreign-functions/callbacks.el#L131)
 
 释放先前创建的回调入口；必须等待所有原生调用返回且闭包仍然存活。空指针无需释放。
 

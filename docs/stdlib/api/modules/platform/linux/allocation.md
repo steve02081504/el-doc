@@ -12,7 +12,7 @@
 
 ## native_allocate {#api-722954afa51ff8e2ee59}
 
-源码：`src/stdlib/platform/linux/allocation.el:93` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/platform/linux/allocation.el#L93)
+源码：`src/stdlib/platform/linux/allocation.el:90` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/platform/linux/allocation.el#L90)
 
 按指定大小和对齐方式分配原生存储；失败时返回空指针。
 
@@ -37,7 +37,7 @@ native_release(memory)
 
 ## native_release {#api-8e0e19c5a2fad7e5e438}
 
-源码：`src/stdlib/platform/linux/allocation.el:137` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/platform/linux/allocation.el#L137)
+源码：`src/stdlib/platform/linux/allocation.el:133` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/platform/linux/allocation.el#L133)
 
 释放由 native_allocate 返回的原生存储；空指针可安全传入。
 

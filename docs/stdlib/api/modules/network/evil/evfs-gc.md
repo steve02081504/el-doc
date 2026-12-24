@@ -12,7 +12,7 @@
 
 ## mapEvilEvfsGarbage {#api-8c4ae952e008ee93346c}
 
-源码：`src/stdlib/network/evil/evfs-gc.el:40` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/evil/evfs-gc.el#L40)
+源码：`src/stdlib/network/evil/evfs-gc.el:39` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/evil/evfs-gc.el#L39)
 
 扫描块存储，找出保留清单未引用的内容块。
 
@@ -41,7 +41,7 @@ console.stdout.writeLine(candidates.count)
 
 ## reclaimEvilEvfsGarbage {#api-e12af37302643c4d5cfa}
 
-源码：`src/stdlib/network/evil/evfs-gc.el:69` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/evil/evfs-gc.el#L69)
+源码：`src/stdlib/network/evil/evfs-gc.el:67` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/evil/evfs-gc.el#L67)
 
 重新扫描保留清单，只对仍未被引用且已获批准的块调用回收函数。
 

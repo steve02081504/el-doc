@@ -25,7 +25,7 @@
 
 ## DatalogTerm {#api-0337ab2d11566af7c11f}
 
-源码：`src/stdlib/logic/datalog.el:121` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/datalog.el#L121)
+源码：`src/stdlib/logic/datalog.el:118` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/datalog.el#L118)
 
 Datalog 原子中的项，可表示常量值或逻辑变量。
 
@@ -42,7 +42,7 @@ let varX = DatalogTerm.variable("X")
 
 ## DatalogTerm.constant {#api-4da4db534d82cb9ee76c}
 
-源码：`src/stdlib/logic/datalog.el:141` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/datalog.el#L141)
+源码：`src/stdlib/logic/datalog.el:137` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/datalog.el#L137)
 
 构造一个表示常量的 Datalog 项。
 
@@ -65,7 +65,7 @@ let term = DatalogTerm.constant("alice")
 
 ## DatalogTerm.variable {#api-9dea704c59e41e4acc28}
 
-源码：`src/stdlib/logic/datalog.el:152` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/datalog.el#L152)
+源码：`src/stdlib/logic/datalog.el:147` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/datalog.el#L147)
 
 构造一个表示变量的 Datalog 项。
 
@@ -88,7 +88,7 @@ let term = DatalogTerm.variable("X")
 
 ## DatalogAtom {#api-17553e6cfcc17bdc40b4}
 
-源码：`src/stdlib/logic/datalog.el:164` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/datalog.el#L164)
+源码：`src/stdlib/logic/datalog.el:158` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/datalog.el#L158)
 
 Datalog 原子，由谓词名称与有序项列表组成。
 
@@ -104,7 +104,7 @@ let edge = DatalogAtom("edge", @[DatalogTerm.variable("X"), DatalogTerm.variable
 
 ## DatalogRule {#api-98ef81a86a9f2973014d}
 
-源码：`src/stdlib/logic/datalog.el:188` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/datalog.el#L188)
+源码：`src/stdlib/logic/datalog.el:181` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/datalog.el#L181)
 
 Datalog 推导规则 `head :- body_0, ..., body_{k-1}`。
 
@@ -123,7 +123,7 @@ let rule = DatalogRule(DatalogAtom("path", @[x, z]), @[DatalogAtom("path", @[x, 
 
 ## DatalogSolver {#api-1e41297cb0bd4d010969}
 
-源码：`src/stdlib/logic/datalog.el:216` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/datalog.el#L216)
+源码：`src/stdlib/logic/datalog.el:208` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/datalog.el#L208)
 
 半朴素不动点 Datalog 求解器，支持增量添加基事实、安全规则校验与最小不动点推导。
 
@@ -147,7 +147,7 @@ solver.solve()
 
 ## DatalogSolver.addFact {#api-80e327b5136fdfb3c458}
 
-源码：`src/stdlib/logic/datalog.el:237` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/datalog.el#L237)
+源码：`src/stdlib/logic/datalog.el:227` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/datalog.el#L227)
 
 插入一条基事实并按元组内容去重；新事实将进入待传播 delta 集合。
 
@@ -173,7 +173,7 @@ let inserted = solver.addFact("edge", @["a", "b"])
 
 ## DatalogSolver.addRule {#api-6c5c440a8c1713affb18}
 
-源码：`src/stdlib/logic/datalog.el:256` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/datalog.el#L256)
+源码：`src/stdlib/logic/datalog.el:245` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/datalog.el#L245)
 
 添加一条推导规则并校验规则安全性（head 中的变量均须出现在 body 中）；空 body 规则视为基事实。
 
@@ -195,7 +195,7 @@ solver.addRule(DatalogRule(DatalogAtom("path", @[x, y]), @[DatalogAtom("edge", @
 
 ## DatalogSolver.solve {#api-dfc9cce37a6553235c5d}
 
-源码：`src/stdlib/logic/datalog.el:381` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/datalog.el#L381)
+源码：`src/stdlib/logic/datalog.el:369` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/datalog.el#L369)
 
 执行半朴素不动点求值，直到不再产生新事实或达到最大迭代轮数。
 
@@ -223,7 +223,7 @@ let rounds = solver.solve()
 
 ## DatalogSolver.query {#api-cc72f65c02dd7fa29964}
 
-源码：`src/stdlib/logic/datalog.el:441` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/datalog.el#L441)
+源码：`src/stdlib/logic/datalog.el:428` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/datalog.el#L428)
 
 查询指定谓词当前已推导出的全部元组。
 
@@ -248,7 +248,7 @@ let edges = solver.query("edge")
 
 ## DatalogSolver.contains {#api-de15fde49a461bc9c1bb}
 
-源码：`src/stdlib/logic/datalog.el:457` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/datalog.el#L457)
+源码：`src/stdlib/logic/datalog.el:443` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/datalog.el#L443)
 
 判断指定谓词与元组是否已在当前事实集合中。
 
@@ -275,7 +275,7 @@ let exists = solver.contains("edge", @["a", "b"])
 
 ## DatalogSolver.factCount {#api-1dd415280f3e7166ef00}
 
-源码：`src/stdlib/logic/datalog.el:472` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/datalog.el#L472)
+源码：`src/stdlib/logic/datalog.el:457` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/datalog.el#L457)
 
 返回指定谓词当前已知的事实数量。
 
@@ -300,7 +300,7 @@ let count = solver.factCount("edge")
 
 ## DatalogSolver.totalFactCount {#api-617109fffabf100103fb}
 
-源码：`src/stdlib/logic/datalog.el:485` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/datalog.el#L485)
+源码：`src/stdlib/logic/datalog.el:469` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/datalog.el#L469)
 
 返回求解器中全部谓词的事实总数。
 
@@ -321,7 +321,7 @@ let total = solver.totalFactCount
 
 ## DatalogSolver.iterations {#api-0a9971a6e73d1be23f81}
 
-源码：`src/stdlib/logic/datalog.el:497` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/datalog.el#L497)
+源码：`src/stdlib/logic/datalog.el:480` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/logic/datalog.el#L480)
 
 返回求解器累计执行的半朴素迭代轮数。
 

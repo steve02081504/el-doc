@@ -12,7 +12,7 @@
 
 ## matrix {#api-68271cb36d88cd6a7f40}
 
-源码：`src/stdlib/numerical-computing/matrix-syntax.el:22` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/matrix-syntax.el#L22)
+源码：`src/stdlib/numerical-computing/matrix-syntax.el:21` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/matrix-syntax.el#L21)
 
 以类型名和花括号行列表构造指定元素类型的二维张量。
 
@@ -33,4 +33,3 @@ export syntax matrix
 ```el
 let coefficients = matrix(Number) { 3, 1; 1, 2 }
 ```
-示例展示接口用法；未运行验证。

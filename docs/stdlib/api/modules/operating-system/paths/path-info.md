@@ -12,7 +12,7 @@
 
 ## PathKind {#api-4b2a7ce0e49d0dc8cd6c}
 
-源码：`src/stdlib/operating-system/paths/path-info.el:12` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/operating-system/paths/path-info.el#L12)
+源码：`src/stdlib/operating-system/paths/path-info.el:11` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/operating-system/paths/path-info.el#L11)
 
 原生路径的条目类型：普通文件、目录、链接、其他。
 

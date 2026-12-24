@@ -12,7 +12,7 @@
 
 ## encodeGzip {#api-8700e5150807def58126}
 
-源码：`src/stdlib/archives/gzip.el:42` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/archives/gzip.el#L42)
+源码：`src/stdlib/archives/gzip.el:41` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/archives/gzip.el#L41)
 
 把八位组数组包装为一个具有确定性头部字段的 gzip 成员。
 
@@ -31,7 +31,7 @@ let member = encodeGzip(@[65, 66])
 
 ## decodeGzip {#api-99549e4c1b4d7725c3ac}
 
-源码：`src/stdlib/archives/gzip.el:58` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/archives/gzip.el#L58)
+源码：`src/stdlib/archives/gzip.el:56` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/archives/gzip.el#L56)
 
 拼接已校验的 gzip 成员，允许末尾补零。
 

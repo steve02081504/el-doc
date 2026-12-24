@@ -8,4 +8,4 @@
 
 源码：`src/stdlib/tools/wiki/native-reader/state.el:1` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/wiki/native-reader/state.el#L1)
 
-管理导航历史条目、待执行进度动作 ADT、教学标签页分组以及会话内的折叠、标签、目录与任务勾选状态。
+管理导航历史条目、待执行动作 ADT、教学标签页分组以及会话内的折叠、标签、目录与任务勾选状态。

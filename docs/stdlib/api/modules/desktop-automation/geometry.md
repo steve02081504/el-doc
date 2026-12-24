@@ -13,7 +13,7 @@
 
 ## DesktopPoint {#api-1ab9ec3310ac98669db3}
 
-源码：`src/stdlib/desktop-automation/geometry.el:15` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/desktop-automation/geometry.el#L15)
+源码：`src/stdlib/desktop-automation/geometry.el:14` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/desktop-automation/geometry.el#L14)
 
 表示桌面坐标或相对位移的二维数值对。该值本身不裁剪到屏幕范围。
 

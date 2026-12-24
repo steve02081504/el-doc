@@ -12,7 +12,7 @@
 
 ## ReadProtection {#api-91cee2022335649cbe60}
 
-源码：`src/stdlib/filesystem/read-protection.el:17` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/read-protection.el#L17)
+源码：`src/stdlib/filesystem/read-protection.el:16` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/read-protection.el#L16)
 
 选择按格式读取文件时是否请求防写保护。
 
@@ -33,7 +33,7 @@ let config = readFileAs(formats.JSON, "file:./config.json", ReadProtection.Requi
 
 ## ReadProtectionState {#api-38d803b3c369c35e3026}
 
-源码：`src/stdlib/filesystem/read-protection.el:26` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/read-protection.el#L26)
+源码：`src/stdlib/filesystem/read-protection.el:24` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/read-protection.el#L24)
 
 记录打开读取器时的保护请求结果。Unsupported 表示不支持，Unavailable 表示支持但未取得，Acquired 表示打开时已取得。
 
@@ -50,7 +50,7 @@ let acquired = reader.readProtection.state == ReadProtectionState.Acquired
 
 ## ReadProtectionKind {#api-a3fe18f3723d5856aa35}
 
-源码：`src/stdlib/filesystem/read-protection.el:34` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/read-protection.el#L34)
+源码：`src/stdlib/filesystem/read-protection.el:31` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/read-protection.el#L31)
 
 区分无保护、需要写入方配合的保护和通过共享模式拒绝写入的保护。
 
@@ -67,7 +67,7 @@ let cooperative = reader.readProtection.kind == ReadProtectionKind.Cooperative
 
 ## ReadProtectionRelease {#api-94b9198d1e3dd7c79450}
 
-源码：`src/stdlib/filesystem/read-protection.el:42` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/read-protection.el#L42)
+源码：`src/stdlib/filesystem/read-protection.el:38` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/read-protection.el#L38)
 
 记录保护的持有与释放状态。关闭结果不明确时保留 Uncertain，不能据此认定已释放。
 
@@ -84,7 +84,7 @@ let released = protection.releaseState == ReadProtectionRelease.Released
 
 ## FileReadProtection {#api-34ba4ce559b153eb6e48}
 
-源码：`src/stdlib/filesystem/read-protection.el:55` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/read-protection.el#L55)
+源码：`src/stdlib/filesystem/read-protection.el:50` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/read-protection.el#L50)
 
 观察一次打开的保护结果。state 记录取得结果，releaseState 跟踪后续释放，关闭后两者可以分别为 Acquired 和 Released。
 

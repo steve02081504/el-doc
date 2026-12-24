@@ -888,6 +888,10 @@ def code_targets(code, catalog, source=None, *, report=None, setup="", check_mar
 		is_introducer = value in ("get", "set", "syntax") and index + 1 < len(tokens) and tokens[index + 1][1] in Name
 		if index in interface_types:
 			target = Target("reference/language/type-evidence.md", label=value)
+		elif (value == "via" and index and index + 1 < len(tokens)
+				and (tokens[index - 1][1] in Name or previous in ("]", ")", ">", "}"))
+				and tokens[index + 1][1] in Name):
+			target = Target("reference/language/types.md", "via", value)
 		elif (kind in Keyword or kind in Name.Decorator or is_introducer) and value in LANGUAGE:
 			path = COMPREHENSION_REFERENCE if offset in comprehensions else "reference/language/" + LANGUAGE[value] + ".md"
 			target = Target(path, label=value)

@@ -12,7 +12,7 @@
 
 ## tarjan_scc {#api-58f36ecf7c9c0d8b2417}
 
-源码：`src/stdlib/collections/graphs/connectivity.el:19` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/connectivity.el#L19)
+源码：`src/stdlib/collections/graphs/connectivity.el:18` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/connectivity.el#L18)
 
 在有向图上找强连通分量。分量编号按拓扑序排列；同一分量的成员连续，内部次序不保证。
 时间 O(V+E)，使用显式遍历栈，不依赖调用栈深度。
@@ -40,7 +40,7 @@ console.stdout.writeLine(components.count)
 
 ## kosaraju_scc {#api-1f092805f44d7df5b414}
 
-源码：`src/stdlib/collections/graphs/connectivity.el:109` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/connectivity.el#L109)
+源码：`src/stdlib/collections/graphs/connectivity.el:107` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/connectivity.el#L107)
 
 在有向图上找强连通分量；分量编号与成员分组遵循和 Tarjan 相同的拓扑约定。
 内部自行构造转置。时间与附加空间 O(V+E)。
@@ -67,7 +67,7 @@ console.stdout.writeLine(components.count)
 
 ## bridges_and_articulation_points {#api-5092cf2d9a097422ce8f}
 
-源码：`src/stdlib/collections/graphs/connectivity.el:143` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/connectivity.el#L143)
+源码：`src/stdlib/collections/graphs/connectivity.el:140` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/connectivity.el#L140)
 
 把输入边解释为无向边。返回桥的原始边索引和按编号升序排列的割点。
 桥索引的次序不保证。平行边各自独立，自环不属于桥。时间与附加空间 O(V+E)。

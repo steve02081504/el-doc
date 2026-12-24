@@ -12,12 +12,12 @@
 
 ## LanguageModelPackage {#api-a8856762f284ccee6452}
 
-源码：`src/stdlib/neural-networks/text/package.el:28` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/text/package.el#L28)
+源码：`src/stdlib/neural-networks/text/package.el:27` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/text/package.el#L27)
 
 返回适用于因果语言模型的检查点操作类。包使用结构化 EL 数据格式保存配置、分词器、权重及适配器；它不序列化类实例，参数元素类型、存储和分块读取方式由调用方决定。
 
 ```el-signature
-export fn LanguageModelPackage(element: type, storage: type = Tensor<element: element>): type
+export fn LanguageModelPackage<element: type, storage: type = Tensor<element: element>>: type
 ```
 
 **返回类型**：[`type`](../../../../../reference/language/types.md)
@@ -34,4 +34,3 @@ export fn LanguageModelPackage(element: type, storage: type = Tensor<element: el
 import { LanguageModelPackage } from "el:neural-networks/index.el"
 let Package = LanguageModelPackage<element: Number>
 ```
-文件读写仍需调用返回类型提供的显式 I/O 回调；示例未执行 I/O。

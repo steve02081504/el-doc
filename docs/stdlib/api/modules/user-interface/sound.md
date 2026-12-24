@@ -21,7 +21,7 @@
 
 ## SoundPlayer {#api-7444e7a247962761e044}
 
-源码：`src/stdlib/user-interface/sound.el:19` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/sound.el#L19)
+源码：`src/stdlib/user-interface/sound.el:18` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/sound.el#L18)
 
 播放界面提示音并可管理循环音效；通常由窗口作用域持有并在窗口关闭时释放。
 
@@ -36,11 +36,10 @@ export @assign(mode: "shared") class SoundPlayer
 let sound = SoundPlayer(window)
 discard(sound.cue("increase"))
 ```
-使用完成后调用 `sound.close()` 释放设备。
 
 ## SoundPlayer.cue {#api-a832a21f3fe936cbb93d}
 
-源码：`src/stdlib/user-interface/sound.el:37` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/sound.el#L37)
+源码：`src/stdlib/user-interface/sound.el:35` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/sound.el#L35)
 
 尝试将命名提示音加入短音效队列，不等待播放完成。
 
@@ -68,7 +67,7 @@ let accepted = sound.cue("increase")
 
 ## SoundPlayer.engine {#api-e28773542d6de5c25c75}
 
-源码：`src/stdlib/user-interface/sound.el:64` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/sound.el#L64)
+源码：`src/stdlib/user-interface/sound.el:61` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/sound.el#L61)
 
 设置循环引擎声的速度，并在需要时启动循环音效。
 
@@ -88,7 +87,7 @@ sound.engine(0.6)
 
 ## SoundPlayer.tryCue {#api-bdf8aa6e71523e364ba2}
 
-源码：`src/stdlib/user-interface/sound.el:75` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/sound.el#L75)
+源码：`src/stdlib/user-interface/sound.el:71` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/sound.el#L71)
 
 尝试播放提示音，并将捕获设备错误转换为未接受状态。提示音仅作辅助反馈时可以忽略返回值。
 
@@ -106,7 +105,7 @@ let accepted = sound.tryCue("celebrate")
 
 ## SoundPlayer.loop {#api-12729f274be6bb28fd2c}
 
-源码：`src/stdlib/user-interface/sound.el:87` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/sound.el#L87)
+源码：`src/stdlib/user-interface/sound.el:82` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/sound.el#L82)
 
 启动指定的循环音效；当前支持 engine，并通过窗口定时器重复播放。
 
@@ -125,7 +124,7 @@ sound.stop()
 
 ## SoundPlayer.stop {#api-38b098ba7017124aed8a}
 
-源码：`src/stdlib/user-interface/sound.el:99` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/sound.el#L99)
+源码：`src/stdlib/user-interface/sound.el:93` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/sound.el#L93)
 
 取消循环定时器并清除播放器中排队的声音。
 
@@ -141,7 +140,7 @@ sound.stop()
 
 ## SoundPlayer.close {#api-27a2cdf8d9f4095bd7b5}
 
-源码：`src/stdlib/user-interface/sound.el:110` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/sound.el#L110)
+源码：`src/stdlib/user-interface/sound.el:103` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/sound.el#L103)
 
 停止循环播放并释放底层音频设备。
 

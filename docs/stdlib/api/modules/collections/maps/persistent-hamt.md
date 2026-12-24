@@ -32,10 +32,8 @@
 持久化 HAMT 映射中的不可变键值对条目。
 
 ```el-signature
-export fn PersistentHamtEntry(key: type, value: type): type
+export @assign(mode: "shared") class PersistentHamtEntry<key: type, value: type>
 ```
-
-**返回类型**：[`type`](../../../../../reference/language/types.md)
 
 **参数**：key 键类型。
 
@@ -53,14 +51,14 @@ console.stdout.writeLine(entry.value)
 
 ## PersistentHamt {#api-5a6565c82efb5d8e732c}
 
-源码：`src/stdlib/collections/maps/persistent-hamt.el:90` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/persistent-hamt.el#L90)
+源码：`src/stdlib/collections/maps/persistent-hamt.el:87` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/persistent-hamt.el#L87)
 
 创建以键和值类型参数化的进制原生持久化 HAMT 映射类型。
 更新与删除仅路径复制从根到叶的受影响节点，原映射保持完全不可变。
 
 ```el-signature
 @inferConstruction
-export fn PersistentHamt(key: type, value: type): type
+export fn PersistentHamt<key: type, value: type>: type
 ```
 
 **返回类型**：[`type`](../../../../../reference/language/types.md)
@@ -82,7 +80,7 @@ console.stdout.writeLine((next.get("ada") ? 0))
 
 ## PersistentHamt.empty {#api-4c6af8e22cd9fe99481a}
 
-源码：`src/stdlib/collections/maps/persistent-hamt.el:271` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/persistent-hamt.el#L271)
+源码：`src/stdlib/collections/maps/persistent-hamt.el:265` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/persistent-hamt.el#L265)
 
 返回一个空的持久化 HAMT 映射实例。
 
@@ -90,7 +88,9 @@ console.stdout.writeLine((next.get("ada") ? 0))
 static fn empty(): PersistentHamt<key: key, value: value>
 ```
 
-**返回类型**：[`PersistentHamt`](persistent-hamt.md#api-5a6565c82efb5d8e732c)<key: [`key`](../../../types.md#api-57d4b0a1926f499a5794), value: [`value`](../../../types.md#api-964d755d3a2c1a93dc97)>
+**返回类型**：[`PersistentHamt`](persistent-hamt.md#api-5a6565c82efb5d8e732c)<key: `key`, value: `value`>
+
+未解析：`key`、`value`
 
 **返回值**：空的持久化映射。
 
@@ -103,15 +103,15 @@ console.stdout.writeLine(map.isEmpty)
 
 ## PersistentHamt.count {#api-59e91b1a1292ff5abf57}
 
-源码：`src/stdlib/collections/maps/persistent-hamt.el:284` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/persistent-hamt.el#L284)
+源码：`src/stdlib/collections/maps/persistent-hamt.el:277` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/persistent-hamt.el#L277)
 
 返回当前映射中的键值对数量。
 
 ```el-signature
-get count(): Number
+get count(): NativeStorageSize
 ```
 
-**返回类型**：[`Number`](../../number/number.md#api-3cc24d3ef702e8652fb4)
+**返回类型**：[`NativeStorageSize`](../../../types.md#api-5cf6bd5ee78fdce6d0c6)
 
 **返回值**：条目数量。
 
@@ -125,7 +125,7 @@ console.stdout.writeLine(map.count)
 
 ## PersistentHamt.isEmpty {#api-3a7b74e2beedad414735}
 
-源码：`src/stdlib/collections/maps/persistent-hamt.el:295` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/persistent-hamt.el#L295)
+源码：`src/stdlib/collections/maps/persistent-hamt.el:287` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/persistent-hamt.el#L287)
 
 返回当前映射是否为空。
 
@@ -147,7 +147,7 @@ console.stdout.writeLine(map.isEmpty)
 
 ## PersistentHamt.branchDigits {#api-e609419085101f82e163}
 
-源码：`src/stdlib/collections/maps/persistent-hamt.el:306` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/persistent-hamt.el#L306)
+源码：`src/stdlib/collections/maps/persistent-hamt.el:297` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/persistent-hamt.el#L297)
 
 返回按目标进制计算的每层分支数码宽度。
 
@@ -169,7 +169,7 @@ console.stdout.writeLine(map.branchDigits)
 
 ## PersistentHamt.branchFactor {#api-6fefdb452c69378496fa}
 
-源码：`src/stdlib/collections/maps/persistent-hamt.el:317` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/persistent-hamt.el#L317)
+源码：`src/stdlib/collections/maps/persistent-hamt.el:307` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/persistent-hamt.el#L307)
 
 返回按目标进制计算的每层分支因子 `R^branchDigits`。
 
@@ -191,7 +191,7 @@ console.stdout.writeLine(map.branchFactor)
 
 ## PersistentHamt.get {#api-4c33f57d4cb61ebabd0d}
 
-源码：`src/stdlib/collections/maps/persistent-hamt.el:507` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/persistent-hamt.el#L507)
+源码：`src/stdlib/collections/maps/persistent-hamt.el:496` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/persistent-hamt.el#L496)
 
 按键查找关联值，未找到时返回 `nil`。
 
@@ -199,7 +199,9 @@ console.stdout.writeLine(map.branchFactor)
 fn get(k: key): value | nil_t
 ```
 
-**返回类型**：[`value`](../../../types.md#api-964d755d3a2c1a93dc97) | [`nil_t`](../../language/values.md#api-86357ad50ef0535f6333)
+**返回类型**：`value` | [`nil_t`](../../language/values.md#api-86357ad50ef0535f6333)
+
+未解析：`value`
 
 **参数**：k 要查找的键。
 
@@ -215,7 +217,7 @@ let score = map.get("ada")
 
 ## PersistentHamt.has {#api-ca6592afa5dceda42e28}
 
-源码：`src/stdlib/collections/maps/persistent-hamt.el:523` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/persistent-hamt.el#L523)
+源码：`src/stdlib/collections/maps/persistent-hamt.el:511` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/persistent-hamt.el#L511)
 
 检查给定键是否存在于映射中。
 
@@ -239,7 +241,7 @@ console.stdout.writeLine(map.has("ada"))
 
 ## PersistentHamt.set {#api-3d174c4ed6590af03bcf}
 
-源码：`src/stdlib/collections/maps/persistent-hamt.el:539` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/persistent-hamt.el#L539)
+源码：`src/stdlib/collections/maps/persistent-hamt.el:526` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/persistent-hamt.el#L526)
 
 返回包含新键值对或更新后键值对的新映射，原映射保持不变。
 
@@ -247,7 +249,9 @@ console.stdout.writeLine(map.has("ada"))
 fn set(k: key, val: value): PersistentHamt<key: key, value: value>
 ```
 
-**返回类型**：[`PersistentHamt`](persistent-hamt.md#api-5a6565c82efb5d8e732c)<key: [`key`](../../../types.md#api-57d4b0a1926f499a5794), value: [`value`](../../../types.md#api-964d755d3a2c1a93dc97)>
+**返回类型**：[`PersistentHamt`](persistent-hamt.md#api-5a6565c82efb5d8e732c)<key: `key`, value: `value`>
+
+未解析：`key`、`value`
 
 **参数**：k 要写入的键。
 
@@ -266,7 +270,7 @@ console.stdout.writeLine(next.count)
 
 ## PersistentHamt.remove {#api-bec31518b75a89537d6f}
 
-源码：`src/stdlib/collections/maps/persistent-hamt.el:558` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/persistent-hamt.el#L558)
+源码：`src/stdlib/collections/maps/persistent-hamt.el:544` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/persistent-hamt.el#L544)
 
 返回移除给定键后的新映射；键不存在时直接返回当前映射，原映射保持不变。
 
@@ -274,7 +278,9 @@ console.stdout.writeLine(next.count)
 fn remove(k: key): PersistentHamt<key: key, value: value>
 ```
 
-**返回类型**：[`PersistentHamt`](persistent-hamt.md#api-5a6565c82efb5d8e732c)<key: [`key`](../../../types.md#api-57d4b0a1926f499a5794), value: [`value`](../../../types.md#api-964d755d3a2c1a93dc97)>
+**返回类型**：[`PersistentHamt`](persistent-hamt.md#api-5a6565c82efb5d8e732c)<key: `key`, value: `value`>
+
+未解析：`key`、`value`
 
 **参数**：k 要删除的键。
 
@@ -291,7 +297,7 @@ console.stdout.writeLine(after.isEmpty)
 
 ## PersistentHamt.forEach {#api-f88725641c4a9910feca}
 
-源码：`src/stdlib/collections/maps/persistent-hamt.el:575` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/persistent-hamt.el#L575)
+源码：`src/stdlib/collections/maps/persistent-hamt.el:560` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/persistent-hamt.el#L560)
 
 遍历映射中的每个键值对条目并调用回调函数。
 
@@ -311,7 +317,7 @@ map.forEach((entry) => console.stdout.writeLine(entry.key))
 
 ## PersistentHamt.entries {#api-7ee3a86993a94e2a9ad5}
 
-源码：`src/stdlib/collections/maps/persistent-hamt.el:589` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/persistent-hamt.el#L589)
+源码：`src/stdlib/collections/maps/persistent-hamt.el:573` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/persistent-hamt.el#L573)
 
 返回包含当前映射所有键值对条目的数组。
 
@@ -319,7 +325,9 @@ map.forEach((entry) => console.stdout.writeLine(entry.key))
 fn entries(): Entry[]
 ```
 
-**返回类型**：[`Entry`](../../../types.md#api-0aebdf9e0347edc6389e)[]
+**返回类型**：`Entry`[]
+
+未解析：`Entry`
 
 **返回值**：条目数组。
 

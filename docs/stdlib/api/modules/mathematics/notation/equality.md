@@ -12,7 +12,7 @@
 
 ## equalityNotation {#api-c0502b469cf6048b4813}
 
-源码：`src/stdlib/mathematics/notation/equality.el:15` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/notation/equality.el#L15)
+源码：`src/stdlib/mathematics/notation/equality.el:14` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/notation/equality.el#L14)
 
 用 `(a = b)` 或 `a == b` 写命题相等。使用模块提供 `Eq`。
 

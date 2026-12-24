@@ -12,7 +12,7 @@
 
 ## Error {#api-f8d67201610919a9342d}
 
-源码：`src/stdlib/errors/error.el:17` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/errors/error.el#L17)
+源码：`src/stdlib/errors/error.el:16` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/errors/error.el#L16)
 
 标准库错误基类，保存诊断键、参数、原因和栈；复制与重抛保留构造时捕获的栈。
 
@@ -29,7 +29,7 @@ let key = error.diagnosticKey
 
 ## StateError {#api-25ffa202d772fa517e70}
 
-源码：`src/stdlib/errors/error.el:87` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/errors/error.el#L87)
+源码：`src/stdlib/errors/error.el:85` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/errors/error.el#L85)
 
 表示操作所需状态不满足的错误，使用给定诊断键和可选原因。
 

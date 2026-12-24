@@ -12,12 +12,12 @@
 
 ## DeviceTensor {#api-572c72917d65007ba8a7}
 
-源码：`src/stdlib/numerical-computing/device-value.el:63` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/device-value.el#L63)
+源码：`src/stdlib/numerical-computing/device-value.el:62` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/device-value.el#L62)
 
 按元素类型和精度生成设备张量值类型，设备分配的生命周期由其租约管理。
 
 ```el-signature
-export fn DeviceTensor(element: type, precision: DevicePrecision = .Native): type
+export fn DeviceTensor<element: type, precision: DevicePrecision = .Native>: type
 ```
 
 **返回类型**：[`type`](../../../../reference/language/types.md)

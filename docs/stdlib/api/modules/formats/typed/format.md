@@ -16,7 +16,7 @@
 
 ## field {#api-0d0d8821a80007064cbc}
 
-源码：`src/stdlib/formats/typed/format.el:40` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/typed/format.el#L40)
+源码：`src/stdlib/formats/typed/format.el:34` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/typed/format.el#L34)
 
 指定输入中的键名，结果字段名由 fields 中的本地名称决定。
 
@@ -32,7 +32,7 @@ let profile = fields(@{name: field("display_name", Text)})
 
 ## optional {#api-b73ce7ed1ae3af79e2aa}
 
-源码：`src/stdlib/formats/typed/format.el:47` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/typed/format.el#L47)
+源码：`src/stdlib/formats/typed/format.el:40` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/typed/format.el#L40)
 
 允许键缺失。缺失时使用 fallback 或 nil，显式 null 仍须满足原规则。
 
@@ -48,9 +48,9 @@ let item = fields(@{note: optional(Text)})
 
 ## where {#api-e9973cf962418edaa31c}
 
-源码：`src/stdlib/formats/typed/format.el:55` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/typed/format.el#L55)
+源码：`src/stdlib/formats/typed/format.el:47` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/typed/format.el#L47)
 
-校验时对选中的最终值执行纯谓词，直接解析跳过此谓词。
+解析与校验都对选中的最终值执行纯谓词。
 
 ```el-signature
 export fn where(target: type, predicate)
@@ -64,7 +64,7 @@ let name = where(Text, value => value.count > 0)
 
 ## arrayOf {#api-cac7e92aa0fda9954537}
 
-源码：`src/stdlib/formats/typed/format.el:62` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/typed/format.el#L62)
+源码：`src/stdlib/formats/typed/format.el:53` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/typed/format.el#L53)
 
 将元素规则组合为数组规则。
 
@@ -80,7 +80,7 @@ let tags = formats.JSON.of(arrayOf(Text))
 
 ## BoundFormat.into {#api-3a79192ed4507a8e5b78}
 
-源码：`src/stdlib/formats/typed/format.el:152` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/typed/format.el#L152)
+源码：`src/stdlib/formats/typed/format.el:141` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/typed/format.el#L141)
 
 把绑定结果交给显式工厂。只做布尔校验时不会调用工厂。
 

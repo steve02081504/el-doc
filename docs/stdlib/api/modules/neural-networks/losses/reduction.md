@@ -12,7 +12,7 @@
 
 ## reduceLoss {#api-071d1875e8a548a9528d}
 
-源码：`src/stdlib/neural-networks/losses/reduction.el:15` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/losses/reduction.el#L15)
+源码：`src/stdlib/neural-networks/losses/reduction.el:14` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/losses/reduction.el#L14)
 
 按 none、sum 或 mean 规则归约损失张量。
 

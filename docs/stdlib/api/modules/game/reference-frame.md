@@ -12,7 +12,7 @@
 
 ## FrameMotion {#api-04a43fbb8dbf1abc0171}
 
-源码：`src/stdlib/game/reference-frame.el:17` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/reference-frame.el#L17)
+源码：`src/stdlib/game/reference-frame.el:16` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/reference-frame.el#L16)
 
 描述局部参考系在父参考系中的瞬时运动。pose 将局部坐标变换到父系。
 linearVelocity 是局部原点的速度，angularVelocity 是按右手规则表达的角速度。

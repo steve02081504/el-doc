@@ -12,7 +12,7 @@
 
 ## GenerationOptions {#api-2303e0907642e9bc866e}
 
-源码：`src/stdlib/neural-networks/text/generation.el:39` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/text/generation.el#L39)
+源码：`src/stdlib/neural-networks/text/generation.el:38` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/text/generation.el#L38)
 
 配置令牌生成长度、采样、重复惩罚和令牌过滤。温度为零使用贪心选择且不推进随机状态；`topK: 0` 关闭 top-k 截断，`topP: 1` 保留全部候选概率质量。令牌列表在构造时复制。
 
@@ -44,4 +44,3 @@ export @assign(mode: "copy") class GenerationOptions
 import { GenerationOptions } from "el:neural-networks/index.el"
 let options = GenerationOptions(maxNewTokens: 16, contextLimit: 256, temperature: 0)
 ```
-生成时还会按 logits 词表检查令牌 ID；示例未运行验证。

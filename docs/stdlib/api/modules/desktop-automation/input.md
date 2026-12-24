@@ -17,7 +17,7 @@
 
 ## DesktopInput {#api-568554f4935ccab451b7}
 
-源码：`src/stdlib/desktop-automation/input.el:58` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/desktop-automation/input.el#L58)
+源码：`src/stdlib/desktop-automation/input.el:57` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/desktop-automation/input.el#L57)
 
 持有一个桌面输入后端会话。合成按键/点击会配对释放；`keyDown`、`keyUp`、`buttonDown` 与 `buttonUp` 则由调用方显式配对。
 会话关闭后再次操作会抛出 `DesktopError(Closed)`；`close()` 可重复调用，析构时也会关闭后端。
@@ -36,7 +36,7 @@ finally { input.close() }
 
 ## DesktopInput.clickRepeated {#api-adc489d13e8e00da0216}
 
-源码：`src/stdlib/desktop-automation/input.el:209` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/desktop-automation/input.el#L209)
+源码：`src/stdlib/desktop-automation/input.el:207` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/desktop-automation/input.el#L207)
 
 重复点击同一桌面坐标。仅在两次点击之间等待；显式 interval 覆盖策略默认间隔。
 
@@ -55,7 +55,7 @@ import { ClickInterval, pointerPolicies, withInputPolicy } from "el:desktop-auto
 @assign(mode: "shared")
 class RecordingInput extends InputBackend {
 	let events: Number = 0
-	constructor() { super<InputBackend>() }
+	constructor() { super<InputBackend>(); init this }
 	override fn pointerMove(point: DesktopPoint) {}
 	override fn buttonHeldForSynthesis(button: MouseButton): Bool { return f }
 	override fn buttonEvent(button: MouseButton, down: Bool) { this.events++ }

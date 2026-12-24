@@ -25,7 +25,7 @@
 
 ## MissingKeyError {#api-b0a35b2cd112904cedbc}
 
-源码：`src/stdlib/collections/maps/base.el:15` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/base.el#L15)
+源码：`src/stdlib/collections/maps/base.el:14` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/base.el#L14)
 
 映射中缺少所需键时抛出的错误。
 
@@ -42,15 +42,15 @@ let error = MissingKeyError()
 
 ## Map.count {#api-0c7a0f184281a95f6821}
 
-源码：`src/stdlib/collections/maps/base.el:86` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/base.el#L86)
+源码：`src/stdlib/collections/maps/base.el:82` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/base.el#L82)
 
 返回当前映射中的键值对数量。
 
 ```el-signature
-virtual get count(): Number
+virtual get count(): Natural
 ```
 
-**返回类型**：[`Number`](../../number/number.md#api-3cc24d3ef702e8652fb4)
+**返回类型**：[`Natural`](../../number/integer-types.md#api-463502a3ebd53d95a880)
 
 **返回值**：当前条目数。
 
@@ -64,7 +64,7 @@ console.stdout.writeLine(scores.count)
 
 ## Map.remove {#api-86c98fb1130f62b84401}
 
-源码：`src/stdlib/collections/maps/base.el:99` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/base.el#L99)
+源码：`src/stdlib/collections/maps/base.el:94` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/base.el#L94)
 
 删除给定键对应的条目。
 
@@ -88,7 +88,7 @@ scores.remove("ada")
 
 ## Map.compact {#api-216207f74418a0afe4f3}
 
-源码：`src/stdlib/collections/maps/base.el:108` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/base.el#L108)
+源码：`src/stdlib/collections/maps/base.el:102` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/base.el#L102)
 
 释放预留容量及删除留下的空槽，保持现有键值及顺序合同。
 
@@ -106,7 +106,7 @@ scores.compact()
 
 ## Map.clear {#api-7c378e1cc018ee51ecee}
 
-源码：`src/stdlib/collections/maps/base.el:117` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/base.el#L117)
+源码：`src/stdlib/collections/maps/base.el:110` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/base.el#L110)
 
 删除映射中的全部条目。
 
@@ -124,7 +124,7 @@ scores.clear()
 
 ## Map.entries {#api-37209e2cfdae04240843}
 
-源码：`src/stdlib/collections/maps/base.el:130` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/base.el#L130)
+源码：`src/stdlib/collections/maps/base.el:122` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/base.el#L122)
 
 返回当前键值对组成的独立数组。
 条目的 key 和 value 是只读属性；使用 set 更新映射，不会修改已有快照中的条目。
@@ -134,7 +134,9 @@ scores.clear()
 fn entries(): Entry[]
 ```
 
-**返回类型**：[`Entry`](../../../types.md#api-cc18a5227d169ab4df29)[]
+**返回类型**：`Entry`[]
+
+未解析：`Entry`
 
 **返回值**：每项包含 key 与 value 的条目数组。
 
@@ -149,7 +151,7 @@ for (let {key: name, value: score} in scores) console.stdout.writeLine(name, " =
 
 ## Map.snapshot {#api-f624a3761d1ccf217d5c}
 
-源码：`src/stdlib/collections/maps/base.el:148` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/base.el#L148)
+源码：`src/stdlib/collections/maps/base.el:138` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/base.el#L138)
 
 保存当前条目及其顺序，每次遍历从头开始。
 
@@ -157,7 +159,9 @@ for (let {key: name, value: score} in scores) console.stdout.writeLine(name, " =
 virtual fn snapshot(): Snapshot
 ```
 
-**返回类型**：[`Snapshot`](../../../types.md#api-00dee9690aa8af91b7bb)
+**返回类型**：`Snapshot`
+
+未解析：`Snapshot`
 
 ### 示例：替换条目后读取快照中的旧值
 
@@ -168,13 +172,14 @@ let previous = scores.snapshot()
 scores.set("ada", 100)
 for (let entry in previous) console.stdout.writeLine(entry.value)
 ```
+
 ```text
 98
 ```
 
 ## Map.has {#api-d0a46e913af4f7a66ee6}
 
-源码：`src/stdlib/collections/maps/base.el:162` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/base.el#L162)
+源码：`src/stdlib/collections/maps/base.el:151` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/base.el#L151)
 
 判断映射是否含有给定键，不读取或修改对应值。
 
@@ -198,7 +203,7 @@ console.stdout.writeLine(users.has("ada"))
 
 ## Map.get {#api-52852aadc467c16e4d8a}
 
-源码：`src/stdlib/collections/maps/base.el:173` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/base.el#L173)
+源码：`src/stdlib/collections/maps/base.el:161` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/base.el#L161)
 
 查询键对应的值；键不存在时返回 nil。
 
@@ -206,7 +211,9 @@ console.stdout.writeLine(users.has("ada"))
 fn get(lookupKey: key): value | nil_t
 ```
 
-**返回类型**：[`value`](../../../types.md#api-8c6e134b81a82296ca26) | [`nil_t`](../../language/values.md#api-86357ad50ef0535f6333)
+**返回类型**：`value` | [`nil_t`](../../language/values.md#api-86357ad50ef0535f6333)
+
+未解析：`value`
 
 **参数**：lookupKey 要查询的键。
 
@@ -221,7 +228,7 @@ let score = scores.get("ada")
 
 ## Map.keys {#api-bc2703a8337e9d87c267}
 
-源码：`src/stdlib/collections/maps/base.el:212` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/base.el#L212)
+源码：`src/stdlib/collections/maps/base.el:199` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/base.el#L199)
 
 返回当前键组成的数组快照。
 
@@ -229,7 +236,9 @@ let score = scores.get("ada")
 fn keys(): key[]
 ```
 
-**返回类型**：[`key`](../../../types.md#api-620c8b9c3af0f9b14246)[]
+**返回类型**：`key`[]
+
+未解析：`key`
 
 **返回值**：键数组。
 
@@ -243,7 +252,7 @@ console.stdout.writeLine(scores.keys().join(", "))
 
 ## Map.values {#api-10056afaf272a33d1f68}
 
-源码：`src/stdlib/collections/maps/base.el:226` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/base.el#L226)
+源码：`src/stdlib/collections/maps/base.el:212` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/base.el#L212)
 
 返回当前值组成的数组快照。
 
@@ -251,7 +260,9 @@ console.stdout.writeLine(scores.keys().join(", "))
 fn values(): value[]
 ```
 
-**返回类型**：[`value`](../../../types.md#api-8c6e134b81a82296ca26)[]
+**返回类型**：`value`[]
+
+未解析：`value`
 
 **返回值**：值数组。
 

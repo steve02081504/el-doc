@@ -13,7 +13,7 @@
 
 ## singleton {#api-e9c1a017b7d3372054d3}
 
-源码：`src/stdlib/collections/sequences/comprehension-iteration.el:80` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sequences/comprehension-iteration.el#L80)
+源码：`src/stdlib/collections/sequences/comprehension-iteration.el:75` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sequences/comprehension-iteration.el#L75)
 
 构造只产出一个值的惰性可迭代对象。
 
@@ -43,7 +43,7 @@ let result = values.collect() // @[7]；calls 为 1。
 
 ## guarded {#api-e493441f4d4d0b54d914}
 
-源码：`src/stdlib/collections/sequences/comprehension-iteration.el:163` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sequences/comprehension-iteration.el#L163)
+源码：`src/stdlib/collections/sequences/comprehension-iteration.el:153` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sequences/comprehension-iteration.el#L153)
 
 按需检查条件，条件成立时才打开下游来源。
 
@@ -74,7 +74,7 @@ let result = values.collect() // @[]；opened 仍为 0。
 
 ## flatMap {#api-c361b1582755a3fc1e51}
 
-源码：`src/stdlib/collections/sequences/comprehension-iteration.el:256` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sequences/comprehension-iteration.el#L256)
+源码：`src/stdlib/collections/sequences/comprehension-iteration.el:241` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sequences/comprehension-iteration.el#L241)
 
 按来源顺序为每个元素打开一个下游可迭代值，并依次产出其全部元素。
 

@@ -12,7 +12,7 @@
 
 ## canonical_graph_labeling {#api-93e7d4469b6304be44b3}
 
-源码：`src/stdlib/collections/graphs/canonical.el:169` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/canonical.el#L169)
+源码：`src/stdlib/collections/graphs/canonical.el:168` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/canonical.el#L168)
 
 返回规范顶点颜色、边表，以及可直接比较的完整结构键；映射按输入顶点编号索引。
 同颜色保持、同方向约定的两图同构，当且仅当键逐项相等。高度对称的输入仍可能需要指数搜索。

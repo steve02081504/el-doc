@@ -12,7 +12,7 @@
 
 ## HttpWireReader {#api-5856ea17e3ac530bb530}
 
-源码：`src/stdlib/network/http/wire.el:39` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/wire.el#L39)
+源码：`src/stdlib/network/http/wire.el:38` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/wire.el#L38)
 
 管理 HTTP 连接的缓冲字节读取和单次操作超时期限。
 

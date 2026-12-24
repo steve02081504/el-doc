@@ -12,12 +12,12 @@
 
 ## AllocationSize {#api-4b4432c821d87942e622}
 
-源码：`src/stdlib/memory/allocation/types.el:13` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/types.el#L13)
+源码：`src/stdlib/memory/allocation/types.el:12` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/types.el#L12)
 
 表示分配大小的底层无符号整数类型，其表示由目标平台确定。
 
 ```el-signature
-export @builtin:vome:size:integer class AllocationSize
+export { StorageSizeRepr as AllocationSize } from "file:../../number/internal/storage-size.el"
 ```
 
 ### 示例：用法

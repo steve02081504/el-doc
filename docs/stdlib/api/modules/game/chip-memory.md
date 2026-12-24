@@ -17,7 +17,7 @@
 
 ## PagedMemory {#api-88c193a077805bfc0809}
 
-源码：`src/stdlib/game/chip-memory.el:172` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/chip-memory.el#L172)
+源码：`src/stdlib/game/chip-memory.el:171` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/chip-memory.el#L171)
 
 字节寻址的稀疏内存。调用者按器件的时序串行访问同一实例。
 
@@ -35,7 +35,7 @@ let initialByte = memory.read(4)
 
 ## PagedMemory.snapshot {#api-0a703c59219b03b60f58}
 
-源码：`src/stdlib/game/chip-memory.el:268` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/chip-memory.el#L268)
+源码：`src/stdlib/game/chip-memory.el:266` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/chip-memory.el#L266)
 
 保留当前页表根，两个实例可各自继续写入。
 
@@ -57,7 +57,7 @@ let original = before.read(4)
 
 ## PagedMemory.writeBytes {#api-27a70f8227013f0d6019}
 
-源码：`src/stdlib/game/chip-memory.el:316` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/chip-memory.el#L316)
+源码：`src/stdlib/game/chip-memory.el:313` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/chip-memory.el#L313)
 
 先构造候选根，成功后一次发布全部写入。
 
@@ -76,7 +76,7 @@ let bytes = memory.readBytes(4, 2)
 
 ## ClockedMemoryWrite {#api-d0f7e8001fe8577ef21a}
 
-源码：`src/stdlib/game/chip-memory.el:374` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/chip-memory.el#L374)
+源码：`src/stdlib/game/chip-memory.el:370` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/chip-memory.el#L370)
 
 一次边沿采样的写请求。字节下标零对应最低地址。
 
@@ -93,7 +93,7 @@ let request = ClockedMemoryWrite(4, @[65, 66], @[t, f])
 
 ## ClockedPagedMemory {#api-560698af58b41d1c8860}
 
-源码：`src/stdlib/game/chip-memory.el:430` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/chip-memory.el#L430)
+源码：`src/stdlib/game/chip-memory.el:425` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/chip-memory.el#L425)
 
 单所有者的同步存储器。采样边沿读取提交前页表，成功后一次发布读回、写入和时钟。
 
@@ -110,7 +110,7 @@ let device = ClockedPagedMemory(PagedMemory(16, 0), 2)
 
 ## ClockedCircuitMemory {#api-0de08e61f7a705256047}
 
-源码：`src/stdlib/game/chip-memory.el:516` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/chip-memory.el#L516)
+源码：`src/stdlib/game/chip-memory.el:510` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/chip-memory.el#L510)
 
 两个设备采样调用方提供的端口，并在单一串行所有者下共同发布。
 

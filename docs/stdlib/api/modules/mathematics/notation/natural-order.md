@@ -12,7 +12,7 @@
 
 ## naturalOrderNotation {#api-754f1339c1a9ffd0f872}
 
-源码：`src/stdlib/mathematics/notation/natural-order.el:16` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/notation/natural-order.el#L16)
+源码：`src/stdlib/mathematics/notation/natural-order.el:15` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/notation/natural-order.el#L15)
 
 用 ASCII 或数学符号写自然数的序与不等，并为裸 `arith` 选定自然数算术规则。
 

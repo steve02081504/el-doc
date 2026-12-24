@@ -12,7 +12,7 @@
 
 ## hierholzer {#api-f6b84adebed0beb729ce}
 
-源码：`src/stdlib/collections/graphs/euler.el:23` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/euler.el#L23)
+源码：`src/stdlib/collections/graphs/euler.el:21` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/euler.el#L21)
 
 返回贯穿所有边且每边恰好一次的回路。顶点和原输入边下标均按行走顺序排列。
 directed 默认开启；无向边的两个邻接项共享边下标。没有回路时返回 nil。

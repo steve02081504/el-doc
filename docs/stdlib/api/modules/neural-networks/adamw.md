@@ -16,12 +16,12 @@
 
 ## AdamW {#api-72ebca138f336dfe1a20}
 
-源码：`src/stdlib/neural-networks/adamw.el:26` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/adamw.el#L26)
+源码：`src/stdlib/neural-networks/adamw.el:25` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/adamw.el#L25)
 
 创建指定元素与存储类型的 AdamW 优化器类型。
 
 ```el-signature
-export fn AdamW(element: type, storage: type = Tensor<element: element>): type
+export fn AdamW<element: type, storage: type = Tensor<element: element>>: type
 ```
 
 **返回类型**：[`type`](../../../../reference/language/types.md)
@@ -38,11 +38,10 @@ export fn AdamW(element: type, storage: type = Tensor<element: element>): type
 let Optimizer = AdamW<element: Number>
 let optimizer = Optimizer(rate: .001, weightDecay: .01)
 ```
-示例展示接口用法；未运行验证。
 
 ## AdamW.update {#api-221135265f4603f4a498}
 
-源码：`src/stdlib/neural-networks/adamw.el:88` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/adamw.el#L88)
+源码：`src/stdlib/neural-networks/adamw.el:86` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/adamw.el#L86)
 
 按 AdamW 更新规则应用梯度，并维护此优化器身份对应的参数矩状态。
 

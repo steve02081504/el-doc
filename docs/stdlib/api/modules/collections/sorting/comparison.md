@@ -12,7 +12,7 @@
 
 ## heap_sort {#api-e67876bf6dfecec00dc5}
 
-源码：`src/stdlib/collections/sorting/comparison.el:51` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sorting/comparison.el#L51)
+源码：`src/stdlib/collections/sorting/comparison.el:50` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sorting/comparison.el#L50)
 
 使用堆排序重排输入；不保证相等元素的原有顺序。
 
@@ -41,11 +41,10 @@ import { heap_sort } from "el:collections/sorting/comparison.el"
 let values = @[3, 1, 2]
 heap_sort(values)
 ```
-调用后 values 的顺序为 [1, 2, 3]。
 
 ## merge_sort {#api-e461cf7a9724a50ce3a7}
 
-源码：`src/stdlib/collections/sorting/comparison.el:95` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sorting/comparison.el#L95)
+源码：`src/stdlib/collections/sorting/comparison.el:93` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sorting/comparison.el#L93)
 
 使用缓冲区执行稳定归并排序。
 
@@ -74,11 +73,10 @@ import { merge_sort } from "el:collections/sorting/comparison.el"
 let values = @[3, 1, 2]
 merge_sort(values)
 ```
-调用后 values 的顺序为 [1, 2, 3]。
 
 ## in_place_merge_sort {#api-2def1356afd383db0a39}
 
-源码：`src/stdlib/collections/sorting/comparison.el:167` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sorting/comparison.el#L167)
+源码：`src/stdlib/collections/sorting/comparison.el:164` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sorting/comparison.el#L164)
 
 使用旋转归并执行稳定排序。
 
@@ -107,11 +105,10 @@ import { in_place_merge_sort } from "el:collections/sorting/comparison.el"
 let values = @[3, 1, 2]
 in_place_merge_sort(values)
 ```
-调用后 values 的顺序为 [1, 2, 3]。
 
 ## quick_sort {#api-d585d22a1fa3c4fed027}
 
-源码：`src/stdlib/collections/sorting/comparison.el:204` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sorting/comparison.el#L204)
+源码：`src/stdlib/collections/sorting/comparison.el:200` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sorting/comparison.el#L200)
 
 使用末元素作为枢轴的快速排序；不保证相等元素的原有顺序。
 
@@ -140,11 +137,10 @@ import { quick_sort } from "el:collections/sorting/comparison.el"
 let values = @[3, 1, 2]
 quick_sort(values)
 ```
-调用后 values 的顺序为 [1, 2, 3]。
 
 ## intro_sort {#api-25406c1973ccd1e25d1e}
 
-源码：`src/stdlib/collections/sorting/comparison.el:244` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sorting/comparison.el#L244)
+源码：`src/stdlib/collections/sorting/comparison.el:239` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sorting/comparison.el#L239)
 
 结合快速排序、插入排序和堆排序重排输入；不保证相等元素的原有顺序。
 
@@ -173,4 +169,3 @@ import { intro_sort } from "el:collections/sorting/comparison.el"
 let values = @[3, 1, 2]
 intro_sort(values)
 ```
-调用后 values 的顺序为 [1, 2, 3]。

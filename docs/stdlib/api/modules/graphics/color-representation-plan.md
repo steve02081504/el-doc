@@ -13,7 +13,7 @@
 
 ## DisplayColorTarget {#api-a158c479f581642fde2e}
 
-源码：`src/stdlib/graphics/color-representation-plan.el:45` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/color-representation-plan.el#L45)
+源码：`src/stdlib/graphics/color-representation-plan.el:44` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/color-representation-plan.el#L44)
 
 描述显示后端偏好的颜色载体与色域/量化容差契约；具体载体类型由显示平台提供。
 
@@ -31,7 +31,7 @@ let target = DisplayColorTarget("preview", DitColor(5, 4))
 
 ## DitColor {#api-d8282b7002523bbfd138}
 
-源码：`src/stdlib/graphics/color-representation-plan.el:82` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/color-representation-plan.el#L82)
+源码：`src/stdlib/graphics/color-representation-plan.el:80` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/color-representation-plan.el#L80)
 
 构造进制原生的通用显示颜色载体类型（派生自 `Color`），按目标基数 `dit_radix()`（或显式基数）
 与每通道数位宽 `channel_dits` 打包三通道或四通道颜色，不假设二进制位宽。
@@ -51,7 +51,7 @@ let PreviewPixel = DitColor(channel_dits: 5, channels: 4)
 
 ## planColor {#api-20922192fef19ee36a3f}
 
-源码：`src/stdlib/graphics/color-representation-plan.el:175` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/color-representation-plan.el#L175)
+源码：`src/stdlib/graphics/color-representation-plan.el:172` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/color-representation-plan.el#L172)
 
 `Color` 的目标驱动库级表示规划器：仅在纯显示用途、不逃逸至归档/作用域且通道色域满足目标约束时，
 降低到 `display_target.carrier_type`；否则返回 `nil` 以保持完整 `Number` 精度。

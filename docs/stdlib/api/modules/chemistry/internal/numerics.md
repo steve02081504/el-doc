@@ -8,4 +8,4 @@
 
 源码：`src/stdlib/chemistry/internal/numerics.el:1` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/chemistry/internal/numerics.el#L1)
 
-汇总物理化学模块共用的基本常数、浮点投影、区间裁剪与可配置容差的单调二分求根。
+汇总物理化学模块共用的 SI 常数、基数原生工作浮点运算、温度换算与单调求根工具。

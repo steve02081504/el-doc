@@ -12,7 +12,7 @@
 
 ## generateText {#api-4cef645bf57c84498b12}
 
-源码：`src/stdlib/neural-networks/text/index.el:61` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/text/index.el#L61)
+源码：`src/stdlib/neural-networks/text/index.el:60` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/text/index.el#L60)
 
 对文本提示执行自回归生成，并使用 tokenizer 解码令牌。`readHost` 是显式的设备到主机边界，负责从当前模型输出中读取最后一个序列位置的词表 logits；缓存隔离、取消轮询和逐令牌通知遵循 `generateTokens` 的合同。
 
@@ -43,4 +43,3 @@ export fn generateText(model, tokenizer, prompt: Text, readHost, options: Genera
 // 调用上下文需提供 languageModel、tokenizer，以及按模型存储布局读取末位置 logits 的 readHost 回调。
 let result = generateText(languageModel, tokenizer, "你好", readHost)
 ```
-示例为调用上下文片段，不代表可独立运行；示例未运行验证。

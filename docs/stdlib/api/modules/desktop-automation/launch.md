@@ -13,7 +13,7 @@
 
 ## openDesktopUri {#api-e5eb95e09b6d21180866}
 
-源码：`src/stdlib/desktop-automation/launch.el:47` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/desktop-automation/launch.el#L47)
+源码：`src/stdlib/desktop-automation/launch.el:46` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/desktop-automation/launch.el#L46)
 
 请求桌面环境打开 URI。URI 必须包含明确 scheme 且不得含空白/控制字符；Windows 上拒绝单字母盘符形式，`file:` scheme 应改用 `openDesktopPath`。
 

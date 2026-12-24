@@ -12,7 +12,7 @@
 
 ## ImageFormat {#api-03af9bd9ab3a0721c70a}
 
-源码：`src/stdlib/multimedia/image/model.el:23` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/image/model.el#L23)
+源码：`src/stdlib/multimedia/image/model.el:24` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/image/model.el#L24)
 
 选择 PNG、JPEG 或 AVIF 图像家族。
 

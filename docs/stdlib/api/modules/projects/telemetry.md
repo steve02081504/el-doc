@@ -12,7 +12,7 @@
 
 ## requiresTelemetryConsent {#api-4baffc3d90574521a2d5}
 
-源码：`src/stdlib/projects/telemetry.el:11` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/projects/telemetry.el#L11)
+源码：`src/stdlib/projects/telemetry.el:10` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/projects/telemetry.el#L10)
 
 查询产品预设是否要求为可选遥测取得同意。无效地区代码抛出 `RangeError`。返回值不表示用户已同意，拒绝和撤回状态由调用方检查。
 

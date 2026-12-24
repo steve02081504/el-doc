@@ -12,7 +12,7 @@
 
 ## AdaptiveRadixProfile {#api-d64c5887138f0f2b9bb5}
 
-源码：`src/stdlib/neural-networks/text/adaptive-profile.el:17` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/text/adaptive-profile.el#L17)
+源码：`src/stdlib/neural-networks/text/adaptive-profile.el:16` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/text/adaptive-profile.el#L16)
 
 设定 ELM 编解码的基数和每寻址单位的数位数，并计算相应的频率、范围编码和预测参数。
 

@@ -12,7 +12,7 @@
 
 ## CircuitBus {#api-a45d1ec52d36f1691546}
 
-源码：`src/stdlib/game/circuit-buses.el:15` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/circuit-buses.el#L15)
+源码：`src/stdlib/game/circuit-buses.el:14` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/circuit-buses.el#L14)
 
 为网表声明一条具名总线。总线宽度必须是正整数，名称必须非空。
 
@@ -29,7 +29,7 @@ let dataBus = CircuitBus("data", 2)
 
 ## ClockedBusCircuit {#api-cffd5138cae62313fccc}
 
-源码：`src/stdlib/game/circuit-buses.el:119` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/circuit-buses.el#L119)
+源码：`src/stdlib/game/circuit-buses.el:117` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/circuit-buses.el#L117)
 
 将多位总线网表展开成可实例化的位级电路。门逐位计算。`Select` 的选择器和寄存器时钟各占一位，参与运算或采样的数据总线必须等宽。
 

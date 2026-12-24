@@ -12,7 +12,7 @@
 
 ## copy_sort_input {#api-fde91638467437de3749}
 
-源码：`src/stdlib/collections/sorting/copy.el:24` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sorting/copy.el#L24)
+源码：`src/stdlib/collections/sorting/copy.el:23` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sorting/copy.el#L23)
 
 将输入复制到新的动态数组，供排序策略重排。
 
@@ -36,7 +36,7 @@ let working = copy_sort_input(@[3, 1, 2])
 
 ## stable_memory_sort {#api-6f4ecce0a38661923bae}
 
-源码：`src/stdlib/collections/sorting/copy.el:41` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sorting/copy.el#L41)
+源码：`src/stdlib/collections/sorting/copy.el:39` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sorting/copy.el#L39)
 
 使用稳定插入排序或稳定归并排序重排工作区；按写入成本选择插入或归并。
 
@@ -66,7 +66,7 @@ stable_memory_sort(values)
 
 ## copy_sort {#api-9e69003749314c9d21ab}
 
-源码：`src/stdlib/collections/sorting/copy.el:63` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sorting/copy.el#L63)
+源码：`src/stdlib/collections/sorting/copy.el:60` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sorting/copy.el#L60)
 
 复制输入，在副本上调用一次稳定排序策略，并返回该副本。
 

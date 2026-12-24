@@ -12,7 +12,7 @@
 
 ## ScreenSession {#api-04f2bbbf025e4606f6c2}
 
-源码：`src/stdlib/devices/screen.el:211` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/devices/screen.el#L211)
+源码：`src/stdlib/devices/screen.el:210` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/devices/screen.el#L210)
 
 绑定一条原生事件通道及其调度活动。应用通常通过默认的 screen 使用当前会话。
 
@@ -33,7 +33,7 @@ fn readActive(openPort: fn(): ScreenPort): Bool {
 
 ## screen {#api-cc5dbf7d6953effb8fbc}
 
-源码：`src/stdlib/devices/screen.el:260` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/devices/screen.el#L260)
+源码：`src/stdlib/devices/screen.el:258` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/devices/screen.el#L258)
 
 当前应用的默认屏幕入口。读取此值不访问屏幕，调用会话操作时才连接原生端口。
 

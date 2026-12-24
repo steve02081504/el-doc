@@ -12,7 +12,7 @@
 
 ## LuminousFlux {#api-468c9e7b41f06632c0b5}
 
-源码：`src/stdlib/units/photometry.el:22` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/photometry.el#L22)
+源码：`src/stdlib/units/photometry.el:21` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/photometry.el#L21)
 
 光通量，以流明为表示单位。坎德拉表示光强，不是光通量。
 
@@ -34,7 +34,7 @@ const flux: LuminousFlux = 800lm
 
 ## Illuminance {#api-5cb1e8d1bb54c14bbd75}
 
-源码：`src/stdlib/units/photometry.el:43` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/photometry.el#L43)
+源码：`src/stdlib/units/photometry.el:41` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/photometry.el#L41)
 
 照度，以勒克斯为表示单位。同类相除得到无量纲数值。
 

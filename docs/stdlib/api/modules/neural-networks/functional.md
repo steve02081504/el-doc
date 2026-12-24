@@ -12,7 +12,7 @@
 
 ## crossEntropy {#api-6cc740068d672b42626f}
 
-源码：`src/stdlib/neural-networks/functional.el:25` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/functional.el#L25)
+源码：`src/stdlib/neural-networks/functional.el:24` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/functional.el#L24)
 
 计算稠密目标权重与 logits 对应的交叉熵，并对非类别轴样本取均值。
 
@@ -38,11 +38,10 @@ export fn crossEntropy(logits, targets, axis: Number = 1, policy: TensorMathPoli
 // @external logits: Tensor<element: Number>, targets: Tensor<element: Number>
 let loss = crossEntropy(logits, targets)
 ```
-示例展示接口用法；未运行验证。
 
 ## oneHot {#api-956d05922bbc9c543e7d}
 
-源码：`src/stdlib/neural-networks/functional.el:41` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/functional.el#L41)
+源码：`src/stdlib/neural-networks/functional.el:39` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/functional.el#L39)
 
 将类别编号数组转换为每行一个类别权重为 1 的稠密二维张量。
 

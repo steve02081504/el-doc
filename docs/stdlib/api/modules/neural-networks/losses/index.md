@@ -12,7 +12,7 @@
 
 ## maeLoss {#api-cc55a668339edc941395}
 
-源码：`src/stdlib/neural-networks/losses/index.el:24` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/losses/index.el#L24)
+源码：`src/stdlib/neural-networks/losses/index.el:23` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/losses/index.el#L23)
 
 计算输入与目标的逐元素绝对误差，并按 reduction 归约。
 
@@ -39,7 +39,7 @@ let loss = maeLoss(prediction, target)
 
 ## huberLoss {#api-86753a5a07c600430493}
 
-源码：`src/stdlib/neural-networks/losses/index.el:42` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/losses/index.el#L42)
+源码：`src/stdlib/neural-networks/losses/index.el:40` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/losses/index.el#L40)
 
 计算阈值 delta 内为二次、超出部分为线性的 Huber 损失。
 

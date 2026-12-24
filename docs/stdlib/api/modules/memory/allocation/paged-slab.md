@@ -30,7 +30,7 @@
 
 ## PagedSlabError {#api-7ccbb41fecda68456b86}
 
-源码：`src/stdlib/memory/allocation/paged-slab.el:56` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/paged-slab.el#L56)
+源码：`src/stdlib/memory/allocation/paged-slab.el:55` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/paged-slab.el#L55)
 
 分页 Slab 分配器在已关闭、后端耗尽或句柄无效时抛出的错误。
 
@@ -50,7 +50,7 @@ catch (error: PagedSlabError) { console.stdout.writeLine(error.reason) }
 
 ## SizeClassMetrics {#api-a7f2ad1cf440c827aba7}
 
-源码：`src/stdlib/memory/allocation/paged-slab.el:75` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/paged-slab.el#L75)
+源码：`src/stdlib/memory/allocation/paged-slab.el:73` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/paged-slab.el#L73)
 
 单个尺寸类的预计算几何指标，避免在分配和释放热路径上重复做除法。
 
@@ -69,7 +69,7 @@ console.stdout.writeLine(first.slotUnits, first.pageCapacity)
 
 ## SizeClassTable {#api-1458f472b33fcc915aed}
 
-源码：`src/stdlib/memory/allocation/paged-slab.el:112` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/paged-slab.el#L112)
+源码：`src/stdlib/memory/allocation/paged-slab.el:109` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/paged-slab.el#L109)
 
 进制原生的几何尺寸类表，按目标基数与对齐单位生成尺寸类并提供小尺寸 O(1) 查表。
 
@@ -88,7 +88,7 @@ if (index isnot nil_t) console.stdout.writeLine(table.slotUnitsFor(index))
 
 ## SizeClassTable.fits {#api-50bb424935d931036a83}
 
-源码：`src/stdlib/memory/allocation/paged-slab.el:245` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/paged-slab.el#L245)
+源码：`src/stdlib/memory/allocation/paged-slab.el:241` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/paged-slab.el#L241)
 
 判断请求单位数是否落在池化尺寸类范围内。
 
@@ -108,7 +108,7 @@ let pooled = table.fits(64)
 
 ## SizeClassTable.classIndexFor {#api-cb908ee3d62944f9e9f8}
 
-源码：`src/stdlib/memory/allocation/paged-slab.el:259` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/paged-slab.el#L259)
+源码：`src/stdlib/memory/allocation/paged-slab.el:254` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/paged-slab.el#L254)
 
 返回能容纳请求单位数的最小尺寸类下标；超出池化上限或非法时返回 nil。
 
@@ -128,7 +128,7 @@ let index = table.classIndexFor(40)
 
 ## SizeClassTable.metrics {#api-2c4aca17f4956fdf4045}
 
-源码：`src/stdlib/memory/allocation/paged-slab.el:282` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/paged-slab.el#L282)
+源码：`src/stdlib/memory/allocation/paged-slab.el:276` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/paged-slab.el#L276)
 
 返回指定尺寸类下标的预计算指标。
 
@@ -148,7 +148,7 @@ let info = table.metrics(0)
 
 ## SizeClassTable.slotUnitsFor {#api-e3ab861d990c0d4e62f9}
 
-源码：`src/stdlib/memory/allocation/paged-slab.el:296` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/paged-slab.el#L296)
+源码：`src/stdlib/memory/allocation/paged-slab.el:289` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/paged-slab.el#L289)
 
 返回指定尺寸类的槽宽（以地址单位计）。
 
@@ -168,7 +168,7 @@ let slot = table.slotUnitsFor(0)
 
 ## SizeClassTable.roundingWaste {#api-fa24a2eb5922e9d44397}
 
-源码：`src/stdlib/memory/allocation/paged-slab.el:308` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/paged-slab.el#L308)
+源码：`src/stdlib/memory/allocation/paged-slab.el:300` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/paged-slab.el#L300)
 
 返回给定请求落入指定尺寸类后的向上取整浪费单位数。
 
@@ -188,7 +188,7 @@ let waste = table.roundingWaste(10, 0)
 
 ## DerivedAllocationSnapshot {#api-bda43d8301d98bfc2656}
 
-源码：`src/stdlib/memory/allocation/paged-slab.el:325` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/paged-slab.el#L325)
+源码：`src/stdlib/memory/allocation/paged-slab.el:316` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/paged-slab.el#L316)
 
 零 RMW 派生分配计数器的不可变快照。
 
@@ -208,7 +208,7 @@ let live = snap.liveUnits
 
 ## DerivedAllocationCounters {#api-580775f2f746c44814b3}
 
-源码：`src/stdlib/memory/allocation/paged-slab.el:369` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/paged-slab.el#L369)
+源码：`src/stdlib/memory/allocation/paged-slab.el:359` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/paged-slab.el#L359)
 
 零 RMW 派生分配计数器：只维护单调累加的分配与释放计数，存活量由饱和减法实时派生。
 
@@ -228,7 +228,7 @@ console.stdout.writeLine(counters.liveUnits, counters.peakLiveUnits)
 
 ## DerivedAllocationCounters.recordAllocation {#api-ac9bcded07f042e8d284}
 
-源码：`src/stdlib/memory/allocation/paged-slab.el:402` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/paged-slab.el#L402)
+源码：`src/stdlib/memory/allocation/paged-slab.el:390` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/paged-slab.el#L390)
 
 记录一次分配并更新存活峰值，返回最新的累计分配单位数。
 
@@ -248,7 +248,7 @@ let total = counters.recordAllocation(64, 8)
 
 ## DerivedAllocationCounters.recordRelease {#api-2880224b1ef8851f9136}
 
-源码：`src/stdlib/memory/allocation/paged-slab.el:424` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/paged-slab.el#L424)
+源码：`src/stdlib/memory/allocation/paged-slab.el:411` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/paged-slab.el#L411)
 
 记录一次释放；存活单位与开销均使用饱和减法避免下溢。
 
@@ -267,7 +267,7 @@ counters.recordRelease(64)
 
 ## DerivedAllocationCounters.snapshot {#api-6f2875064f4ecba3712f}
 
-源码：`src/stdlib/memory/allocation/paged-slab.el:441` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/paged-slab.el#L441)
+源码：`src/stdlib/memory/allocation/paged-slab.el:427` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/paged-slab.el#L427)
 
 返回当前计数与派生指标的副本快照。
 
@@ -288,7 +288,7 @@ let snap = counters.snapshot()
 
 ## DerivedAllocationCounters.reset {#api-f0a2ff8ebb3a4ff2b89b}
 
-源码：`src/stdlib/memory/allocation/paged-slab.el:464` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/paged-slab.el#L464)
+源码：`src/stdlib/memory/allocation/paged-slab.el:449` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/paged-slab.el#L449)
 
 将全部单调计数、派生峰值和开销清零。
 
@@ -307,7 +307,7 @@ counters.reset()
 
 ## ByteIntervalSampler {#api-7b59a205162f36c25be6}
 
-源码：`src/stdlib/memory/allocation/paged-slab.el:486` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/paged-slab.el#L486)
+源码：`src/stdlib/memory/allocation/paged-slab.el:470` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/paged-slab.el#L470)
 
 按累计分配单位间隔触发采样的无热路径分配采样器。
 
@@ -328,7 +328,7 @@ console.stdout.writeLine(hits)
 
 ## ByteIntervalSampler.observe {#api-a9065d7c30a8b5a1d641}
 
-源码：`src/stdlib/memory/allocation/paged-slab.el:514` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/paged-slab.el#L514)
+源码：`src/stdlib/memory/allocation/paged-slab.el:497` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/paged-slab.el#L497)
 
 观察当前累计分配单位数；未达阈值时零分配直接返回 f，达到阈值时推进下一次阈值并触发回调。
 
@@ -348,7 +348,7 @@ let triggered = sampler.observe(1024)
 
 ## ByteIntervalSampler.reset {#api-0a1792e8c5923bbf67c8}
 
-源码：`src/stdlib/memory/allocation/paged-slab.el:534` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/paged-slab.el#L534)
+源码：`src/stdlib/memory/allocation/paged-slab.el:516` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/paged-slab.el#L516)
 
 重置采样阈值与计数。
 
@@ -367,7 +367,7 @@ sampler.reset()
 
 ## SlabPageBackend {#api-9737e04bfbb3e20799e7}
 
-源码：`src/stdlib/memory/allocation/paged-slab.el:549` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/paged-slab.el#L549)
+源码：`src/stdlib/memory/allocation/paged-slab.el:530` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/paged-slab.el#L530)
 
 页块生命周期后端协议，可由原生虚拟内存后端或内存测试池实现。
 
@@ -385,7 +385,7 @@ let chunkId = backend.reserveChunk(4096, 1024)
 
 ## InMemoryPageBackendStats {#api-70863aeb4eb9841e8964}
 
-源码：`src/stdlib/memory/allocation/paged-slab.el:568` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/paged-slab.el#L568)
+源码：`src/stdlib/memory/allocation/paged-slab.el:547` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/paged-slab.el#L547)
 
 内存页块后端的保留、提交、去提交和大块统计快照。
 
@@ -404,7 +404,7 @@ let committed = stats.committedPages
 
 ## InMemoryPageBackend {#api-66cbda75f95ab3865c18}
 
-源码：`src/stdlib/memory/allocation/paged-slab.el:655` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/paged-slab.el#L655)
+源码：`src/stdlib/memory/allocation/paged-slab.el:633` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/paged-slab.el#L633)
 
 精确追踪保留块、按页提交/去提交和大块分配的内存页块后端，适用于测试、画像和自定义池。
 
@@ -426,7 +426,7 @@ allocator.close()
 
 ## SlabHandle {#api-6d117fc5229caac4d7d5}
 
-源码：`src/stdlib/memory/allocation/paged-slab.el:823` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/paged-slab.el#L823)
+源码：`src/stdlib/memory/allocation/paged-slab.el:800` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/paged-slab.el#L800)
 
 分页 Slab 分配器返回的逻辑分配句柄，包含尺寸类、块/页/槽位置或大块标识。
 
@@ -447,7 +447,7 @@ allocator.close()
 
 ## PagedSlabStats {#api-e0f2c29ebf39edbe4daa}
 
-源码：`src/stdlib/memory/allocation/paged-slab.el:870` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/paged-slab.el#L870)
+源码：`src/stdlib/memory/allocation/paged-slab.el:846` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/paged-slab.el#L846)
 
 分页 Slab 分配器的综合遥测快照，包含派生分配计数、页提交/去提交及大块旁路统计。
 
@@ -467,7 +467,7 @@ allocator.close()
 
 ## PagedSlabAllocator {#api-ebd6084b99c75448d5fe}
 
-源码：`src/stdlib/memory/allocation/paged-slab.el:1016` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/paged-slab.el#L1016)
+源码：`src/stdlib/memory/allocation/paged-slab.el:991` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/paged-slab.el#L991)
 
 分页 Slab 分配器：按需提交块内单页，空页立即去提交归还物理提交量，大块绕过小对象页直接归还后端。
 
@@ -491,7 +491,7 @@ try {
 
 ## PagedSlabAllocator.allocate {#api-e5013f63e07386f5ddea}
 
-源码：`src/stdlib/memory/allocation/paged-slab.el:1149` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/paged-slab.el#L1149)
+源码：`src/stdlib/memory/allocation/paged-slab.el:1123` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/paged-slab.el#L1123)
 
 分配指定地址单位数的槽位或大块；优先复用已提交页空槽，满页后按需提交新页，大块直接走后端。
 
@@ -513,7 +513,7 @@ allocator.close()
 
 ## PagedSlabAllocator.release {#api-1d8e5ea7c473818466a8}
 
-源码：`src/stdlib/memory/allocation/paged-slab.el:1255` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/paged-slab.el#L1255)
+源码：`src/stdlib/memory/allocation/paged-slab.el:1228` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/paged-slab.el#L1228)
 
 释放由本分配器分配的句柄；空非首页立即去提交，整块清空时立即释放块，大块直接归还后端。
 
@@ -535,7 +535,7 @@ allocator.close()
 
 ## PagedSlabAllocator.stats {#api-1a69ef9a752ee5ee99f2}
 
-源码：`src/stdlib/memory/allocation/paged-slab.el:1339` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/paged-slab.el#L1339)
+源码：`src/stdlib/memory/allocation/paged-slab.el:1311` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/paged-slab.el#L1311)
 
 返回当前分页 Slab 分配器的完整统计快照。
 
@@ -556,7 +556,7 @@ allocator.close()
 
 ## PagedSlabAllocator.close {#api-623074439fbc01b49cd9}
 
-源码：`src/stdlib/memory/allocation/paged-slab.el:1371` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/paged-slab.el#L1371)
+源码：`src/stdlib/memory/allocation/paged-slab.el:1342` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/paged-slab.el#L1342)
 
 关闭分配器并向后端归还所有仍持有的页块与大块；可幂等重复调用。
 

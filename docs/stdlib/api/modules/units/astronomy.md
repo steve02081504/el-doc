@@ -12,7 +12,7 @@
 
 ## astronomicalUnit {#api-ecf65166a6a640d3ade9}
 
-源码：`src/stdlib/units/astronomy.el:21` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L21)
+源码：`src/stdlib/units/astronomy.el:20` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L20)
 
 天文单位 au，精确等于 149597870700 米。
 
@@ -31,7 +31,7 @@ let metresPerAu = astronomicalUnit.ratioTo(metre)
 
 ## julianYear {#api-c7391f3d722372356bd8}
 
-源码：`src/stdlib/units/astronomy.el:32` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L32)
+源码：`src/stdlib/units/astronomy.el:30` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L30)
 
 儒略年 a，精确等于 365.25 天，适用于天文历时。
 
@@ -50,7 +50,7 @@ let secondsPerJulianYear = julianYear.ratioTo(second)
 
 ## julianCentury {#api-31b2c7797d04945cfc8d}
 
-源码：`src/stdlib/units/astronomy.el:43` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L43)
+源码：`src/stdlib/units/astronomy.el:40` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L40)
 
 儒略世纪，精确等于 100 儒略年。
 
@@ -69,7 +69,7 @@ let daysPerCentury = julianCentury.ratioTo(day)
 
 ## lightYear {#api-9bfaf34f4ad32d610d08}
 
-源码：`src/stdlib/units/astronomy.el:54` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L54)
+源码：`src/stdlib/units/astronomy.el:50` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L50)
 
 光年 ly，是真空中的光在一个儒略年内走过的精确距离。
 
@@ -88,7 +88,7 @@ let kilometresPerLightYear = lightYear.ratioTo(kilometre)
 
 ## parsec {#api-81dd97c7f76adbbe8704}
 
-源码：`src/stdlib/units/astronomy.el:64` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L64)
+源码：`src/stdlib/units/astronomy.el:59` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L59)
 
 秒差距，精确等于 (648000/π) au。
 
@@ -106,7 +106,7 @@ let distance = 3 * parsec
 
 ## nominalSolarRadius {#api-5b3a589d24b1f173956b}
 
-源码：`src/stdlib/units/astronomy.el:76` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L76)
+源码：`src/stdlib/units/astronomy.el:70` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L70)
 
 太阳名义半径 R☉ᴺ。
 
@@ -123,7 +123,7 @@ let reference = nominalSolarRadius.inUnit(metre)
 
 ## nominalSolarIrradiance {#api-3dc912d23570e7b1f48e}
 
-源码：`src/stdlib/units/astronomy.el:86` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L86)
+源码：`src/stdlib/units/astronomy.el:79` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L79)
 
 在 1 au 处的太阳名义总辐照度。
 
@@ -141,7 +141,7 @@ let reference = nominalSolarIrradiance.inUnit(watt / (metre ^ 2))
 
 ## nominalSolarLuminosity {#api-20356bc4ea5dfcb9288b}
 
-源码：`src/stdlib/units/astronomy.el:95` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L95)
+源码：`src/stdlib/units/astronomy.el:87` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L87)
 
 太阳名义光度 L☉ᴺ。
 
@@ -158,7 +158,7 @@ let reference = nominalSolarLuminosity.inUnit(watt)
 
 ## nominalSolarEffectiveTemperature {#api-905f3d5fbb7d96414f20}
 
-源码：`src/stdlib/units/astronomy.el:104` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L104)
+源码：`src/stdlib/units/astronomy.el:95` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L95)
 
 太阳名义有效温度，坐标从绝对零度起算。
 
@@ -175,7 +175,7 @@ let reference = nominalSolarEffectiveTemperature.inUnit(kelvinDifference)
 
 ## nominalSolarMassParameter {#api-a36cd1e8d01d8af948c3}
 
-源码：`src/stdlib/units/astronomy.el:114` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L114)
+源码：`src/stdlib/units/astronomy.el:104` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L104)
 
 太阳名义引力参数 (GM)☉ᴺ。
 
@@ -193,7 +193,7 @@ let reference = nominalSolarMassParameter.inUnit((metre ^ 3) / (second ^ 2))
 
 ## nominalEarthEquatorialRadius {#api-189649c915219452bf75}
 
-源码：`src/stdlib/units/astronomy.el:123` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L123)
+源码：`src/stdlib/units/astronomy.el:112` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L112)
 
 地球名义赤道半径，用于天文换算。
 
@@ -210,7 +210,7 @@ let reference = nominalEarthEquatorialRadius.inUnit(metre)
 
 ## nominalEarthPolarRadius {#api-2932367a5907a98ddff9}
 
-源码：`src/stdlib/units/astronomy.el:132` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L132)
+源码：`src/stdlib/units/astronomy.el:120` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L120)
 
 地球名义极半径，用于天文换算。
 
@@ -227,7 +227,7 @@ let reference = nominalEarthPolarRadius.inUnit(metre)
 
 ## nominalEarthMassParameter {#api-2b34bf54d377b8a4c754}
 
-源码：`src/stdlib/units/astronomy.el:142` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L142)
+源码：`src/stdlib/units/astronomy.el:129` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L129)
 
 地球名义引力参数 (GM)⊕ᴺ。
 
@@ -245,7 +245,7 @@ let reference = nominalEarthMassParameter.inUnit((metre ^ 3) / (second ^ 2))
 
 ## nominalJupiterEquatorialRadius {#api-4bef0f8978efd7cba2ec}
 
-源码：`src/stdlib/units/astronomy.el:151` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L151)
+源码：`src/stdlib/units/astronomy.el:137` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L137)
 
 木星名义赤道半径。
 
@@ -262,7 +262,7 @@ let reference = nominalJupiterEquatorialRadius.inUnit(metre)
 
 ## nominalJupiterPolarRadius {#api-e4b5a3042d6296cfaec8}
 
-源码：`src/stdlib/units/astronomy.el:160` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L160)
+源码：`src/stdlib/units/astronomy.el:145` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L145)
 
 木星名义极半径。
 
@@ -279,7 +279,7 @@ let reference = nominalJupiterPolarRadius.inUnit(metre)
 
 ## nominalJupiterMassParameter {#api-699977f62b0496a4baab}
 
-源码：`src/stdlib/units/astronomy.el:170` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L170)
+源码：`src/stdlib/units/astronomy.el:154` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L154)
 
 木星名义引力参数 (GM)♃ᴺ。
 
@@ -297,7 +297,7 @@ let reference = nominalJupiterMassParameter.inUnit((metre ^ 3) / (second ^ 2))
 
 ## wgs84InverseFlattening {#api-3cefda7b18326ac9f493}
 
-源码：`src/stdlib/units/astronomy.el:179` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L179)
+源码：`src/stdlib/units/astronomy.el:162` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L162)
 
 WGS 84 参考椭球的逆扁率 1/f，精确等于 298.257223563。
 
@@ -314,7 +314,7 @@ let flattening = 1 / wgs84InverseFlattening
 
 ## wgs84Flattening {#api-db3e67a2b4e09e6c4bce}
 
-源码：`src/stdlib/units/astronomy.el:188` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L188)
+源码：`src/stdlib/units/astronomy.el:170` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L170)
 
 WGS 84 参考椭球的扁率 f = (a − b)/a。
 
@@ -331,7 +331,7 @@ let axisRatio = 1 - wgs84Flattening
 
 ## wgs84SemiMajorAxis {#api-3bb7bb6ab6977046e204}
 
-源码：`src/stdlib/units/astronomy.el:197` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L197)
+源码：`src/stdlib/units/astronomy.el:178` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L178)
 
 WGS 84 参考椭球的长半轴，也即赤道半径。
 
@@ -348,7 +348,7 @@ let reference = wgs84SemiMajorAxis.inUnit(metre)
 
 ## wgs84SemiMinorAxis {#api-7ab9071d414471d91370}
 
-源码：`src/stdlib/units/astronomy.el:206` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L206)
+源码：`src/stdlib/units/astronomy.el:186` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L186)
 
 由长半轴和扁率推导的 WGS 84 参考椭球短半轴。
 
@@ -365,7 +365,7 @@ let reference = wgs84SemiMinorAxis.inUnit(metre)
 
 ## wgs84AngularVelocity {#api-b918e48eba0a5bc2f969}
 
-源码：`src/stdlib/units/astronomy.el:216` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L216)
+源码：`src/stdlib/units/astronomy.el:195` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L195)
 
 WGS 84 规定的地球名义平均角速度，以弧度每秒计。
 
@@ -383,7 +383,7 @@ let reference = wgs84AngularVelocity.inUnit(one / second)
 
 ## wgs84MassParameter {#api-2b11fd986f89f1344e63}
 
-源码：`src/stdlib/units/astronomy.el:226` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L226)
+源码：`src/stdlib/units/astronomy.el:204` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/astronomy.el#L204)
 
 WGS 84 定义的地球引力参数，包含大气的质量贡献。
 

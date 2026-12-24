@@ -12,7 +12,7 @@
 
 ## frame {#api-df8b8d8436fc50452262}
 
-源码：`src/stdlib/text/operations.el:15` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/operations.el#L15)
+源码：`src/stdlib/text/operations.el:14` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/operations.el#L14)
 
 将文本编码为十进制标量长度、冒号和原文组成的定帧。
 
@@ -30,6 +30,5 @@ export fn frame(text: Text): Text
 import { frame } from "el:text/operations.el"
 frame("猫:咪")
 ```
-预期结果：3:猫:咪。
 
 **返回值**：长度定帧文本。

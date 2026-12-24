@@ -12,7 +12,7 @@
 
 ## sharedIndexProjection {#api-7488a281dcb3f1806bb0}
 
-源码：`src/stdlib/mathematics/geometry/tensors/wires.el:23` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/wires.el#L23)
+源码：`src/stdlib/mathematics/geometry/tensors/wires.el:22` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/wires.el#L22)
 
 从 D_source(q) 提取 D_target(q)。保留的站点使用恒等映射，删除的站点对标签求和。
 
@@ -31,7 +31,7 @@ let maps = sharedIndexProjection(3, @[0, 1, 2], @[0, 2], 2)
 
 ## sharedIndexJoin {#api-f3d5259859e88fee31fd}
 
-源码：`src/stdlib/mathematics/geometry/tensors/wires.el:45` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/wires.el#L45)
+源码：`src/stdlib/mathematics/geometry/tensors/wires.el:43` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/wires.el#L43)
 
 将有公共站点的 D_A(q) 和 D_B(q) 的逐点积限制为 D_{A∪B}(q)。
 公共站点把 e_i ⊗ e_i 送到 e_i，并消去所有 i ≠ j 的项。

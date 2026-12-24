@@ -12,7 +12,7 @@
 
 ## AbiTarget {#api-ad1bc7df9299595e64c8}
 
-源码：`src/stdlib/foreign-functions/target-facts.el:14` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/foreign-functions/target-facts.el#L14)
+源码：`src/stdlib/foreign-functions/target-facts.el:13` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/foreign-functions/target-facts.el#L13)
 
 枚举外部调用 ABI 目标；Unsupported 表示没有受支持的目标。
 
@@ -29,7 +29,7 @@ let target = AbiTarget.SysVAmd64
 
 ## TargetFacts {#api-eeac3c8c2e6e330ab31f}
 
-源码：`src/stdlib/foreign-functions/target-facts.el:47` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/foreign-functions/target-facts.el#L47)
+源码：`src/stdlib/foreign-functions/target-facts.el:45` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/foreign-functions/target-facts.el#L45)
 
 描述 ABI 目标、寻址单元和指针宽度及字节序。构造时检查已支持的目标布局，目前要求小端和 8 位寻址单元。
 

@@ -12,7 +12,7 @@
 
 ## hydrostaticPressureIncrease {#api-742dc7781ae13bc8c667}
 
-源码：`src/stdlib/physics/fluids.el:35` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/physics/fluids.el#L35)
+源码：`src/stdlib/physics/fluids.el:34` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/physics/fluids.el#L34)
 
 计算均匀流体中深度造成的静水压力增量。
 
@@ -41,7 +41,7 @@ let increase = hydrostaticPressureIncrease((1000kilogram / (metre ^ 3)), (9.81me
 
 ## hydrostaticAbsolutePressure {#api-64050a79534f3d1f4379}
 
-源码：`src/stdlib/physics/fluids.el:57` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/physics/fluids.el#L57)
+源码：`src/stdlib/physics/fluids.el:55` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/physics/fluids.el#L55)
 
 将表面压力与静水压力增量相加，计算绝对压力。
 

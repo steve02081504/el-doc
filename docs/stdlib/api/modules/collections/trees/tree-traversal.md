@@ -12,7 +12,7 @@
 
 ## SubtreeIntervalError {#api-cb7126c5c995ac3f2f87}
 
-源码：`src/stdlib/collections/trees/tree-traversal.el:15` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/trees/tree-traversal.el#L15)
+源码：`src/stdlib/collections/trees/tree-traversal.el:14` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/trees/tree-traversal.el#L14)
 
 树索引遍历的输入契约失败；子树区间与 Euler 游走共享此错误。
 
@@ -30,15 +30,15 @@ throw error
 
 ## checkedTreeCount {#api-f9f0fde10644da117043}
 
-源码：`src/stdlib/collections/trees/tree-traversal.el:30` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/trees/tree-traversal.el#L30)
+源码：`src/stdlib/collections/trees/tree-traversal.el:27` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/trees/tree-traversal.el#L27)
 
 校验并返回树索引的节点键上界。
 
 ```el-signature
-export fn checkedTreeCount(count: Number): Number
+export fn checkedTreeCount(count: Number): Natural
 ```
 
-**返回类型**：[`Number`](../../number/number.md#api-3cc24d3ef702e8652fb4)
+**返回类型**：[`Natural`](../../number/integer-types.md#api-463502a3ebd53d95a880)
 
 **失败与异常**：不是非负有限整数时抛出 SubtreeIntervalError。
 
@@ -47,21 +47,22 @@ export fn checkedTreeCount(count: Number): Number
 ```el
 console.stdout.writeLine(checkedTreeCount(3))
 ```
+
 ```text
 3
 ```
 
 ## checkedTreeKey {#api-e1f781156365115a0c42}
 
-源码：`src/stdlib/collections/trees/tree-traversal.el:45` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/trees/tree-traversal.el#L45)
+源码：`src/stdlib/collections/trees/tree-traversal.el:40` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/trees/tree-traversal.el#L40)
 
 校验并返回 [0, count) 内的稳定整数节点键。
 
 ```el-signature
-export fn checkedTreeKey(key: Number, count: Number): Number
+export fn checkedTreeKey(key: Number, count: Number): Natural
 ```
 
-**返回类型**：[`Number`](../../number/number.md#api-3cc24d3ef702e8652fb4)
+**返回类型**：[`Natural`](../../number/integer-types.md#api-463502a3ebd53d95a880)
 
 **失败与异常**：键非法时抛出 SubtreeIntervalError。
 
@@ -70,13 +71,14 @@ export fn checkedTreeKey(key: Number, count: Number): Number
 ```el
 console.stdout.writeLine(checkedTreeKey(2, 3))
 ```
+
 ```text
 2
 ```
 
 ## visitTreeDepthFirst {#api-61523f44c56a70f3c150}
 
-源码：`src/stdlib/collections/trees/tree-traversal.el:73` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/trees/tree-traversal.el#L73)
+源码：`src/stdlib/collections/trees/tree-traversal.el:66` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/trees/tree-traversal.el#L66)
 
 用迭代事件栈遍历根可达的稳定整数键树；进入和退出各报告一次。
 事件顺序保证先报告父节点的进入、再报告其子节点事件，最后报告父节点的退出。
@@ -109,6 +111,7 @@ let count = visitTreeDepthFirst(2, 0, (key: Number): Number[] => children[key], 
 })
 console.stdout.writeLine(count)
 ```
+
 ```text
 0
 1

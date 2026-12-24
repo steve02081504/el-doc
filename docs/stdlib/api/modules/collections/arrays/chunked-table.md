@@ -27,14 +27,14 @@
 
 ## ChunkedTable {#api-14185f82debe81a06df0}
 
-源码：`src/stdlib/collections/arrays/chunked-table.el:49` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/chunked-table.el#L49)
+源码：`src/stdlib/collections/arrays/chunked-table.el:47` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/chunked-table.el#L47)
 
 创建以固定块大小组织元素的稳定索引表类型。
 追加元素仅在当前尾块写满时分配或从块池复用新块，已分配块内的元素不会随扩容搬移。
 
 ```el-signature
 @inferConstruction
-export fn ChunkedTable(value: type): type
+export fn ChunkedTable<value: type>: type
 ```
 
 **返回类型**：[`type`](../../../../../reference/language/types.md)
@@ -55,15 +55,15 @@ table.clear(retainChunks: t)
 
 ## ChunkedTable.chunkSize {#api-2e27ca2b58b9b982674e}
 
-源码：`src/stdlib/collections/arrays/chunked-table.el:83` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/chunked-table.el#L83)
+源码：`src/stdlib/collections/arrays/chunked-table.el:80` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/chunked-table.el#L80)
 
 返回每个固定存储块的容量上限。
 
 ```el-signature
-get chunkSize(): Number
+get chunkSize(): NativeStorageSize
 ```
 
-**返回类型**：[`Number`](../../number/number.md#api-3cc24d3ef702e8652fb4)
+**返回类型**：[`NativeStorageSize`](../../../types.md#api-5cf6bd5ee78fdce6d0c6)
 
 **返回值**：块大小。
 
@@ -77,15 +77,15 @@ console.stdout.writeLine(table.chunkSize)
 
 ## ChunkedTable.count {#api-bfe5e01d4f88ea3dc24b}
 
-源码：`src/stdlib/collections/arrays/chunked-table.el:95` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/chunked-table.el#L95)
+源码：`src/stdlib/collections/arrays/chunked-table.el:91` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/chunked-table.el#L91)
 
 返回表中当前已存储的元素总数。
 
 ```el-signature
-get count(): Number
+get count(): NativeStorageSize
 ```
 
-**返回类型**：[`Number`](../../number/number.md#api-3cc24d3ef702e8652fb4)
+**返回类型**：[`NativeStorageSize`](../../../types.md#api-5cf6bd5ee78fdce6d0c6)
 
 **返回值**：元素总数。
 
@@ -100,7 +100,7 @@ console.stdout.writeLine(table.count)
 
 ## ChunkedTable.isEmpty {#api-272b4a9d0c40000f41a0}
 
-源码：`src/stdlib/collections/arrays/chunked-table.el:106` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/chunked-table.el#L106)
+源码：`src/stdlib/collections/arrays/chunked-table.el:101` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/chunked-table.el#L101)
 
 返回表是否为空。
 
@@ -122,15 +122,15 @@ console.stdout.writeLine(table.isEmpty)
 
 ## ChunkedTable.chunkCount {#api-d1369c1a2d2cccb26f6a}
 
-源码：`src/stdlib/collections/arrays/chunked-table.el:120` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/chunked-table.el#L120)
+源码：`src/stdlib/collections/arrays/chunked-table.el:114` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/chunked-table.el#L114)
 
 返回当前活动数据块的数量。
 
 ```el-signature
-get chunkCount(): Number
+get chunkCount(): NativeStorageSize
 ```
 
-**返回类型**：[`Number`](../../number/number.md#api-3cc24d3ef702e8652fb4)
+**返回类型**：[`NativeStorageSize`](../../../types.md#api-5cf6bd5ee78fdce6d0c6)
 
 **返回值**：活动块数。
 
@@ -147,15 +147,15 @@ console.stdout.writeLine(table.chunkCount)
 
 ## ChunkedTable.pooledChunkCount {#api-6049f77227233be426cb}
 
-源码：`src/stdlib/collections/arrays/chunked-table.el:132` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/chunked-table.el#L132)
+源码：`src/stdlib/collections/arrays/chunked-table.el:125` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/chunked-table.el#L125)
 
 返回块池中保留待复用的空闲块数量。
 
 ```el-signature
-get pooledChunkCount(): Number
+get pooledChunkCount(): NativeStorageSize
 ```
 
-**返回类型**：[`Number`](../../number/number.md#api-3cc24d3ef702e8652fb4)
+**返回类型**：[`NativeStorageSize`](../../../types.md#api-5cf6bd5ee78fdce6d0c6)
 
 **返回值**：池中空闲块数。
 
@@ -170,15 +170,15 @@ console.stdout.writeLine(table.pooledChunkCount)
 
 ## ChunkedTable.push {#api-51a027b239d297582569}
 
-源码：`src/stdlib/collections/arrays/chunked-table.el:160` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/chunked-table.el#L160)
+源码：`src/stdlib/collections/arrays/chunked-table.el:152` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/chunked-table.el#L152)
 
 在表尾追加一个元素并返回其索引位置；不搬移已有块中的元素。
 
 ```el-signature
-@discardable fn push(item: value): Number
+@discardable fn push(item: value): NativeStorageSize
 ```
 
-**返回类型**：[`Number`](../../number/number.md#api-3cc24d3ef702e8652fb4)
+**返回类型**：[`NativeStorageSize`](../../../types.md#api-5cf6bd5ee78fdce6d0c6)
 
 **参数**：item 要追加的元素。
 
@@ -189,13 +189,13 @@ console.stdout.writeLine(table.pooledChunkCount)
 ```el
 import { ChunkedTable } from "el:collections/arrays/chunked-table.el"
 let table = ChunkedTable<value: Number>(16)
-let index = table.push(42)
+let index = table.push(72)
 console.stdout.writeLine(index)
 ```
 
 ## ChunkedTable.get {#api-cb7b5645a200b5251859}
 
-源码：`src/stdlib/collections/arrays/chunked-table.el:182` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/chunked-table.el#L182)
+源码：`src/stdlib/collections/arrays/chunked-table.el:174` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/chunked-table.el#L174)
 
 按索引读取元素；越界时抛出 `RangeError`。
 
@@ -203,7 +203,9 @@ console.stdout.writeLine(index)
 fn get(index: Number): value
 ```
 
-**返回类型**：[`value`](../../../types.md#api-e35cde8382cf6de918be)
+**返回类型**：`value`
+
+未解析：`value`
 
 **参数**：index 目标索引。
 
@@ -220,7 +222,7 @@ console.stdout.writeLine(table.get(0))
 
 ## ChunkedTable.set {#api-827493817e2e24b9e635}
 
-源码：`src/stdlib/collections/arrays/chunked-table.el:201` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/chunked-table.el#L201)
+源码：`src/stdlib/collections/arrays/chunked-table.el:192` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/chunked-table.el#L192)
 
 按索引覆写已有位置的元素；越界时抛出 `RangeError`。
 
@@ -244,7 +246,7 @@ console.stdout.writeLine(table.get(0))
 
 ## ChunkedTable.reserve {#api-8161330f5432e648a783}
 
-源码：`src/stdlib/collections/arrays/chunked-table.el:218` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/chunked-table.el#L218)
+源码：`src/stdlib/collections/arrays/chunked-table.el:208` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/chunked-table.el#L208)
 
 预先在块池中准备足够容纳 `expected` 个元素的存储块。
 
@@ -265,7 +267,7 @@ console.stdout.writeLine(table.pooledChunkCount)
 
 ## ChunkedTable.clear {#api-0e51f339fec4f07b27a7}
 
-源码：`src/stdlib/collections/arrays/chunked-table.el:240` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/chunked-table.el#L240)
+源码：`src/stdlib/collections/arrays/chunked-table.el:230` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/chunked-table.el#L230)
 
 清空表中的所有元素。当 `retainChunks` 为 `t` 时，已分配的数据块清空后回收至块池供后续追加复用。
 
@@ -287,7 +289,7 @@ console.stdout.writeLine(table.pooledChunkCount)
 
 ## ChunkedTable.forEach {#api-b1b07ad7e1312d56d82a}
 
-源码：`src/stdlib/collections/arrays/chunked-table.el:269` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/chunked-table.el#L269)
+源码：`src/stdlib/collections/arrays/chunked-table.el:258` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/chunked-table.el#L258)
 
 按索引顺序遍历表中的每个元素并调用回调函数。
 
@@ -309,7 +311,7 @@ table.forEach((item: Number) => console.stdout.writeLine(item))
 
 ## ChunkedTable.toArray {#api-9efab5b4abb9ac05119f}
 
-源码：`src/stdlib/collections/arrays/chunked-table.el:296` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/chunked-table.el#L296)
+源码：`src/stdlib/collections/arrays/chunked-table.el:284` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/chunked-table.el#L284)
 
 按索引顺序将表中所有元素复制到新的扁平数组中返回。
 
@@ -317,7 +319,9 @@ table.forEach((item: Number) => console.stdout.writeLine(item))
 fn toArray(): value[]
 ```
 
-**返回类型**：[`value`](../../../types.md#api-e35cde8382cf6de918be)[]
+**返回类型**：`value`[]
+
+未解析：`value`
 
 **返回值**：包含全部元素的数组。
 

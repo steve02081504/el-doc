@@ -13,7 +13,7 @@
 
 ## captureScreen {#api-55c495b6ab7a18bd6b31}
 
-源码：`src/stdlib/desktop-automation/screen.el:66` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/desktop-automation/screen.el#L66)
+源码：`src/stdlib/desktop-automation/screen.el:65` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/desktop-automation/screen.el#L65)
 
 捕获以桌面坐标为原点的矩形区域。原点须为有限整数，宽高须为正整数；具体坐标与尺寸上限由平台后端按原生接口约束校验，平台不支持时抛出 `DesktopError(Unsupported)`。
 

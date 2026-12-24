@@ -12,7 +12,7 @@
 
 ## logicNotation {#api-ff31d9bda8feca8e307d}
 
-源码：`src/stdlib/mathematics/notation/logic.el:16` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/notation/logic.el#L16)
+源码：`src/stdlib/mathematics/notation/logic.el:15` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/notation/logic.el#L15)
 
 用 `&`、`!`、`∧`、`¬`、`∨` 和 `↔` 写命题。使用模块提供所用的联结词。
 

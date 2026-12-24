@@ -12,7 +12,7 @@
 
 ## leapYear {#api-ad84a9fa89b0aa136c8f}
 
-源码：`src/stdlib/time/calendar.el:19` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/time/calendar.el#L19)
+源码：`src/stdlib/time/calendar.el:18` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/time/calendar.el#L18)
 
 按公历 400 年规则判断指定年份是否为闰年。
 
@@ -30,13 +30,12 @@ export fn leapYear(year: Number): Bool
 import { leapYear } from "el:time/calendar.el"
 leapYear(2000)
 ```
-预期结果：真。
 
 **返回值**：Bool。
 
 ## monthDays {#api-e4a535b45fe088abf757}
 
-源码：`src/stdlib/time/calendar.el:33` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/time/calendar.el#L33)
+源码：`src/stdlib/time/calendar.el:31` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/time/calendar.el#L31)
 
 返回该年月的天数；二月按闰年规则处理。
 
@@ -58,13 +57,12 @@ export fn monthDays(year: Number, month: Number): Number
 import { monthDays } from "el:time/calendar.el"
 monthDays(2024, 2)
 ```
-预期结果：29。
 
 **返回值**：月份天数。
 
 ## epochDay {#api-950b85c66afa43590243}
 
-源码：`src/stdlib/time/calendar.el:53` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/time/calendar.el#L53)
+源码：`src/stdlib/time/calendar.el:50` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/time/calendar.el#L50)
 
 将公历年月日换算为自 1970-01-01 起的日数。
 
@@ -88,13 +86,12 @@ export fn epochDay(year: Number, month: Number, day: Number): Number
 import { epochDay } from "el:time/calendar.el"
 epochDay(1970, 1, 2)
 ```
-预期结果：1。
 
 **返回值**：相对 1970-01-01 的日数。
 
 ## yearAtSeconds {#api-0924938c7200fc49f4ca}
 
-源码：`src/stdlib/time/calendar.el:75` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/time/calendar.el#L75)
+源码：`src/stdlib/time/calendar.el:71` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/time/calendar.el#L71)
 
 返回 Unix 秒数对应 UTC 日期所在的公历年份。
 
@@ -114,13 +111,12 @@ export fn yearAtSeconds(seconds: Number): Number
 import { yearAtSeconds } from "el:time/calendar.el"
 yearAtSeconds(0)
 ```
-预期结果：1970。
 
 **返回值**：UTC 公历年份。
 
 ## calendarAt {#api-3adcdd1b11385bb4eac1}
 
-源码：`src/stdlib/time/calendar.el:138` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/time/calendar.el#L138)
+源码：`src/stdlib/time/calendar.el:133` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/time/calendar.el#L133)
 
 把 Unix 纳秒和偏移量分解为公历字段。
 
@@ -142,13 +138,12 @@ export fn calendarAt(nanoseconds: Number, offset: TimeDiff = TimeDiff()): Calend
 import { calendarAt } from "el:time/calendar.el"
 calendarAt(0).year
 ```
-预期结果：1970。
 
 **返回值**：CalendarTime；要求时间字段位于其支持范围。
 
 ## offsetText {#api-77dcea13bebddbd7baf5}
 
-源码：`src/stdlib/time/calendar.el:166` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/time/calendar.el#L166)
+源码：`src/stdlib/time/calendar.el:160` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/time/calendar.el#L160)
 
 将偏移量格式化为带符号的时区偏移文本。
 
@@ -167,6 +162,5 @@ import { offsetText } from "el:time/calendar.el"
 import { TimeDiff } from "el:time/diff.el"
 offsetText(19800s)
 ```
-预期结果：+05:30。
 
 **返回值**：带符号的时区偏移文本。

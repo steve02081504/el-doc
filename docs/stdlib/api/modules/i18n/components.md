@@ -18,7 +18,7 @@
 
 ## I18n {#api-8e3c55212f41124e7e33}
 
-源码：`src/stdlib/i18n/components.el:36` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/i18n/components.el#L36)
+源码：`src/stdlib/i18n/components.el:35` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/i18n/components.el#L35)
 
 独立的本地化服务。省略初始语言时，从环境及宿主语言设置选择。
 
@@ -35,7 +35,7 @@ let messages = I18n()
 
 ## I18n.locale {#api-e955a6b3337c03bf7666}
 
-源码：`src/stdlib/i18n/components.el:57` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/i18n/components.el#L57)
+源码：`src/stdlib/i18n/components.el:55` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/i18n/components.el#L55)
 
 当前首选语言。应用提供语言选择时，可以给此属性赋值覆盖环境选择。
 
@@ -54,7 +54,7 @@ let language = i18n.locale
 
 ## I18n.component {#api-89cce114011aeb3977e5}
 
-源码：`src/stdlib/i18n/components.el:122` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/i18n/components.el#L122)
+源码：`src/stdlib/i18n/components.el:119` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/i18n/components.el#L119)
 
 从目录加载并登记一组消息。每种语言由一份 `.eol` 或 `.eod` 文件提供。
 
@@ -87,7 +87,7 @@ i18n.component("editor", "./locales")
 
 ## I18n.updateComponent {#api-4f4f1282ce01926d79f4}
 
-源码：`src/stdlib/i18n/components.el:137` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/i18n/components.el#L137)
+源码：`src/stdlib/i18n/components.el:133` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/i18n/components.el#L133)
 
 原子替换已登记组件的语言包。新包须与现有消息合同兼容。
 

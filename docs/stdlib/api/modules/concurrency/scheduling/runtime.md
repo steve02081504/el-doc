@@ -12,7 +12,7 @@
 
 ## ActivityOwner {#api-0aeed0c5e2867bb52c6f}
 
-源码：`src/stdlib/concurrency/scheduling/runtime.el:1320` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/scheduling/runtime.el#L1320)
+源码：`src/stdlib/concurrency/scheduling/runtime.el:1405` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/scheduling/runtime.el#L1405)
 
 为调度任务及其后代提供显式所有权。通过 `run` 中启动的任务加入所有者，即使启动它们的任务已退出，也能统一等待或取消。
 
@@ -29,13 +29,14 @@ let result = owner.run(fn() { return spawn(fn() { return 8 * 9 }) })
 owner.wait()
 console.stdout.writeLine(result.get())
 ```
+
 ```text
 72
 ```
 
 ## yieldTask {#api-c54e4bf29860a90577e7}
 
-源码：`src/stdlib/concurrency/scheduling/runtime.el:1530` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/scheduling/runtime.el#L1530)
+源码：`src/stdlib/concurrency/scheduling/runtime.el:1790` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/scheduling/runtime.el#L1790)
 
 让当前活动排到所属执行线程的就绪队列末尾，并在交接前后检查取消。
 
@@ -48,7 +49,7 @@ export fn yieldTask()
 ```el
 import { async, yieldTask } from "el:concurrency/index.el"
 let work = async {
-	let partial = 6 * 7
+	let partial = 8 * 9
 	yieldTask()
 	return partial + 1
 }

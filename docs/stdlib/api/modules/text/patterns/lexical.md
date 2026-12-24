@@ -12,7 +12,7 @@
 
 ## decimal {#api-1716fb43e020e0d2c224}
 
-源码：`src/stdlib/text/patterns/lexical.el:62` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/lexical.el#L62)
+源码：`src/stdlib/text/patterns/lexical.el:61` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/lexical.el#L61)
 
 匹配十进制数并按目标类型转换。整数部分必填，小数点后和指数标记后都至少需要一位数字。
 
@@ -20,7 +20,7 @@
 export fn decimal(target: type = Number, format: DecimalFormat = DecimalFormat.General): Pattern<output: target>
 ```
 
-**返回类型**：[`Pattern`](../../../types.md#api-bd89f1e74ac0a63ed21c)<output: [`target`](../../../types.md#api-4625012c9cc53f7bee0b)>
+**返回类型**：[`Pattern`](../../../types.md#api-bd89f1e74ac0a63ed21c)<output: [`target`](../../../types.md#api-4be2525d77d069a276b7)>
 
 **参数**：target 默认得到 Number。传入 Natural 可要求非负整数。
 

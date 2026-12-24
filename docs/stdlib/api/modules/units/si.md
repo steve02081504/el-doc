@@ -12,7 +12,7 @@
 
 ## newton {#api-d8155e776258ac4fec54}
 
-源码：`src/stdlib/units/si.el:17` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/si.el#L17)
+源码：`src/stdlib/units/si.el:16` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/si.el#L16)
 
 力的国际单位制导出单位牛顿。
 
@@ -31,7 +31,7 @@ let quantity = 1newton
 
 ## pascal {#api-556e3c267d5dbc84a8eb}
 
-源码：`src/stdlib/units/si.el:27` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/si.el#L27)
+源码：`src/stdlib/units/si.el:25` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/si.el#L25)
 
 压力的国际单位制导出单位帕斯卡。
 
@@ -50,7 +50,7 @@ let quantity = 1pascal
 
 ## kilopascal {#api-5ff14a69fb644a35172e}
 
-源码：`src/stdlib/units/si.el:37` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/si.el#L37)
+源码：`src/stdlib/units/si.el:34` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/si.el#L34)
 
 压力单位千帕，等于 1000 帕。
 
@@ -69,7 +69,7 @@ let quantity = 1kilopascal
 
 ## joule {#api-d837f33716e3c6b9b4a7}
 
-源码：`src/stdlib/units/si.el:47` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/si.el#L47)
+源码：`src/stdlib/units/si.el:43` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/si.el#L43)
 
 能量和功的国际单位制导出单位焦耳。
 
@@ -88,7 +88,7 @@ let quantity = 1joule
 
 ## watt {#api-12f5835f3505b137d572}
 
-源码：`src/stdlib/units/si.el:57` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/si.el#L57)
+源码：`src/stdlib/units/si.el:52` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/si.el#L52)
 
 功率单位瓦特，等于焦耳每秒。
 
@@ -107,7 +107,7 @@ let quantity = 1 * watt
 
 ## coulomb {#api-aa977ccbbd3f65c3324b}
 
-源码：`src/stdlib/units/si.el:67` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/si.el#L67)
+源码：`src/stdlib/units/si.el:61` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/si.el#L61)
 
 电荷单位库仑，等于安培秒。
 
@@ -126,7 +126,7 @@ let quantity = 1 * coulomb
 
 ## volt {#api-b1380e56034af98e8ee5}
 
-源码：`src/stdlib/units/si.el:77` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/si.el#L77)
+源码：`src/stdlib/units/si.el:70` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/si.el#L70)
 
 电压的国际单位制导出单位伏特。
 
@@ -145,7 +145,7 @@ let quantity = 1volt
 
 ## ohm {#api-2bf8d67950303a33dd95}
 
-源码：`src/stdlib/units/si.el:87` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/si.el#L87)
+源码：`src/stdlib/units/si.el:79` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/si.el#L79)
 
 电阻的国际单位制导出单位欧姆。
 
@@ -164,7 +164,7 @@ let quantity = 1ohm
 
 ## hertz {#api-b08b72205bde3ecfd609}
 
-源码：`src/stdlib/units/si.el:97` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/si.el#L97)
+源码：`src/stdlib/units/si.el:88` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/si.el#L88)
 
 频率单位赫兹；每秒一个周期。
 
@@ -183,7 +183,7 @@ let quantity = 1 * hertz
 
 ## farad {#api-0aa5e1f0a8408bf1f250}
 
-源码：`src/stdlib/units/si.el:107` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/si.el#L107)
+源码：`src/stdlib/units/si.el:97` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/si.el#L97)
 
 电容单位法拉，等于库仑每伏特。
 
@@ -202,7 +202,7 @@ let quantity = 1 * farad
 
 ## siemens {#api-f20e67d864ccaef4bafb}
 
-源码：`src/stdlib/units/si.el:117` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/si.el#L117)
+源码：`src/stdlib/units/si.el:106` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/si.el#L106)
 
 电导单位西门子，等于安培每伏特。
 
@@ -221,7 +221,7 @@ let quantity = 1 * siemens
 
 ## weber {#api-1383248428c170652e5c}
 
-源码：`src/stdlib/units/si.el:127` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/si.el#L127)
+源码：`src/stdlib/units/si.el:115` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/si.el#L115)
 
 磁通量单位韦伯，等于伏特秒。
 
@@ -240,7 +240,7 @@ let quantity = 1 * weber
 
 ## tesla {#api-5786456d60babbadf7bb}
 
-源码：`src/stdlib/units/si.el:137` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/si.el#L137)
+源码：`src/stdlib/units/si.el:124` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/si.el#L124)
 
 磁通密度单位特斯拉，等于韦伯每平方米。
 
@@ -259,7 +259,7 @@ let quantity = 1 * tesla
 
 ## henry {#api-363cf8870703e8c6159c}
 
-源码：`src/stdlib/units/si.el:147` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/si.el#L147)
+源码：`src/stdlib/units/si.el:133` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/si.el#L133)
 
 电感单位亨利，等于韦伯每安培。
 
@@ -278,7 +278,7 @@ let quantity = 1 * henry
 
 ## lumen {#api-726d043a36b020bff67b}
 
-源码：`src/stdlib/units/si.el:157` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/si.el#L157)
+源码：`src/stdlib/units/si.el:142` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/si.el#L142)
 
 光通量单位流明，等于坎德拉乘球面度；球面度为无量纲单位。
 
@@ -297,7 +297,7 @@ let quantity = 1 * lumen
 
 ## lux {#api-ff78834e68949177ea57}
 
-源码：`src/stdlib/units/si.el:167` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/si.el#L167)
+源码：`src/stdlib/units/si.el:151` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/si.el#L151)
 
 照度单位勒克斯，等于流明每平方米。
 
@@ -316,7 +316,7 @@ let quantity = 1 * lux
 
 ## becquerel {#api-df062a73f0418228c72f}
 
-源码：`src/stdlib/units/si.el:177` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/si.el#L177)
+源码：`src/stdlib/units/si.el:160` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/si.el#L160)
 
 放射性活度单位贝可勒尔；每秒一次衰变。
 
@@ -335,7 +335,7 @@ let quantity = 1 * becquerel
 
 ## gray {#api-1ce9668377003f1e5a31}
 
-源码：`src/stdlib/units/si.el:187` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/si.el#L187)
+源码：`src/stdlib/units/si.el:169` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/si.el#L169)
 
 吸收剂量单位戈瑞，等于焦耳每千克。
 
@@ -354,7 +354,7 @@ let quantity = 1 * gray
 
 ## sievert {#api-4a8702855cc4841ba69d}
 
-源码：`src/stdlib/units/si.el:197` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/si.el#L197)
+源码：`src/stdlib/units/si.el:178` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/si.el#L178)
 
 当量剂量或有效剂量单位希沃特，等于焦耳每千克。
 
@@ -373,7 +373,7 @@ let quantity = 1 * sievert
 
 ## katal {#api-017cceea4c8bf790234f}
 
-源码：`src/stdlib/units/si.el:207` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/si.el#L207)
+源码：`src/stdlib/units/si.el:187` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/si.el#L187)
 
 催化活性单位开特，等于摩尔每秒。
 

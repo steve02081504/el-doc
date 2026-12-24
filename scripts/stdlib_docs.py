@@ -144,13 +144,17 @@ def quoted_end(source, start):
 	raise DocumentationError("unterminated string")
 
 
-def signature(source, stream, start):
+def signature(source, stream, start, api_name=None):
 	position = start
 	while position < len(stream) and stream[position][0] == "space":
 		position += 1
 	if position == len(stream):
 		raise DocumentationError(":api must precede a declaration")
 	first = stream[position][2]
+	if api_name and stream[position][1] == "export" and (match := NAMED_SOURCE.match(source, first)):
+		if api_name not in {local for _, _, local in named_source(source, first)}:
+			raise DocumentationError(":api name does not match the following re-export")
+		return match[0], source.count("\n", 0, first) + 1
 	if stream[position][1] not in DECLARATIONS | {"@", "export", "static", "virtual", "override", "implicit"}:
 		raise DocumentationError(":api must immediately precede a supported declaration")
 	depth = []
@@ -166,7 +170,13 @@ def signature(source, stream, start):
 				seen_declaration = True
 			if text in ("{", "=", ";") and not depth and seen_declaration:
 				return source[first:begin].strip(), source.count("\n", 0, first) + 1
-			if text in ("(", "["):
+			if text == "<" and (depth[-1:] == ["<"] or (
+				not depth and seen_declaration and re.search(r"\b(?:fn|class|interface|data)\s+\w+\s*$", source[first:begin])
+			)):
+				depth.append(text)
+			elif text == ">" and depth[-1:] == ["<"]:
+				depth.pop()
+			elif text in ("(", "["):
 				depth.append(text)
 			elif text in (")", "]"):
 				if not depth or depth.pop() != {")": "(", "]": "["}[text]:
@@ -238,9 +248,9 @@ def declaration_metadata(sig, source, declaration_line, name):
 		if decl.group(1) == "get":
 			match = re.fullmatch(r"\s*(?:\(\s*\))?\s*:\s*(.+)", tail, re.S)
 		else:
-			match = None
+			match = re.fullmatch(r"\s*<.*>\s*:\s*(type)\s*", tail, re.S)
 			start = tail.find("(")
-			if start >= 0:
+			if not match and start >= 0:
 				depth = 0
 				for kind, text, _, end in tokens(tail, start):
 					if kind != "code": continue
@@ -330,8 +340,7 @@ def prelude_environment(sources, entries):
 			return cache[path]
 		text = sources[path]
 		stream = list(tokens(text))
-		preprocessed = any(kind == "code" and token == "#" and not text[text.rfind("\n", 0, start) + 1:start].strip()
-			for kind, token, start, _ in stream)
+		preprocessed = requires_preprocessing(text, stream)
 		# Explicit names are visible to the collision check even when a branch is target-dependent.
 		code = [(k, t, start, end) for k, t, start, end in stream if k not in ("space", "comment", "doc")]
 		stream_positions = {token[2]: i for i, token in enumerate(stream)}
@@ -403,6 +412,9 @@ def prelude_environment(sources, entries):
 		for target, original in exports.get(name, []):
 			resolved = resolve(target, original, seen | {(path, name)}, origins)
 			if resolved is not None:
+				# Use the documented public declaration and the resolved value type.
+				if entry := by_identity.get((path, name)):
+					resolved = (entry["id"], path, entry["declaration_line"], entry["signature"], resolved[4], True)
 				candidates.append(resolved)
 		unique = list(dict.fromkeys(candidates))
 		if len(unique) == 1:
@@ -460,7 +472,7 @@ def type_index(sources, entries):
 	modules, definitions = {}, []
 	for path, text in sources.items():
 		stream = list(tokens(text))
-		if any(k == "code" and t == "#" and not text[text.rfind("\n", 0, a) + 1:a].strip() for k,t,a,_ in stream):
+		if requires_preprocessing(text, stream):
 			continue
 		local, imports, reexports, exported = {}, {}, {}, set()
 		depth = 0
@@ -809,6 +821,7 @@ def parse_comment(lines, first_line):
 			blocks = _parse_example_blocks(raw_lines, body_line)
 			if blocks is None or [block[0] for block in blocks] not in (["el"], ["el", "text"]):
 				raise DocumentationError(":example requires one :el block and an optional :text expected-output block")
+			section["markdown"] = "\n\n".join(f"```{language}\n{content}```" for language, content, _ in blocks)
 			code = blocks[0][1]
 			source_line = blocks[0][2]
 			section.update(code=code, expected_stdout=blocks[1][1] if len(blocks) == 2 else None,
@@ -898,6 +911,24 @@ def declared_bounds(sig):
 	return bounds
 
 
+def requires_preprocessing(source, stream):
+	"""Allow directory data splices inside arrays, never conditional declarations."""
+	brackets = []
+	previous = None
+	for kind, text, start, end in stream:
+		if kind != "code":
+			continue
+		if text == "[":
+			brackets.append(previous == "@")
+		elif text == "]" and brackets:
+			brackets.pop()
+		elif text == "#" and not source[source.rfind("\n", 0, start) + 1:start].strip():
+			if not any(brackets) or not re.match(r'include[ \t]+directory\("[^"\n]+"\)[ \t]*(?:\n|$)', source[end:]):
+				return True
+		previous = text
+	return False
+
+
 def extract(source, path):
 	if "///" not in source and "//!" not in source:
 		return []
@@ -908,7 +939,7 @@ def extract(source, path):
 	if not any(token[0] == "doc" for token in stream):
 		return []
 	# Preprocessing needs target/compiler context; never publish inactive branches as APIs.
-	if any(kind == "code" and text == "#" and not source[source.rfind("\n", 0, start) + 1:start].strip() for kind, text, start, _ in stream):
+	if requires_preprocessing(source, stream):
 		raise DocumentationError(f"{path}: preprocessed files require the future compiler-backed extractor")
 	entries = []
 	errors = []
@@ -940,7 +971,7 @@ def extract(source, path):
 				raise DocumentationError("use //! for module documentation and /// for declarations")
 			entry.update(source=path, line=line)
 			if entry["kind"] == "api":
-				entry["signature"], entry["declaration_line"] = signature(source, stream, index)
+				entry["signature"], entry["declaration_line"] = signature(source, stream, index, entry["name"])
 				declaration = stream[index + (stream[index][0] == "space")][2]
 				if source[source.rfind("\n", 0, declaration) + 1:declaration] != indent:
 					raise DocumentationError("/// indentation must match its declaration")

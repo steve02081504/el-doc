@@ -12,7 +12,7 @@
 
 ## t_t {#api-9d7782192c7a4073755a}
 
-源码：`src/stdlib/language/values.el:13` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/language/values.el#L13)
+源码：`src/stdlib/language/values.el:12` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/language/values.el#L12)
 
 真值 t 的类型，带 truth 条件属性；在条件中选择真分支。
 
@@ -29,7 +29,7 @@ let confirmed: t_t = t
 
 ## f_t {#api-7b0ece8c7cd2bbab0c15}
 
-源码：`src/stdlib/language/values.el:21` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/language/values.el#L21)
+源码：`src/stdlib/language/values.el:19` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/language/values.el#L19)
 
 假值 f 的类型，带 falsehood 条件属性；在条件中选择假分支。
 
@@ -46,7 +46,7 @@ let rejected: f_t = f
 
 ## nil_t {#api-86357ad50ef0535f6333}
 
-源码：`src/stdlib/language/values.el:29` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/language/values.el#L29)
+源码：`src/stdlib/language/values.el:26` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/language/values.el#L26)
 
 缺失值 nil 的类型，带 absence 条件属性；与假值的 f_t 是不同类型。
 
@@ -63,7 +63,7 @@ let missing: nil_t = nil
 
 ## t {#api-d518aa3528cdac961832}
 
-源码：`src/stdlib/language/values.el:43` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/language/values.el#L43)
+源码：`src/stdlib/language/values.el:38` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/language/values.el#L38)
 
 标准环境提供的真值绑定，类型为 t_t；它是普通源码值，不是关键字。
 
@@ -78,13 +78,14 @@ export let t: t_t = t_t()
 ```el
 if (t) console.stdout.writeLine("yes")
 ```
+
 ```text
 yes
 ```
 
 ## f {#api-8ff7422d762b18c223b5}
 
-源码：`src/stdlib/language/values.el:54` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/language/values.el#L54)
+源码：`src/stdlib/language/values.el:47` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/language/values.el#L47)
 
 标准环境提供的假值绑定，类型为 f_t；它不表示缺失结果。
 
@@ -100,13 +101,14 @@ export let f: f_t = f_t()
 if (f) console.stdout.writeLine("yes")
 else console.stdout.writeLine("no")
 ```
+
 ```text
 no
 ```
 
 ## nil {#api-4bd0d9b4e484c9dd0771}
 
-源码：`src/stdlib/language/values.el:61` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/language/values.el#L61)
+源码：`src/stdlib/language/values.el:53` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/language/values.el#L53)
 
 标准环境提供的缺失值绑定，类型为 nil_t；它与假值 f 不同。
 
@@ -126,7 +128,7 @@ fn finish(): nil_t { return nil }
 
 ## Bool~type {#api-3f0af31783849ef30c6e}
 
-源码：`src/stdlib/language/values.el:77` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/language/values.el#L77)
+源码：`src/stdlib/language/values.el:68` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/language/values.el#L68)
 
 布尔类型别名，定义就是 t_t | f_t；Bool 的值已经属于该联合，不需要再转换成联合类型。
 
@@ -153,7 +155,7 @@ let rejected: Bool = f
 
 ## Bool~condition {#api-3bcf0c5bba9b54c4a14d}
 
-源码：`src/stdlib/language/values.el:92` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/language/values.el#L92)
+源码：`src/stdlib/language/values.el:81` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/language/values.el#L81)
 
 按输入的条件行为返回 t 或 f；同名的 Bool 类型本身是 t_t | f_t 的别名。
 
@@ -176,6 +178,7 @@ export fn Bool(value = f): Bool
 ```el
 if (Bool(1)) console.stdout.writeLine("yes")
 ```
+
 ```text
 yes
 ```

@@ -12,7 +12,7 @@
 
 ## U8 {#api-86e8d3e236ed444e4ebc}
 
-源码：`src/stdlib/platform/embedded/register.el:14` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/platform/embedded/register.el#L14)
+源码：`src/stdlib/platform/embedded/register.el:13` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/platform/embedded/register.el#L13)
 
 取值范围为 0 到 255 的无符号整数类型；越界运算报错。
 
@@ -30,7 +30,7 @@ let byte: U8 = 255
 
 ## U32 {#api-7426cc317fee3bd30c57}
 
-源码：`src/stdlib/platform/embedded/register.el:22` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/platform/embedded/register.el#L22)
+源码：`src/stdlib/platform/embedded/register.el:20` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/platform/embedded/register.el#L20)
 
 取值范围为 0 到 4294967295 的无符号整数类型；越界运算报错。
 

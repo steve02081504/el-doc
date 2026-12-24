@@ -12,7 +12,7 @@
 
 ## ohmicCurrent {#api-7a55e627944c1abe4c24}
 
-源码：`src/stdlib/physics/electricity.el:26` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/physics/electricity.el#L26)
+源码：`src/stdlib/physics/electricity.el:25` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/physics/electricity.el#L25)
 
 根据电压和电阻计算欧姆电流。
 

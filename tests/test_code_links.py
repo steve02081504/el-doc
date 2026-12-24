@@ -79,6 +79,11 @@ spec.loader.exec_module(module)
 	def names(self, code):
 		return {code[offset:offset + length]: target for offset, (length, target) in code_targets(code, self.catalog).items()}
 
+	def test_via_links_only_as_a_type_suffix(self):
+		self.assertEqual(self.names("let rows: Sample[] via SoA<Sample> = @[]")["via"].fragment, "via")
+		self.assertNotIn("via", self.names("let via = 1\nconsole.stdout.writeLine(via)"))
+		self.assertNotIn("via", self.names("obj.via()"))
+
 	def test_given_links_only_in_parameter_position(self):
 		targets = self.names("fn pick(given order: Order, a, b) { return a }")
 		self.assertEqual(targets["given"].path, "reference/language/type-evidence.md")

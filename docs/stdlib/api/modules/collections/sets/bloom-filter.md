@@ -12,12 +12,12 @@
 
 ## BloomFilter {#api-ab22d3d9f31ddc79ba83}
 
-源码：`src/stdlib/collections/sets/bloom-filter.el:313` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/bloom-filter.el#L313)
+源码：`src/stdlib/collections/sets/bloom-filter.el:306` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/bloom-filter.el#L306)
 
 固定容量的紧凑布隆过滤器；提供完整快照来源 replay 时可后台重建。
 
 ```el-signature
-export fn BloomFilter(element: type): type
+export fn BloomFilter<element: type>: type
 ```
 
 **返回类型**：[`type`](../../../../../reference/language/types.md)
@@ -41,13 +41,13 @@ console.stdout.writeLine(seen.mightContain("docs/index.md"))
 
 ## CountingBloomFilter {#api-66b769212dd0df549477}
 
-源码：`src/stdlib/collections/sets/bloom-filter.el:334` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/bloom-filter.el#L334)
+源码：`src/stdlib/collections/sets/bloom-filter.el:326` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/bloom-filter.el#L326)
 
 可撤销插入的计数布隆过滤器。重复插入计多次；重放时必须保留重数。
 removeKnown 的前置条件：这一个键确实还有一笔可撤销的插入，不能用 mightContain 证明。
 
 ```el-signature
-export fn CountingBloomFilter(element: type): type
+export fn CountingBloomFilter<element: type>: type
 ```
 
 **返回类型**：[`type`](../../../../../reference/language/types.md)
@@ -64,12 +64,12 @@ console.stdout.writeLine(recent.mightContain("batch-a"))
 
 ## VerifiedBloomFilter {#api-0b916af442e8a1895f7c}
 
-源码：`src/stdlib/collections/sets/bloom-filter.el:358` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/bloom-filter.el#L358)
+源码：`src/stdlib/collections/sets/bloom-filter.el:349` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/bloom-filter.el#L349)
 
 只有带核验能力的类型才公开 contains；首次填充期间直接查核验函数。
 
 ```el-signature
-export fn VerifiedBloomFilter(element: type): type
+export fn VerifiedBloomFilter<element: type>: type
 ```
 
 **返回类型**：[`type`](../../../../../reference/language/types.md)
@@ -87,12 +87,12 @@ console.stdout.writeLine(known.contains("missing.md"))
 
 ## VerifiedCountingBloomFilter {#api-0653587d74e0052df39e}
 
-源码：`src/stdlib/collections/sets/bloom-filter.el:384` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/bloom-filter.el#L384)
+源码：`src/stdlib/collections/sets/bloom-filter.el:374` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/bloom-filter.el#L374)
 
 带精确核验能力的计数布隆过滤器。
 
 ```el-signature
-export fn VerifiedCountingBloomFilter(element: type): type
+export fn VerifiedCountingBloomFilter<element: type>: type
 ```
 
 **返回类型**：[`type`](../../../../../reference/language/types.md)

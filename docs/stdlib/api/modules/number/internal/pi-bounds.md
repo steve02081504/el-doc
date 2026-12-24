@@ -12,7 +12,7 @@
 
 ## PiRefinement {#api-fdfc8e4fd28b8ecca985}
 
-源码：`src/stdlib/number/internal/pi-bounds.el:55` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/number/internal/pi-bounds.el#L55)
+源码：`src/stdlib/number/internal/pi-bounds.el:53` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/number/internal/pi-bounds.el#L53)
 
 复用反正切级数的计算状态。bounds 接收正的有理半宽，返回带 low、high 两个有理端点的 PiBounds。
 

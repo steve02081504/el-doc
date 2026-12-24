@@ -12,7 +12,7 @@
 
 ## tests {#api-6f26c498861625049404}
 
-源码：`src/stdlib/tools/testing/declarations.el:20` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/testing/declarations.el#L20)
+源码：`src/stdlib/tools/testing/declarations.el:19` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/tools/testing/declarations.el#L19)
 
 将花括号中的声明体收集为测试注册作用域。
 

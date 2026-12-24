@@ -12,7 +12,7 @@
 
 ## encodeSevenZip {#api-1f8a56498a6add9d286a}
 
-源码：`src/stdlib/archives/codec.el:58` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/archives/codec.el#L58)
+源码：`src/stdlib/archives/codec.el:57` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/archives/codec.el#L57)
 
 以目标基数或 options.radix 指定的较小基数编码 .7z 数位归档。
 
@@ -31,7 +31,7 @@ let units = encodeSevenZip(@[])
 
 ## decodeSevenZip {#api-f70437506647945123f8}
 
-源码：`src/stdlib/archives/codec.el:68` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/archives/codec.el#L68)
+源码：`src/stdlib/archives/codec.el:66` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/archives/codec.el#L66)
 
 读取与所选数位基数和地址单元宽度匹配的 .7z 数位归档。
 
@@ -50,7 +50,7 @@ let entries = decodeSevenZip(encodeSevenZip(@[]))
 
 ## encodeRar {#api-c202bac1391b2f0c4f02}
 
-源码：`src/stdlib/archives/codec.el:78` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/archives/codec.el#L78)
+源码：`src/stdlib/archives/codec.el:75` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/archives/codec.el#L75)
 
 以目标基数或 options.radix 指定的较小基数编码 .rar 数位归档。
 
@@ -69,7 +69,7 @@ let units = encodeRar(@[], ArchiveOptions(radix: 2))
 
 ## decodeRar {#api-0596b678ca17cef788e4}
 
-源码：`src/stdlib/archives/codec.el:88` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/archives/codec.el#L88)
+源码：`src/stdlib/archives/codec.el:84` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/archives/codec.el#L84)
 
 读取与所选数位基数和地址单元宽度匹配的 .rar 数位归档。
 

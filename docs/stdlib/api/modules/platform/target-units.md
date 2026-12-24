@@ -12,7 +12,7 @@
 
 ## dit_radix {#api-92bbb4a4021817785b4e}
 
-源码：`src/stdlib/platform/target-units.el:20` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/platform/target-units.el#L20)
+源码：`src/stdlib/platform/target-units.el:19` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/platform/target-units.el#L19)
 
 编译目标的每个基本数位可表示的状态数。二进制目标返回 2，三进制目标返回 3。
 
@@ -20,7 +20,7 @@
 export fn dit_radix(): Integer
 ```
 
-**返回类型**：[`Integer`](machine/integer.md#api-45690472287900730a5f)
+**返回类型**：[`Integer`](../../types.md#api-e4a7a2d499bf7ad02e97)
 
 ### 示例：查询目标基数
 

@@ -18,12 +18,12 @@
 
 ## GameRunner {#api-1140191ac02e3a70c511}
 
-源码：`src/stdlib/game/tick-runner.el:55` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/tick-runner.el#L55)
+源码：`src/stdlib/game/tick-runner.el:50` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/tick-runner.el#L50)
 
 建立游戏步进器的类型。步进器串行调用步进函数，并保存每次提交的记录。
 
 ```el-signature
-export fn GameRunner(state: type, action: type, effect: type): type
+export fn GameRunner<state: type, action: type, effect: type>: type
 ```
 
 **返回类型**：[`type`](../../../../reference/language/types.md)
@@ -37,7 +37,7 @@ let Runner: type = GameRunner(Text, Text, Text)
 
 ## GameRunner.frame {#api-301c16cce4595bc29ab3}
 
-源码：`src/stdlib/game/tick-runner.el:139` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/tick-runner.el#L139)
+源码：`src/stdlib/game/tick-runner.el:133` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/tick-runner.el#L133)
 
 从独立的提交快照生成一帧。绘制回调可以接收窗口或离屏目标。
 
@@ -56,7 +56,7 @@ let frame = runner.frame("window", (state: Text, target: Text) => state + target
 
 ## GameRunner.compareReplay {#api-fdc7c6b3ec6eac5750d1}
 
-源码：`src/stdlib/game/tick-runner.el:321` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/tick-runner.el#L321)
+源码：`src/stdlib/game/tick-runner.el:314` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/tick-runner.el#L314)
 
 重放已记录的输入并比较结果。重放期间不会调用效果接收器。
 
@@ -78,7 +78,7 @@ let difference = runner.compareReplay(exampleStep, "")
 
 ## GameRunner.deliverOne {#api-dbd567433efbe3a04bb2}
 
-源码：`src/stdlib/game/tick-runner.el:380` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/tick-runner.el#L380)
+源码：`src/stdlib/game/tick-runner.el:372` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/game/tick-runner.el#L372)
 
 尝试交付一项效果。接收器抛错或未确认时保留该效果，等调用方显式协调。
 

@@ -12,7 +12,7 @@
 
 ## hopcroft_karp {#api-fe924954eb09207a4bd0}
 
-源码：`src/stdlib/collections/graphs/bipartite-matching.el:156` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/bipartite-matching.el#L156)
+源码：`src/stdlib/collections/graphs/bipartite-matching.el:155` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/bipartite-matching.el#L155)
 
 求二分图最大基数匹配。每一项为对侧顶点编号，未匹配时为 nil。
 顶点编号分别落在 [0, left_count) 和 [0, right_count)；越界时抛出 RangeError。

@@ -12,7 +12,7 @@
 
 ## with_allocation_failure_reserve {#api-42722b3aa9c742cd1510}
 
-源码：`src/stdlib/memory/allocation/failure-reserve.el:20` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/failure-reserve.el#L20)
+源码：`src/stdlib/memory/allocation/failure-reserve.el:19` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/failure-reserve.el#L19)
 
 在当前来源提前取得 capacity 个地址单元。普通分配继续用原来源，受检分配失败时才在储备内调用可见的失败值提供者。
 存储包含对齐和块头开销。整个作用域与继承它的子任务共享同一页，容量耗尽无法保证继续恢复。
@@ -25,5 +25,5 @@ export fn with_allocation_failure_reserve(capacity: Size, body)
 
 ```el
 import { with_allocation_failure_reserve } from "el:memory/allocation/failure-reserve.el"
-let result = with_allocation_failure_reserve(4096, () => 42)
+let result = with_allocation_failure_reserve(4096, () => 72)
 ```

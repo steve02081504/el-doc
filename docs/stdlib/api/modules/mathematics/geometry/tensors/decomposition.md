@@ -12,7 +12,7 @@
 
 ## sharedIndexRestriction {#api-8b32ccbdd4cf3320f5a0}
 
-源码：`src/stdlib/mathematics/geometry/tensors/decomposition.el:19` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/decomposition.el#L19)
+源码：`src/stdlib/mathematics/geometry/tensors/decomposition.el:18` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/decomposition.el#L18)
 
 将局部矩阵作用于紧凑的共享指标乘积。每个非零项只选取每个站点的一列，无需生成输入的零项。
 
@@ -35,7 +35,7 @@ let result = sharedIndexRestriction(network, @[identity, identity])
 
 ## tensorFromRankFactors {#api-8e4c3a93e9a1b0c060b9}
 
-源码：`src/stdlib/mathematics/geometry/tensors/decomposition.el:51` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/decomposition.el#L51)
+源码：`src/stdlib/mathematics/geometry/tensors/decomposition.el:49` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/decomposition.el#L49)
 
 把各矩阵同号列的张量积求和。列数为零时产生指定形状的零张量。
 
@@ -57,7 +57,7 @@ let restored = tensorFromRankFactors(factors)
 
 ## tensorRankFactors {#api-73da6b84aa94091fdeb0}
 
-源码：`src/stdlib/mathematics/geometry/tensors/decomposition.el:85` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/decomposition.el#L85)
+源码：`src/stdlib/mathematics/geometry/tensors/decomposition.el:82` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/decomposition.el#L82)
 
 分解每个矩阵切片并给其他站点补坐标单位向量。返回逐站点的因子矩阵，列数给出秩上界。
 二阶时列数等于矩阵秩。高阶时各切片独立分解，不保证项数最少。
@@ -79,7 +79,7 @@ let factors = tensorRankFactors(matrix)
 
 ## tensorUnitExtraction {#api-b04805e1ba7cc937d4de}
 
-源码：`src/stdlib/mathematics/geometry/tensors/decomposition.el:139` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/decomposition.el#L139)
+源码：`src/stdlib/mathematics/geometry/tensors/decomposition.el:135` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/decomposition.el#L135)
 
 用首个非零坐标构造到单位张量的局部限制。零张量返回 nil。
 

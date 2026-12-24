@@ -12,7 +12,7 @@
 
 ## solve {#api-6f0056070dbd04cf6e3a}
 
-源码：`src/stdlib/numerical-computing/exact-solve.el:76` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/exact-solve.el#L76)
+源码：`src/stdlib/numerical-computing/exact-solve.el:75` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/exact-solve.el#L75)
 
 用精确 Number 消元求解方阵系统 A X = B；不使用浮点主元阈值。
 
@@ -44,4 +44,3 @@ export fn solve(borrow input: Matrix, borrow right: Matrix): Matrix
 ```el
 let solution = solve(@(3, 1; 1, 2), @(9; 8))
 ```
-示例展示接口用法；未运行验证。

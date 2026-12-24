@@ -12,13 +12,13 @@
 
 ## DitInt {#api-f257d1fae552cc435b0b}
 
-源码：`src/stdlib/number/dit-int.el:43` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/number/dit-int.el#L43)
+源码：`src/stdlib/number/dit-int.el:41` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/number/dit-int.el#L41)
 
 创建按目标基数解释的固定数位整数 Number 类型。
 无符号域为 `[0, R^N-1]`；有符号域为 `[-floor(R^N/2), ceil(R^N/2)-1]`，负值以不小于 `ceil(R^N/2)` 的模余数保存。
 
 ```el-signature
-export fn DitInt(digits = 0, signed = f, epsilon = nil, overflow = "ub"): type
+export fn DitInt<digits = 0, signed: Bool = f, epsilon = nil, overflow = "ub">: type
 ```
 
 **返回类型**：[`type`](../../../../reference/language/types.md)
@@ -36,6 +36,6 @@ export fn DitInt(digits = 0, signed = f, epsilon = nil, overflow = "ub"): type
 ### 示例：创建四位无符号目标数位整数
 
 ```el
-let U4 = DitInt(digits: 4, overflow: "error")
+let U4 = DitInt<digits: 4, overflow: "error">
 console.stdout.writeLine(U4(14) + 1)
 ```

@@ -12,7 +12,7 @@
 
 ## False {#api-4512f60da46ef938d1a1}
 
-源码：`src/stdlib/mathematics/proof/logic.el:16` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/proof/logic.el#L16)
+源码：`src/stdlib/mathematics/proof/logic.el:15` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/proof/logic.el#L15)
 
 无构造器的命题，表示矛盾。对假设的证据作分类讨论时没有需要证明的分支，因此可以得出任意目标命题。
 
@@ -30,7 +30,7 @@ fn fromContradiction(goal: Prop, impossible: False): goal => prove { cases impos
 
 ## And {#api-9556cb62a74531299a24}
 
-源码：`src/stdlib/mathematics/proof/logic.el:26` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/proof/logic.el#L26)
+源码：`src/stdlib/mathematics/proof/logic.el:24` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/proof/logic.el#L24)
 
 合取命题的证据包含左右两个命题各自的证据。
 

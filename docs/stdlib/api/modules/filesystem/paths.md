@@ -12,7 +12,7 @@
 
 ## resolvePath {#api-eec121378d761cf02bbc}
 
-源码：`src/stdlib/filesystem/paths.el:17` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/paths.el#L17)
+源码：`src/stdlib/filesystem/paths.el:16` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/paths.el#L16)
 
 将路径或 provider 引用解析为当前文件系统上下文中的逻辑位置。
 
@@ -37,7 +37,7 @@ let config = resolvePath("file:./config.json")
 
 ## currentDirectory {#api-797dae5478733488cda5}
 
-源码：`src/stdlib/filesystem/paths.el:27` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/paths.el#L27)
+源码：`src/stdlib/filesystem/paths.el:25` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/paths.el#L25)
 
 返回当前逻辑文件系统上下文的位置。
 
@@ -58,7 +58,7 @@ console.stdout.writeLine(currentDirectory().identifier)
 
 ## resolveFrom {#api-bcc49ab1012fe3de799a}
 
-源码：`src/stdlib/filesystem/paths.el:38` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/paths.el#L38)
+源码：`src/stdlib/filesystem/paths.el:35` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/paths.el#L35)
 
 先解析基准位置，再以该位置为上下文解析另一个引用。
 
@@ -83,7 +83,7 @@ let resource = resolveFrom("file:./config", "assets/logo.png")
 
 ## fileName {#api-60932430a4bbf819b2f2}
 
-源码：`src/stdlib/filesystem/paths.el:51` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/paths.el#L51)
+源码：`src/stdlib/filesystem/paths.el:47` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/paths.el#L47)
 
 返回给定位置的末级名称。
 
@@ -106,7 +106,7 @@ console.stdout.writeLine(fileName("file:./config.json"))
 
 ## directoryNames {#api-430c65115bc890b60d9a}
 
-源码：`src/stdlib/filesystem/paths.el:63` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/paths.el#L63)
+源码：`src/stdlib/filesystem/paths.el:58` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/paths.el#L58)
 
 列出逻辑目录中的名称。
 
@@ -131,7 +131,7 @@ for (let name in directoryNames("file:./config")) console.stdout.writeLine(name)
 
 ## isDirectory {#api-6a013b01284325ed3fda}
 
-源码：`src/stdlib/filesystem/paths.el:74` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/paths.el#L74)
+源码：`src/stdlib/filesystem/paths.el:68` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/paths.el#L68)
 
 判断逻辑位置是否为目录。
 
@@ -154,7 +154,7 @@ console.stdout.writeLine(isDirectory(resolvePath("file:./config.json").parent))
 
 ## makeDirectories {#api-7c68c78f86e1f04f66a7}
 
-源码：`src/stdlib/filesystem/paths.el:84` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/paths.el#L84)
+源码：`src/stdlib/filesystem/paths.el:77` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/paths.el#L77)
 
 创建指定目录及其尚不存在的父目录。
 

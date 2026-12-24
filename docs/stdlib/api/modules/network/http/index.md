@@ -36,7 +36,7 @@ finally { pool.close() }
 
 ## request {#api-12cc1d63b1d2ff501929}
 
-源码：`src/stdlib/network/http/index.el:232` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/index.el#L232)
+源码：`src/stdlib/network/http/index.el:239` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/index.el#L239)
 
 发送 HTTP 请求并返回状态、响应头与响应体。
 
@@ -66,7 +66,7 @@ console.stdout.writeLine(response.status)
 
 ## requestRanges {#api-f651311221161ad9952e}
 
-源码：`src/stdlib/network/http/index.el:256` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/index.el#L256)
+源码：`src/stdlib/network/http/index.el:264` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/index.el#L264)
 
 用一次 GET 请求一个或多个字节区间，返回服务器实际返回的区间。
 
@@ -95,7 +95,7 @@ let parts = requestRanges("https://example.com/data.bin", @["0-15"])
 
 ## fetchResponse {#api-ca8da462853c61d0dde8}
 
-源码：`src/stdlib/network/http/index.el:280` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/index.el#L280)
+源码：`src/stdlib/network/http/index.el:287` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/index.el#L287)
 
 使用标准 HTTP 缓存获取响应；过期响应按服务器验证信息重新校验。
 
@@ -123,7 +123,7 @@ console.stdout.writeLine(response.status)
 
 ## fetchAs {#api-fe57871ae4aba18485ea}
 
-源码：`src/stdlib/network/http/index.el:300` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/index.el#L300)
+源码：`src/stdlib/network/http/index.el:308` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/index.el#L308)
 
 请求 URL，并用指定格式解码成功响应体。
 
@@ -151,7 +151,7 @@ let config = fetchAs(formats.JSON, "https://example.com/config.json", HttpOption
 
 ## fetchAndValidateAs {#api-f56d2c006d743dd3f4df}
 
-源码：`src/stdlib/network/http/index.el:311` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/index.el#L311)
+源码：`src/stdlib/network/http/index.el:318` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/index.el#L318)
 
 请求成功后在解码过程中校验响应正文，保留格式错误的诊断。
 

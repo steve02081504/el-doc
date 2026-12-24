@@ -12,7 +12,7 @@
 
 ## Color {#api-c1d5a56b16eff8d185ac}
 
-源码：`src/stdlib/graphics/color.el:39` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/color.el#L39)
+源码：`src/stdlib/graphics/color.el:38` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/graphics/color.el#L38)
 
 宽精度归一化 RGBA 颜色值（`r`, `g`, `b`, `a: Number`），支持标准 `[0, 1]`、HDR 宽色域与百分比构造。
 

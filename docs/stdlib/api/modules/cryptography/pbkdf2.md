@@ -12,7 +12,7 @@
 
 ## pbkdf2_sha1 {#api-d020f6a2cb3f95fd05e0}
 
-源码：`src/stdlib/cryptography/pbkdf2.el:80` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/cryptography/pbkdf2.el#L80)
+源码：`src/stdlib/cryptography/pbkdf2.el:95` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/cryptography/pbkdf2.el#L95)
 
 使用 PBKDF2-HMAC-SHA1 从密码和盐派生密钥字节。
 
@@ -28,7 +28,7 @@ export fn pbkdf2_sha1(password: Number[], salt: Number[], iterations: Number, co
 
 **参数**：iterations 正整数迭代次数，最大为 4294967295。
 
-**参数**：count 输出字节数，范围为 0 到 1048576。
+**参数**：count 输出字节数，最大为 (2^32 - 1) * 20。
 
 **返回值**：派生的密钥字节。
 
@@ -43,7 +43,7 @@ let derived = pbkdf2_sha1(@[112, 97, 115, 115], @[1, 2, 3, 4], 1000, 32)
 
 ## pbkdf2_sha256 {#api-652e43357d7e243dfb59}
 
-源码：`src/stdlib/cryptography/pbkdf2.el:94` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/cryptography/pbkdf2.el#L94)
+源码：`src/stdlib/cryptography/pbkdf2.el:109` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/cryptography/pbkdf2.el#L109)
 
 使用 PBKDF2-HMAC-SHA256 从密码和盐派生密钥字节。
 
@@ -59,7 +59,7 @@ export fn pbkdf2_sha256(password: Number[], salt: Number[], iterations: Number, 
 
 **参数**：iterations 正整数迭代次数，最大为 4294967295。
 
-**参数**：count 输出字节数，范围为 0 到 1048576。
+**参数**：count 输出字节数，最大为 (2^32 - 1) * 32。
 
 **返回值**：派生的密钥字节。
 

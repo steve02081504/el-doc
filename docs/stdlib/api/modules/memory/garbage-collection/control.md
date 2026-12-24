@@ -12,7 +12,7 @@
 
 ## gc_collect {#api-bdf0742f458e829fd507}
 
-源码：`src/stdlib/memory/garbage-collection/control.el:27` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/garbage-collection/control.el#L27)
+源码：`src/stdlib/memory/garbage-collection/control.el:26` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/garbage-collection/control.el#L26)
 
 同步请求一轮垃圾收集，返回本轮清扫实际释放的受管理负载字节数；无可回收存储或请求合并时返回零。
 
@@ -30,7 +30,7 @@ let collected = gc_collect()
 
 ## gc_set_threshold {#api-effad26c1ab2c1ab2a07}
 
-源码：`src/stdlib/memory/garbage-collection/control.el:35` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/garbage-collection/control.el#L35)
+源码：`src/stdlib/memory/garbage-collection/control.el:33` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/garbage-collection/control.el#L33)
 
 设置触发安全点回收的分配欠账字节阈值；零允许每个启用回收的安全点请求回收，负值被拒绝。进程启动时的显式配置优先。
 

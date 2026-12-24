@@ -12,7 +12,7 @@
 
 ## i18n {#api-489a2f58b063ce8bd1c2}
 
-源码：`src/stdlib/i18n/default.el:12` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/i18n/default.el#L12)
+源码：`src/stdlib/i18n/default.el:11` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/i18n/default.el#L11)
 
 默认的本地化服务，导入方共享组件和语言偏好。独立会话可以构造自己的 `I18n`。
 

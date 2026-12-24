@@ -17,10 +17,10 @@
 圆周率的精确数值，直接参与运算。需要有理上下界时可使用 PiRefinement。
 
 ```el-signature
-export let pi: Number = exactPi()
+export let pi: PositiveDigital = exactPi()
 ```
 
-**类型**：[`Number`](../../number/number.md#api-3cc24d3ef702e8652fb4)
+**类型**：[`PositiveDigital`](../../../types.md#api-5138449db98240d11f42)
 
 ### 示例：求半径为三的圆的周长
 

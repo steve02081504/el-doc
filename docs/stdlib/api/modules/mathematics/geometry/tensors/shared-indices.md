@@ -16,7 +16,7 @@
 
 ## SharedIndex {#api-4d79ad1b34eac309b13e}
 
-源码：`src/stdlib/mathematics/geometry/tensors/shared-indices.el:28` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/shared-indices.el#L28)
+源码：`src/stdlib/mathematics/geometry/tensors/shared-indices.el:27` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/shared-indices.el#L27)
 
 一个标签同时出现在给定的非空站点集合上。与其他标签的独立性由 SharedIndexProduct 表示。
 
@@ -33,7 +33,7 @@ let edge = SharedIndex(@[0, 2], 3)
 
 ## SharedIndexCut {#api-087e8cf3eb56e4f55cbd}
 
-源码：`src/stdlib/mathematics/geometry/tensors/shared-indices.el:47` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/shared-indices.el#L47)
+源码：`src/stdlib/mathematics/geometry/tensors/shared-indices.el:45` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/shared-indices.el#L45)
 
 去掉重复指标互相矛盾的零行与零列后，剩下 rowBlocks × columnBlocks 个相同的单位阵。
 
@@ -51,7 +51,7 @@ let unusedRows = cut.zeroRows
 
 ## SharedIndexProduct {#api-f9f4e2fe9a1bd9606928}
 
-源码：`src/stdlib/mathematics/geometry/tensors/shared-indices.el:72` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/shared-indices.el#L72)
+源码：`src/stdlib/mathematics/geometry/tensors/shared-indices.el:69` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/shared-indices.el#L69)
 
 在至少两个站点上按给定顺序组合独立共享标签。空积的每条轴长度为一。
 
@@ -69,7 +69,7 @@ let dense = network.materialize()
 
 ## SharedIndexProduct.nonzeroPoint {#api-00412efbb57f47cd67c3}
 
-源码：`src/stdlib/mathematics/geometry/tensors/shared-indices.el:117` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/shared-indices.el#L117)
+源码：`src/stdlib/mathematics/geometry/tensors/shared-indices.el:113` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/shared-indices.el#L113)
 
 将非零项序号解码为各站点的坐标。首个共享标签变化最快，序号从零起。
 
@@ -89,7 +89,7 @@ let point = network.nonzeroPoint(1)
 
 ## sharedIndexTensor {#api-6017acf129716f6c99d9}
 
-源码：`src/stdlib/mathematics/geometry/tensors/shared-indices.el:221` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/shared-indices.el#L221)
+源码：`src/stdlib/mathematics/geometry/tensors/shared-indices.el:216` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/shared-indices.el#L216)
 
 生成 D_S(q)。站点从零编号，S 以外的轴长为一，零标签只用于全体站点上的零张量。
 

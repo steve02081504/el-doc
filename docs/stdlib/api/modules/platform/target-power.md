@@ -12,7 +12,7 @@
 
 ## dit_exp {#api-1d1dcfb1639cfcb94502}
 
-源码：`src/stdlib/platform/target-power.el:16` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/platform/target-power.el#L16)
+源码：`src/stdlib/platform/target-power.el:15` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/platform/target-power.el#L15)
 
 返回目标数位基数的 exponent 次方，指数遵循 Number 幂运算的合同。
 

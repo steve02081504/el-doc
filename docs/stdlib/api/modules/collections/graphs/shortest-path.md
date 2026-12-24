@@ -12,7 +12,7 @@
 
 ## dijkstra {#api-2754942da5c66f3eae9b}
 
-源码：`src/stdlib/collections/graphs/shortest-path.el:96` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/shortest-path.el#L96)
+源码：`src/stdlib/collections/graphs/shortest-path.el:95` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/shortest-path.el#L95)
 
 返回从 start 到各个顶点的最短距离及前驱边。不可达用 nil；拒绝任何非有限或负权边。
 
@@ -38,7 +38,7 @@ console.stdout.writeLine(paths.distances[1])
 
 ## zero_one_bfs {#api-f5270a2c8000194adacd}
 
-源码：`src/stdlib/collections/graphs/shortest-path.el:113` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/shortest-path.el#L113)
+源码：`src/stdlib/collections/graphs/shortest-path.el:111` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/shortest-path.el#L111)
 
 只接受边权恰为 0 或 1 的图。零权改进压到队首，一权压到队尾。
 
@@ -64,7 +64,7 @@ console.stdout.writeLine(paths.distances[3])
 
 ## a_star {#api-fef35e0b72ee4454f13f}
 
-源码：`src/stdlib/collections/graphs/shortest-path.el:159` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/shortest-path.el#L159)
+源码：`src/stdlib/collections/graphs/shortest-path.el:156` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/shortest-path.el#L156)
 
 返回从 start 到 goal 的路径，不可达返回 nil。与 Dijkstra 同样拒绝负权边。
 heuristic(vertex) 必须稳定、不改输入且不高估到目标的距离；有限非负，且目标处为零。

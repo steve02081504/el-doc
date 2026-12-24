@@ -12,7 +12,7 @@
 
 ## over {#api-e0ba7eca2990075a35ab}
 
-源码：`src/stdlib/functions/composition.el:23` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/functions/composition.el#L23)
+源码：`src/stdlib/functions/composition.el:21` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/functions/composition.el#L21)
 
 创建函数：先逐项变换输入，再以相同数量、相同顺序的结果调用 merge。
 
@@ -40,7 +40,7 @@ export fn over(merge, transform)
 let largerSquare = over(max, value => value * value)
 console.stdout.writeLine(largerSquare(-3, 2, -4))
 ```
-预期标准输出：
+
 ```text
 16
 ```

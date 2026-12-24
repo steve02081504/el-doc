@@ -21,7 +21,7 @@
 
 ## BvhRayHit {#api-b8428bde40f88335986a}
 
-源码：`src/stdlib/collections/spatial/bvh.el:54` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/spatial/bvh.el#L54)
+源码：`src/stdlib/collections/spatial/bvh.el:53` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/spatial/bvh.el#L53)
 
 BVH 射线检测命中结果，记录命中的原始包围盒索引及射线参数距离。
 
@@ -39,7 +39,7 @@ console.stdout.writeLine(hit.distance)
 
 ## Bvh3D {#api-f604e3a2a6cd9bc6920c}
 
-源码：`src/stdlib/collections/spatial/bvh.el:136` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/spatial/bvh.el#L136)
+源码：`src/stdlib/collections/spatial/bvh.el:134` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/spatial/bvh.el#L134)
 
 静态三维层次包围盒（BVH），使用分桶表面积启发式（SAH）自顶向下构建，
 支持范围查询、点查询、近节点优先剪枝的射线求交及最近图元查询。
@@ -62,7 +62,7 @@ let hit = bvh.raycast(Vec3(-2, 0.5, 0.5), Vec3(1, 0, 0))
 
 ## Bvh3D.count {#api-80a3cdfb4339262aa612}
 
-源码：`src/stdlib/collections/spatial/bvh.el:293` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/spatial/bvh.el#L293)
+源码：`src/stdlib/collections/spatial/bvh.el:295` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/spatial/bvh.el#L295)
 
 返回索引中包含的图元数量。
 
@@ -83,7 +83,7 @@ console.stdout.writeLine(bvh.count)
 
 ## Bvh3D.bounds {#api-53922cc8c95264c6ab14}
 
-源码：`src/stdlib/collections/spatial/bvh.el:304` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/spatial/bvh.el#L304)
+源码：`src/stdlib/collections/spatial/bvh.el:305` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/spatial/bvh.el#L305)
 
 返回根节点的整体包围盒；空树时返回 `nil`。
 
@@ -126,7 +126,7 @@ console.stdout.writeLine(hits.count)
 
 ## Bvh3D.queryPoint {#api-80d22f4f22153b5d01ce}
 
-源码：`src/stdlib/collections/spatial/bvh.el:333` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/spatial/bvh.el#L333)
+源码：`src/stdlib/collections/spatial/bvh.el:332` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/spatial/bvh.el#L332)
 
 返回所有包含指定点的原始图元索引列表。
 
@@ -148,7 +148,7 @@ console.stdout.writeLine(hits.count)
 
 ## Bvh3D.raycast {#api-53190057dc5717e61216}
 
-源码：`src/stdlib/collections/spatial/bvh.el:348` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/spatial/bvh.el#L348)
+源码：`src/stdlib/collections/spatial/bvh.el:346` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/spatial/bvh.el#L346)
 
 沿射线按近节点优先剪枝遍历，返回最近命中包围盒的原始索引与距离；未命中返回 `nil`。
 `maxDistance` 为 `nil` 时不设距离上限，仅要求命中参数非负。
@@ -171,7 +171,7 @@ console.stdout.writeLine(hit isnot nil_t)
 
 ## Bvh3D.nearest {#api-372ddf8e96cf39d68dc1}
 
-源码：`src/stdlib/collections/spatial/bvh.el:400` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/spatial/bvh.el#L400)
+源码：`src/stdlib/collections/spatial/bvh.el:397` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/spatial/bvh.el#L397)
 
 按包围盒最小平方距离剪枝查找距离 `point` 最近的原始图元索引；空树时返回 `nil`。
 

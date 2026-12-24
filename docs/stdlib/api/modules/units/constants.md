@@ -12,7 +12,7 @@
 
 ## speedOfLight {#api-76f2c5e19bdde6e081ee}
 
-源码：`src/stdlib/units/constants.el:17` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/constants.el#L17)
+源码：`src/stdlib/units/constants.el:16` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/constants.el#L16)
 
 真空光速，SI 精确定义值。
 
@@ -29,7 +29,7 @@ let value = speedOfLight
 
 ## caesiumHyperfineFrequency {#api-a5a9d6237a3b3b1d0793}
 
-源码：`src/stdlib/units/constants.el:25` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/constants.el#L25)
+源码：`src/stdlib/units/constants.el:23` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/constants.el#L23)
 
 铯 133 超精细跃迁频率，SI 精确定义值。
 
@@ -46,7 +46,7 @@ let value = caesiumHyperfineFrequency
 
 ## planckConstant {#api-939796812e96ce99913b}
 
-源码：`src/stdlib/units/constants.el:33` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/constants.el#L33)
+源码：`src/stdlib/units/constants.el:30` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/constants.el#L30)
 
 普朗克常量，SI 精确定义值。
 
@@ -63,7 +63,7 @@ let value = planckConstant
 
 ## elementaryCharge {#api-30fee31dce69ed3e9ce8}
 
-源码：`src/stdlib/units/constants.el:41` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/constants.el#L41)
+源码：`src/stdlib/units/constants.el:37` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/constants.el#L37)
 
 元电荷，SI 精确定义值。
 
@@ -80,7 +80,7 @@ let value = elementaryCharge
 
 ## boltzmannConstant {#api-321378b0e34b16b1b8e1}
 
-源码：`src/stdlib/units/constants.el:49` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/constants.el#L49)
+源码：`src/stdlib/units/constants.el:44` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/constants.el#L44)
 
 玻尔兹曼常量，SI 精确定义值。
 
@@ -97,7 +97,7 @@ let value = boltzmannConstant
 
 ## avogadroConstant {#api-b45b6024ed33858d45cc}
 
-源码：`src/stdlib/units/constants.el:57` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/constants.el#L57)
+源码：`src/stdlib/units/constants.el:51` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/constants.el#L51)
 
 阿伏伽德罗常量，SI 精确定义值。
 
@@ -114,7 +114,7 @@ let value = avogadroConstant
 
 ## luminousEfficacyConstant {#api-c0549c6afafeb0f304f2}
 
-源码：`src/stdlib/units/constants.el:66` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/constants.el#L66)
+源码：`src/stdlib/units/constants.el:59` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/constants.el#L59)
 
 540 THz 单色辐射的发光效能定义值。
 
@@ -131,7 +131,7 @@ let value = luminousEfficacyConstant
 
 ## standardGravity {#api-c3844b3c010ca0981645}
 
-源码：`src/stdlib/units/constants.el:75` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/constants.el#L75)
+源码：`src/stdlib/units/constants.el:67` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/constants.el#L67)
 
 标准重力加速度，约定值。
 
@@ -148,7 +148,7 @@ let value = standardGravity
 
 ## standardAtmosphericPressure {#api-4199324f103c007e8960}
 
-源码：`src/stdlib/units/constants.el:83` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/constants.el#L83)
+源码：`src/stdlib/units/constants.el:74` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/constants.el#L74)
 
 标准大气压，约定值。
 
@@ -165,7 +165,7 @@ let value = standardAtmosphericPressure
 
 ## standardStatePressure {#api-41d18e7b15eac5bf2f2a}
 
-源码：`src/stdlib/units/constants.el:91` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/constants.el#L91)
+源码：`src/stdlib/units/constants.el:81` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/constants.el#L81)
 
 标准态压力，约定值。
 
@@ -182,7 +182,7 @@ let value = standardStatePressure
 
 ## molarGasConstant {#api-030bb23bbb4fb15123d1}
 
-源码：`src/stdlib/units/constants.el:99` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/constants.el#L99)
+源码：`src/stdlib/units/constants.el:88` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/constants.el#L88)
 
 摩尔气体常量，SI 定义值的精确乘积。
 
@@ -199,7 +199,7 @@ let value = molarGasConstant
 
 ## faradayConstant {#api-9d25c2ba30884cc53df7}
 
-源码：`src/stdlib/units/constants.el:107` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/constants.el#L107)
+源码：`src/stdlib/units/constants.el:95` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/constants.el#L95)
 
 法拉第常量，SI 定义值的精确乘积。
 
@@ -216,7 +216,7 @@ let value = faradayConstant
 
 ## idealGasMolarVolumeAtSTP {#api-cce28fb5b88ae1ff3757}
 
-源码：`src/stdlib/units/constants.el:116` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/constants.el#L116)
+源码：`src/stdlib/units/constants.el:103` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/constants.el#L103)
 
 273.15 K、100 kPa 下理想气体的摩尔体积。
 
@@ -233,7 +233,7 @@ let value = idealGasMolarVolumeAtSTP
 
 ## gravitationalConstantStandardUncertainty {#api-2b71bd006bb4d8f48075}
 
-源码：`src/stdlib/units/constants.el:126` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/constants.el#L126)
+源码：`src/stdlib/units/constants.el:112` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/constants.el#L112)
 
 引力常量的标准不确定度，以一个标准差表示。
 
@@ -250,7 +250,7 @@ let value = gravitationalConstantStandardUncertainty
 
 ## gravitationalConstant {#api-8b8a1c84c0269fae6965}
 
-源码：`src/stdlib/units/constants.el:135` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/constants.el#L135)
+源码：`src/stdlib/units/constants.el:120` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/constants.el#L120)
 
 牛顿引力常量的中心参考值。
 
@@ -267,7 +267,7 @@ let value = gravitationalConstant
 
 ## reducedPlanckConstant {#api-81bcf4845d0d99b9f976}
 
-源码：`src/stdlib/units/constants.el:144` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/constants.el#L144)
+源码：`src/stdlib/units/constants.el:128` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/constants.el#L128)
 
 约化普朗克常量。
 
@@ -284,7 +284,7 @@ let action = 2 * reducedPlanckConstant
 
 ## planckLength {#api-cc47984375d67cecd3ff}
 
-源码：`src/stdlib/units/constants.el:153` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/constants.el#L153)
+源码：`src/stdlib/units/constants.el:136` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/constants.el#L136)
 
 普朗克长度。
 
@@ -301,7 +301,7 @@ let length = 2 * planckLength
 
 ## planckTime {#api-dc703507e5e70e944646}
 
-源码：`src/stdlib/units/constants.el:162` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/constants.el#L162)
+源码：`src/stdlib/units/constants.el:144` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/constants.el#L144)
 
 普朗克时间。
 
@@ -318,7 +318,7 @@ let duration = 10 * planckTime
 
 ## planckMass {#api-7239dff84a0c4aa3b25d}
 
-源码：`src/stdlib/units/constants.el:171` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/constants.el#L171)
+源码：`src/stdlib/units/constants.el:152` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/constants.el#L152)
 
 普朗克质量。
 
@@ -339,7 +339,7 @@ let mass = 2 * planckMass
 
 ## planckTemperature {#api-47ccbecdda2cd207bf67}
 
-源码：`src/stdlib/units/constants.el:180` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/constants.el#L180)
+源码：`src/stdlib/units/constants.el:160` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/constants.el#L160)
 
 普朗克温度。
 

@@ -12,7 +12,7 @@
 
 ## CodedFailure {#api-7c85575004a18219284e}
 
-源码：`src/stdlib/errors/coded-failure.el:12` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/errors/coded-failure.el#L12)
+源码：`src/stdlib/errors/coded-failure.el:11` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/errors/coded-failure.el#L11)
 
 保存错误码和详情。未指定诊断键时，文本转换默认拼接错误码与详情。传入 `displayCode: f` 只显示详情。指定诊断键后，读取消息时按当前语言渲染。
 

@@ -12,7 +12,7 @@
 
 ## standardTuningA4 {#api-9ed01829be0562ce6be8}
 
-源码：`src/stdlib/units/references.el:15` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/references.el#L15)
+源码：`src/stdlib/units/references.el:14` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/references.el#L14)
 
 音乐会标准音 A4 的频率，精确等于 440 Hz。
 
@@ -29,7 +29,7 @@ let reference = standardTuningA4.inUnit(hertz, element: Number)
 
 ## airSoundPressureReference {#api-142aa44ec682e05b422a}
 
-源码：`src/stdlib/units/references.el:24` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/references.el#L24)
+源码：`src/stdlib/units/references.el:22` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/references.el#L22)
 
 空气声压级的参考均方根声压 20 µPa。
 
@@ -46,7 +46,7 @@ let reference = airSoundPressureReference.inUnit(pascal, element: Number)
 
 ## soundIntensityReference {#api-1fa3c816a13ffbd9292b}
 
-源码：`src/stdlib/units/references.el:34` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/references.el#L34)
+源码：`src/stdlib/units/references.el:31` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/references.el#L31)
 
 声强级的参考声强 1 pW/m²。
 
@@ -64,7 +64,7 @@ let reference = soundIntensityReference.inUnit(watt / (metre ^ 2), element: Numb
 
 ## celsiusZeroOffset {#api-b54ce17ee1430a075a01}
 
-源码：`src/stdlib/units/references.el:43` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/references.el#L43)
+源码：`src/stdlib/units/references.el:39` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/references.el#L39)
 
 摄氏温标零点到绝对零点之间的温差，精确等于 273.15 K。
 

@@ -16,15 +16,13 @@
 
 ## TextFormat {#api-5d821ca4f8d541863abb}
 
-源码：`src/stdlib/formats/text-format.el:28` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/text-format.el#L28)
+源码：`src/stdlib/formats/text-format.el:27` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/text-format.el#L27)
 
 创建文本格式对象，按需解码文本，并可选提供反向编码器。
 
 ```el-signature
-export fn TextFormat(output: type, input: type = output): type
+export @assign(mode: "copy") class TextFormat<output: type, input: type = output>
 ```
-
-**返回类型**：[`type`](../../../../reference/language/types.md)
 
 **参数**：output 解码后的值类型。
 
@@ -42,7 +40,7 @@ let plainFormat = TextFormat<output: Text>((source: Text, limits: JsonLimits) =>
 
 ## TextFormat.of {#api-9c21f7d62bdabbb77e1d}
 
-源码：`src/stdlib/formats/text-format.el:53` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/text-format.el#L53)
+源码：`src/stdlib/formats/text-format.el:50` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/text-format.el#L50)
 
 绑定目标类型或字段声明。默认忽略未声明的键，unknown: .Reject 在校验时拒绝。
 

@@ -12,7 +12,7 @@
 
 ## EulerTour {#api-cd53273398ddc932fa34}
 
-源码：`src/stdlib/collections/trees/euler-tour.el:26` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/trees/euler-tour.el#L26)
+源码：`src/stdlib/collections/trees/euler-tour.el:24` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/trees/euler-tour.el#L24)
 
 从根键和直接子键遍历构建 Euler 游走。
 
@@ -39,6 +39,7 @@ let tour = EulerTour(3, 0, (key: Number): Number[] => children[key])
 let position = tour.first(2)
 if (position is Number) console.stdout.writeLine(position)
 ```
+
 ```text
 3
 ```

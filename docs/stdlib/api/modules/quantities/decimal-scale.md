@@ -12,7 +12,7 @@
 
 ## DecimalScaleLiteral {#api-43692ab9b42ab5710c2d}
 
-源码：`src/stdlib/quantities/decimal-scale.el:19` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/quantities/decimal-scale.el#L19)
+源码：`src/stdlib/quantities/decimal-scale.el:17` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/quantities/decimal-scale.el#L17)
 
 接受一个十进制系数和一个小写英文倍率。结果是普通 Number。
 
@@ -28,7 +28,7 @@ export class DecimalScaleLiteral
 let sampleCount: Number = 100million
 console.stdout.writeLine(sampleCount)
 ```
-预期标准输出：
+
 ```text
 100000000
 ```

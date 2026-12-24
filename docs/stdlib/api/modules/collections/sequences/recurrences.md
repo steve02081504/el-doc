@@ -12,7 +12,7 @@
 
 ## edit_distance {#api-b3914edf4e5bfdba0dc1}
 
-源码：`src/stdlib/collections/sequences/recurrences.el:41` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sequences/recurrences.el#L41)
+源码：`src/stdlib/collections/sequences/recurrences.el:40` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sequences/recurrences.el#L40)
 
 单位代价的 Levenshtein 距离。输入支持 count 和零基下标；equal 必须是等价关系。
 
@@ -36,7 +36,7 @@ console.stdout.writeLine(edit_distance(@[1, 2, 3], @[1, 9, 3]))
 
 ## longest_increasing_subsequence_length {#api-07fe344fed201d99482e}
 
-源码：`src/stdlib/collections/sequences/recurrences.el:70` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sequences/recurrences.el#L70)
+源码：`src/stdlib/collections/sequences/recurrences.el:68` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sequences/recurrences.el#L68)
 
 按严格弱序 less 求最长严格递增子序列的长度，不构造回溯表。
 
@@ -60,7 +60,7 @@ console.stdout.writeLine(longest_increasing_subsequence_length(@[3, 1, 2, 2, 4])
 
 ## longest_increasing_subsequence_indices {#api-33d0830318de3541df7c}
 
-源码：`src/stdlib/collections/sequences/recurrences.el:84` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sequences/recurrences.el#L84)
+源码：`src/stdlib/collections/sequences/recurrences.el:81` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sequences/recurrences.el#L81)
 
 返回任意一条最长严格递增子序列的原始下标，按下标升序排列。
 

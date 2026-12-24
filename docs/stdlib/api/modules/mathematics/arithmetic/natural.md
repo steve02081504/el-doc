@@ -12,7 +12,7 @@
 
 ## nat_one {#api-ced70b0586538468598a}
 
-源码：`src/stdlib/mathematics/arithmetic/natural.el:21` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/arithmetic/natural.el#L21)
+源码：`src/stdlib/mathematics/arithmetic/natural.el:20` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/arithmetic/natural.el#L20)
 
 返回自然数一。启用 `naturalNotation` 时，注解里的 `1` 展开为此调用。
 
@@ -31,7 +31,7 @@ let unit = nat_one()
 
 ## nat_two {#api-b50cada626ff004ef812}
 
-源码：`src/stdlib/mathematics/arithmetic/natural.el:30` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/arithmetic/natural.el#L30)
+源码：`src/stdlib/mathematics/arithmetic/natural.el:28` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/arithmetic/natural.el#L28)
 
 返回自然数二，等价于 `Natural.succ(nat_one())`。
 
@@ -50,7 +50,7 @@ let two = nat_two()
 
 ## add {#api-214ecee2ae229fe3d934}
 
-源码：`src/stdlib/mathematics/arithmetic/natural.el:39` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/arithmetic/natural.el#L39)
+源码：`src/stdlib/mathematics/arithmetic/natural.el:36` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/arithmetic/natural.el#L36)
 
 按左端的构造子递归求两个自然数的和。
 

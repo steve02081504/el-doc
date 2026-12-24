@@ -12,7 +12,7 @@
 
 ## ones {#api-24bc34d3ad4af842ed3e}
 
-源码：`src/stdlib/numerical-computing/arrays.el:23` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/arrays.el#L23)
+源码：`src/stdlib/numerical-computing/arrays.el:22` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/arrays.el#L22)
 
 创建形状指定且所有元素均为 1 的张量。
 
@@ -36,7 +36,7 @@ let values = ones<element: Number>(@[2, 2])
 
 ## row~construct {#api-5c1c5315cba24f3b9d0c}
 
-源码：`src/stdlib/numerical-computing/arrays.el:37` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/arrays.el#L37)
+源码：`src/stdlib/numerical-computing/arrays.el:35` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/arrays.el#L35)
 
 将输入值转换为指定元素类型，并构造成单行二维张量。
 
@@ -58,7 +58,7 @@ let values = row<element: Number>(@[2, 3])
 
 ## row~reshape {#api-9eb863b8b4a108974ea1}
 
-源码：`src/stdlib/numerical-computing/arrays.el:49` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/arrays.el#L49)
+源码：`src/stdlib/numerical-computing/arrays.el:46` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/arrays.el#L46)
 
 将一维张量重塑为只有一行的二维张量。
 
@@ -83,7 +83,7 @@ let values = row(sourceVector)
 
 ## col~reshape {#api-cc7a5482094f12f275cb}
 
-源码：`src/stdlib/numerical-computing/arrays.el:60` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/arrays.el#L60)
+源码：`src/stdlib/numerical-computing/arrays.el:56` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/arrays.el#L56)
 
 将一维张量重塑为只有一列的二维张量。
 
@@ -108,7 +108,7 @@ let values = col(columnInput)
 
 ## linspace~explicit {#api-1922a116d1d7fd2ab3b9}
 
-源码：`src/stdlib/numerical-computing/arrays.el:73` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/arrays.el#L73)
+源码：`src/stdlib/numerical-computing/arrays.el:68` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/arrays.el#L68)
 
 在首尾端点之间生成指定数量的等间距元素。
 
@@ -136,7 +136,7 @@ let points = linspace<element: Number>(0, 1, 5)
 
 ## linspace~inferred {#api-999850b485fa073b4e39}
 
-源码：`src/stdlib/numerical-computing/arrays.el:94` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/arrays.el#L94)
+源码：`src/stdlib/numerical-computing/arrays.el:88` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/arrays.el#L88)
 
 端点类型相同时沿用该类型生成等间距采样，Number 端点采用精确算术。
 
@@ -164,7 +164,7 @@ let points = linspace(0, 1, 4)
 
 ## columnMajor {#api-56f1a6c6f3a062e45618}
 
-源码：`src/stdlib/numerical-computing/arrays.el:124` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/arrays.el#L124)
+源码：`src/stdlib/numerical-computing/arrays.el:117` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/arrays.el#L117)
 
 按张量的列优先逻辑顺序展平为一维张量。
 
