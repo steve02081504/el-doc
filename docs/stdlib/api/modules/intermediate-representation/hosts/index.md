@@ -34,7 +34,7 @@ const kind = HostKind.JavaScript
 名称由调用库和宿主绑定约定；对象句柄只在创建它的宿主内有效。
 
 ```el-signature
-export @assign(mode: "shared") @readonly(fields: t) class ForeignHost
+export @assign(mode: "shared") class ForeignHost
 ```
 
 ### 示例：用已有的分派函数构造宿主描述

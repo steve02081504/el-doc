@@ -22,7 +22,7 @@
 邻居列表中的点对，记录两个原位置编号及其欧氏距离的平方。
 
 ```el-signature
-export @assign(mode: "copy") @readonly(fields: t) class SpatialNeighbor
+export @assign(mode: "copy") class SpatialNeighbor
 ```
 
 ### 示例：记录两点的平方距离
@@ -35,7 +35,7 @@ console.stdout.writeLine(pair.squaredDistance)
 
 ## SpatialGrid3D {#api-effb6b65165c5f4df60a}
 
-源码：`src/stdlib/collections/spatial/grid.el:36` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/spatial/grid.el#L36)
+源码：`src/stdlib/collections/spatial/grid.el:34` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/spatial/grid.el#L34)
 
 保留静态位置快照，查询结果以原位置编号标识；更新位置后重新建格。
 
@@ -54,7 +54,7 @@ console.stdout.writeLine(grid.pairs(1).count)
 
 ## SpatialGrid3D.visitWithin {#api-dceb2342b45a24bd506f}
 
-源码：`src/stdlib/collections/spatial/grid.el:99` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/spatial/grid.el#L99)
+源码：`src/stdlib/collections/spatial/grid.el:97` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/spatial/grid.el#L97)
 
 闭球查询，按编号和平方距离访问匹配位置。返回顺序不构成合同。
 
@@ -75,7 +75,7 @@ grid.visitWithin(Vec3(0, 0, 0), 1, (index: Number, squared: Number): nil_t => {
 
 ## SpatialGrid3D.visitPairs {#api-b9c04e2ed4206df5df5e}
 
-源码：`src/stdlib/collections/spatial/grid.el:114` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/spatial/grid.el#L114)
+源码：`src/stdlib/collections/spatial/grid.el:112` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/spatial/grid.el#L112)
 
 每对距离不超过半径的位置只访问一次，首编号小于次编号。
 
@@ -96,7 +96,7 @@ grid.visitPairs(1, (pair: SpatialNeighbor): nil_t => {
 
 ## neighborList3D {#api-0f3ab804c7d12a23a5d8}
 
-源码：`src/stdlib/collections/spatial/grid.el:140` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/spatial/grid.el#L140)
+源码：`src/stdlib/collections/spatial/grid.el:138` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/spatial/grid.el#L138)
 
 临时邻居列表；多个查询可改用同一 SpatialGrid3D，避免重复构建。
 

@@ -12,7 +12,7 @@
 
 ## spawn {#api-54380b40af09da4dcbfe}
 
-源码：`src/stdlib/concurrency/promises.el:372` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/promises.el#L372)
+源码：`src/stdlib/concurrency/promises.el:365` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/promises.el#L365)
 
 提交无参数工作函数，返回代表其结果或异常的 Promise；可选参数指定调度上下文。
 
@@ -29,7 +29,7 @@ let value = result.get()
 
 ## sleepAsync {#api-f1dcc9f5677e57bf0fa3}
 
-源码：`src/stdlib/concurrency/promises.el:409` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/promises.el#L409)
+源码：`src/stdlib/concurrency/promises.el:402` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/promises.el#L402)
 
 返回单次私有等待的 Promise。最后一个句柄和订阅释放后，若无完成通知或清理义务，可撤回尚未到期的等待。
 
@@ -47,7 +47,7 @@ let pending = sleepAsync(1s)
 
 ## keep {#api-33a12d5b6575a3da02e9}
 
-源码：`src/stdlib/concurrency/promises.el:472` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/promises.el#L472)
+源码：`src/stdlib/concurrency/promises.el:459` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/promises.el#L459)
 
 把已有的 Promise 包装为组合输入。组合停止等待时保留原任务，调用者仍可通过原 Promise 取得结果。
 
@@ -66,7 +66,7 @@ let values = all(@[keep(job)]).get()
 
 ## all {#api-e49ec99da7f01ad520e4}
 
-源码：`src/stdlib/concurrency/promises.el:628` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/promises.el#L628)
+源码：`src/stdlib/concurrency/promises.el:612` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/promises.el#L612)
 
 组合显式授权的输入，成功时按输入顺序返回结果数组。
 

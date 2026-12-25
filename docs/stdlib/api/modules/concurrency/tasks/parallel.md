@@ -12,7 +12,7 @@
 
 ## parallel_map {#api-ff4dc52370410fcff59a}
 
-源码：`src/stdlib/concurrency/tasks/parallel.el:71` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/tasks/parallel.el#L71)
+源码：`src/stdlib/concurrency/tasks/parallel.el:141` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/tasks/parallel.el#L141)
 
 对可计数序列的元素应用变换，并按输入顺序收集结果。
 
@@ -30,7 +30,7 @@ export fn parallel_map(values, transform, limit: Natural = 0, minimum: Natural =
 
 **返回值**：与输入顺序对应的变换结果数组。
 
-**失败与异常**：参数范围无效或变换/工作线程失败时传播错误；已启动的项目会完成。
+**失败与异常**：参数范围无效或变换/工作线程失败时传播错误；多分支同时失败时抛出 AggregateError；已启动的项目会完成。
 
 **注意**：共享捕获需要调用方同步；嵌套调用和低于阈值的工作会串行执行。
 
@@ -43,7 +43,7 @@ let squares = parallel_map(@[1, 2, 3], value => value * value, 2, 1)
 
 ## parallel_divide {#api-dac72591c8ac45297242}
 
-源码：`src/stdlib/concurrency/tasks/parallel.el:121` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/tasks/parallel.el#L121)
+源码：`src/stdlib/concurrency/tasks/parallel.el:198` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/concurrency/tasks/parallel.el#L198)
 
 递归拆分问题，求解叶节点，并按子问题顺序合并两个结果。
 

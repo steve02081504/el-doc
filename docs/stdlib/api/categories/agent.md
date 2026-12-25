@@ -6,4 +6,5 @@
 
 | 模块 | 接口 |
 | --- | --- |
+| [agent/errors.el](../modules/agent/errors.md) | 模块说明 |
 | [agent/shell.el](../modules/agent/shell.md) | 模块说明 |

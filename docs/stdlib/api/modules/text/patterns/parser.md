@@ -31,7 +31,7 @@
 
 ```el-signature
 @assign(mode: "copy")
-export class ParseError extends Error
+export class ParseError extends DiagnosticError
 ```
 
 ### 示例：查看解析错误的失败偏移
@@ -305,7 +305,7 @@ console.stdout.writeLine(reply.matched, " ", reply.end)
 
 ## firstOf {#api-f45406a31ca93535cd3d}
 
-源码：`src/stdlib/text/patterns/parser.el:637` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/parser.el#L637)
+源码：`src/stdlib/text/patterns/parser.el:636` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/parser.el#L636)
 
 从当前位置依次尝试解析器或文本候选，返回首个成功分支的结果。
 
@@ -328,7 +328,7 @@ let literalParser = firstOf(constant("null", f), constant("true", t))
 
 ## constant {#api-e3e533cb002f8125c11d}
 
-源码：`src/stdlib/text/patterns/parser.el:688` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/parser.el#L688)
+源码：`src/stdlib/text/patterns/parser.el:687` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/parser.el#L687)
 
 匹配完整的固定文本，并将指定值作为解析结果。
 
@@ -351,7 +351,7 @@ let trueParser = constant("true", t)
 
 ## pair {#api-cd138cf7450ba86c77a7}
 
-源码：`src/stdlib/text/patterns/parser.el:706` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/parser.el#L706)
+源码：`src/stdlib/text/patterns/parser.el:705` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/parser.el#L705)
 
 解析左值、分隔符与右值，并返回包含两侧结果的配对值。
 
@@ -376,7 +376,7 @@ let member = pair("name", ":", "EL")
 
 ## list {#api-71fc4d87dd834fa519c1}
 
-源码：`src/stdlib/text/patterns/parser.el:795` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/parser.el#L795)
+源码：`src/stdlib/text/patterns/parser.el:794` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/parser.el#L794)
 
 解析由括号包围、以分隔符隔开的元素序列；默认拒绝尾随分隔符。
 

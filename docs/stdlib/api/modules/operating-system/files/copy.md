@@ -12,7 +12,7 @@
 
 ## copyFile {#api-d21dd8765a558ff52f67}
 
-源码：`src/stdlib/operating-system/files/copy.el:53` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/operating-system/files/copy.el#L53)
+源码：`src/stdlib/operating-system/files/copy.el:57` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/operating-system/files/copy.el#L57)
 
 按宿主路径复制文件，返回完整写入的字节数。打开、读取、写入或关闭失败时抛出异常。
 

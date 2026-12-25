@@ -14,6 +14,7 @@
 | [neural-networks/data/pipeline.el](../modules/neural-networks/data/pipeline.md) | [ThreadSafeDataAccess](../modules/neural-networks/data/pipeline.md#api-b6212dc214c4282806ec)、[StreamDataset](../modules/neural-networks/data/pipeline.md#api-d6f5a5c59147d2b04190)、[ParallelDataLoader](../modules/neural-networks/data/pipeline.md#api-1b577d4c92db601e8bbc) |
 | [neural-networks/data/video.el](../modules/neural-networks/data/video.md) | 模块说明 |
 | [neural-networks/functional.el](../modules/neural-networks/functional.md) | [crossEntropy](../modules/neural-networks/functional.md#api-6cc740068d672b42626f)、[oneHot](../modules/neural-networks/functional.md#api-956d05922bbc9c543e7d) |
+| [neural-networks/graph/errors.el](../modules/neural-networks/graph/errors.md) | 模块说明 |
 | [neural-networks/index.el](../modules/neural-networks/index.md) | 模块说明 |
 | [neural-networks/losses/index.el](../modules/neural-networks/losses/index.md) | [maeLoss](../modules/neural-networks/losses/index.md#api-cc55a668339edc941395)、[huberLoss](../modules/neural-networks/losses/index.md#api-86753a5a07c600430493) |
 | [neural-networks/losses/reduction.el](../modules/neural-networks/losses/reduction.md) | [reduceLoss](../modules/neural-networks/losses/reduction.md#api-071d1875e8a548a9528d) |

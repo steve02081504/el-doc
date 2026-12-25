@@ -64,7 +64,7 @@ console.stdout.writeLine(paths.distances[3])
 
 ## a_star {#api-fef35e0b72ee4454f13f}
 
-源码：`src/stdlib/collections/graphs/shortest-path.el:156` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/shortest-path.el#L156)
+源码：`src/stdlib/collections/graphs/shortest-path.el:155` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/graphs/shortest-path.el#L155)
 
 返回从 start 到 goal 的路径，不可达返回 nil。与 Dijkstra 同样拒绝负权边。
 heuristic(vertex) 必须稳定、不改输入且不高估到目标的距离；有限非负，且目标处为零。

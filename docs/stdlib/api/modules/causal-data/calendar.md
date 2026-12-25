@@ -21,7 +21,7 @@
 保存指定时段的时区规则。转换时刻已经排序，初始偏移从时段起点起生效。
 
 ```el-signature
-export @assign(mode: "shared") @readonly(fields: t) class ZoneRulesSnapshot
+export @assign(mode: "shared") class ZoneRulesSnapshot
 ```
 
 ### 示例：记录一段 UTC 规则

@@ -12,7 +12,7 @@
 
 ## IterableDataLoader {#api-213ab192b8e4f1bad5f1}
 
-源码：`src/stdlib/neural-networks/data/iterable.el:248` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/data/iterable.el#L248)
+源码：`src/stdlib/neural-networks/data/iterable.el:247` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/data/iterable.el#L247)
 
 打开供给器的批次流。游标的 remainingHint 不提前读取数据：上游未知时返回 nil，探知永久结束后按未交付的缓冲样本计算。
 

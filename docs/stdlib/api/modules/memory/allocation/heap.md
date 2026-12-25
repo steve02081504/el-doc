@@ -12,7 +12,7 @@
 
 ## try_heap_alloc {#api-ed06bd17d4112704658d}
 
-源码：`src/stdlib/memory/allocation/heap.el:28` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/heap.el#L28)
+源码：`src/stdlib/memory/allocation/heap.el:32` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/heap.el#L32)
 
 尝试从平台堆分配，不主动触发压力回收。
 
@@ -42,7 +42,7 @@ if (block != null_pointer()) {
 
 ## heap_alloc {#api-b7871e91d49bbde9993d}
 
-源码：`src/stdlib/memory/allocation/heap.el:43` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/heap.el#L43)
+源码：`src/stdlib/memory/allocation/heap.el:47` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/heap.el#L47)
 
 从平台堆分配；首次失败后请求压力回收并重试一次。
 
@@ -71,15 +71,15 @@ finally { heap_free(block) }
 
 ## heap_free {#api-0f5cb29929b7fbf1ffbe}
 
-源码：`src/stdlib/memory/allocation/heap.el:64` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/heap.el#L64)
+源码：`src/stdlib/memory/allocation/heap.el:68` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/heap.el#L68)
 
 释放由平台堆分配入口取得的块。
 
 ```el-signature
-export fn heap_free(block: ptr): Number
+export fn heap_free(block: ptr): Natural
 ```
 
-**返回类型**：[`Number`](../../number/number.md#api-3cc24d3ef702e8652fb4)
+**返回类型**：[`Natural`](../../number/integer-types.md#api-463502a3ebd53d95a880)
 
 **参数**：block 待释放的堆指针。
 

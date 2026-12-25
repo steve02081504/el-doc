@@ -16,7 +16,7 @@
 
 ## VectorImage {#api-c39caff1431c05e625fa}
 
-源码：`src/stdlib/user-interface/vector-image.el:35` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/vector-image.el#L35)
+源码：`src/stdlib/user-interface/vector-image.el:36` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/vector-image.el#L36)
 
 在界面中呈现 EVD 图像，初始宽高取自图像的视口。
 
@@ -35,7 +35,7 @@ let pictureWidget: VectorImage = VectorImage(vectorArtwork)
 
 ## VectorImage.shapeHit {#api-a4ca29b2523db529ab7f}
 
-源码：`src/stdlib/user-interface/vector-image.el:56` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/vector-image.el#L56)
+源码：`src/stdlib/user-interface/vector-image.el:57` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/vector-image.el#L57)
 
 启用后，指针只命中可见路径的填充或描边，并遵守裁剪和变换。
 

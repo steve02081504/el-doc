@@ -50,7 +50,7 @@ let policy = generational_evacuation()
 
 ## collect_allocation_domains {#api-c9ac6845374990d14fee}
 
-源码：`src/stdlib/memory/allocation/gc-domain.el:104` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/gc-domain.el#L104)
+源码：`src/stdlib/memory/allocation/gc-domain.el:103` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/gc-domain.el#L103)
 
 请求默认域及所有已登记域的全量收集，每个域返回一份本轮回执。
 
@@ -69,7 +69,7 @@ let reports = collect_allocation_domains()
 
 ## AllocationGcDomain {#api-93184d11934fffeeeaad}
 
-源码：`src/stdlib/memory/allocation/gc-domain.el:124` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/gc-domain.el#L124)
+源码：`src/stdlib/memory/allocation/gc-domain.el:123` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/gc-domain.el#L123)
 
 共享句柄管理一个域。绑定不转移原资源的关闭权。关闭受阻时先退役持有者，再重试。
 

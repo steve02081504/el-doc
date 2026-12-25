@@ -12,7 +12,7 @@
 
 ## greater {#api-8a55f98772b7baf5100c}
 
-源码：`src/stdlib/functions/comparison.el:29` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/functions/comparison.el#L29)
+源码：`src/stdlib/functions/comparison.el:172` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/functions/comparison.el#L172)
 
 二元调用返回 `left > right` 的结果；零个或一个输入返回 t。
 更多输入按从左到右的相邻对比较，遇到失败即停止。
@@ -40,7 +40,7 @@ let result = greater(3, 2)
 
 ## less {#api-08588d9928ec79dd4d7d}
 
-源码：`src/stdlib/functions/comparison.el:43` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/functions/comparison.el#L43)
+源码：`src/stdlib/functions/comparison.el:189` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/functions/comparison.el#L189)
 
 二元调用返回 `left < right` 的结果；零个或一个输入返回 t。
 更多输入按从左到右的相邻对比较，遇到失败即停止。
@@ -68,7 +68,7 @@ let result = less(3, 2)
 
 ## greaterEqual {#api-52308672941998b72300}
 
-源码：`src/stdlib/functions/comparison.el:57` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/functions/comparison.el#L57)
+源码：`src/stdlib/functions/comparison.el:206` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/functions/comparison.el#L206)
 
 二元调用返回 `left >= right` 的结果；零个或一个输入返回 t。
 更多输入按从左到右的相邻对比较，遇到失败即停止。
@@ -96,7 +96,7 @@ let result = greaterEqual(3, 2)
 
 ## lessEqual {#api-9b200632fd4272d3aead}
 
-源码：`src/stdlib/functions/comparison.el:71` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/functions/comparison.el#L71)
+源码：`src/stdlib/functions/comparison.el:223` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/functions/comparison.el#L223)
 
 二元调用返回 `left <= right` 的结果；零个或一个输入返回 t。
 更多输入按从左到右的相邻对比较，遇到失败即停止。
@@ -124,7 +124,7 @@ let result = lessEqual(3, 2)
 
 ## equal {#api-2cfd60af70cef1c6c2c0}
 
-源码：`src/stdlib/functions/comparison.el:85` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/functions/comparison.el#L85)
+源码：`src/stdlib/functions/comparison.el:240` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/functions/comparison.el#L240)
 
 二元调用返回 `left == right` 的结果；零个或一个输入返回 t。
 更多输入按从左到右的相邻对比较，遇到失败即停止。
@@ -152,7 +152,7 @@ let result = equal(3, 2)
 
 ## notEqual {#api-38d267c230a373d3b311}
 
-源码：`src/stdlib/functions/comparison.el:99` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/functions/comparison.el#L99)
+源码：`src/stdlib/functions/comparison.el:257` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/functions/comparison.el#L257)
 
 二元调用返回 `left != right` 的结果；零个或一个输入返回 t。
 更多输入检查所有位置对均满足 !=，按后项顺序依次与此前各项比较，遇到失败即停止。

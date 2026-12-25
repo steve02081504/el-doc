@@ -101,4 +101,4 @@ reportChoice(f)
 
 ## 下一站
 
-查阅[地区代码与语言标签](api/modules/culture/index.md)、[发行内容预设](api/modules/projects/content-guidance.md)和[可选遥测预设](api/modules/projects/telemetry.md)。
+查阅[地区代码与语言标签](api/modules/i18n/region.md)、[发行内容预设](api/modules/projects/content-guidance.md)和[可选遥测预设](api/modules/projects/telemetry.md)。

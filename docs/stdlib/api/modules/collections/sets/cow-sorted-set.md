@@ -8,29 +8,31 @@
 
 - [CowOrderedSet.empty](#api-7df6fcf74389e27db4b4)
 - [CowOrderedSet.count](#api-0ccc6069f1384281f88d)
-- [CowOrderedSet.isEmpty](#api-8c100516a780c75b0c4d)
-- [CowOrderedSet.clone](#api-fd8e3b0d6a8a09c9ce85)
+- [CowOrderedSet.copy](#api-6ab9c67d9066a6cbd6d9)
 - [CowOrderedSet.has](#api-f24171f791270957a5ed)
 - [CowOrderedSet.add](#api-b1b3da08dda04976d5c4)
 - [CowOrderedSet.remove](#api-c5258487153f2b29c861)
 - [CowOrderedSet.clear](#api-5c06a5a528ca4b222841)
 - [CowOrderedSet.equals](#api-3b4a42f4cd55b486b498)
 - [CowOrderedSet.isSubsetOf](#api-db5c5220937f8c3e3359)
-- [CowOrderedSet.unionWith](#api-3a790ab301fa3c416d86)
-- [CowOrderedSet.intersectWith](#api-ecf09ac20fcdbb2734f2)
-- [CowOrderedSet.differenceWith](#api-8ef3f90531739894ab5c)
-- [CowOrderedSet.toArray](#api-094465cccfa81995cdae)
+- [CowOrderedSet.union](#api-10bd6ecbb1fc2146be0c)
+- [CowOrderedSet.intersection](#api-9b8e56b4e9d5851d78e0)
+- [CowOrderedSet.difference](#api-b07e302b74f2027a2096)
+- [CowOrderedSet.symmetricDifference](#api-e326f052b5f6f54c8f53)
+- [CowOrderedSet.values](#api-fb23d2c40075390b555c)
 - [CowOrderedSet.forEach](#api-8b26ddc3fea18d927e73)
 - [CompactIntSet.empty](#api-1dd51d68c2d3972885fa)
 - [CompactIntSet.fromUnsorted](#api-57a18752226a0472acc7)
 - [CompactIntSet.count](#api-790952cf42a796cc160f)
-- [CompactIntSet.isEmpty](#api-5f8f8dfadf9c544d9f44)
+- [CompactIntSet.copy](#api-bb1d4e42a8b0a7744fee)
 - [CompactIntSet.has](#api-1fcf78d9ff676e032faf)
 - [CompactIntSet.equals](#api-765d7281521c32a297c5)
 - [CompactIntSet.isSubsetOf](#api-5093c23370e93d1cf79a)
-- [CompactIntSet.unionWith](#api-ac9b6668c53909c7d2ae)
-- [CompactIntSet.intersectWith](#api-e1db04d117f1dff07955)
-- [CompactIntSet.toArray](#api-f71cc12364ba267a4463)
+- [CompactIntSet.union](#api-5ac3873f6817bdef1399)
+- [CompactIntSet.intersection](#api-b5f878af8c76532d20c9)
+- [CompactIntSet.difference](#api-b69642c992b3f9ac0515)
+- [CompactIntSet.symmetricDifference](#api-b8849411fba7e2d77d68)
+- [CompactIntSet.values](#api-ec25e401eea2ede7182f)
 - [CompactIntSet.forEach](#api-736314d3ca83f09d8bd9)
 
 ## 写时复制有序集合与紧凑整数集合 {#api-bfb3964b7e33a873b74e}
@@ -41,11 +43,11 @@
 
 ## CowOrderedSet {#api-45f195351ae1b74e7ae7}
 
-源码：`src/stdlib/collections/sets/cow-sorted-set.el:66` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/cow-sorted-set.el#L66)
+源码：`src/stdlib/collections/sets/cow-sorted-set.el:71` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/cow-sorted-set.el#L71)
 
 创建写时复制（Copy-on-Write）的有序集合类型。
-底层由共享不可变排序数组包装承载：空集合零分配，`clone()` 为 O(1) 共享，
-`equals`、`unionWith` 与 `isSubsetOf` 均具备 O(1) 身份（`===`）快速路径，
+底层由共享排序数组包装承载：空集合零分配，独占写入时原地修改，`copy()` 与 `snapshot()` 为 O(1) 共享，
+`equals`、`union` 与 `isSubsetOf` 均具备 O(1) 身份（`===`）快速路径，
 `isSubsetOf` 会根据规模比例自适应切换二分查找与线性归并扫描。
 
 ```el-signature
@@ -64,14 +66,14 @@ export fn CowOrderedSet<value: type>: type
 ```el
 let a = CowOrderedSet<value: Number>.empty()
 a.add(3); a.add(1)
-let b = a.clone()
+let b = a.copy()
 b.add(2)
 console.stdout.writeLine(a.isSubsetOf(b))
 ```
 
 ## CowOrderedSet.empty {#api-7df6fcf74389e27db4b4}
 
-源码：`src/stdlib/collections/sets/cow-sorted-set.el:99` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/cow-sorted-set.el#L99)
+源码：`src/stdlib/collections/sets/cow-sorted-set.el:108` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/cow-sorted-set.el#L108)
 
 返回一个零分配的空写时复制有序集合。
 
@@ -95,12 +97,12 @@ console.stdout.writeLine(set.isEmpty)
 
 ## CowOrderedSet.count {#api-0ccc6069f1384281f88d}
 
-源码：`src/stdlib/collections/sets/cow-sorted-set.el:112` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/cow-sorted-set.el#L112)
+源码：`src/stdlib/collections/sets/cow-sorted-set.el:121` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/cow-sorted-set.el#L121)
 
 返回集合中元素的数量。
 
 ```el-signature
-get count(): NativeStorageSize
+override get count(): NativeStorageSize
 ```
 
 **返回类型**：[`NativeStorageSize`](../../../types.md#api-5cf6bd5ee78fdce6d0c6)
@@ -116,36 +118,14 @@ set.add(10)
 console.stdout.writeLine(set.count)
 ```
 
-## CowOrderedSet.isEmpty {#api-8c100516a780c75b0c4d}
+## CowOrderedSet.copy {#api-6ab9c67d9066a6cbd6d9}
 
-源码：`src/stdlib/collections/sets/cow-sorted-set.el:126` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/cow-sorted-set.el#L126)
+源码：`src/stdlib/collections/sets/cow-sorted-set.el:155` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/cow-sorted-set.el#L155)
 
-返回集合是否为空。
-
-```el-signature
-get isEmpty(): Bool
-```
-
-**返回类型**：[`Bool`](../../language/values.md#api-3f0af31783849ef30c6e)
-
-**返回值**：为空时为真。
-
-### 示例：检查集合是否为空
-
-```el
-import { CowOrderedSet } from "el:collections/sets/cow-sorted-set.el"
-let set = CowOrderedSet<value: Number>()
-console.stdout.writeLine(set.isEmpty)
-```
-
-## CowOrderedSet.clone {#api-fd8e3b0d6a8a09c9ce85}
-
-源码：`src/stdlib/collections/sets/cow-sorted-set.el:158` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/cow-sorted-set.el#L158)
-
-以 O(1) 时间共享底层不可变排序数组，返回新的集合句柄。
+以 O(1) 时间共享底层排序数组，返回新的集合句柄。
 
 ```el-signature
-fn clone(): CowOrderedSet<value: value>
+fn copy(): CowOrderedSet<value: value>
 ```
 
 **返回类型**：[`CowOrderedSet`](cow-sorted-set.md#api-45f195351ae1b74e7ae7)<value: `value`>
@@ -154,24 +134,24 @@ fn clone(): CowOrderedSet<value: value>
 
 **返回值**：共享同一底层存储的新集合。
 
-### 示例：共享克隆集合
+### 示例：共享复制集合
 
 ```el
 import { CowOrderedSet } from "el:collections/sets/cow-sorted-set.el"
 let a = CowOrderedSet<value: Number>()
 a.add(1)
-let b = a.clone()
+let b = a.copy()
 console.stdout.writeLine(a.equals(b))
 ```
 
 ## CowOrderedSet.has {#api-f24171f791270957a5ed}
 
-源码：`src/stdlib/collections/sets/cow-sorted-set.el:172` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/cow-sorted-set.el#L172)
+源码：`src/stdlib/collections/sets/cow-sorted-set.el:171` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/cow-sorted-set.el#L171)
 
 使用二分查找判断元素是否在集合中。
 
 ```el-signature
-fn has(item: value): Bool
+override fn has(item: value): Bool
 ```
 
 **返回类型**：[`Bool`](../../language/values.md#api-3f0af31783849ef30c6e)
@@ -191,9 +171,9 @@ console.stdout.writeLine(set.has(3))
 
 ## CowOrderedSet.add {#api-b1b3da08dda04976d5c4}
 
-源码：`src/stdlib/collections/sets/cow-sorted-set.el:191` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/cow-sorted-set.el#L191)
+源码：`src/stdlib/collections/sets/cow-sorted-set.el:190` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/cow-sorted-set.el#L190)
 
-将元素加入集合；元素已存在时保持共享存储不分离并返回 `f`。
+将元素加入集合；元素已存在时保持共享存储不分离并返回 `f`。独占存储时原地修改，共享存储时写时复制。
 
 ```el-signature
 @discardable fn add(item: value): Bool
@@ -216,9 +196,9 @@ console.stdout.writeLine(inserted)
 
 ## CowOrderedSet.remove {#api-c5258487153f2b29c861}
 
-源码：`src/stdlib/collections/sets/cow-sorted-set.el:227` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/cow-sorted-set.el#L227)
+源码：`src/stdlib/collections/sets/cow-sorted-set.el:238` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/cow-sorted-set.el#L238)
 
-从集合中删除给定元素；元素不存在时保持共享存储不分离并返回 `f`。
+从集合中删除给定元素；元素不存在时保持共享存储不分离并返回 `f`。独占存储时原地修改，共享存储时写时复制。
 
 ```el-signature
 @discardable fn remove(item: value): Bool
@@ -241,7 +221,7 @@ console.stdout.writeLine(set.remove(5))
 
 ## CowOrderedSet.clear {#api-5c06a5a528ca4b222841}
 
-源码：`src/stdlib/collections/sets/cow-sorted-set.el:257` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/cow-sorted-set.el#L257)
+源码：`src/stdlib/collections/sets/cow-sorted-set.el:278` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/cow-sorted-set.el#L278)
 
 清空集合并释放对共享存储的引用。
 
@@ -261,7 +241,7 @@ console.stdout.writeLine(set.isEmpty)
 
 ## CowOrderedSet.equals {#api-3b4a42f4cd55b486b498}
 
-源码：`src/stdlib/collections/sets/cow-sorted-set.el:273` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/cow-sorted-set.el#L273)
+源码：`src/stdlib/collections/sets/cow-sorted-set.el:294` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/cow-sorted-set.el#L294)
 
 判断两个集合是否包含完全相同的元素；共享同一存储时走 O(1) 身份快速路径。
 
@@ -288,13 +268,13 @@ console.stdout.writeLine(a.equals(b))
 
 ## CowOrderedSet.isSubsetOf {#api-db5c5220937f8c3e3359}
 
-源码：`src/stdlib/collections/sets/cow-sorted-set.el:303` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/cow-sorted-set.el#L303)
+源码：`src/stdlib/collections/sets/cow-sorted-set.el:324` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/cow-sorted-set.el#L324)
 
 判断当前集合是否为 `other` 的子集。
-当 `this.count * 4 < other.count` 时采用 O(m log n) 二分查找，否则采用 O(m + n) 线性归并扫描。
+当 `other` 同为 `CowOrderedSet` 且 `this.count * 4 < other.count` 时采用 O(m log n) 二分查找，否则采用 O(m + n) 线性归并扫描。
 
 ```el-signature
-fn isSubsetOf(other: CowOrderedSet<value: value>): Bool
+override fn isSubsetOf(other): Bool
 ```
 
 **返回类型**：[`Bool`](../../language/values.md#api-3f0af31783849ef30c6e)
@@ -309,19 +289,19 @@ fn isSubsetOf(other: CowOrderedSet<value: value>): Bool
 import { CowOrderedSet } from "el:collections/sets/cow-sorted-set.el"
 let sub = CowOrderedSet<value: Number>()
 sub.add(1)
-let sup = sub.clone()
+let sup = sub.copy()
 sup.add(2)
 console.stdout.writeLine(sub.isSubsetOf(sup))
 ```
 
-## CowOrderedSet.unionWith {#api-3a790ab301fa3c416d86}
+## CowOrderedSet.union {#api-10bd6ecbb1fc2146be0c}
 
-源码：`src/stdlib/collections/sets/cow-sorted-set.el:352` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/cow-sorted-set.el#L352)
+源码：`src/stdlib/collections/sets/cow-sorted-set.el:375` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/cow-sorted-set.el#L375)
 
 返回当前集合与 `other` 的并集；具备身份共享与子集快速路径。
 
 ```el-signature
-fn unionWith(other: CowOrderedSet<value: value>): CowOrderedSet<value: value>
+fn union(other: CowOrderedSet<value: value>): CowOrderedSet<value: value>
 ```
 
 **返回类型**：[`CowOrderedSet`](cow-sorted-set.md#api-45f195351ae1b74e7ae7)<value: `value`>
@@ -340,18 +320,18 @@ let a = CowOrderedSet<value: Number>()
 a.add(1)
 let b = CowOrderedSet<value: Number>()
 b.add(2)
-let merged = a.unionWith(b)
+let merged = a.union(b)
 console.stdout.writeLine(merged.count)
 ```
 
-## CowOrderedSet.intersectWith {#api-ecf09ac20fcdbb2734f2}
+## CowOrderedSet.intersection {#api-9b8e56b4e9d5851d78e0}
 
-源码：`src/stdlib/collections/sets/cow-sorted-set.el:404` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/cow-sorted-set.el#L404)
+源码：`src/stdlib/collections/sets/cow-sorted-set.el:433` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/cow-sorted-set.el#L433)
 
 返回当前集合与 `other` 的交集。
 
 ```el-signature
-fn intersectWith(other: CowOrderedSet<value: value>): CowOrderedSet<value: value>
+fn intersection(other: CowOrderedSet<value: value>): CowOrderedSet<value: value>
 ```
 
 **返回类型**：[`CowOrderedSet`](cow-sorted-set.md#api-45f195351ae1b74e7ae7)<value: `value`>
@@ -370,18 +350,18 @@ let a = CowOrderedSet<value: Number>()
 a.add(1); a.add(2)
 let b = CowOrderedSet<value: Number>()
 b.add(2); b.add(3)
-let common = a.intersectWith(b)
+let common = a.intersection(b)
 console.stdout.writeLine(common.count)
 ```
 
-## CowOrderedSet.differenceWith {#api-8ef3f90531739894ab5c}
+## CowOrderedSet.difference {#api-b07e302b74f2027a2096}
 
-源码：`src/stdlib/collections/sets/cow-sorted-set.el:445` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/cow-sorted-set.el#L445)
+源码：`src/stdlib/collections/sets/cow-sorted-set.el:474` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/cow-sorted-set.el#L474)
 
 返回存在于当前集合但不在 `other` 中的元素集合。
 
 ```el-signature
-fn differenceWith(other: CowOrderedSet<value: value>): CowOrderedSet<value: value>
+fn difference(other: CowOrderedSet<value: value>): CowOrderedSet<value: value>
 ```
 
 **返回类型**：[`CowOrderedSet`](cow-sorted-set.md#api-45f195351ae1b74e7ae7)<value: `value`>
@@ -400,18 +380,48 @@ let a = CowOrderedSet<value: Number>()
 a.add(1); a.add(2)
 let b = CowOrderedSet<value: Number>()
 b.add(2)
-let diff = a.differenceWith(b)
+let diff = a.difference(b)
 console.stdout.writeLine(diff.has(1))
 ```
 
-## CowOrderedSet.toArray {#api-094465cccfa81995cdae}
+## CowOrderedSet.symmetricDifference {#api-e326f052b5f6f54c8f53}
 
-源码：`src/stdlib/collections/sets/cow-sorted-set.el:487` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/cow-sorted-set.el#L487)
+源码：`src/stdlib/collections/sets/cow-sorted-set.el:519` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/cow-sorted-set.el#L519)
+
+返回只出现在其中一个集合中的元素集合。
+
+```el-signature
+fn symmetricDifference(other: CowOrderedSet<value: value>): CowOrderedSet<value: value>
+```
+
+**返回类型**：[`CowOrderedSet`](cow-sorted-set.md#api-45f195351ae1b74e7ae7)<value: `value`>
+
+未解析：`value`
+
+**参数**：other 参与对称差运算的集合。
+
+**返回值**：新的对称差集合。
+
+### 示例：计算两个集合的对称差
+
+```el
+import { CowOrderedSet } from "el:collections/sets/cow-sorted-set.el"
+let a = CowOrderedSet<value: Number>()
+a.add(1); a.add(2)
+let b = CowOrderedSet<value: Number>()
+b.add(2); b.add(3)
+let sym = a.symmetricDifference(b)
+console.stdout.writeLine(sym.count)
+```
+
+## CowOrderedSet.values {#api-fb23d2c40075390b555c}
+
+源码：`src/stdlib/collections/sets/cow-sorted-set.el:570` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/cow-sorted-set.el#L570)
 
 返回当前集合有序元素的新数组副本。
 
 ```el-signature
-fn toArray(): value[]
+override fn values(): value[]
 ```
 
 **返回类型**：`value`[]
@@ -426,13 +436,13 @@ fn toArray(): value[]
 import { CowOrderedSet } from "el:collections/sets/cow-sorted-set.el"
 let set = CowOrderedSet<value: Number>()
 set.add(3); set.add(1)
-let items = set.toArray()
+let items = set.values()
 console.stdout.writeLine(items.count)
 ```
 
 ## CowOrderedSet.forEach {#api-8b26ddc3fea18d927e73}
 
-源码：`src/stdlib/collections/sets/cow-sorted-set.el:510` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/cow-sorted-set.el#L510)
+源码：`src/stdlib/collections/sets/cow-sorted-set.el:600` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/cow-sorted-set.el#L600)
 
 按升序遍历集合中的每个元素并调用回调函数。
 
@@ -453,13 +463,13 @@ set.forEach((item) => console.stdout.writeLine(item))
 
 ## CompactIntSet {#api-49a69c224577c907a629}
 
-源码：`src/stdlib/collections/sets/cow-sorted-set.el:540` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/cow-sorted-set.el#L540)
+源码：`src/stdlib/collections/sets/cow-sorted-set.el:632` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/cow-sorted-set.el#L632)
 
 进制原生的紧凑有序去重整数集合。
 使用目标 `dit_radix()` 派生的桶数执行无符号偏移 LSD 基数排序，支持任意带符号或无符号整数，不依赖二进制移位或固定字节宽度。
 
 ```el-signature
-export @assign(mode: "shared") class CompactIntSet
+export @assign(mode: "shared") class CompactIntSet extends @shared CompactIntSetBase
 ```
 
 ### 示例：从无序整数构建并执行集合运算
@@ -472,7 +482,7 @@ console.stdout.writeLine(ids.has(-2))
 
 ## CompactIntSet.empty {#api-1dd51d68c2d3972885fa}
 
-源码：`src/stdlib/collections/sets/cow-sorted-set.el:561` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/cow-sorted-set.el#L561)
+源码：`src/stdlib/collections/sets/cow-sorted-set.el:655` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/cow-sorted-set.el#L655)
 
 返回一个零分配的空紧凑整数集合。
 
@@ -494,7 +504,7 @@ console.stdout.writeLine(set.isEmpty)
 
 ## CompactIntSet.fromUnsorted {#api-57a18752226a0472acc7}
 
-源码：`src/stdlib/collections/sets/cow-sorted-set.el:574` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/cow-sorted-set.el#L574)
+源码：`src/stdlib/collections/sets/cow-sorted-set.el:668` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/cow-sorted-set.el#L668)
 
 使用进制原生 LSD 基数排序对无序整数数组排序并去重，构造共享的紧凑整数集合。
 
@@ -518,12 +528,12 @@ console.stdout.writeLine(set.count)
 
 ## CompactIntSet.count {#api-790952cf42a796cc160f}
 
-源码：`src/stdlib/collections/sets/cow-sorted-set.el:658` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/cow-sorted-set.el#L658)
+源码：`src/stdlib/collections/sets/cow-sorted-set.el:752` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/cow-sorted-set.el#L752)
 
 返回集合中不重复整数的数量。
 
 ```el-signature
-get count(): NativeStorageSize
+override get count(): NativeStorageSize
 ```
 
 **返回类型**：[`NativeStorageSize`](../../../types.md#api-5cf6bd5ee78fdce6d0c6)
@@ -538,36 +548,37 @@ let set: CompactIntSet = CompactIntSet.fromUnsorted(@[1, 2, 2, 3])
 console.stdout.writeLine(set.count)
 ```
 
-## CompactIntSet.isEmpty {#api-5f8f8dfadf9c544d9f44}
+## CompactIntSet.copy {#api-bb1d4e42a8b0a7744fee}
 
-源码：`src/stdlib/collections/sets/cow-sorted-set.el:672` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/cow-sorted-set.el#L672)
+源码：`src/stdlib/collections/sets/cow-sorted-set.el:767` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/cow-sorted-set.el#L767)
 
-返回集合是否为空。
+以 O(1) 时间共享底层不可变排序数组，返回新的集合句柄。
 
 ```el-signature
-get isEmpty(): Bool
+fn copy(): CompactIntSet
 ```
 
-**返回类型**：[`Bool`](../../language/values.md#api-3f0af31783849ef30c6e)
+**返回类型**：[`CompactIntSet`](cow-sorted-set.md#api-49a69c224577c907a629)
 
-**返回值**：为空时为真。
+**返回值**：共享同一底层存储的新集合。
 
-### 示例：检查紧凑整数集合是否为空
+### 示例：复制紧凑整数集合
 
 ```el
 import { CompactIntSet } from "el:collections/sets/cow-sorted-set.el"
-let set: CompactIntSet = CompactIntSet.empty()
-console.stdout.writeLine(set.isEmpty)
+let set: CompactIntSet = CompactIntSet.fromUnsorted(@[1, 2])
+let cloned = set.copy()
+console.stdout.writeLine(set.equals(cloned))
 ```
 
 ## CompactIntSet.has {#api-1fcf78d9ff676e032faf}
 
-源码：`src/stdlib/collections/sets/cow-sorted-set.el:685` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/cow-sorted-set.el#L685)
+源码：`src/stdlib/collections/sets/cow-sorted-set.el:780` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/cow-sorted-set.el#L780)
 
 使用二分查找检查给定整数是否存在于集合中。
 
 ```el-signature
-fn has(value: Number): Bool
+override fn has(value: Number): Bool
 ```
 
 **返回类型**：[`Bool`](../../language/values.md#api-3f0af31783849ef30c6e)
@@ -586,7 +597,7 @@ console.stdout.writeLine(set.has(5))
 
 ## CompactIntSet.equals {#api-765d7281521c32a297c5}
 
-源码：`src/stdlib/collections/sets/cow-sorted-set.el:702` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/cow-sorted-set.el#L702)
+源码：`src/stdlib/collections/sets/cow-sorted-set.el:797` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/cow-sorted-set.el#L797)
 
 判断两个紧凑整数集合是否相等；共享同一底层数组时为 O(1)。
 
@@ -611,12 +622,12 @@ console.stdout.writeLine(a.equals(b))
 
 ## CompactIntSet.isSubsetOf {#api-5093c23370e93d1cf79a}
 
-源码：`src/stdlib/collections/sets/cow-sorted-set.el:729` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/cow-sorted-set.el#L729)
+源码：`src/stdlib/collections/sets/cow-sorted-set.el:824` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/cow-sorted-set.el#L824)
 
-判断当前集合是否为 `other` 的子集，按规模比例自适应选择二分查找或线性归并。
+判断当前集合是否为 `other` 的子集，当 `other` 同为 `CompactIntSet` 时按规模比例自适应选择二分查找或线性归并。
 
 ```el-signature
-fn isSubsetOf(other: CompactIntSet): Bool
+override fn isSubsetOf(other): Bool
 ```
 
 **返回类型**：[`Bool`](../../language/values.md#api-3f0af31783849ef30c6e)
@@ -634,14 +645,14 @@ let sup: CompactIntSet = CompactIntSet.fromUnsorted(@[1, 2, 3])
 console.stdout.writeLine(sub.isSubsetOf(sup))
 ```
 
-## CompactIntSet.unionWith {#api-ac9b6668c53909c7d2ae}
+## CompactIntSet.union {#api-5ac3873f6817bdef1399}
 
-源码：`src/stdlib/collections/sets/cow-sorted-set.el:774` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/cow-sorted-set.el#L774)
+源码：`src/stdlib/collections/sets/cow-sorted-set.el:870` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/cow-sorted-set.el#L870)
 
 返回当前集合与 `other` 的并集，具备身份共享与子集快速路径。
 
 ```el-signature
-fn unionWith(other: CompactIntSet): CompactIntSet
+fn union(other: CompactIntSet): CompactIntSet
 ```
 
 **返回类型**：[`CompactIntSet`](cow-sorted-set.md#api-49a69c224577c907a629)
@@ -656,18 +667,18 @@ fn unionWith(other: CompactIntSet): CompactIntSet
 import { CompactIntSet } from "el:collections/sets/cow-sorted-set.el"
 let a: CompactIntSet = CompactIntSet.fromUnsorted(@[1, 2])
 let b: CompactIntSet = CompactIntSet.fromUnsorted(@[2, 3])
-let merged = a.unionWith(b)
+let merged = a.union(b)
 console.stdout.writeLine(merged.count)
 ```
 
-## CompactIntSet.intersectWith {#api-e1db04d117f1dff07955}
+## CompactIntSet.intersection {#api-b5f878af8c76532d20c9}
 
-源码：`src/stdlib/collections/sets/cow-sorted-set.el:823` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/cow-sorted-set.el#L823)
+源码：`src/stdlib/collections/sets/cow-sorted-set.el:919` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/cow-sorted-set.el#L919)
 
 返回当前集合与 `other` 的交集。
 
 ```el-signature
-fn intersectWith(other: CompactIntSet): CompactIntSet
+fn intersection(other: CompactIntSet): CompactIntSet
 ```
 
 **返回类型**：[`CompactIntSet`](cow-sorted-set.md#api-49a69c224577c907a629)
@@ -682,18 +693,70 @@ fn intersectWith(other: CompactIntSet): CompactIntSet
 import { CompactIntSet } from "el:collections/sets/cow-sorted-set.el"
 let a: CompactIntSet = CompactIntSet.fromUnsorted(@[1, 2, 3])
 let b: CompactIntSet = CompactIntSet.fromUnsorted(@[2, 3, 4])
-let common = a.intersectWith(b)
+let common = a.intersection(b)
 console.stdout.writeLine(common.count)
 ```
 
-## CompactIntSet.toArray {#api-f71cc12364ba267a4463}
+## CompactIntSet.difference {#api-b69642c992b3f9ac0515}
 
-源码：`src/stdlib/collections/sets/cow-sorted-set.el:859` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/cow-sorted-set.el#L859)
+源码：`src/stdlib/collections/sets/cow-sorted-set.el:957` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/cow-sorted-set.el#L957)
+
+返回存在于当前集合但不在 `other` 中的元素集合。
+
+```el-signature
+fn difference(other: CompactIntSet): CompactIntSet
+```
+
+**返回类型**：[`CompactIntSet`](cow-sorted-set.md#api-49a69c224577c907a629)
+
+**参数**：other 要排除的集合。
+
+**返回值**：新的差集集合。
+
+### 示例：计算两个紧凑整数集合的差集
+
+```el
+import { CompactIntSet } from "el:collections/sets/cow-sorted-set.el"
+let a: CompactIntSet = CompactIntSet.fromUnsorted(@[1, 2, 3])
+let b: CompactIntSet = CompactIntSet.fromUnsorted(@[2, 4])
+let diff = a.difference(b)
+console.stdout.writeLine(diff.count)
+```
+
+## CompactIntSet.symmetricDifference {#api-b8849411fba7e2d77d68}
+
+源码：`src/stdlib/collections/sets/cow-sorted-set.el:999` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/cow-sorted-set.el#L999)
+
+返回只出现在其中一个集合中的元素集合。
+
+```el-signature
+fn symmetricDifference(other: CompactIntSet): CompactIntSet
+```
+
+**返回类型**：[`CompactIntSet`](cow-sorted-set.md#api-49a69c224577c907a629)
+
+**参数**：other 参与对称差运算的集合。
+
+**返回值**：新的对称差集合。
+
+### 示例：计算两个紧凑整数集合的对称差
+
+```el
+import { CompactIntSet } from "el:collections/sets/cow-sorted-set.el"
+let a: CompactIntSet = CompactIntSet.fromUnsorted(@[1, 2])
+let b: CompactIntSet = CompactIntSet.fromUnsorted(@[2, 3])
+let sym = a.symmetricDifference(b)
+console.stdout.writeLine(sym.count)
+```
+
+## CompactIntSet.values {#api-ec25e401eea2ede7182f}
+
+源码：`src/stdlib/collections/sets/cow-sorted-set.el:1045` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/cow-sorted-set.el#L1045)
 
 返回包含所有有序不重复整数的新数组副本。
 
 ```el-signature
-fn toArray(): Number[]
+override fn values(): Number[]
 ```
 
 **返回类型**：[`Number`](../../number/number.md#api-3cc24d3ef702e8652fb4)[]
@@ -705,13 +768,13 @@ fn toArray(): Number[]
 ```el
 import { CompactIntSet } from "el:collections/sets/cow-sorted-set.el"
 let set: CompactIntSet = CompactIntSet.fromUnsorted(@[3, 1, 2])
-let items = set.toArray()
+let items = set.values()
 console.stdout.writeLine(items.count)
 ```
 
 ## CompactIntSet.forEach {#api-736314d3ca83f09d8bd9}
 
-源码：`src/stdlib/collections/sets/cow-sorted-set.el:881` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/cow-sorted-set.el#L881)
+源码：`src/stdlib/collections/sets/cow-sorted-set.el:1072` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/cow-sorted-set.el#L1072)
 
 按升序遍历集合中的每个整数并调用回调函数。
 

@@ -7,20 +7,19 @@
 ## 成员总览
 
 - [AdaptiveRadixTree.count](#api-be3aebe3f5222c549b24)
-- [AdaptiveRadixTree.isEmpty](#api-758aae03fce17ae953bf)
 - [AdaptiveRadixTree.rootKind](#api-fffcabb723f91c734b27)
 - [AdaptiveRadixTree.set](#api-3f75673a4bf9e27904ea)
 - [AdaptiveRadixTree.setText](#api-6d2562b7b54be13234d4)
-- [AdaptiveRadixTree.get](#api-06b16ef591d9fa41f930)
 - [AdaptiveRadixTree.getText](#api-bd2dd41cb29224f1e050)
-- [AdaptiveRadixTree.has](#api-11438cff97aeee14ce69)
 - [AdaptiveRadixTree.hasText](#api-752501a7f00657fb9eef)
 - [AdaptiveRadixTree.remove](#api-41ca1fea8a914c28a6c4)
 - [AdaptiveRadixTree.removeText](#api-21a4018c929c3e86144f)
 - [AdaptiveRadixTree.prefixEntries](#api-bfd4ff1f52064fca0291)
 - [AdaptiveRadixTree.prefixTextEntries](#api-d75f058f3391d5433784)
-- [AdaptiveRadixTree.rangeEntries](#api-69390d6f07ebdf9f8734)
-- [AdaptiveRadixTree.rangeTextEntries](#api-e820207fd3b05714112f)
+- [AdaptiveRadixTree.range](#api-5e5e8735b13e8587a8a8)
+- [AdaptiveRadixTree.rangeClosed](#api-28965c6b8dac14f3594d)
+- [AdaptiveRadixTree.rangeText](#api-a59c2ce4637f337a7118)
+- [AdaptiveRadixTree.rangeTextClosed](#api-9302307924133eaccb86)
 - [AdaptiveRadixTree.minEntry](#api-da6e6b56872c102b2420)
 - [AdaptiveRadixTree.maxEntry](#api-9045a59e1daf9769c0e8)
 - [AdaptiveRadixTree.clear](#api-bc313b7f792ac0ae185c)
@@ -34,7 +33,7 @@
 
 ## ArtNodeKind {#api-e8223f1186b1a0a36dbd}
 
-源码：`src/stdlib/collections/maps/adaptive-radix-tree.el:25` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/adaptive-radix-tree.el#L25)
+源码：`src/stdlib/collections/maps/adaptive-radix-tree.el:28` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/adaptive-radix-tree.el#L28)
 
 自适应基数树节点的当前布局档位。
 
@@ -53,7 +52,7 @@ console.stdout.writeLine(tree.rootKind == ArtNodeKind.Leaf)
 
 ## textKeyToBuffer {#api-b53c79d271b994cb4a83}
 
-源码：`src/stdlib/collections/maps/adaptive-radix-tree.el:36` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/adaptive-radix-tree.el#L36)
+源码：`src/stdlib/collections/maps/adaptive-radix-tree.el:39` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/adaptive-radix-tree.el#L39)
 
 将 `Text` 按目标寻址单元基数 `addressUnitBase()` 编码为保序大端 `Buffer` 键。
 
@@ -77,13 +76,15 @@ console.stdout.writeLine(key.count)
 
 ## ArtEntry {#api-df518041e19d7dae3bd7}
 
-源码：`src/stdlib/collections/maps/adaptive-radix-tree.el:124` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/adaptive-radix-tree.el#L124)
+源码：`src/stdlib/collections/maps/adaptive-radix-tree.el:127` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/adaptive-radix-tree.el#L127)
 
 自适应基数树中的键值对条目，包含 `Buffer` 键与对应值。
 
 ```el-signature
-export @assign(mode: "shared") class ArtEntry<value: type>
+export fn ArtEntry<value: type>: type
 ```
+
+**返回类型**：[`type`](../../../../../reference/language/types.md)
 
 **参数**：value 条目值的类型。
 
@@ -97,7 +98,7 @@ console.stdout.writeLine(entry.value)
 
 ## AdaptiveRadixTree {#api-b241ff1b0c0f3bbab61e}
 
-源码：`src/stdlib/collections/maps/adaptive-radix-tree.el:471` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/adaptive-radix-tree.el#L471)
+源码：`src/stdlib/collections/maps/adaptive-radix-tree.el:466` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/adaptive-radix-tree.el#L466)
 
 进制原生自适应基数树（ART）类型工厂。
 以 `Buffer`（每单元为 `0 .. addressUnitBase() - 1` 的目标 `Dyte`）为键，
@@ -123,12 +124,12 @@ console.stdout.writeLine(tree.prefixTextEntries("app").count)
 
 ## AdaptiveRadixTree.count {#api-be3aebe3f5222c549b24}
 
-源码：`src/stdlib/collections/maps/adaptive-radix-tree.el:488` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/adaptive-radix-tree.el#L488)
+源码：`src/stdlib/collections/maps/adaptive-radix-tree.el:490` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/adaptive-radix-tree.el#L490)
 
 返回当前树中存储的键值对数量。
 
 ```el-signature
-get count(): NativeStorageSize
+override get count(): NativeStorageSize
 ```
 
 **返回类型**：[`NativeStorageSize`](../../../types.md#api-5cf6bd5ee78fdce6d0c6)
@@ -142,29 +143,9 @@ tree.setText("alpha", 1)
 console.stdout.writeLine(tree.count)
 ```
 
-## AdaptiveRadixTree.isEmpty {#api-758aae03fce17ae953bf}
-
-源码：`src/stdlib/collections/maps/adaptive-radix-tree.el:497` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/adaptive-radix-tree.el#L497)
-
-判断树是否为空。
-
-```el-signature
-get isEmpty(): Bool
-```
-
-**返回类型**：[`Bool`](../../language/values.md#api-3f0af31783849ef30c6e)
-
-### 示例：检查树是否为空
-
-```el
-import { AdaptiveRadixTree } from "el:collections/maps/adaptive-radix-tree.el"
-let tree = AdaptiveRadixTree<value: Number>()
-console.stdout.writeLine(tree.isEmpty)
-```
-
 ## AdaptiveRadixTree.rootKind {#api-fffcabb723f91c734b27}
 
-源码：`src/stdlib/collections/maps/adaptive-radix-tree.el:507` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/adaptive-radix-tree.el#L507)
+源码：`src/stdlib/collections/maps/adaptive-radix-tree.el:500` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/adaptive-radix-tree.el#L500)
 
 返回根节点的当前布局档位；空树返回 `nil`。
 
@@ -185,17 +166,21 @@ let kind = tree.rootKind
 
 ## AdaptiveRadixTree.set {#api-3f75673a4bf9e27904ea}
 
-源码：`src/stdlib/collections/maps/adaptive-radix-tree.el:565` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/adaptive-radix-tree.el#L565)
+源码：`src/stdlib/collections/maps/adaptive-radix-tree.el:559` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/adaptive-radix-tree.el#L559)
 
 插入或更新指定 `Buffer` 键对应的值。
 
 ```el-signature
-fn set(key: Buffer, val: value)
+@discardable override fn set(lookupKey: Buffer, newValue: value): MapChange
 ```
 
-**参数**：key 目标 `Dyte` 序列键。
+**返回类型**：[`MapChange`](../../../types.md#api-f5401a94f1b88df288ca)
 
-**参数**：val 要关联的值。
+**参数**：lookupKey 目标 `Dyte` 序列键。
+
+**参数**：newValue 要关联的值。
+
+**返回值**：新增返回 `.Inserted`，覆盖返回 `.Replaced`。
 
 ### 示例：写入 Buffer 键值对
 
@@ -208,13 +193,15 @@ console.stdout.writeLine(tree.count)
 
 ## AdaptiveRadixTree.setText {#api-6d2562b7b54be13234d4}
 
-源码：`src/stdlib/collections/maps/adaptive-radix-tree.el:577` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/adaptive-radix-tree.el#L577)
+源码：`src/stdlib/collections/maps/adaptive-radix-tree.el:573` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/adaptive-radix-tree.el#L573)
 
 将 `Text` 键按目标寻址单元基数编码后插入或更新对应值。
 
 ```el-signature
-fn setText(key: Text, val: value)
+@discardable fn setText(key: Text, item: value): MapChange
 ```
+
+**返回类型**：[`MapChange`](../../../types.md#api-f5401a94f1b88df288ca)
 
 ### 示例：写入文本键值对
 
@@ -225,33 +212,9 @@ tree.setText("alpha", 1)
 console.stdout.writeLine(tree.count)
 ```
 
-## AdaptiveRadixTree.get {#api-06b16ef591d9fa41f930}
-
-源码：`src/stdlib/collections/maps/adaptive-radix-tree.el:608` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/adaptive-radix-tree.el#L608)
-
-查找指定 `Buffer` 键对应的值；不存在时返回 `nil`。
-
-```el-signature
-fn get(key: Buffer): value | nil_t
-```
-
-**返回类型**：`value` | [`nil_t`](../../language/values.md#api-86357ad50ef0535f6333)
-
-未解析：`value`
-
-### 示例：按 Buffer 键查找值
-
-```el
-import { AdaptiveRadixTree, textKeyToBuffer } from "el:collections/maps/adaptive-radix-tree.el"
-let tree = AdaptiveRadixTree<value: Number>()
-let key = textKeyToBuffer("alpha")
-tree.set(key, 1)
-let value = tree.get(key)
-```
-
 ## AdaptiveRadixTree.getText {#api-bd2dd41cb29224f1e050}
 
-源码：`src/stdlib/collections/maps/adaptive-radix-tree.el:624` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/adaptive-radix-tree.el#L624)
+源码：`src/stdlib/collections/maps/adaptive-radix-tree.el:611` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/adaptive-radix-tree.el#L611)
 
 查找指定 `Text` 键对应的值；不存在时返回 `nil`。
 
@@ -272,31 +235,9 @@ tree.setText("alpha", 1)
 let value = tree.getText("alpha")
 ```
 
-## AdaptiveRadixTree.has {#api-11438cff97aeee14ce69}
-
-源码：`src/stdlib/collections/maps/adaptive-radix-tree.el:637` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/adaptive-radix-tree.el#L637)
-
-判断树中是否存在指定的 `Buffer` 键。
-
-```el-signature
-fn has(key: Buffer): Bool
-```
-
-**返回类型**：[`Bool`](../../language/values.md#api-3f0af31783849ef30c6e)
-
-### 示例：检查 Buffer 键是否存在
-
-```el
-import { AdaptiveRadixTree, textKeyToBuffer } from "el:collections/maps/adaptive-radix-tree.el"
-let tree = AdaptiveRadixTree<value: Number>()
-let key = textKeyToBuffer("alpha")
-tree.set(key, 1)
-console.stdout.writeLine(tree.has(key))
-```
-
 ## AdaptiveRadixTree.hasText {#api-752501a7f00657fb9eef}
 
-源码：`src/stdlib/collections/maps/adaptive-radix-tree.el:649` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/adaptive-radix-tree.el#L649)
+源码：`src/stdlib/collections/maps/adaptive-radix-tree.el:623` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/adaptive-radix-tree.el#L623)
 
 判断树中是否存在指定的 `Text` 键。
 
@@ -317,12 +258,12 @@ console.stdout.writeLine(tree.hasText("alpha"))
 
 ## AdaptiveRadixTree.remove {#api-41ca1fea8a914c28a6c4}
 
-源码：`src/stdlib/collections/maps/adaptive-radix-tree.el:705` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/adaptive-radix-tree.el#L705)
+源码：`src/stdlib/collections/maps/adaptive-radix-tree.el:679` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/adaptive-radix-tree.el#L679)
 
 删除指定 `Buffer` 键，同时按需降级节点布局并重新压缩单子节点路径。
 
 ```el-signature
-fn remove(key: Buffer): Bool
+@discardable override fn remove(lookupKey: Buffer): Bool
 ```
 
 **返回类型**：[`Bool`](../../language/values.md#api-3f0af31783849ef30c6e)
@@ -341,12 +282,12 @@ console.stdout.writeLine(tree.remove(key))
 
 ## AdaptiveRadixTree.removeText {#api-21a4018c929c3e86144f}
 
-源码：`src/stdlib/collections/maps/adaptive-radix-tree.el:719` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/adaptive-radix-tree.el#L719)
+源码：`src/stdlib/collections/maps/adaptive-radix-tree.el:693` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/adaptive-radix-tree.el#L693)
 
 删除指定的 `Text` 键。
 
 ```el-signature
-fn removeText(key: Text): Bool
+@discardable fn removeText(key: Text): Bool
 ```
 
 **返回类型**：[`Bool`](../../language/values.md#api-3f0af31783849ef30c6e)
@@ -362,7 +303,7 @@ console.stdout.writeLine(tree.removeText("alpha"))
 
 ## AdaptiveRadixTree.prefixEntries {#api-bfd4ff1f52064fca0291}
 
-源码：`src/stdlib/collections/maps/adaptive-radix-tree.el:743` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/adaptive-radix-tree.el#L743)
+源码：`src/stdlib/collections/maps/adaptive-radix-tree.el:717` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/adaptive-radix-tree.el#L717)
 
 返回所有以 `prefix` 为前缀的键值对，按 `Dyte` 字典序升序排列。
 
@@ -387,7 +328,7 @@ console.stdout.writeLine(matches.count)
 
 ## AdaptiveRadixTree.prefixTextEntries {#api-d75f058f3391d5433784}
 
-源码：`src/stdlib/collections/maps/adaptive-radix-tree.el:780` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/adaptive-radix-tree.el#L780)
+源码：`src/stdlib/collections/maps/adaptive-radix-tree.el:754` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/adaptive-radix-tree.el#L754)
 
 返回所有以指定 `Text` 编码前缀开头的键值对，按字典序升序排列。
 
@@ -410,21 +351,47 @@ let matches = tree.prefixTextEntries("app")
 console.stdout.writeLine(matches.count)
 ```
 
-## AdaptiveRadixTree.rangeEntries {#api-69390d6f07ebdf9f8734}
+## AdaptiveRadixTree.range {#api-5e5e8735b13e8587a8a8}
 
-源码：`src/stdlib/collections/maps/adaptive-radix-tree.el:821` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/adaptive-radix-tree.el#L821)
+源码：`src/stdlib/collections/maps/adaptive-radix-tree.el:794` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/adaptive-radix-tree.el#L794)
 
-返回所有位于闭区间 `[low, high]` 内的键值对，按 `Dyte` 字典序升序排列。
+返回所有位于半开区间 `[start, end)` 内的键值对，按 `Dyte` 字典序升序排列。
 
 ```el-signature
-fn rangeEntries(low: Buffer, high: Buffer): Entry[]
+fn range(start: Buffer, end: Buffer): Entry[]
 ```
 
 **返回类型**：`Entry`[]
 
 未解析：`Entry`
 
-### 示例：按 Buffer 键区间扫描条目
+### 示例：按 Buffer 半开区间扫描条目
+
+```el
+import { AdaptiveRadixTree, textKeyToBuffer } from "el:collections/maps/adaptive-radix-tree.el"
+let tree = AdaptiveRadixTree<value: Number>()
+tree.setText("a", 1)
+tree.setText("b", 2)
+tree.setText("c", 3)
+let items = tree.range(textKeyToBuffer("a"), textKeyToBuffer("c"))
+console.stdout.writeLine(items.count)
+```
+
+## AdaptiveRadixTree.rangeClosed {#api-28965c6b8dac14f3594d}
+
+源码：`src/stdlib/collections/maps/adaptive-radix-tree.el:814` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/adaptive-radix-tree.el#L814)
+
+返回所有位于闭区间 `[low, high]` 内的键值对，按 `Dyte` 字典序升序排列。
+
+```el-signature
+fn rangeClosed(low: Buffer, high: Buffer): Entry[]
+```
+
+**返回类型**：`Entry`[]
+
+未解析：`Entry`
+
+### 示例：按 Buffer 闭区间扫描条目
 
 ```el
 import { AdaptiveRadixTree, textKeyToBuffer } from "el:collections/maps/adaptive-radix-tree.el"
@@ -432,25 +399,51 @@ let tree = AdaptiveRadixTree<value: Number>()
 tree.setText("a", 1)
 tree.setText("b", 2)
 tree.setText("d", 4)
-let items = tree.rangeEntries(textKeyToBuffer("a"), textKeyToBuffer("c"))
+let items = tree.rangeClosed(textKeyToBuffer("a"), textKeyToBuffer("c"))
 console.stdout.writeLine(items.count)
 ```
 
-## AdaptiveRadixTree.rangeTextEntries {#api-e820207fd3b05714112f}
+## AdaptiveRadixTree.rangeText {#api-a59c2ce4637f337a7118}
 
-源码：`src/stdlib/collections/maps/adaptive-radix-tree.el:841` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/adaptive-radix-tree.el#L841)
+源码：`src/stdlib/collections/maps/adaptive-radix-tree.el:838` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/adaptive-radix-tree.el#L838)
 
-返回所有位于 `Text` 编码闭区间 `[low, high]` 内的键值对，按字典序升序排列。
+返回所有位于 `Text` 编码半开区间 `[start, end)` 内的键值对，按字典序升序排列。
 
 ```el-signature
-fn rangeTextEntries(low: Text, high: Text): Entry[]
+fn rangeText(start: Text, end: Text): Entry[]
 ```
 
 **返回类型**：`Entry`[]
 
 未解析：`Entry`
 
-### 示例：按文本键区间扫描条目
+### 示例：按文本半开区间扫描条目
+
+```el
+import { AdaptiveRadixTree } from "el:collections/maps/adaptive-radix-tree.el"
+let tree = AdaptiveRadixTree<value: Number>()
+tree.setText("a", 1)
+tree.setText("b", 2)
+tree.setText("c", 3)
+let items = tree.rangeText("a", "c")
+console.stdout.writeLine(items.count)
+```
+
+## AdaptiveRadixTree.rangeTextClosed {#api-9302307924133eaccb86}
+
+源码：`src/stdlib/collections/maps/adaptive-radix-tree.el:853` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/adaptive-radix-tree.el#L853)
+
+返回所有位于 `Text` 编码闭区间 `[low, high]` 内的键值对，按字典序升序排列。
+
+```el-signature
+fn rangeTextClosed(low: Text, high: Text): Entry[]
+```
+
+**返回类型**：`Entry`[]
+
+未解析：`Entry`
+
+### 示例：按文本闭区间扫描条目
 
 ```el
 import { AdaptiveRadixTree } from "el:collections/maps/adaptive-radix-tree.el"
@@ -458,13 +451,13 @@ let tree = AdaptiveRadixTree<value: Number>()
 tree.setText("a", 1)
 tree.setText("b", 2)
 tree.setText("d", 4)
-let items = tree.rangeTextEntries("a", "c")
+let items = tree.rangeTextClosed("a", "c")
 console.stdout.writeLine(items.count)
 ```
 
 ## AdaptiveRadixTree.minEntry {#api-da6e6b56872c102b2420}
 
-源码：`src/stdlib/collections/maps/adaptive-radix-tree.el:854` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/adaptive-radix-tree.el#L854)
+源码：`src/stdlib/collections/maps/adaptive-radix-tree.el:866` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/adaptive-radix-tree.el#L866)
 
 返回键最小的条目；空树返回 `nil`。
 
@@ -488,7 +481,7 @@ let first = tree.minEntry()
 
 ## AdaptiveRadixTree.maxEntry {#api-9045a59e1daf9769c0e8}
 
-源码：`src/stdlib/collections/maps/adaptive-radix-tree.el:881` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/adaptive-radix-tree.el#L881)
+源码：`src/stdlib/collections/maps/adaptive-radix-tree.el:893` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/adaptive-radix-tree.el#L893)
 
 返回键最大的条目；空树返回 `nil`。
 
@@ -512,12 +505,12 @@ let last = tree.maxEntry()
 
 ## AdaptiveRadixTree.clear {#api-bc313b7f792ac0ae185c}
 
-源码：`src/stdlib/collections/maps/adaptive-radix-tree.el:910` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/adaptive-radix-tree.el#L910)
+源码：`src/stdlib/collections/maps/adaptive-radix-tree.el:924` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/adaptive-radix-tree.el#L924)
 
 清空树中所有条目并重置计数。
 
 ```el-signature
-fn clear()
+override fn clear()
 ```
 
 ### 示例：清空自适应基数树

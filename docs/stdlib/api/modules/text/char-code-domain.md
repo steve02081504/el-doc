@@ -17,7 +17,7 @@
 返回接受文本中已出现的字符值的不可变域。字符的存储位宽不影响成员资格。
 
 ```el-signature
-@valueDomain(role: "characters")
+@valueDomain(subject: "scalar_code_set")
 export fn charCodes(text: Text): CharCodeDomain
 ```
 

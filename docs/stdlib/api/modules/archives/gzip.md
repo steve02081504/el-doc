@@ -12,38 +12,40 @@
 
 ## encodeGzip {#api-8700e5150807def58126}
 
-源码：`src/stdlib/archives/gzip.el:41` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/archives/gzip.el#L41)
+源码：`src/stdlib/archives/gzip.el:44` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/archives/gzip.el#L44)
 
-把八位组数组包装为一个具有确定性头部字段的 gzip 成员。
+把八位组缓冲区包装为一个具有确定性头部字段的 gzip 成员。
 
 ```el-signature
-export fn encodeGzip(bytes: Number[]): Number[]
+export fn encodeGzip(bytes: Buffer | BufferSlice): Buffer
 ```
 
-**返回类型**：[`Number`](../number/number.md#api-3cc24d3ef702e8652fb4)[]
+**返回类型**：[`Buffer`](../streams/buffer.md#api-80af2b4a017fc9c8d506)
 
 ### 示例：压缩两个八位组
 
 ```el
+import { Buffer } from "el:streams/"
 import { encodeGzip } from "el:archives/gzip.el"
-let member = encodeGzip(@[65, 66])
+let member = encodeGzip(Buffer.from(@[65, 66]))
 ```
 
 ## decodeGzip {#api-99549e4c1b4d7725c3ac}
 
-源码：`src/stdlib/archives/gzip.el:56` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/archives/gzip.el#L56)
+源码：`src/stdlib/archives/gzip.el:60` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/archives/gzip.el#L60)
 
 拼接已校验的 gzip 成员，允许末尾补零。
 
 ```el-signature
-export fn decodeGzip(bytes: Number[], limits: ArchiveLimits = ArchiveLimits()): Number[]
+export fn decodeGzip(bytes: Buffer | BufferSlice, limits: ArchiveLimits = ArchiveLimits()): Buffer
 ```
 
-**返回类型**：[`Number`](../number/number.md#api-3cc24d3ef702e8652fb4)[]
+**返回类型**：[`Buffer`](../streams/buffer.md#api-80af2b4a017fc9c8d506)
 
 ### 示例：解压刚压缩的两个八位组
 
 ```el
+import { Buffer } from "el:streams/"
 import { encodeGzip, decodeGzip } from "el:archives/gzip.el"
-let bytes = decodeGzip(encodeGzip(@[65, 66]))
+let bytes = decodeGzip(encodeGzip(Buffer.from(@[65, 66])))
 ```

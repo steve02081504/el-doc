@@ -17,10 +17,8 @@
 定长数组的零字段语义基类；直接使用时默认选型为 FixedArray。
 
 ```el-signature
-export fn FixedLengthArray<element: type>: type
+export @assign(mode: "shared") class FixedLengthArray<element: type> extends @shared MutableArray<element: element>, @shared Addressable<element: element>
 ```
-
-**返回类型**：[`type`](../../../../../reference/language/types.md)
 
 **参数**：element 数组元素类型。
 

@@ -88,7 +88,7 @@ let audio = readWav(Path("song.wav"))
 
 ## writeWav {#api-f23313baccba366e8607}
 
-源码：`src/stdlib/multimedia/audio/digit-wav.el:182` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/audio/digit-wav.el#L182)
+源码：`src/stdlib/multimedia/audio/digit-wav.el:185` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/audio/digit-wav.el#L185)
 
 按所选的基数配置写出数位 WAV 文件。
 

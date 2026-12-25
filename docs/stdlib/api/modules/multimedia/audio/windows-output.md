@@ -46,7 +46,7 @@ let accepted = output.enqueue(audio)
 
 ## PcmOutput.enqueue {#api-5372746934d5b8e5c997}
 
-源码：`src/stdlib/multimedia/audio/windows-output.el:125` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/audio/windows-output.el#L125)
+源码：`src/stdlib/multimedia/audio/windows-output.el:127` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/audio/windows-output.el#L127)
 
 尝试提交音频块；样本在返回前复制，队列无空槽时不等待并返回假。
 
@@ -71,7 +71,7 @@ if (!output.enqueue(chunk)) sleep(2ms)
 
 ## PcmOutput.finish {#api-df13597f5e16ed137856}
 
-源码：`src/stdlib/multimedia/audio/windows-output.el:142` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/audio/windows-output.el#L142)
+源码：`src/stdlib/multimedia/audio/windows-output.el:144` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/audio/windows-output.el#L144)
 
 兼容其他平台的结束调用；Windows waveOut 队列无需额外提交尾块。
 
@@ -88,7 +88,7 @@ while (!output.idle()) sleep(2ms)
 
 ## PcmOutput.idle {#api-70c6bd7ef71832546cf8}
 
-源码：`src/stdlib/multimedia/audio/windows-output.el:149` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/audio/windows-output.el#L149)
+源码：`src/stdlib/multimedia/audio/windows-output.el:151` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/audio/windows-output.el#L151)
 
 检查设备队列是否已完成所有已提交块。
 
@@ -108,7 +108,7 @@ while (!output.idle()) sleep(2ms)
 
 ## PcmOutput.clear {#api-573c3b322bc864f723be}
 
-源码：`src/stdlib/multimedia/audio/windows-output.el:159` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/audio/windows-output.el#L159)
+源码：`src/stdlib/multimedia/audio/windows-output.el:161` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/audio/windows-output.el#L161)
 
 清除设备当前排队的音频块。
 
@@ -124,7 +124,7 @@ output.clear()
 
 ## PcmOutput.close {#api-5ea91df086c9987b32dd}
 
-源码：`src/stdlib/multimedia/audio/windows-output.el:169` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/audio/windows-output.el#L169)
+源码：`src/stdlib/multimedia/audio/windows-output.el:171` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/audio/windows-output.el#L171)
 
 停止播放并释放设备队列及原生句柄。
 

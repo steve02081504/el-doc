@@ -12,7 +12,7 @@
 
 ## HttpConnectionPool {#api-1a4c94912d7ebaef5f62}
 
-源码：`src/stdlib/network/http/index.el:65` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/index.el#L65)
+源码：`src/stdlib/network/http/index.el:66` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/index.el#L66)
 
 保存调用方拥有的 HTTP 缓冲 GET／HEAD 空闲传输。
 EL 握手需匹配 DER 锚和 CA 来源。Windows 默认采用系统信任且成功隔离的 WinHTTP 会话。
@@ -36,7 +36,7 @@ finally { pool.close() }
 
 ## request {#api-12cc1d63b1d2ff501929}
 
-源码：`src/stdlib/network/http/index.el:237` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/index.el#L237)
+源码：`src/stdlib/network/http/index.el:234` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/index.el#L234)
 
 发送 HTTP 请求并返回状态、响应头与响应体。
 
@@ -66,7 +66,7 @@ console.stdout.writeLine(response.status)
 
 ## requestRanges {#api-f651311221161ad9952e}
 
-源码：`src/stdlib/network/http/index.el:262` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/index.el#L262)
+源码：`src/stdlib/network/http/index.el:259` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/index.el#L259)
 
 用一次 GET 请求一个或多个字节区间，返回服务器实际返回的区间。
 
@@ -95,7 +95,7 @@ let parts = requestRanges("https://example.com/data.bin", @["0-15"])
 
 ## fetchResponse {#api-ca8da462853c61d0dde8}
 
-源码：`src/stdlib/network/http/index.el:285` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/index.el#L285)
+源码：`src/stdlib/network/http/index.el:282` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/index.el#L282)
 
 使用标准 HTTP 缓存获取响应；过期响应按服务器验证信息重新校验。
 
@@ -123,7 +123,7 @@ console.stdout.writeLine(response.status)
 
 ## fetchAs {#api-fe57871ae4aba18485ea}
 
-源码：`src/stdlib/network/http/index.el:306` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/index.el#L306)
+源码：`src/stdlib/network/http/index.el:303` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/index.el#L303)
 
 请求 URL，并用指定格式解码成功响应体。
 
@@ -151,7 +151,7 @@ let config = fetchAs(formats.JSON, "https://example.com/config.json", HttpOption
 
 ## fetchAndValidateAs {#api-f56d2c006d743dd3f4df}
 
-源码：`src/stdlib/network/http/index.el:316` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/index.el#L316)
+源码：`src/stdlib/network/http/index.el:313` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/index.el#L313)
 
 请求成功后在解码过程中校验响应正文，保留格式错误的诊断。
 

@@ -89,7 +89,7 @@ else console.stdout.writeLine(notes)
 
 文件缺失时，支持可选打开的位置可以返回 `nil`。空文件会解码成空文本。权限不足、超过容量上限和解码失败都会向外报错。`.Preferred` 也不会吞掉这些错误。
 
-保护方式取决于文件提供方。协作式保护需要写入方配合，不能据此推断已取得文件快照。使用底层读取器时，`reader.readProtection.state` 记录打开时的结果，`releaseState` 记录后续释放情况。详见[文件读取保护](api/modules/filesystem/read-protection.md)。
+保护方式取决于文件提供方。协作式保护需要写入方配合，不能据此推断已取得文件快照。使用底层读取器时，`reader.readProtection.state` 记录打开时的结果，`releaseState` 记录后续释放情况。详见[文件读取保护](api/modules/operating-system/files/read-protection.md)。
 
 ## 用逻辑位置读本地文件和网络资源
 

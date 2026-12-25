@@ -55,7 +55,7 @@ runWindow(greeting, title: "第一个窗口")
 | 时间与密码学 | [time](stdlib/api/categories/time.md) · [cryptography](stdlib/api/categories/cryptography.md) |
 | 并发与错误 | [concurrency](stdlib/api/categories/concurrency.md) · [errors](stdlib/api/categories/errors.md) |
 | 图形、界面与媒体 | [graphics](stdlib/api/categories/graphics.md) · [user-interface](stdlib/api/categories/user-interface.md) · [multimedia](stdlib/api/categories/multimedia.md) · [theme](stdlib/api/modules/user-interface/theme/model.md) |
-| 科学与单位 | [chemistry](stdlib/api/categories/chemistry.md) · [physics](stdlib/api/categories/physics.md) · [units](stdlib/api/categories/units.md) · [quantities](stdlib/api/categories/quantities.md) |
+| 科学与单位 | [chemistry](stdlib/api/categories/chemistry.md) · [physics](stdlib/api/categories/physics.md) · [units](stdlib/api/categories/units.md) |
 | 神经网络 | [neural-networks](stdlib/api/categories/neural-networks.md) |
 | 语言扩展与工具 | [language](stdlib/api/categories/language.md) · [logic](stdlib/api/categories/logic.md) · [tools](stdlib/api/categories/tools.md) |
 

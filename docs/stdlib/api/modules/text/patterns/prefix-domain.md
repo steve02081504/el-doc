@@ -40,7 +40,7 @@ let key = textKeys(@["a", "ab"]).longestPrefix("abc")
 返回接受该 Unicode 前缀及其所有扩展的不可变域。
 
 ```el-signature
-@valueDomain(role: "prefix")
+@valueDomain(subject: "prefix_set")
 export fn textPrefix(prefix: Text): TextPrefixDomain
 ```
 
@@ -63,7 +63,7 @@ console.stdout.writeLine(assets.contains("assets/icon.png"))
 返回仅接受指定 Unicode 标量序列的不可变域。
 
 ```el-signature
-@valueDomain(role: "key")
+@valueDomain(subject: "exact_key_set")
 export fn textKey(key: Text): TextPrefixDomain
 ```
 

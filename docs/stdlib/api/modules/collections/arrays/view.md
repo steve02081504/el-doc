@@ -12,12 +12,12 @@
 
 ## ArrayView {#api-f042f31fd4dfb657ab46}
 
-源码：`src/stdlib/collections/arrays/view.el:34` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/view.el#L34)
+源码：`src/stdlib/collections/arrays/view.el:31` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/view.el#L31)
 
-数组区间的只读视图。可直接用 for 遍历，查找与 enumerate 返回的下标从视图起点算起。
+数组区间的只读视图。继承 Array<element>，支持 for 遍历、切片、映射、过滤、归约与比较，下标从视图起点算起。
 
 ```el-signature
-export @assign(mode: "shared") class ArrayView<element: type>
+export @assign(mode: "shared") class ArrayView<element: type> extends @shared Array<element: element>
 ```
 
 ### 示例：只遍历下标一和二

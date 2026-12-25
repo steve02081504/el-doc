@@ -12,7 +12,7 @@
 
 ## HttpRoute {#api-2b57f346f9aff168c393}
 
-源码：`src/stdlib/network/http/routing.el:62` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/routing.el#L62)
+源码：`src/stdlib/network/http/routing.el:63` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/routing.el#L63)
 
 匹配区分大小写的方法和路径。模式中的 :name 匹配一个非空路径段。
 斜杠先分段，再解码段内百分号转义。末尾斜杠与空段保留。
@@ -30,7 +30,7 @@ let route = HttpRoute("GET", "/items/:id")
 
 ## matchHttpRoute {#api-5ef6e3875939d428e51e}
 
-源码：`src/stdlib/network/http/routing.el:111` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/routing.el#L111)
+源码：`src/stdlib/network/http/routing.el:112` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/routing.el#L112)
 
 校验 origin-form 请求目标并按给定顺序选择首条路由。查询字符串不参与匹配。
 参数保留原路径段顺序，段内转义斜杠仍属于同一个值。

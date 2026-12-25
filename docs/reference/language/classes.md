@@ -20,7 +20,7 @@ class Point {
 }
 ```
 
-用户类型必须明确选择 `@assign(mode: "copy")`、`@assign(mode: "shared")` 或 `@assign(mode: "unique")`，没有默认赋值模式。`assign` 和 `destruct` 已由默认环境提供，通常无需显式导入。类可声明字段、方法、构造器、析构器、运算符以及不变量 `invariant { expr }`。继承用 `extends`，接口使用结构匹配；`implements` 可声明完整契约断言。普通字段在构造时确定类型，动态类则通过 `@dynamic` 采用专门的动态字段操作。
+用户类型必须明确选择 `@assign(mode: "copy")`、`@assign(mode: "shared")` 或 `@assign(mode: "unique")`，没有默认赋值模式。`assign` 和 `destruct` 已由默认环境提供，通常无需显式导入。类可声明字段、方法、构造器、析构器、运算符以及不变量 `invariant { expr }`。继承用 `extends`，接口使用结构匹配；`implements` 可声明完整契约断言。普通字段在构造时确定类型，动态类则通过 `@dynamic` 采用专门的动态字段操作。将 `@assign(mode: "copy")` 派生类通过按值赋值向上转换为 `@assign(mode: "shared")` 基类属于未定义行为（`elf` 报错）；需通过 `ref` 或 `borrow` 取得该基类视图，且不得从中逃逸出独立的 `@shared` 句柄。
 
 ## 构造与分派
 

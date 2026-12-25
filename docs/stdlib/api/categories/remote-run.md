@@ -6,6 +6,7 @@
 
 | 模块 | 接口 |
 | --- | --- |
+| [remote-run/errors.el](../modules/remote-run/errors.md) | 模块说明 |
 | [remote-run/index.el](../modules/remote-run/index.md) | 模块说明 |
 | [remote-run/service.el](../modules/remote-run/service.md) | 模块说明 |
 | [remote-run/terminal.el](../modules/remote-run/terminal.md) | 模块说明 |

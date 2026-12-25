@@ -7,6 +7,7 @@
 | 模块 | 接口 |
 | --- | --- |
 | [concurrency/async.el](../modules/concurrency/async.md) | [async](../modules/concurrency/async.md#api-5f7a8df0d58d965b59ba)、[await](../modules/concurrency/async.md#api-ece413859fcabbb6a22f) |
+| [concurrency/errors.el](../modules/concurrency/errors.md) | 模块说明 |
 | [concurrency/events/tasks.el](../modules/concurrency/events/tasks.md) | [EventTasks](../modules/concurrency/events/tasks.md#api-9436b9b08b10a02b7fce) |
 | [concurrency/promises.el](../modules/concurrency/promises.md) | [spawn](../modules/concurrency/promises.md#api-54380b40af09da4dcbfe)、[sleepAsync](../modules/concurrency/promises.md#api-f1dcc9f5677e57bf0fa3)、[keep](../modules/concurrency/promises.md#api-33a12d5b6575a3da02e9)、[all](../modules/concurrency/promises.md#api-e49ec99da7f01ad520e4) |
 | [concurrency/scheduling/plans.el](../modules/concurrency/scheduling/plans.md) | [SchedulePlan](../modules/concurrency/scheduling/plans.md#api-f462302d675edaae8bc3)、[after](../modules/concurrency/scheduling/plans.md#api-7f2ab86b606567987bbf)、[every](../modules/concurrency/scheduling/plans.md#api-ac666f916b8a89c6533b) |

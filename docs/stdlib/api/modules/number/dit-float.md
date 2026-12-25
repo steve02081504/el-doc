@@ -12,12 +12,12 @@
 
 ## DitFloat {#api-3bf2f5b6b8ccdfc86851}
 
-源码：`src/stdlib/number/dit-float.el:257` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/number/dit-float.el#L257)
+源码：`src/stdlib/number/dit-float.el:258` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/number/dit-float.el#L258)
 
 用目标基数创建软件浮点类型，支持有符号零、无穷和 NaN。`sign_dits: 0` 是不带符号数位的无符号布局。
 
 ```el-signature
-export fn DitFloat<sign_dits = 1, fraction_dits = 0, exponent_dits = 0, exponent_bias = 0, epsilon = nil, overflow = "ub">: type
+export fn DitFloat<sign_dits = 1, fraction_dits = 0, exponent_dits = 0, exponent_bias = 0, epsilon = nil, overflow: OverflowMode = .Undefined>: type
 ```
 
 **返回类型**：[`type`](../../../../reference/language/types.md)
@@ -32,11 +32,11 @@ export fn DitFloat<sign_dits = 1, fraction_dits = 0, exponent_dits = 0, exponent
 
 **参数**：epsilon 可选的绝对精度合同，nil 或有限非负精确数值。
 
-**参数**：overflow 溢出策略：ub 或 error。
+**参数**：overflow 溢出策略：OverflowMode.Undefined 或 OverflowMode.Error。
 
 **返回值**：按最近偶数舍入并支持次正规数的布局类型。
 
-**失败与异常**：无效布局抛 RangeError；越界或策略拒绝走既有的致命诊断路径。
+**失败与异常**：无效布局、无符号负值或 OverflowMode.Error 下的无效/溢出运算抛 RangeError。
 
 ### 示例：计算能精确表示的平方根
 

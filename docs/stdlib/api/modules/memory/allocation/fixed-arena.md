@@ -270,7 +270,7 @@ try {
 
 ## FixedArena.run {#api-d70c5195a80e0abd15bf}
 
-源码：`src/stdlib/memory/allocation/fixed-arena.el:493` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/fixed-arena.el#L493)
+源码：`src/stdlib/memory/allocation/fixed-arena.el:491` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/fixed-arena.el#L491)
 
 独占一个使用期，调用 body 并返回其结果。在取消和异常路径同样关闭本期。
 
@@ -294,7 +294,7 @@ try {
 
 ## FixedArena.high_water {#api-4b6bae98a04627ed882a}
 
-源码：`src/stdlib/memory/allocation/fixed-arena.el:589` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/fixed-arena.el#L589)
+源码：`src/stdlib/memory/allocation/fixed-arena.el:587` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/fixed-arena.el#L587)
 
 读取创建以来的历史最高用量，包括分配头和对齐填充。关闭后仍可读取。
 
@@ -302,7 +302,7 @@ try {
 fn high_water(): FileSize
 ```
 
-**返回类型**：[`FileSize`](../../quantities/file-size.md#api-0b1508ed7adb8c7aa82f)
+**返回类型**：[`FileSize`](../../units/file-size.md#api-eeed3c343c053a028c77)
 
 ### 示例：关闭后读取仍保留的最高用量
 
@@ -318,7 +318,7 @@ console.stdout.writeLine(arena.high_water().totalAddressUnits)
 
 ## FixedArena.close {#api-df45031dca99802832ca}
 
-源码：`src/stdlib/memory/allocation/fixed-arena.el:602` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/fixed-arena.el#L602)
+源码：`src/stdlib/memory/allocation/fixed-arena.el:599` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/fixed-arena.el#L599)
 
 归还后备。已关闭时可重复调用；使用期或退役工作仍活跃时抛出 ArenaBusyError。
 
@@ -339,7 +339,7 @@ arena.close()
 
 ## fixed_arena {#api-f280fee801f223e7f586}
 
-源码：`src/stdlib/memory/allocation/fixed-arena.el:631` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/fixed-arena.el#L631)
+源码：`src/stdlib/memory/allocation/fixed-arena.el:627` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/fixed-arena.el#L627)
 
 创建固定容量的 arena。默认使用当前分配资源作为后备来源。
 

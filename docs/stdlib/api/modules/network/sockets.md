@@ -12,7 +12,7 @@
 
 ## connectTcp {#api-9e19203d508cfc9d0fcd}
 
-源码：`src/stdlib/network/sockets.el:554` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/sockets.el#L554)
+源码：`src/stdlib/network/sockets.el:514` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/sockets.el#L514)
 
 连接到指定主机和 TCP 端口，并返回连接对象。
 
@@ -36,10 +36,11 @@ export fn connectTcp(host: Text, port: Number, timeout: TimeDiff = 30s): TcpConn
 
 ```el
 import { connectTcp } from "el:network/"
+import { Buffer } from "el:streams/buffer.el"
 // 将地址与端口替换为正在监听的服务。
 let connection = connectTcp("127.0.0.1", 443, timeout: 5s)
 try {
-	connection.send(@[72, 105])
+	connection.send(Buffer.from(@[72, 105]))
 } finally {
 	connection.close()
 }
@@ -47,7 +48,7 @@ try {
 
 ## listenTcp {#api-6bb0a5a15cfb7ecef1a9}
 
-源码：`src/stdlib/network/sockets.el:699` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/sockets.el#L699)
+源码：`src/stdlib/network/sockets.el:661` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/sockets.el#L661)
 
 在指定地址创建 TCP 监听器；端口 0 由系统选择可用端口。
 
@@ -75,9 +76,9 @@ let listener = listenTcp()
 
 ## bindUdpMulticastIPv4 {#api-9321d58269d91be78ab5}
 
-源码：`src/stdlib/network/sockets.el:826` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/sockets.el#L826)
+源码：`src/stdlib/network/sockets.el:780` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/sockets.el#L780)
 
-在 Linux 或 Windows 上绑定 UDP 套接字并加入 IPv4 组播组。关闭套接字时离开组播组。
+绑定 UDP 套接字并加入 IPv4 组播组。关闭套接字时离开组播组。
 
 ```el-signature
 export fn bindUdpMulticastIPv4(group: Text, port: Number, interfaceHost: Text = "0.0.0.0"): UdpSocket

@@ -18,7 +18,7 @@
 描述显示后端偏好的颜色载体与色域/量化容差契约；具体载体类型由显示平台提供。
 
 ```el-signature
-@value_record
+@assign(mode: "copy")
 export class DisplayColorTarget
 ```
 

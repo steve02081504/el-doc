@@ -39,7 +39,7 @@ let faces = draw(6) + 1
 
 ## Categorical {#api-4e8cc16bf3f75c0b3140}
 
-源码：`src/stdlib/random/distributions.el:62` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/distributions.el#L62)
+源码：`src/stdlib/random/distributions.el:61` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/distributions.el#L61)
 
 从有限候选中按非负精确有理权重抽取；重复候选分别按各自权重贡献概率。
 权重必须与候选逐项对应且总权重大于零。构造时快照候选，抽样为 O(log n)。
@@ -57,7 +57,7 @@ let color = rand.sample(Categorical<element: Text>(@["red", "blue"], @[1, 2]))
 
 ## Empirical {#api-ede731498323d70edc1f}
 
-源码：`src/stdlib/random/distributions.el:107` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/distributions.el#L107)
+源码：`src/stdlib/random/distributions.el:106` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/distributions.el#L106)
 
 按一个有限数值样本的观测频率构造分布。构造时复制并排序；重复值保留重数。
 
@@ -75,7 +75,7 @@ let median = estimates.quantile(0.5)
 
 ## Empirical.cdf {#api-3d0add73607b16ebfea1}
 
-源码：`src/stdlib/random/distributions.el:128` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/distributions.el#L128)
+源码：`src/stdlib/random/distributions.el:127` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/distributions.el#L127)
 
 返回样本中不大于 value 的精确比例。
 
@@ -94,7 +94,7 @@ let proportion = Empirical(@[8, 6, 8, 15]).cdf(8)
 
 ## Empirical.quantile {#api-939b258fdd5510561ed6}
 
-源码：`src/stdlib/random/distributions.el:139` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/distributions.el#L139)
+源码：`src/stdlib/random/distributions.el:138` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/distributions.el#L138)
 
 返回累计概率首次达到 probability 的取值；0 返回最小值，1 返回最大值。
 
@@ -113,7 +113,7 @@ let median = Empirical(@[8, 6, 8, 15]).quantile(0.5)
 
 ## Normal {#api-0b3dd226c168dfa74871}
 
-源码：`src/stdlib/random/distributions.el:155` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/distributions.el#L155)
+源码：`src/stdlib/random/distributions.el:154` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/distributions.el#L154)
 
 在单位圆内拒绝抽样，并将样本变换为正态分布的数值近似。
 sd 为零时得到位于 mean 的点分布。precision 约束数值变换的绝对误差，
@@ -132,7 +132,7 @@ let sample = rand.sample(Normal(mean: 0, sd: 1))
 
 ## Mixture {#api-c5f2dce79813dcbdeaed}
 
-源码：`src/stdlib/random/distributions.el:201` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/distributions.el#L201)
+源码：`src/stdlib/random/distributions.el:200` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/random/distributions.el#L200)
 
 按精确权重先选分量，再用同一个抽取函数在分量内抽样。分量自身也可以是混合分布。
 

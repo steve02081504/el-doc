@@ -10,9 +10,28 @@
 
 返回按站点排列的矩阵，可直接交给 tensorRestriction 重放投影和拼接。
 
+## tensorIdentityMap {#api-1c36fff90eb592dd2696}
+
+源码：`src/stdlib/mathematics/geometry/tensors/wires.el:15` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/wires.el#L15)
+
+构造 labels × labels 的精确单位矩阵。
+
+```el-signature
+export fn tensorIdentityMap(labels: Number): Tensor<element: Number>
+```
+
+**返回类型**：[`Tensor`](../../../numerical-computing/tensor.md#api-7c7e7cebd20d307966e1)<element: [`Number`](../../../number/number.md#api-3cc24d3ef702e8652fb4)>
+
+### 示例：构造二阶精确单位矩阵
+
+```el
+import { tensorIdentityMap } from "el:mathematics/geometry/tensors/wires.el"
+let identity = tensorIdentityMap(2)
+```
+
 ## sharedIndexProjection {#api-7488a281dcb3f1806bb0}
 
-源码：`src/stdlib/mathematics/geometry/tensors/wires.el:22` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/wires.el#L22)
+源码：`src/stdlib/mathematics/geometry/tensors/wires.el:28` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/wires.el#L28)
 
 从 D_source(q) 提取 D_target(q)。保留的站点使用恒等映射，删除的站点对标签求和。
 
@@ -31,7 +50,7 @@ let maps = sharedIndexProjection(3, @[0, 1, 2], @[0, 2], 2)
 
 ## sharedIndexJoin {#api-f3d5259859e88fee31fd}
 
-源码：`src/stdlib/mathematics/geometry/tensors/wires.el:43` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/wires.el#L43)
+源码：`src/stdlib/mathematics/geometry/tensors/wires.el:49` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/wires.el#L49)
 
 将有公共站点的 D_A(q) 和 D_B(q) 的逐点积限制为 D_{A∪B}(q)。
 公共站点把 e_i ⊗ e_i 送到 e_i，并消去所有 i ≠ j 的项。

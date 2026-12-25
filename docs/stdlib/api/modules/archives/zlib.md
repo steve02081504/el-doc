@@ -12,38 +12,40 @@
 
 ## encodeZlib {#api-b545c6d6d73a9840f9a6}
 
-源码：`src/stdlib/archives/zlib.el:32` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/archives/zlib.el#L32)
+源码：`src/stdlib/archives/zlib.el:36` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/archives/zlib.el#L36)
 
-将八位组数组包装为一个不带预设字典的 RFC 1950 流。
+将八位组缓冲区包装为一个不带预设字典的 RFC 1950 流。
 
 ```el-signature
-export fn encodeZlib(bytes: Number[]): Number[]
+export fn encodeZlib(bytes: Buffer | BufferSlice): Buffer
 ```
 
-**返回类型**：[`Number`](../number/number.md#api-3cc24d3ef702e8652fb4)[]
+**返回类型**：[`Buffer`](../streams/buffer.md#api-80af2b4a017fc9c8d506)
 
 ### 示例：压缩两个八位组
 
 ```el
+import { Buffer } from "el:streams/"
 import { encodeZlib } from "el:archives/zlib.el"
-let compressed = encodeZlib(@[65, 66])
+let compressed = encodeZlib(Buffer.from(@[65, 66]))
 ```
 
 ## decodeZlib {#api-8a24e66a24cb381ba0a2}
 
-源码：`src/stdlib/archives/zlib.el:47` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/archives/zlib.el#L47)
+源码：`src/stdlib/archives/zlib.el:52` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/archives/zlib.el#L52)
 
 解码一个完整的 zlib 流，校验其 Adler-32 及任何字典标识。
 
 ```el-signature
-export fn decodeZlib(bytes: Number[], limits: ArchiveLimits = ArchiveLimits(), dictionary: Number[] | nil_t = nil): Number[]
+export fn decodeZlib(bytes: Buffer | BufferSlice, limits: ArchiveLimits = ArchiveLimits(), dictionary: Buffer | BufferSlice | nil_t = nil): Buffer
 ```
 
-**返回类型**：[`Number`](../number/number.md#api-3cc24d3ef702e8652fb4)[]
+**返回类型**：[`Buffer`](../streams/buffer.md#api-80af2b4a017fc9c8d506)
 
 ### 示例：解压刚压缩的两个八位组
 
 ```el
+import { Buffer } from "el:streams/"
 import { encodeZlib, decodeZlib } from "el:archives/zlib.el"
-let bytes = decodeZlib(encodeZlib(@[65, 66]))
+let bytes = decodeZlib(encodeZlib(Buffer.from(@[65, 66])))
 ```

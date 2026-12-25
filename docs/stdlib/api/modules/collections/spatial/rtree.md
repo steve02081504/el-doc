@@ -27,7 +27,7 @@
 R-Tree 叶节点条目，关联外部标识 `id` 与三维包围盒 `box`。
 
 ```el-signature
-export @assign(mode: "copy") @readonly(fields: t) class RTreeEntry
+export @assign(mode: "copy") class RTreeEntry
 ```
 
 ### 示例：构造并读取 R-Tree 条目标识

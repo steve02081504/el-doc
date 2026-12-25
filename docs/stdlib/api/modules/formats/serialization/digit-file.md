@@ -12,15 +12,15 @@
 
 ## encodeEodDigitFile {#api-5f1e5511892051aae77e}
 
-源码：`src/stdlib/formats/serialization/digit-file.el:19` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/serialization/digit-file.el#L19)
+源码：`src/stdlib/formats/serialization/digit-file.el:20` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/serialization/digit-file.el#L20)
 
 写出带配置与校验的 EOD 数位文件。缺省使用目标数位基数和地址宽度。
 
 ```el-signature
-export fn encodeEodDigitFile<T: type>(value: T, profile: EodDigitProfile = targetEodDigitProfile(), schema: Number = eodFileSchema): Number[]
+export fn encodeEodDigitFile<T: type>(value: T, profile: EodDigitProfile = targetEodDigitProfile(), schema: Number = eodFileSchema): Buffer
 ```
 
-**返回类型**：[`Number`](../../number/number.md#api-3cc24d3ef702e8652fb4)[]
+**返回类型**：[`Buffer`](../../streams/buffer.md#api-80af2b4a017fc9c8d506)
 
 ### 示例：编码文本对象
 
@@ -31,12 +31,12 @@ let units = encodeEodDigitFile("EL")
 
 ## decodeEodDigitFile {#api-5e2fe75ef5463fe8c852}
 
-源码：`src/stdlib/formats/serialization/digit-file.el:36` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/serialization/digit-file.el#L36)
+源码：`src/stdlib/formats/serialization/digit-file.el:37` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/serialization/digit-file.el#L37)
 
 先验证文件配置、长度和校验，再按同一配置恢复 EOD 对象图。
 
 ```el-signature
-export fn decodeEodDigitFile(units: Buffer | BufferSlice | Number[], profile: EodDigitProfile = targetEodDigitProfile(), limits: SerializationLimits = SerializationLimits())
+export fn decodeEodDigitFile(units: Buffer | BufferSlice, profile: EodDigitProfile = targetEodDigitProfile(), limits: SerializationLimits = SerializationLimits())
 ```
 
 ### 示例：恢复文本对象

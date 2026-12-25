@@ -12,7 +12,7 @@
 
 ## RangeError {#api-390eebbefb11a3fdc270}
 
-源码：`src/stdlib/errors/index.el:21` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/errors/index.el#L21)
+源码：`src/stdlib/errors/index.el:23` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/errors/index.el#L23)
 
 表示值超出允许范围的错误。
 
@@ -25,4 +25,20 @@ export class RangeError extends Error
 
 ```el
 let error = RangeError()
+```
+
+## TypeError {#api-f2b373face8a2997583d}
+
+源码：`src/stdlib/errors/index.el:63` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/errors/index.el#L63)
+
+表示运行期类型身份或受检类型相等检查失败的错误（ERR-5）。
+
+```el-signature
+export @assign(mode: "copy") class TypeError extends Error
+```
+
+### 示例：抛出类型错误
+
+```el
+let error = TypeError()
 ```

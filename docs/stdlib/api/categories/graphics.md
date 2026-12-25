@@ -14,6 +14,7 @@
 | [graphics/flowchart/navigation.el](../modules/graphics/flowchart/navigation.md) | 模块说明 |
 | [graphics/flowchart/parser.el](../modules/graphics/flowchart/parser.md) | 模块说明 |
 | [graphics/flowchart/render.el](../modules/graphics/flowchart/render.md) | 模块说明 |
+| [graphics/index.el](../modules/graphics/index.md) | 模块说明 |
 | [graphics/math-typesetting/accessibility.el](../modules/graphics/math-typesetting/accessibility.md) | 模块说明 |
 | [graphics/math-typesetting/ast.el](../modules/graphics/math-typesetting/ast.md) | 模块说明 |
 | [graphics/math-typesetting/geometry.el](../modules/graphics/math-typesetting/geometry.md) | 模块说明 |

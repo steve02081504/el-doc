@@ -179,22 +179,22 @@ console.stdout.writeLine(message)     // count=7, name=EL
 
 插值在运行时从左到右逐个求值并拼接，和手写 `+` 等价。
 
-??? question "先猜：`"你好".count` 和 `"你好".byte_count` 一样吗？"
-    不一样。`count` 是 Unicode 标量数，`byte_count` 是 UTF-8 字节数。一个汉字 `count` 是 1，`byte_count` 常是 3；只有 ASCII 内容两者才相等。
+??? question "先猜：`"你好".count` 和 `"你好".dyteCount` 一样吗？"
+    不一样。`count` 是 Unicode 标量数，`dyteCount` 是底层占用的目标地址单元数（二进制 8-bit 目标下即 UTF-8 字节数）。一个汉字 `count` 是 1，`dyteCount` 常是 3；只有 ASCII 内容两者才相等。
 
 ### 字符数、索引和字节数是三件事
 
 ```el
 let text = "hello"
-console.stdout.writeLine("chars: ", text.count, " bytes: ", text.byte_count)
+console.stdout.writeLine("chars: ", text.count, " dytes: ", text.dyteCount)
 
-let first = text.character(0)       // Char
+let first = text[0]                 // Char
 let code = Number(first.code())     // 字符的码点
-text[0] = Char(72)                  // 下标也是可写位置
+text[0] = Char(72)                  // 下标可直接写入新字符
 console.stdout.writeLine(text)      // Hello
 ```
 
-`count` 是字符（Unicode 标量）数，`byte_count` 是按 UTF-8 编码后的字节数。索引位置返回字符视图，取值得到宽度匹配的 `Char`；定宽文本 `Text<ditWidth: N>` 的索引返回 `Char<ditWidth: N>`。
+`count` 是字符（Unicode 标量）数，`dyteCount` 是占用的目标地址单元数（二进制 8-bit 目标下与 UTF-8 字节数一致）。下标读取直接返回宽度匹配的 `Char`（定宽文本 `Text<ditWidth: N>` 返回 `Char<ditWidth: N>`），也可以通过 `text[i] = ...` 原位替换；需要显式字符位置对象时调用 `text.area(i)`。
 
 ### 判断、切分、替换各有一个入口
 

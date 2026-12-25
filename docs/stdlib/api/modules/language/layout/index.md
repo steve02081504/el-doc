@@ -12,7 +12,7 @@
 
 ## LayoutInput {#api-e3db0b318c805d3389ea}
 
-源码：`src/stdlib/language/layout/index.el:35` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/language/layout/index.el#L35)
+源码：`src/stdlib/language/layout/index.el:34` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/language/layout/index.el#L34)
 
 收集待布局的全部区域，并单独记录普通字段与基类区域。
 
@@ -28,7 +28,7 @@ let input = LayoutInput()
 
 ## LayoutPlan {#api-61af6e4750ca6adb4921}
 
-源码：`src/stdlib/language/layout/index.el:78` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/language/layout/index.el#L78)
+源码：`src/stdlib/language/layout/index.el:76` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/language/layout/index.el#L76)
 
 保存区域放置结果以及对象的总大小、对齐和打包参数。
 
@@ -45,7 +45,7 @@ plan.finish(size: 16, align: 8)
 
 ## LayoutContext {#api-fee883c2b432dd442f03}
 
-源码：`src/stdlib/language/layout/index.el:103` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/language/layout/index.el#L103)
+源码：`src/stdlib/language/layout/index.el:101` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/language/layout/index.el#L101)
 
 提供自定义布局策略可用的最大对象大小和最大对齐值。
 
@@ -61,7 +61,7 @@ let context = LayoutContext(4096, 16)
 
 ## compact {#api-e36b00d5690e57627642}
 
-源码：`src/stdlib/language/layout/index.el:221` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/language/layout/index.el#L221)
+源码：`src/stdlib/language/layout/index.el:219` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/language/layout/index.el#L219)
 
 按区域对齐要求安排布局，相同对齐要求保留声明顺序。
 
@@ -90,7 +90,7 @@ let policy = layouts(compact, @{})
 
 ## layouts~field-order {#api-4c46acc4d1f39e4c3b74}
 
-源码：`src/stdlib/language/layout/index.el:241` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/language/layout/index.el#L241)
+源码：`src/stdlib/language/layout/index.el:239` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/language/layout/index.el#L239)
 
 按字段名给出的顺序安排字段；未列出的基类区域会附加到字段之后。
 
@@ -114,7 +114,7 @@ let policy = layouts(@["payload", "tag"])
 
 ## layouts~delegate {#api-473c732a320e5d20faa5}
 
-源码：`src/stdlib/language/layout/index.el:263` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/language/layout/index.el#L263)
+源码：`src/stdlib/language/layout/index.el:261` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/language/layout/index.el#L261)
 
 将已有布局策略包装为可传入布局选项的策略。
 

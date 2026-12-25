@@ -107,7 +107,7 @@ let video = readAvi(Path("clip.avi"))
 
 ## writeAvi {#api-54b24132bea93c7d46ce}
 
-源码：`src/stdlib/multimedia/video/digit-avi.el:203` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/digit-avi.el#L203)
+源码：`src/stdlib/multimedia/video/digit-avi.el:204` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/digit-avi.el#L204)
 
 将帧按给定模式增量写入数位 AVI 文件。
 

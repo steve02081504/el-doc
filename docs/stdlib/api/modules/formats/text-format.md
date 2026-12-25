@@ -33,9 +33,8 @@ export @assign(mode: "copy") class TextFormat<output: type, input: type = output
 ### 示例：创建按原样读取的文本格式
 
 ```el
-import { TextFormat } from "el:formats/"
-import { JsonLimits } from "el:formats/json/"
-let plainFormat = TextFormat<output: Text>((source: Text, limits: JsonLimits) => source)
+import { TextFormat, FormatLimits } from "el:formats/"
+let plainFormat = TextFormat<output: Text>((source: Text, limits: FormatLimits) => source)
 ```
 
 ## TextFormat.of {#api-9c21f7d62bdabbb77e1d}

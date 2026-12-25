@@ -189,7 +189,7 @@ let video = readMkv(path)
 
 ## writeMkv {#api-6fa4cff586a783b4d51b}
 
-源码：`src/stdlib/multimedia/video/digit-mkv.el:421` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/digit-mkv.el#L421)
+源码：`src/stdlib/multimedia/video/digit-mkv.el:422` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/digit-mkv.el#L422)
 
 将帧与可选音频按给定模式增量写入数位 MKV 文件。
 

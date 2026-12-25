@@ -26,7 +26,7 @@
 BVH 射线检测命中结果，记录命中的原始包围盒索引及射线参数距离。
 
 ```el-signature
-export @assign(mode: "copy") @readonly(fields: t) class BvhRayHit
+export @assign(mode: "copy") class BvhRayHit
 ```
 
 ### 示例：构造并读取射线命中结果
@@ -154,7 +154,7 @@ console.stdout.writeLine(hits.count)
 `maxDistance` 为 `nil` 时不设距离上限，仅要求命中参数非负。
 
 ```el-signature
-fn raycast(origin: Vec3, direction: Vec3, maxDistance: Number | nil_t = nil): BvhRayHit | nil_t
+fn raycast(origin: Vec3, direction: Vec3, maxDistance: (Number where { it.finite() & it >= 0 }) | nil_t = nil): BvhRayHit | nil_t
 ```
 
 **返回类型**：[`BvhRayHit`](bvh.md#api-b8428bde40f88335986a) | [`nil_t`](../../language/values.md#api-86357ad50ef0535f6333)
@@ -171,7 +171,7 @@ console.stdout.writeLine(hit isnot nil_t)
 
 ## Bvh3D.nearest {#api-372ddf8e96cf39d68dc1}
 
-源码：`src/stdlib/collections/spatial/bvh.el:397` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/spatial/bvh.el#L397)
+源码：`src/stdlib/collections/spatial/bvh.el:396` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/spatial/bvh.el#L396)
 
 按包围盒最小平方距离剪枝查找距离 `point` 最近的原始图元索引；空树时返回 `nil`。
 

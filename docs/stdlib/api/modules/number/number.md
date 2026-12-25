@@ -14,7 +14,7 @@
 
 ## Number~type {#api-3cc24d3ef702e8652fb4}
 
-源码：`src/stdlib/number/number.el:134` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/number/number.el#L134)
+源码：`src/stdlib/number/number.el:143` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/number/number.el#L143)
 
 覆盖可判定的精确数、模拟实数表达式及非有限值。
 
@@ -37,7 +37,7 @@ t
 
 ## Digital {#api-93327261a4bbd3d43fa0}
 
-源码：`src/stdlib/number/number.el:255` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/number/number.el#L255)
+源码：`src/stdlib/number/number.el:269` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/number/number.el#L269)
 
 使用整数或有理数表示精确数值。需要保留分数结果时，可以从整数构造后再做除法。
 

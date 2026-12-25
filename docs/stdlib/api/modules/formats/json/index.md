@@ -12,12 +12,12 @@
 
 ## JSONFormat {#api-3c46cb0001693b6cd57f}
 
-源码：`src/stdlib/formats/json/index.el:42` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/json/index.el#L42)
+源码：`src/stdlib/formats/json/index.el:50` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/json/index.el#L50)
 
 按给定的 JsonLimits 创建 JSON 格式对象。默认保留重复键的最后一个值，检查时可要求拒绝重复键。
 
 ```el-signature
-export fn JSONFormat(limits: JsonLimits = JsonLimits())
+export fn JSONFormat(limits: FormatLimits = JsonLimits())
 ```
 
 ### 示例：拒绝重复键

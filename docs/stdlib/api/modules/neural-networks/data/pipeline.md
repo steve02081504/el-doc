@@ -12,7 +12,7 @@
 
 ## ThreadSafeDataAccess {#api-b6212dc214c4282806ec}
 
-源码：`src/stdlib/neural-networks/data/pipeline.el:22` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/data/pipeline.el#L22)
+源码：`src/stdlib/neural-networks/data/pipeline.el:21` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/data/pipeline.el#L21)
 
 并行加载器的调用方凭据，声明数据读取、变换及它们的捕获状态可以在工作线程安全使用；不是编译器提供的证明。
 
@@ -29,7 +29,7 @@ let safety = ThreadSafeDataAccess()
 
 ## StreamDataset {#api-d6f5a5c59147d2b04190}
 
-源码：`src/stdlib/neural-networks/data/pipeline.el:32` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/data/pipeline.el#L32)
+源码：`src/stdlib/neural-networks/data/pipeline.el:31` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/data/pipeline.el#L31)
 
 按元素类型生成有固定长度的惰性数据集类型。访问位置时才调用读取器，同一位置必须可重现。
 
@@ -47,7 +47,7 @@ console.stdout.writeLine(data.at(2))
 
 ## ParallelDataLoader {#api-1b577d4c92db601e8bbc}
 
-源码：`src/stdlib/neural-networks/data/pipeline.el:264` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/data/pipeline.el#L264)
+源码：`src/stdlib/neural-networks/data/pipeline.el:263` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/neural-networks/data/pipeline.el#L263)
 
 按序提交并行预取的批次。游标的 remainingHint 只看已提交位置，已预取但尚未交付的样本仍计入批数。
 

@@ -18,12 +18,15 @@
 | [number/integer.el](../modules/number/integer.md) | 模块说明 |
 | [number/internal/analog-expression.el](../modules/number/internal/analog-expression.md) | 模块说明 |
 | [number/internal/dit-interval.el](../modules/number/internal/dit-interval.md) | 模块说明 |
+| [number/internal/operation-bridges.el](../modules/number/internal/operation-bridges.md) | 模块说明 |
 | [number/internal/pi-bounds.el](../modules/number/internal/pi-bounds.md) | [PiRefinement](../modules/number/internal/pi-bounds.md#api-fdfc8e4fd28b8ecca985) |
 | [number/native-float.el](../modules/number/native-float.md) | [canRepresentExactly](../modules/number/native-float.md#api-4ba6311e8edff7e59788) |
 | [number/number.el](../modules/number/number.md) | [Number~type](../modules/number/number.md#api-3cc24d3ef702e8652fb4)、[Digital](../modules/number/number.md#api-93327261a4bbd3d43fa0) |
+| [number/overflow-mode.el](../modules/number/overflow-mode.md) | 模块说明 |
 | [number/pending-predicate.el](../modules/number/pending-predicate.md) | 模块说明 |
 | [number/ram-size.el](../modules/number/ram-size.md) | 模块说明 |
 | [number/rational-value-domain.el](../modules/number/rational-value-domain.md) | 模块说明 |
 | [number/representation-plan.el](../modules/number/representation-plan.md) | [TargetNumericInfo](../modules/number/representation-plan.md#api-f3fdb5b919ee53bf9917)、[DitIntWidthSpec](../modules/number/representation-plan.md#api-9685988b54e4cf00f3dc)、[pick_dit_int_digits](../modules/number/representation-plan.md#api-580d22583c585ff0b977)、[AffineQuotientBounds](../modules/number/representation-plan.md#api-2399f71681b8a9e78a87)、[AffineDitInt](../modules/number/representation-plan.md#api-4966060dff613be68be9)、[AffineDitIntCarrier](../modules/number/representation-plan.md#api-44423906369c42c56b94)、[BigInt](../modules/number/representation-plan.md#api-f5dc034daf8452b731a1)、[ExactRational](../modules/number/representation-plan.md#api-ca795d8781d6a04f515d)、[pick_dit_float_layout](../modules/number/representation-plan.md#api-9efd8b5fc36ffcfa502e)、[planNumber](../modules/number/representation-plan.md#api-bcdab8f62724e600492a) |
+| [number/rounding-mode.el](../modules/number/rounding-mode.md) | 模块说明 |
 | [number/working-float.el](../modules/number/working-float.md) | [WorkingFloat](../modules/number/working-float.md#api-c2c00a6f77d95afbdb5e) |
 | [number/wrapping-integer.el](../modules/number/wrapping-integer.md) | [WrappingInteger](../modules/number/wrapping-integer.md#api-7e1905617a66a765e2ab) |

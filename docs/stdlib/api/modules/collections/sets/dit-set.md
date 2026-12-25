@@ -62,7 +62,7 @@ console.stdout.writeLine(flags.toNumber())
 
 ## DitSet.rotateLeft {#api-4cc991b5ddecd4c72186}
 
-源码：`src/stdlib/collections/sets/dit-set.el:259` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/dit-set.el#L259)
+源码：`src/stdlib/collections/sets/dit-set.el:258` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/dit-set.el#L258)
 
 将数位序列循环左移指定位数；移出的高位绕回低位。
 
@@ -88,7 +88,7 @@ console.stdout.writeLine(flags.rotateLeft(1).toNumber())
 
 ## DitSet.rotateRight {#api-5e7bb9d8fb8dbd3d8cfa}
 
-源码：`src/stdlib/collections/sets/dit-set.el:269` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/dit-set.el#L269)
+源码：`src/stdlib/collections/sets/dit-set.el:268` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sets/dit-set.el#L268)
 
 将数位序列循环右移指定位数；移出的低位绕回高位。
 

@@ -12,7 +12,7 @@
 
 ## fields {#api-12d05f7b066d4b2d55ce}
 
-源码：`src/stdlib/formats/typed/fields.el:52` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/typed/fields.el#L52)
+源码：`src/stdlib/formats/typed/fields.el:49` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/typed/fields.el#L49)
 
 用字段表选择对象成员。字面量返回具名字段的记录规则，运行时表返回动态文档规则。
 

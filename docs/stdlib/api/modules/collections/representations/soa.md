@@ -17,8 +17,8 @@
 按完整字段槽拆分可重建的公开值记录。列视图只读，借出期间允许原位改值，禁止改变行数或移动列。
 
 ```el-signature
-@arrayLiteral @valueDomain(role: "literal_elements", storage: "isolated") @assign(mode: "shared")
-export class SoA<element: type> extends @shared Array<element: element>
+@arrayLiteral @valueDomain(subject: "indexed_sequence", storage: "isolated") @assign(mode: "shared")
+export class SoA<element: type> extends @shared MutableArray<element: element>, @shared ArrayViewSource
 ```
 
 ### 示例：读取同一列

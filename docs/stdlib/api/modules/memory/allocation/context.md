@@ -12,7 +12,7 @@
 
 ## AllocationResourceError {#api-e79d20438debb0dadfd1}
 
-源码：`src/stdlib/memory/allocation/context.el:29` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/context.el#L29)
+源码：`src/stdlib/memory/allocation/context.el:30` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/context.el#L30)
 
 创建资源、运行作用域或采集快照失败时使用的错误。
 
@@ -30,7 +30,7 @@ tracker.run(fn() { return 1 })
 
 ## with_allocation_owner {#api-8c691c298879362345cc}
 
-源码：`src/stdlib/memory/allocation/context.el:90` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/context.el#L90)
+源码：`src/stdlib/memory/allocation/context.el:94` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/memory/allocation/context.el#L94)
 
 借用 owner，在其原始分配绑定中执行 body 并返回结果；结束或异常时恢复调用前的绑定。owner 必须在调用期间保持有效。
 

@@ -28,31 +28,31 @@ let v = Vec3(3, 4, 5)
 let y = v.component(Axis3D.Y)
 ```
 
-## Vector {#api-e5da885a910dd186960a}
+## Vec {#api-1c8bad553693120a74a1}
 
 源码：`src/stdlib/geometry/vector.el:52` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/geometry/vector.el#L52)
 
-固定维度的有限空间向量类型工厂，支持任意非负整数维度及向量运算。
+固定维度的有限空间向量类型工厂，支持自定义元素类型、任意非负整数维度及向量运算。
 
 ```el-signature
-export fn Vector<dimensions: Digital>: type
+export fn Vec<element: type = Number, dimensions: Digital = 2>: type
 ```
 
 **返回类型**：[`type`](../../../../reference/language/types.md)
 
-**失败与异常**：维度无效或任一坐标不是有限值时抛出错误。
+**失败与异常**：维度无效或数值坐标不是有限值时抛出错误。
 
 ### 示例：使用示例
 
 ```el
-import { Vector, Vec3 } from "el:geometry/"
+import { Vec, Vec3 } from "el:geometry/"
 let vector = Vec3(1, 2, 3)
 let squaredLength = vector.dot(vector)
 ```
 
 ## Vec2 {#api-ebb869ad3c8ed19949dd}
 
-源码：`src/stdlib/geometry/vector.el:246` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/geometry/vector.el#L246)
+源码：`src/stdlib/geometry/vector.el:245` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/geometry/vector.el#L245)
 
 二维有限坐标向量。
 
@@ -65,13 +65,13 @@ export let Vec2: type
 ### 示例：创建沿第一轴的单位向量
 
 ```el
-import { Vec2 } from "el:geometry/vector.el"
+import { Vec2 } from "el:geometry/"
 let direction = Vec2(1, 0)
 ```
 
 ## Vec3 {#api-756b4edad6c182608a9a}
 
-源码：`src/stdlib/geometry/vector.el:254` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/geometry/vector.el#L254)
+源码：`src/stdlib/geometry/vector.el:253` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/geometry/vector.el#L253)
 
 三维有限坐标向量。
 
@@ -84,13 +84,13 @@ export let Vec3: type
 ### 示例：创建沿第一轴的单位向量
 
 ```el
-import { Vec3 } from "el:geometry/vector.el"
+import { Vec3 } from "el:geometry/"
 let direction = Vec3(1, 0, 0)
 ```
 
 ## Vec4 {#api-f1b19a24c88a6eba5edf}
 
-源码：`src/stdlib/geometry/vector.el:262` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/geometry/vector.el#L262)
+源码：`src/stdlib/geometry/vector.el:261` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/geometry/vector.el#L261)
 
 四维有限坐标向量。
 
@@ -103,6 +103,6 @@ export let Vec4: type
 ### 示例：创建沿第一轴的单位向量
 
 ```el
-import { Vec4 } from "el:geometry/vector.el"
+import { Vec4 } from "el:geometry/"
 let direction = Vec4(1, 0, 0, 0)
 ```

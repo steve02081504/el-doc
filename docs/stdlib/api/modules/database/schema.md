@@ -12,7 +12,7 @@
 
 ## numberType {#api-168a9f3fe6cac00dba75}
 
-源码：`src/stdlib/database/schema.el:179` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/schema.el#L179)
+源码：`src/stdlib/database/schema.el:177` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/schema.el#L177)
 
 返回表示 EL Number 的数据库类型描述。
 
@@ -30,7 +30,7 @@ let type = numberType()
 
 ## textType {#api-01c8b394aea64a8226e6}
 
-源码：`src/stdlib/database/schema.el:186` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/schema.el#L186)
+源码：`src/stdlib/database/schema.el:184` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/schema.el#L184)
 
 返回表示 EL Text 的数据库类型描述。
 
@@ -48,7 +48,7 @@ let type = textType()
 
 ## RelationSchema {#api-57d01fae14e24a88809b}
 
-源码：`src/stdlib/database/schema.el:290` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/schema.el#L290)
+源码：`src/stdlib/database/schema.el:288` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/schema.el#L288)
 
 给关系命名并按顺序保存列声明；同一个关系内不允许重名列。
 
@@ -67,7 +67,7 @@ console.stdout.writeLine(schema.count)
 
 ## Row {#api-d2ec9e367b039d960c62}
 
-源码：`src/stdlib/database/schema.el:432` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/schema.el#L432)
+源码：`src/stdlib/database/schema.el:430` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/schema.el#L430)
 
 保存符合关系模式的行值及每个字段是否存在的信息。
 
@@ -93,7 +93,7 @@ let row = Row(schema, @[1, "Ada"])
 
 ## defineColumn {#api-2830a663698fd3996750}
 
-源码：`src/stdlib/database/schema.el:528` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/schema.el#L528)
+源码：`src/stdlib/database/schema.el:526` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/schema.el#L526)
 
 原生 EL 类型和数据库类型描述共用相同的键与可空性参数。
 

@@ -39,7 +39,7 @@ console.stdout.writeLine(delay.totalSeconds)
 
 ## TimeDiff.fromSeconds {#api-62b95603923cea16866e}
 
-源码：`src/stdlib/time/diff.el:46` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/time/diff.el#L46)
+源码：`src/stdlib/time/diff.el:45` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/time/diff.el#L45)
 
 将运行期的秒数精确换算为固定时长；不足整纳秒时沿用构造函数的校验。
 
@@ -59,7 +59,7 @@ console.stdout.writeLine(delay.nanosecondPart)
 
 ## TimeDiff.fromMilliseconds {#api-3a85823603d7183d752e}
 
-源码：`src/stdlib/time/diff.el:54` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/time/diff.el#L54)
+源码：`src/stdlib/time/diff.el:53` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/time/diff.el#L53)
 
 将运行期的毫秒数精确换算为固定时长，要求结果是整纳秒。
 

@@ -65,7 +65,7 @@ let hexLetter = chars("abcdefABCDEF")
 构造匹配首尾字符标量值之间任一字符的模式，端点包含在内。
 
 ```el-signature
-export fn range(first: Text, last: Text): Pattern<output: Char>
+export fn range(first: Text where { it.count == 1 }, last: Text where { it.count == 1 }): Pattern<output: Char>
 ```
 
 **返回类型**：[`Pattern`](../../../types.md#api-bd89f1e74ac0a63ed21c)<output: [`Char`](../character.md#api-f77d02dfef333b10f57f)>
@@ -85,7 +85,7 @@ let lower = range("a", "z")
 
 ## sequence {#api-dd83ce8439cbe4fa0868}
 
-源码：`src/stdlib/text/patterns/combinators.el:83` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/combinators.el#L83)
+源码：`src/stdlib/text/patterns/combinators.el:82` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/combinators.el#L82)
 
 按顺序匹配多个文本片段或模式，并合并为一个文本结果。
 
@@ -108,7 +108,7 @@ let escapedQuote = sequence("\\", chars("\""))
 
 ## anyOf {#api-3876f251f8585cfa3c5a}
 
-源码：`src/stdlib/text/patterns/combinators.el:108` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/combinators.el#L108)
+源码：`src/stdlib/text/patterns/combinators.el:107` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/combinators.el#L107)
 
 从同一起点按顺序尝试候选模式，匹配第一个成功的候选。
 
@@ -133,7 +133,7 @@ let escape = anyOf(sequence("\\", chars("nrt")), sequence("\\", chars("\\\"")))
 
 ## many {#api-3805e29d6c725ee7c9c8}
 
-源码：`src/stdlib/text/patterns/combinators.el:139` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/combinators.el#L139)
+源码：`src/stdlib/text/patterns/combinators.el:138` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/combinators.el#L138)
 
 重复匹配一个文本或模式，并可指定最少与最多次数。
 
@@ -160,7 +160,7 @@ let spaces = many(chars(" "))
 
 ## exactly {#api-7007858c46655109f135}
 
-源码：`src/stdlib/text/patterns/combinators.el:150` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/combinators.el#L150)
+源码：`src/stdlib/text/patterns/combinators.el:149` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/combinators.el#L149)
 
 构造恰好重复指定次数的模式。
 
@@ -183,7 +183,7 @@ let fourDigits = exactly(4, range("0", "9"))
 
 ## optional {#api-55180568f6c1181ab847}
 
-源码：`src/stdlib/text/patterns/combinators.el:160` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/combinators.el#L160)
+源码：`src/stdlib/text/patterns/combinators.el:159` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/patterns/combinators.el#L159)
 
 将模式设为可选，匹配零次或一次。
 

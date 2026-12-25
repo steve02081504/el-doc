@@ -51,7 +51,7 @@ if (hint isnot nil_t) console.stdout.writeLine(hint.exact)
 
 ## SequenceCursor {#api-5b9aab7f52115e710d71}
 
-源码：`src/stdlib/collections/sequences/demand.el:223` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sequences/demand.el#L223)
+源码：`src/stdlib/collections/sequences/demand.el:220` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sequences/demand.el#L220)
 
 逐项推进的共享游标，拥有拉取和清理回调。类型别名的元素类型为 any；用迭代步骤的 done 区分元素和结束。
 
@@ -73,7 +73,7 @@ console.stdout.writeLine(last.done)
 
 ## Sequence.findEntry {#api-70b5cf86e06d4a0287bc}
 
-源码：`src/stdlib/collections/sequences/demand.el:245` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sequences/demand.el#L245)
+源码：`src/stdlib/collections/sequences/demand.el:242` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sequences/demand.el#L242)
 
 按迭代顺序查找首个满足谓词的元素。谓词接收元素，命中时返回包含零基下标和值的条目，即使值为 nil。未命中时返回 nil。
 
@@ -95,7 +95,7 @@ if (hit isnot nil_t) console.stdout.writeLine(hit.index, ": ", hit.value)
 
 ## Sequence.findLastEntry {#api-a498b0d618ecac911ad4}
 
-源码：`src/stdlib/collections/sequences/demand.el:253` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sequences/demand.el#L253)
+源码：`src/stdlib/collections/sequences/demand.el:250` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sequences/demand.el#L250)
 
 按迭代顺序消费至结束，返回末个满足谓词的元素的零基下标和值，即使值为 nil。未命中时返回 nil。
 
@@ -117,7 +117,7 @@ if (last isnot nil_t) console.stdout.writeLine(last.index, ": ", last.value)
 
 ## Sequence.consume {#api-45dc347b6a31d11d535a}
 
-源码：`src/stdlib/collections/sequences/demand.el:269` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sequences/demand.el#L269)
+源码：`src/stdlib/collections/sequences/demand.el:266` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sequences/demand.el#L266)
 
 完整迭代并丢弃所有元素，以触发序列中的按需计算与清理。
 
@@ -134,7 +134,7 @@ numbers.consume()
 
 ## Sequence.drop {#api-20db4321c06f72ac55a5}
 
-源码：`src/stdlib/collections/sequences/demand.el:304` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sequences/demand.el#L304)
+源码：`src/stdlib/collections/sequences/demand.el:301` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sequences/demand.el#L301)
 
 返回跳过前 count 个元素后的惰性序列。
 
@@ -158,7 +158,7 @@ console.stdout.writeLine(lazy @[1, 2, 3].drop(2).collect().join(", "))
 
 ## Sequence.take {#api-b415cd6c8b485fb55cfc}
 
-源码：`src/stdlib/collections/sequences/demand.el:315` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sequences/demand.el#L315)
+源码：`src/stdlib/collections/sequences/demand.el:312` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sequences/demand.el#L312)
 
 返回最多取前 count 个元素的惰性序列；后续元素不会被求值。
 
@@ -182,7 +182,7 @@ console.stdout.writeLine(lazy @[1, 2, 3].take(2).collect().join(", "))
 
 ## Sequence.slice {#api-1a13690071622bccebd0}
 
-源码：`src/stdlib/collections/sequences/demand.el:326` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sequences/demand.el#L326)
+源码：`src/stdlib/collections/sequences/demand.el:323` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sequences/demand.el#L323)
 
 按半开或闭合的非负整数下标区间惰性取值，最多读取到来源末尾。反向区间返回空序列。
 
@@ -206,7 +206,7 @@ console.stdout.writeLine(lazy @[1, 2, 3, 4].slice(1..3).collect().join(", "))
 
 ## Sequence.map {#api-a9dd3fbd45fbdbc235ae}
 
-源码：`src/stdlib/collections/sequences/demand.el:346` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sequences/demand.el#L346)
+源码：`src/stdlib/collections/sequences/demand.el:343` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sequences/demand.el#L343)
 
 按需对每个元素应用转换函数，返回新的惰性序列。
 
@@ -226,7 +226,7 @@ console.stdout.writeLine(lazy @[1, 2].map(value => value * 2).collect().join(", 
 
 ## Sequence.filter {#api-779750da0080921fdd71}
 
-源码：`src/stdlib/collections/sequences/demand.el:364` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sequences/demand.el#L364)
+源码：`src/stdlib/collections/sequences/demand.el:361` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sequences/demand.el#L361)
 
 按需保留谓词为真的元素。
 
@@ -250,7 +250,7 @@ console.stdout.writeLine(lazy @[-1, 2, 3].filter(value => value > 0).collect().j
 
 ## Sequence.collect {#api-12bd7b94b2871a2ffb6c}
 
-源码：`src/stdlib/collections/sequences/demand.el:386` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sequences/demand.el#L386)
+源码：`src/stdlib/collections/sequences/demand.el:383` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sequences/demand.el#L383)
 
 迭代至序列结束，并将产生的元素收集到数组。
 
@@ -273,7 +273,7 @@ console.stdout.writeLine(values.count)
 
 ## Sequence.reduce {#api-360f4e25fe583cbb6e9b}
 
-源码：`src/stdlib/collections/sequences/demand.el:393` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sequences/demand.el#L393)
+源码：`src/stdlib/collections/sequences/demand.el:390` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sequences/demand.el#L390)
 
 从 initial 开始，按迭代顺序调用 reducer(累计值, 元素)。空序列返回 initial。
 
@@ -290,7 +290,7 @@ console.stdout.writeLine(samples.reduce(0, (total, item) => total + item))
 
 ## Sequence.sum {#api-f18006015ef6f920209d}
 
-源码：`src/stdlib/collections/sequences/demand.el:401` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sequences/demand.el#L401)
+源码：`src/stdlib/collections/sequences/demand.el:398` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sequences/demand.el#L398)
 
 按序累加所有元素，初始累加值由调用方指定。
 
@@ -310,7 +310,7 @@ console.stdout.writeLine(lazy @[1, 2, 3].sum(0))
 
 ## Sequence {#api-f1b57111a81f88477e0f}
 
-源码：`src/stdlib/collections/sequences/demand.el:412` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sequences/demand.el#L412)
+源码：`src/stdlib/collections/sequences/demand.el:409` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sequences/demand.el#L409)
 
 表示可重新打开迭代器的惰性元素序列；每次迭代按需计算元素。
 

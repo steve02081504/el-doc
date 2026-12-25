@@ -84,14 +84,14 @@ console.stdout.writeLine(message)            // 提醒：周五归还《昆虫�
 let greeting = '你好'
 
 console.stdout.writeLine(greeting.count)          // 2，两个 Unicode 标量
-console.stdout.writeLine(greeting.byte_count)     // 6，UTF-8 字节数
+console.stdout.writeLine(greeting.dyteCount)      // 6，二进制 8-bit 目标下的 UTF-8 字节数
 console.stdout.writeLine(greeting.slice(0..1))     // 你
 ```
 
-`0..1` 是左闭右开的区间，所以这段切片只复制下标 0 的标量。
+`0..1` 是左闭右开的区间，所以这段切片只取下标 0 的标量（O(1) 共享不可变存储）。
 
 ??? question "先猜：`'你好'.count` 是 2 还是 6？"
-    `2`。`count` 数的是 Unicode 标量，`'你好'` 有两个；按字节数才是 `6`。网络协议、文件偏移、缓冲区这类按字节算的场合，用 `byte_count`，不要用 `count`。
+    `2`。`count` 数的是 Unicode 标量，`'你好'` 有两个；按目标地址单元计（二进制 8-bit 目标下即 UTF-8 字节数）才是 `6`。网络协议、文件偏移、缓冲区这类按地址单元算的场合，用 `dyteCount`，不要用 `count`。
 
 不要混淆 `Text` 与 `Char`：
 

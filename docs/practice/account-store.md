@@ -8,16 +8,17 @@
 
 ## 先在本地验证密码派生和数据库重开
 
-在空目录保存 `account-store.el`，运行 `el run account-store.el`。下面的完整程序只使用教学口令，首次运行创建账户，再关闭数据库并重新打开验证。再次练习时另选空目录，以免重复创建同一张表。这里用 `pbkdf2_sha256`（迭代数 1000）仅作兼容外部协议的快速夹具；实际 EL 生产口令存储优先使用 `el:cryptography/` 提供的 `hashPassword` / `verifyPassword` 与进制原生 `Hash` / `Hkdf`。
+在空目录保存 `account-store.el`，运行 `el run account-store.el`。下面的完整程序只使用教学口令，首次运行创建账户，再关闭数据库并重新打开验证。再次练习时另选空目录，以免重复创建同一张表。这里用 `Pbkdf2<>`（迭代数 1000）作口令派生示例；实际 EL 生产口令存储优先使用 `el:cryptography/` 提供的 `hashPassword` / `verifyPassword` 与进制原生 `Hash` / `Hkdf`。
 
 ```el
-import { Path, make_directories } from "el:operating-system/paths/"
+import { Path, makeNativeDirectories } from "el:operating-system/paths/"
 import { EngineOptions, openDatabase, ColumnDefinition, TableDefinition, Row } from "el:database/"
-import { secure_random_bytes, pbkdf2_sha256, constant_time_equal } from "el:cryptography/"
+import { randomUnits, Pbkdf2, constantTimeEqual } from "el:cryptography/"
 import { encodeUtf8 } from "el:text/encoding/utf8.el"
 import { hex_of, hex_bytes } from "el:text/encoding/hex.el"
 
-let path = make_directories(Path("accounts-demo"))
+let Kdf = Pbkdf2<>
+let path = makeNativeDirectories(Path("accounts-demo"))
 let options = EngineOptions(@{node: "account-demo"})
 let first = openDatabase(path, options)
 try {
@@ -27,9 +28,9 @@ try {
 		ColumnDefinition("iterations", Number),
 		ColumnDefinition("derived", Text)
 	], @["name"]))
-	let salt = secure_random_bytes(16)
+	let salt = randomUnits(16)
 	let iterations = 1000
-	let derived = pbkdf2_sha256(encodeUtf8("practice-only"), salt, iterations, 32)
+	let derived = Kdf.derive(encodeUtf8("practice-only"), salt, iterations, 32)
 	let receipt = users.put(@["demo", hex_of(salt), iterations, hex_of(derived)])
 	if (!receipt.confirmed()) throw "注册提交没有确认"
 } finally {
@@ -45,10 +46,10 @@ try {
 	let salt = hex_bytes(Text(account.value(users.schema.findColumn("salt"))))
 	let iterations = Number(account.value(users.schema.findColumn("iterations")))
 	let expected = hex_bytes(Text(account.value(users.schema.findColumn("derived"))))
-	let actual = pbkdf2_sha256(encodeUtf8("practice-only"), salt, iterations, expected.count)
-	let wrong = pbkdf2_sha256(encodeUtf8("incorrect"), salt, iterations, expected.count)
-	if (!constant_time_equal(actual, expected)) throw "正确口令应通过"
-	if (constant_time_equal(wrong, expected)) throw "错误口令应拒绝"
+	let actual = Kdf.derive(encodeUtf8("practice-only"), salt, iterations, expected.count)
+	let wrong = Kdf.derive(encodeUtf8("incorrect"), salt, iterations, expected.count)
+	if (!constantTimeEqual(actual, expected)) throw "正确口令应通过"
+	if (constantTimeEqual(wrong, expected)) throw "错误口令应拒绝"
 	console.stdout.writeLine("重开后正确口令通过，错误口令拒绝")
 } finally {
 	reopened.close()

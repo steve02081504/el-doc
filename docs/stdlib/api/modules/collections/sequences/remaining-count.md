@@ -12,7 +12,7 @@
 
 ## RemainingCountHint {#api-c44d294d4afb4c41d7c7}
 
-源码：`src/stdlib/collections/sequences/remaining-count.el:28` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sequences/remaining-count.el#L28)
+源码：`src/stdlib/collections/sequences/remaining-count.el:22` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/sequences/remaining-count.el#L22)
 
 描述迭代器剩余的元素数。lower 是非负下界，upper 是可选上界；相等时为精确值。
 整个提示为 nil 表示未提供信息。提示只用于规划，实际读取仍以迭代结果为准。

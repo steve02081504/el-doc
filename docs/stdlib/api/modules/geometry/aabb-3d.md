@@ -32,7 +32,7 @@
 三维轴对齐包围盒，要求每个坐标轴上 `min <= max`。
 
 ```el-signature
-export @assign(mode: "copy") @readonly(fields: t) class Aabb3D
+export @assign(mode: "copy") class Aabb3D
 ```
 
 **失败与异常**：任一坐标轴满足 `min > max` 时抛出 `RangeError`。
@@ -287,7 +287,7 @@ console.stdout.writeLine(box.squaredDistanceToPoint(Vec3(4, 1, 1)))
 `maxDistance` 为 `nil` 时不设距离上限；射线起点位于包围盒内时返回 `0`。
 
 ```el-signature
-fn rayHitDistance(origin: Vec3, direction: Vec3, maxDistance: Number | nil_t = nil): Number | nil_t
+fn rayHitDistance(origin: Vec3, direction: Vec3, maxDistance: (Number where { it.finite() & it >= 0 }) | nil_t = nil): Number | nil_t
 ```
 
 **返回类型**：[`Number`](../number/number.md#api-3cc24d3ef702e8652fb4) | [`nil_t`](../language/values.md#api-86357ad50ef0535f6333)

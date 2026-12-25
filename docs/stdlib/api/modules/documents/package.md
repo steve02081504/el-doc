@@ -12,12 +12,12 @@
 
 ## decodeOfficeDigitRecord {#api-180d0837a3adbd640394}
 
-源码：`src/stdlib/documents/package.el:261` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/documents/package.el#L261)
+源码：`src/stdlib/documents/package.el:262` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/documents/package.el#L262)
 
 读取使用目标或指定基数的 Office 包。
 
 ```el-signature
-export fn decodeOfficeDigitRecord(data: Buffer | BufferSlice | Number[], radix: Number | nil_t = nil): OfficePackage
+export fn decodeOfficeDigitRecord(data: Buffer | BufferSlice, radix: Number | nil_t = nil): OfficePackage
 ```
 
 **返回类型**：[`OfficePackage`](../../types.md#api-7fca6822013b6b181832)
@@ -33,12 +33,12 @@ let package = decodeOfficeDigitRecord(readBytes(resolvePath("notes.record")))
 
 ## decodeOffice {#api-883cff65608e857e1b28}
 
-源码：`src/stdlib/documents/package.el:273` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/documents/package.el#L273)
+源码：`src/stdlib/documents/package.el:274` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/documents/package.el#L274)
 
 显式读取按固定 PK ZIP 协议编码的 OOXML 或 OpenDocument 包。
 
 ```el-signature
-export fn decodeOffice(data: Buffer | BufferSlice | Number[]): OfficePackage
+export fn decodeOffice(data: Buffer | BufferSlice): OfficePackage
 ```
 
 **返回类型**：[`OfficePackage`](../../types.md#api-7fca6822013b6b181832)

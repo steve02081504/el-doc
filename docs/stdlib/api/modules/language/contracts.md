@@ -30,7 +30,7 @@ class Point { let x: Number = 0 }
 
 ## sync {#api-dedb92c7de9674b67da2}
 
-源码：`src/stdlib/language/contracts.el:31` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/language/contracts.el#L31)
+源码：`src/stdlib/language/contracts.el:29` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/language/contracts.el#L29)
 
 声明可调用值的同步合同；这是编译器识别的属性声明。
 
@@ -47,7 +47,7 @@ import { sync } from "el:language/contracts.el"
 
 ## logicalModel {#api-4c08eae56d43b160f0d7}
 
-源码：`src/stdlib/language/contracts.el:104` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/language/contracts.el#L104)
+源码：`src/stdlib/language/contracts.el:98` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/language/contracts.el#L98)
 
 声明类型的受检数学逻辑模型投影（K 层）；这是编译器识别的属性声明。
 
@@ -63,7 +63,7 @@ import { logicalModel } from "el:language/contracts.el"
 
 ## factRule {#api-d136c89442b06c3d5b68}
 
-源码：`src/stdlib/language/contracts.el:112` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/language/contracts.el#L112)
+源码：`src/stdlib/language/contracts.el:106` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/language/contracts.el#L106)
 
 用 .Logical、.Bridged 或 .Runtime 声明事实推导规则所属的层。
 
@@ -81,7 +81,7 @@ let runtimeLayer: FactLayer = .Runtime
 
 ## representationPlan {#api-4e8a2d44e4b509166166}
 
-源码：`src/stdlib/language/contracts.el:119` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/language/contracts.el#L119)
+源码：`src/stdlib/language/contracts.el:113` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/language/contracts.el#L113)
 
 登记类型的库级表示规划提供者（KHAZ 固定协议）；这是编译器识别的属性声明。
 

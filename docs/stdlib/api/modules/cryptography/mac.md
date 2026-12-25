@@ -8,11 +8,11 @@
 
 源码：`src/stdlib/cryptography/mac.el:1` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/cryptography/mac.el#L1)
 
-提供完全跟随目标基数与 `Buffer` 的 `Hmac`、`Hkdf`、`Aead`、`constantTimeEqual`、`zeroize` 与 `randomUnits`。
+提供完全跟随目标基数与 `Buffer` 的 `Hmac`、`Hkdf`、`Aead`、`constantTimeEqual`、`zeroize`、`randomUnits` 与 `randomHex`。
 
 ## constantTimeEqual {#api-3b8b03c1abcce7510d4e}
 
-源码：`src/stdlib/cryptography/mac.el:51` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/cryptography/mac.el#L51)
+源码：`src/stdlib/cryptography/mac.el:30` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/cryptography/mac.el#L30)
 
 在恒定时间内比较两个 `Buffer` / `BufferSlice`，使用 EIR `dit.sub.mod` / `dit.max`，不假设 8-bit。
 
@@ -32,7 +32,7 @@ let equal = constantTimeEqual(Buffer.from(@[1, 2, 3]), Buffer.from(@[1, 2, 3]))
 
 ## zeroize {#api-1eddf13bb108446ac850}
 
-源码：`src/stdlib/cryptography/mac.el:69` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/cryptography/mac.el#L69)
+源码：`src/stdlib/cryptography/mac.el:48` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/cryptography/mac.el#L48)
 
 原地清零 `Buffer` 的所有目标存储单元。
 
@@ -51,7 +51,7 @@ zeroize(secret)
 
 ## randomUnits {#api-0682d90c75043476b5a8}
 
-源码：`src/stdlib/cryptography/mac.el:82` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/cryptography/mac.el#L82)
+源码：`src/stdlib/cryptography/mac.el:61` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/cryptography/mac.el#L61)
 
 从操作系统密码学熵源生成指定数量的目标存储单元（Dyte）`Buffer`。
 
@@ -68,11 +68,30 @@ import { randomUnits } from "el:cryptography/mac.el"
 let nonce = randomUnits(16)
 ```
 
+## randomHex {#api-cab181987de50bae85bf}
+
+源码：`src/stdlib/cryptography/mac.el:90` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/cryptography/mac.el#L90)
+
+从操作系统密码学熵源生成指定数量的目标存储单元并编码为小写十六进制文本。
+
+```el-signature
+export fn randomHex(count: Number): Text
+```
+
+**返回类型**：[`Text`](../text/text.md#api-6116e54b075df026a90a)
+
+### 示例：生成随机令牌文本
+
+```el
+import { randomHex } from "el:cryptography/mac.el"
+let token = randomHex(16)
+```
+
 ## Hmac {#api-cc7671deab309340aaa9}
 
-源码：`src/stdlib/cryptography/mac.el:116` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/cryptography/mac.el#L116)
+源码：`src/stdlib/cryptography/mac.el:107` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/cryptography/mac.el#L107)
 
-泛型基数原生 HMAC，默认绑定 `Hash<exponent: 8>`。
+泛型基数原生 HMAC，默认绑定 `Hash<exponent: 8>`；传入外部哈希内核（如 `Sha256`、`Sha1`）时在二进制目标上严格符合 RFC 2104。
 
 ```el-signature
 export @pure fn Hmac<hashType: type = DefaultHash>: type
@@ -94,9 +113,9 @@ let ok = Mac.verify(key, msg, tag)
 
 ## Hkdf {#api-5ad659e3174f4bffbf15}
 
-源码：`src/stdlib/cryptography/mac.el:189` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/cryptography/mac.el#L189)
+源码：`src/stdlib/cryptography/mac.el:207` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/cryptography/mac.el#L207)
 
-泛型基数原生 HKDF，默认绑定 `Hash<exponent: 8>`。
+泛型基数原生 HKDF，默认绑定 `Hash<exponent: 8>`；传入 `Sha256` 时在二进制目标上严格符合 RFC 5869。
 
 ```el-signature
 export @pure fn Hkdf<hashType: type = DefaultHash>: type
@@ -115,9 +134,9 @@ let derived = Kdf.derive(Buffer.from(@[1, 2]), Buffer.from(@[3, 4]), Buffer.from
 
 ## Aead {#api-9c5cf4f81da568f0bba5}
 
-源码：`src/stdlib/cryptography/mac.el:243` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/cryptography/mac.el#L243)
+源码：`src/stdlib/cryptography/mac.el:285` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/cryptography/mac.el#L285)
 
-基数原生认证加密（基于 `Hash<exponent>` 的流加密 + 认证标签，密钥与标签宽度随 `R^exponent` 缩放）。
+基数原生认证加密（从主密钥域分离出独立加密子密钥与认证子密钥，密钥与标签宽度随 `R^exponent` 缩放）。
 
 ```el-signature
 export @pure fn Aead<exponent: Number = 8>: type

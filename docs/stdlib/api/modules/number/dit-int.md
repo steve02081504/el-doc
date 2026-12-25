@@ -18,7 +18,7 @@
 无符号域为 `[0, R^N-1]`；有符号域为 `[-floor(R^N/2), ceil(R^N/2)-1]`，负值以不小于 `ceil(R^N/2)` 的模余数保存。
 
 ```el-signature
-export fn DitInt<digits = 0, signed: Bool = f, epsilon = nil, overflow = "ub">: type
+export fn DitInt<digits = 0, signed: Bool = f, epsilon = nil, overflow: OverflowMode = .Undefined>: type
 ```
 
 **返回类型**：[`type`](../../../../reference/language/types.md)
@@ -29,13 +29,13 @@ export fn DitInt<digits = 0, signed: Bool = f, epsilon = nil, overflow = "ub">: 
 
 **参数**：epsilon 可选的绝对精度合同，nil 或有限非负精确数值。
 
-**参数**：overflow 运算结果越界策略：ub 或 error。
+**参数**：overflow 运算结果越界策略：OverflowMode.Undefined 或 OverflowMode.Error。
 
 **返回值**：可实例化的固定数位整数类型。
 
 ### 示例：创建四位无符号目标数位整数
 
 ```el
-let U4 = DitInt<digits: 4, overflow: "error">
+let U4 = DitInt<digits: 4, overflow: .Error>
 console.stdout.writeLine(U4(14) + 1)
 ```

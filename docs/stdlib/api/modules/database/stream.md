@@ -64,7 +64,7 @@ try {
 
 ## arrayStream {#api-ce00591719b25ff32c7a}
 
-源码：`src/stdlib/database/stream.el:515` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/stream.el#L515)
+源码：`src/stdlib/database/stream.el:507` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/stream.el#L507)
 
 将已物化的行按给定批大小交给拉取式行流。
 

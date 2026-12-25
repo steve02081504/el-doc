@@ -148,7 +148,7 @@ let video = readStandardMkv(path)
 
 ## writeStandardMkv {#api-1f007e0a2b1a9362f7b3}
 
-源码：`src/stdlib/multimedia/video/matroska.el:752` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/matroska.el#L752)
+源码：`src/stdlib/multimedia/video/matroska.el:753` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/matroska.el#L753)
 
 将视频帧与可选音频编码并写入标准 Matroska（.mkv）文件。
 
@@ -166,7 +166,7 @@ writeStandardMkv(path, mode, frames)
 
 ## MatroskaWriter {#api-10e50ae0e1c296aa3e93}
 
-源码：`src/stdlib/multimedia/video/matroska.el:768` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/matroska.el#L768)
+源码：`src/stdlib/multimedia/video/matroska.el:769` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/video/matroska.el#L769)
 
 增量流式写入标准 Matroska v4（.mkv）文件，支持 V_MJPEG 视频和可选 A_PCM/INT/LIT 音轨；关闭时写出 Cues 并回填 Segment 大小与时长。
 

@@ -6,7 +6,7 @@
 
 ## 私有随机文件 {#api-1ad8ac08477cf0b9ea79}
 
-源码：`src/stdlib/filesystem/random-file.el:2` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/random-file.el#L2)
+源码：`src/stdlib/filesystem/random-file.el:1` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/random-file.el#L1)
 
 提供私有文件所有者与可用于格式读写的隔离文件系统上下文。
 
@@ -17,7 +17,7 @@
 创建私有随机文件及其逻辑文件系统上下文。该上下文中的 data 位置由此对象独占。
 
 ```el-signature
-export @assign(mode: "shared") class PrivateRandomFileSystem
+export @assign(mode: "shared") class PrivateRandomFileSystem extends FileSystemProvider
 ```
 
 **参数**：parent 可选的原生临时文件父级逻辑位置。

@@ -80,7 +80,7 @@ let tags = formats.JSON.of(arrayOf(Text))
 
 ## BoundFormat.into {#api-3a79192ed4507a8e5b78}
 
-源码：`src/stdlib/formats/typed/format.el:142` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/typed/format.el#L142)
+源码：`src/stdlib/formats/typed/format.el:141` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/formats/typed/format.el#L141)
 
 把绑定结果交给显式工厂。只做布尔校验时不会调用工厂。
 

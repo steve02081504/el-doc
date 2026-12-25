@@ -22,7 +22,7 @@
 带量纲、比例和符号的线性单位。比例必须为有限正数。
 
 ```el-signature
-export @assign(mode: "copy") @readonly(fields: t) class Unit
+export @assign(mode: "copy") class Unit
 ```
 
 ### 示例：使用示例
@@ -55,7 +55,7 @@ let length = 125centimetre
 
 ## Quantity.inUnit {#api-2750ca6f68ab784c1945}
 
-源码：`src/stdlib/units/core.el:368` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/core.el#L368)
+源码：`src/stdlib/units/core.el:365` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/core.el#L365)
 
 返回以指定同量纲单位表示的量。
 
@@ -78,7 +78,7 @@ let converted = length.inUnit(metre)
 
 ## Quantity.standardText {#api-4ac6cde63fa13cc83ff3}
 
-源码：`src/stdlib/units/core.el:428` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/core.el#L428)
+源码：`src/stdlib/units/core.el:425` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/units/core.el#L425)
 
 以基准单位显示中心和误差界，也可显式选择输出单位。
 

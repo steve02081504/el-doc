@@ -29,9 +29,45 @@ import { dyadicGridHeight } from "el:mathematics/geometry/tensors/dyadic.el"
 let height = dyadicGridHeight(Number(3) / 8)
 ```
 
+## isDyadic {#api-caefd7e7f801607a5e57}
+
+源码：`src/stdlib/mathematics/geometry/tensors/dyadic.el:35` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/dyadic.el#L35)
+
+判断数值是否为分母为二的幂的二进有理数。
+
+```el-signature
+export fn isDyadic(value: Number): Bool
+```
+
+**返回类型**：[`Bool`](../../../language/values.md#api-3f0af31783849ef30c6e)
+
+### 示例：判断分数是否为二进有理数
+
+```el
+import { isDyadic } from "el:mathematics/geometry/tensors/dyadic.el"
+let ok = isDyadic(Number(3) / 8)
+```
+
+## ModularSplit {#api-1d3f26c5c2f0d916ecad}
+
+源码：`src/stdlib/mathematics/geometry/tensors/dyadic.el:43` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/dyadic.el#L43)
+
+残差分解为高位整倍数部分 high 与低位残差部分 low 的结果对。
+
+```el-signature
+export @assign(mode: "copy") class ModularSplit
+```
+
+### 示例：构造高位与低位残差对
+
+```el
+import { ModularSplit } from "el:mathematics/geometry/tensors/dyadic.el"
+let split = ModularSplit(8, Number(1) / 8)
+```
+
 ## DyadicScale {#api-baabd9ea4f97505e670d}
 
-源码：`src/stdlib/mathematics/geometry/tensors/dyadic.el:49` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/dyadic.el#L49)
+源码：`src/stdlib/mathematics/geometry/tensors/dyadic.el:61` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/dyadic.el#L61)
 
 在同一精度上复用网格、模数与低位容差。精度必须为非负整数。
 
@@ -49,7 +85,7 @@ let parts = scale.split(Number(1) / 9)
 
 ## withinDyadicGrowth {#api-2656464e85b7358a6286}
 
-源码：`src/stdlib/mathematics/geometry/tensors/dyadic.el:135` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/dyadic.el#L135)
+源码：`src/stdlib/mathematics/geometry/tensors/dyadic.el:147` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/dyadic.el#L147)
 
 对两个非负整数和正有理数 rate，精确判定 target ≤ source × 2^rate。无需构造以分母为指数的巨整数。
 
@@ -68,7 +104,7 @@ let allowed = withinDyadicGrowth(4, 2, 1)
 
 ## withinTensorCopyBudget {#api-1b6a5a94cf7bd3ed02f7}
 
-源码：`src/stdlib/mathematics/geometry/tensors/dyadic.el:156` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/dyadic.el#L156)
+源码：`src/stdlib/mathematics/geometry/tensors/dyadic.el:168` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/mathematics/geometry/tensors/dyadic.el#L168)
 
 精确判定 copies ≤ 2^(epsilon × power)。
 

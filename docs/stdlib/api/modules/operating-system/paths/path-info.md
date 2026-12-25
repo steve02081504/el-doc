@@ -23,7 +23,7 @@ export enum PathKind
 ### 示例：区分当前工作目录的路径类型
 
 ```el
-import { current_directory, path_info, PathKind } from "el:operating-system/paths/index.el"
-let info = path_info(current_directory())
+import { nativeCurrentDirectory, pathInfo, PathKind } from "el:operating-system/paths/index.el"
+let info = pathInfo(nativeCurrentDirectory())
 if (info isnot nil_t) console.stdout.writeLine(info.kind == PathKind.Directory)
 ```

@@ -12,7 +12,7 @@
 
 ## HttpUpload {#api-497c9f7fc88d85bd304e}
 
-源码：`src/stdlib/network/http/upload.el:29` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/upload.el#L29)
+源码：`src/stdlib/network/http/upload.el:30` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/upload.el#L30)
 
 一次使用的上传正文。提供字节长度时发送 Content-Length，否则发送分块传输。
 读取函数在请求调用者的任务中执行，输出不得超过请求大小。空数组表示正文结束。

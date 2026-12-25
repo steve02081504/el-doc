@@ -6,5 +6,6 @@
 
 | 模块 | 接口 |
 | --- | --- |
-| [schema/codec.el](../modules/schema/codec.md) | [FieldError](../modules/schema/codec.md#api-8c199ac7c6cc0bd40d3d) |
+| [schema/codec.el](../modules/schema/codec.md) | 模块说明 |
+| [schema/errors.el](../modules/schema/errors.md) | [SchemaError](../modules/schema/errors.md#api-0abf09047219779372f0)、[FieldError](../modules/schema/errors.md#api-ec28aa55f15469732448) |
 | [schema/schema.el](../modules/schema/schema.md) | 模块说明 |

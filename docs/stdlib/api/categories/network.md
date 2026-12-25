@@ -24,6 +24,7 @@
 | [network/evil/dag-journal.el](../modules/network/evil/dag-journal.md) | 模块说明 |
 | [network/evil/dag-store.el](../modules/network/evil/dag-store.md) | 模块说明 |
 | [network/evil/dag.el](../modules/network/evil/dag.md) | 模块说明 |
+| [network/evil/device-export.el](../modules/network/evil/device-export.md) | 模块说明 |
 | [network/evil/discovery.el](../modules/network/evil/discovery.md) | 模块说明 |
 | [network/evil/evfs-content.el](../modules/network/evil/evfs-content.md) | 模块说明 |
 | [network/evil/evfs-gc.el](../modules/network/evil/evfs-gc.md) | [mapEvilEvfsGarbage](../modules/network/evil/evfs-gc.md#api-8c4ae952e008ee93346c)、[reclaimEvilEvfsGarbage](../modules/network/evil/evfs-gc.md#api-e12af37302643c4d5cfa) |
@@ -70,6 +71,7 @@
 | [network/evil/project-tree.el](../modules/network/evil/project-tree.md) | 模块说明 |
 | [network/evil/project.el](../modules/network/evil/project.md) | 模块说明 |
 | [network/evil/protected-link.el](../modules/network/evil/protected-link.md) | 模块说明 |
+| [network/evil/provider.el](../modules/network/evil/provider.md) | 模块说明 |
 | [network/evil/service.el](../modules/network/evil/service.md) | 模块说明 |
 | [network/evil/tls-rpc.el](../modules/network/evil/tls-rpc.md) | 模块说明 |
 | [network/evil/trust-storage.el](../modules/network/evil/trust-storage.md) | 模块说明 |

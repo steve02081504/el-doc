@@ -122,7 +122,7 @@ let ansi = console.stdin.supportsAnsi
 ### 示例：使用示例
 
 ```el
-import { decimal } from "el:parsing/tokens.el"
+import { decimal } from "el:text/parsing/tokens.el"
 let value = console.stdin.readAs(decimal(Number where { it >= 0 & it <= 100 }))
 ```
 
@@ -394,7 +394,7 @@ console.stdout.writeLine("count: ", 3)
 ### 示例：写出字节缓冲
 
 ```el
-import { Buffer } from "el:formats/"
+import { Buffer } from "el:streams/buffer.el"
 console.stdout.writeBytes(Buffer.from(@[72, 105]))
 ```
 

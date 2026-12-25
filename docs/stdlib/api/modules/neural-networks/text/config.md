@@ -17,7 +17,7 @@
 描述因果解码器的词表、层宽、注意力、前馈网络、位置编码和参数布局选项。构造时检查尺寸、头数关系、支持的枚举值及数值参数；`keyValueHeads: 0` 表示使用与 `heads` 相同的头数。
 
 ```el-signature
-export @assign(mode: "copy") @readonly(fields: t) class DecoderConfig
+export @assign(mode: "copy") class DecoderConfig
 ```
 
 **参数**：vocabulary 词表大小，默认 259（特殊令牌与字节令牌所需的最小词表）。

@@ -12,7 +12,7 @@ WAV 默认采用目标数位编码。固定 RIFF/WAVE 入口读入整数 PCM 与
 
 ## RiffWavWriter {#api-bea3f561ed00bf54407d}
 
-源码：`src/stdlib/multimedia/audio/wav.el:40` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/audio/wav.el#L40)
+源码：`src/stdlib/multimedia/audio/wav.el:42` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/audio/wav.el#L42)
 
 以增量方式写入经典 RIFF/WAVE PCM16 文件；追加失败后写入器不可继续使用。
 
@@ -36,7 +36,7 @@ writer.close()
 
 ## writeRiffWav {#api-fac4d1614d4af2124793}
 
-源码：`src/stdlib/multimedia/audio/wav.el:86` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/audio/wav.el#L86)
+源码：`src/stdlib/multimedia/audio/wav.el:88` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/audio/wav.el#L88)
 
 将一段 PCM 音频写入 WAV 文件。
 
@@ -58,7 +58,7 @@ writeRiffWav(Path("tone.wav"), audio)
 
 ## encodeRiffWav {#api-f503b0e0b37e373e0ae0}
 
-源码：`src/stdlib/multimedia/audio/wav.el:100` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/audio/wav.el#L100)
+源码：`src/stdlib/multimedia/audio/wav.el:102` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/audio/wav.el#L102)
 
 将 PCM 音频编码为包含 RIFF/WAVE 头部的字节数组。
 
@@ -83,7 +83,7 @@ let bytes = encodeRiffWav(audio)
 
 ## decodeRiffWav {#api-5e56441d53eeafffdf94}
 
-源码：`src/stdlib/multimedia/audio/wav.el:225` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/audio/wav.el#L225)
+源码：`src/stdlib/multimedia/audio/wav.el:242` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/audio/wav.el#L242)
 
 从内存中的字节数组解析经典整数 PCM 或 IEEE 浮点 WAV，输出 PCM16 样本。
 
@@ -108,7 +108,7 @@ let audio = decodeRiffWav(wavFileBytes)
 
 ## readRiffWav {#api-89a3767ee47dde4b8ba6}
 
-源码：`src/stdlib/multimedia/audio/wav.el:241` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/audio/wav.el#L241)
+源码：`src/stdlib/multimedia/audio/wav.el:258` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/audio/wav.el#L258)
 
 从文件读取并解析经典整数 PCM 或 IEEE 浮点 WAV，拒绝带额外尾随数据的文件。
 

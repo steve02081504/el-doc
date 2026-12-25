@@ -12,7 +12,7 @@
 
 ## is_lower_hex {#api-d17f8da2721364f97183}
 
-源码：`src/stdlib/text/encoding/hex.el:15` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/encoding/hex.el#L15)
+源码：`src/stdlib/text/encoding/hex.el:17` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/encoding/hex.el#L17)
 
 判断文本是否为小写十六进制串；提供长度时同时要求字符数精确匹配。
 
@@ -31,12 +31,12 @@ let ok = is_lower_hex("00ff", 4)
 
 ## hex_of {#api-975da127782d4897dfeb}
 
-源码：`src/stdlib/text/encoding/hex.el:27` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/encoding/hex.el#L27)
+源码：`src/stdlib/text/encoding/hex.el:30` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/encoding/hex.el#L30)
 
-将字节数组编码为小写十六进制文本。
+将缓冲区编码为小写十六进制文本。
 
 ```el-signature
-export fn hex_of(bytes: Number[]): Text
+export fn hex_of(bytes: Buffer | BufferSlice): Text
 ```
 
 **返回类型**：[`Text`](../text.md#api-6116e54b075df026a90a)
@@ -47,20 +47,21 @@ export fn hex_of(bytes: Number[]): Text
 
 ```el
 import { hex_of } from "el:text/encoding/hex.el"
-let encoded = hex_of(@[0, 255])
+import { Buffer } from "el:streams/buffer.el"
+let encoded = hex_of(Buffer.from(@[0, 255]))
 ```
 
 ## hex_bytes {#api-56dd94f4a57641f15696}
 
-源码：`src/stdlib/text/encoding/hex.el:50` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/encoding/hex.el#L50)
+源码：`src/stdlib/text/encoding/hex.el:55` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/encoding/hex.el#L55)
 
-将偶数长度的十六进制文本解码为字节数组。
+将偶数长度的十六进制文本解码为缓冲区。
 
 ```el-signature
-export fn hex_bytes(text: Text): Number[]
+export fn hex_bytes(text: Text): Buffer
 ```
 
-**返回类型**：[`Number`](../../number/number.md#api-3cc24d3ef702e8652fb4)[]
+**返回类型**：[`Buffer`](../../streams/buffer.md#api-80af2b4a017fc9c8d506)
 
 **失败与异常**：文本长度为奇数或包含非十六进制字符时抛出 EncodingError。
 

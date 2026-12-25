@@ -7,15 +7,16 @@
 ## 成员总览
 
 - [Map.count](#api-0c7a0f184281a95f6821)
-- [Map.remove](#api-86c98fb1130f62b84401)
-- [Map.compact](#api-216207f74418a0afe4f3)
-- [Map.clear](#api-7c378e1cc018ee51ecee)
+- [Map.isEmpty](#api-d6082b51bf0adea9b103)
 - [Map.entries](#api-37209e2cfdae04240843)
 - [Map.snapshot](#api-f624a3761d1ccf217d5c)
 - [Map.has](#api-d0a46e913af4f7a66ee6)
 - [Map.get](#api-52852aadc467c16e4d8a)
 - [Map.keys](#api-bc2703a8337e9d87c267)
 - [Map.values](#api-10056afaf272a33d1f68)
+- [Map.remove](#api-86c98fb1130f62b84401)
+- [Map.compact](#api-216207f74418a0afe4f3)
+- [Map.clear](#api-7c378e1cc018ee51ecee)
 
 ## 映射基础接口 {#api-793880edc44d724050f2}
 
@@ -42,7 +43,7 @@ let error = MissingKeyError()
 
 ## Map.count {#api-0c7a0f184281a95f6821}
 
-源码：`src/stdlib/collections/maps/base.el:82` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/base.el#L82)
+源码：`src/stdlib/collections/maps/base.el:83` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/base.el#L83)
 
 返回当前映射中的键值对数量。
 
@@ -62,69 +63,30 @@ scores.set("ada", 98)
 console.stdout.writeLine(scores.count)
 ```
 
-## Map.remove {#api-86c98fb1130f62b84401}
+## Map.isEmpty {#api-d6082b51bf0adea9b103}
 
-源码：`src/stdlib/collections/maps/base.el:94` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/base.el#L94)
+源码：`src/stdlib/collections/maps/base.el:91` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/base.el#L91)
 
-删除给定键对应的条目。
+判断当前映射是否为空。
 
 ```el-signature
-@discardable virtual fn remove(lookupKey: key): Bool
+get isEmpty(): Bool
 ```
 
 **返回类型**：[`Bool`](../../language/values.md#api-3f0af31783849ef30c6e)
 
-**参数**：lookupKey 要删除的键。
+**返回值**：映射中没有任何条目时为真。
 
-**返回值**：找到并删除条目时为真。
-
-### 示例：删除用户分数
+### 示例：检查映射是否为空
 
 ```el
 let scores = Map<key: Text, value: Number>()
-scores.set("ada", 98)
-scores.remove("ada")
-```
-
-## Map.compact {#api-216207f74418a0afe4f3}
-
-源码：`src/stdlib/collections/maps/base.el:102` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/base.el#L102)
-
-释放预留容量及删除留下的空槽，保持现有键值及顺序合同。
-
-```el-signature
-virtual fn compact()
-```
-
-### 示例：回收映射预留容量
-
-```el
-let scores = Map<key: Text, value: Number>()
-scores.set("ada", 98)
-scores.compact()
-```
-
-## Map.clear {#api-7c378e1cc018ee51ecee}
-
-源码：`src/stdlib/collections/maps/base.el:110` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/base.el#L110)
-
-删除映射中的全部条目。
-
-```el-signature
-virtual fn clear()
-```
-
-### 示例：清空映射
-
-```el
-let scores = Map<key: Text, value: Number>()
-scores.set("ada", 98)
-scores.clear()
+console.stdout.writeLine(scores.isEmpty)
 ```
 
 ## Map.entries {#api-37209e2cfdae04240843}
 
-源码：`src/stdlib/collections/maps/base.el:122` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/base.el#L122)
+源码：`src/stdlib/collections/maps/base.el:104` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/base.el#L104)
 
 返回当前键值对组成的独立数组。
 条目的 key 和 value 是只读属性；使用 set 更新映射，不会修改已有快照中的条目。
@@ -151,7 +113,7 @@ for (let {key: name, value: score} in scores) console.stdout.writeLine(name, " =
 
 ## Map.snapshot {#api-f624a3761d1ccf217d5c}
 
-源码：`src/stdlib/collections/maps/base.el:138` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/base.el#L138)
+源码：`src/stdlib/collections/maps/base.el:120` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/base.el#L120)
 
 保存当前条目及其顺序，每次遍历从头开始。
 
@@ -179,7 +141,7 @@ for (let entry in previous) console.stdout.writeLine(entry.value)
 
 ## Map.has {#api-d0a46e913af4f7a66ee6}
 
-源码：`src/stdlib/collections/maps/base.el:151` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/base.el#L151)
+源码：`src/stdlib/collections/maps/base.el:133` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/base.el#L133)
 
 判断映射是否含有给定键，不读取或修改对应值。
 
@@ -203,7 +165,7 @@ console.stdout.writeLine(users.has("ada"))
 
 ## Map.get {#api-52852aadc467c16e4d8a}
 
-源码：`src/stdlib/collections/maps/base.el:161` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/base.el#L161)
+源码：`src/stdlib/collections/maps/base.el:143` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/base.el#L143)
 
 查询键对应的值；键不存在时返回 nil。
 
@@ -228,7 +190,7 @@ let score = scores.get("ada")
 
 ## Map.keys {#api-bc2703a8337e9d87c267}
 
-源码：`src/stdlib/collections/maps/base.el:199` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/base.el#L199)
+源码：`src/stdlib/collections/maps/base.el:158` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/base.el#L158)
 
 返回当前键组成的数组快照。
 
@@ -252,7 +214,7 @@ console.stdout.writeLine(scores.keys().join(", "))
 
 ## Map.values {#api-10056afaf272a33d1f68}
 
-源码：`src/stdlib/collections/maps/base.el:212` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/base.el#L212)
+源码：`src/stdlib/collections/maps/base.el:171` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/base.el#L171)
 
 返回当前值组成的数组快照。
 
@@ -272,4 +234,64 @@ fn values(): value[]
 let scores = Map<key: Text, value: Number>()
 scores.set("ada", 98)
 console.stdout.writeLine(scores.values().join(", "))
+```
+
+## Map.remove {#api-86c98fb1130f62b84401}
+
+源码：`src/stdlib/collections/maps/base.el:194` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/base.el#L194)
+
+删除给定键对应的条目。
+
+```el-signature
+@discardable virtual fn remove(lookupKey: key): Bool
+```
+
+**返回类型**：[`Bool`](../../language/values.md#api-3f0af31783849ef30c6e)
+
+**参数**：lookupKey 要删除的键。
+
+**返回值**：找到并删除条目时为真。
+
+### 示例：删除用户分数
+
+```el
+let scores = Map<key: Text, value: Number>()
+scores.set("ada", 98)
+scores.remove("ada")
+```
+
+## Map.compact {#api-216207f74418a0afe4f3}
+
+源码：`src/stdlib/collections/maps/base.el:202` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/base.el#L202)
+
+释放预留容量及删除留下的空槽，保持现有键值及顺序合同。
+
+```el-signature
+virtual fn compact()
+```
+
+### 示例：回收映射预留容量
+
+```el
+let scores = Map<key: Text, value: Number>()
+scores.set("ada", 98)
+scores.compact()
+```
+
+## Map.clear {#api-7c378e1cc018ee51ecee}
+
+源码：`src/stdlib/collections/maps/base.el:210` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/maps/base.el#L210)
+
+删除映射中的全部条目。
+
+```el-signature
+virtual fn clear()
+```
+
+### 示例：清空映射
+
+```el
+let scores = Map<key: Text, value: Number>()
+scores.set("ada", 98)
+scores.clear()
 ```

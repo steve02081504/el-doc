@@ -20,6 +20,7 @@
 | [chemistry/enthalpy.el](../modules/chemistry/enthalpy.md) | 模块说明 |
 | [chemistry/equilibria.el](../modules/chemistry/equilibria.md) | 模块说明 |
 | [chemistry/equilibrium.el](../modules/chemistry/equilibrium.md) | 模块说明 |
+| [chemistry/errors.el](../modules/chemistry/errors.md) | 模块说明 |
 | [chemistry/experiments/index.el](../modules/chemistry/experiments/index.md) | 模块说明 |
 | [chemistry/exploration/candidates.el](../modules/chemistry/exploration/candidates.md) | 模块说明 |
 | [chemistry/exploration/conformers.el](../modules/chemistry/exploration/conformers.md) | 模块说明 |

@@ -6,19 +6,63 @@
 
 ## 原生窗口 {#api-1c0e1a4b5f5d4b810589}
 
-源码：`src/stdlib/user-interface/window.el:18` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/window.el#L18)
+源码：`src/stdlib/user-interface/window.el:22` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/window.el#L22)
 
 将界面定义或数据视图挂接到宿主窗口，并提供事件循环入口；具体绘制由当前平台后端完成。
 
+## Window {#api-a6abd09b5cd7cd8f59b7}
+
+源码：`src/stdlib/user-interface/window.el:213` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/window.el#L213)
+
+当前目标平台的原生窗口句柄类型，由所选图形后端提供具体实现。
+
+```el-signature
+export let Window: type = PlatformWindow
+```
+
+**类型**：[`type`](../../../../reference/language/types.md)
+
+### 示例：在函数签名中接收窗口列表
+
+```el
+import { Window, runWindows } from "el:user-interface/window.el"
+fn runAll(windows: Window[]) {
+	runWindows(windows)
+}
+```
+
+## runWindows {#api-ec706e9ac015fae45fca}
+
+源码：`src/stdlib/user-interface/window.el:257` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/window.el#L257)
+
+运行一组原生窗口的事件循环，直到所有窗口关闭。
+
+```el-signature
+export fn runWindows(windows: Window[])
+```
+
+**参数**：windows 要同时运行的原生窗口列表。
+
+### 示例：运行多个原生窗口
+
+```el
+import { Window, runWindows } from "el:user-interface/window.el"
+fn runAll(windows: Window[]) {
+	runWindows(windows)
+}
+```
+
 ## installWindowThemes {#api-9b300e6c002e44fe8077}
 
-源码：`src/stdlib/user-interface/window.el:149` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/window.el#L149)
+源码：`src/stdlib/user-interface/window.el:281` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/window.el#L281)
 
 将主题加载与刷新生命周期绑定到窗口；窗口关闭时刷新控制器随 View 释放。
 
 ```el-signature
-export fn installWindowThemes(window, root: Definition, environment = nil, loader: (fn(any): Theme) | nil_t = nil, loaderRevision: (fn(): Number) | nil_t = nil, prepare: (fn(Bool): nil_t) | nil_t = nil)
+export fn installWindowThemes(window: Window, root: Definition, environment: LocalThemeEnvironment | nil_t = nil, loader: (fn(any): Theme) | nil_t = nil, loaderRevision: (fn(): Number) | nil_t = nil, prepare: (fn(Bool): nil_t) | nil_t = nil): Window
 ```
+
+**返回类型**：[`Window`](window.md#api-a6abd09b5cd7cd8f59b7)
 
 **参数**：window 已创建的原生窗口。
 
@@ -43,13 +87,15 @@ runWindow(window)
 
 ## showWindow {#api-3906d489e4796caf3b0c}
 
-源码：`src/stdlib/user-interface/window.el:220` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/window.el#L220)
+源码：`src/stdlib/user-interface/window.el:352` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/window.el#L352)
 
 显示本地化内容、界面定义或二维数据。
 
 ```el-signature
-export fn showWindow(content = nil, title: Text | LocalizedMessage | LocalizedContent | UnlocalizedTextContent = literal("EL"), width: Number = 480, height: Number = 360, motion: MotionPolicy | nil_t = nil)
+export fn showWindow(content: WindowContent | nil_t = nil, title: WindowTitle = literal("EL"), width: Number = 480, height: Number = 360, motion: MotionPolicy | nil_t = nil): Window
 ```
+
+**返回类型**：[`Window`](window.md#api-a6abd09b5cd7cd8f59b7)
 
 **参数**：content 窗口内容，省略时使用空列。
 
@@ -80,12 +126,12 @@ runWindow(window)
 
 ## runWindow~definition {#api-95c50f058a1ef0f4b539}
 
-源码：`src/stdlib/user-interface/window.el:267` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/window.el#L267)
+源码：`src/stdlib/user-interface/window.el:399` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/window.el#L399)
 
 打开根定义，安装主题并运行事件循环，退出时关闭窗口。
 
 ```el-signature
-export fn runWindow(root, title: Text | LocalizedMessage | LocalizedContent | UnlocalizedTextContent = literal("EL"), width: Number = 480, height: Number = 360, motion: MotionPolicy | nil_t = nil)
+export fn runWindow(root: WindowContent, title: WindowTitle = literal("EL"), width: Number = 480, height: Number = 360, motion: MotionPolicy | nil_t = nil)
 ```
 
 ### 示例：在单个窗口显示标签

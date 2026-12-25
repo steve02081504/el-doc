@@ -7,8 +7,7 @@
 ## 成员总览
 
 - [Rope.empty](#api-b79b5f6298e2e2de9c8c)
-- [Rope.fromText](#api-36f27bfc8c269c5ad8dc)
-- [Rope.length](#api-4a41a96a909f408646b3)
+- [Rope.count](#api-ec9fad74a3c4c14b700b)
 - [Rope.isEmpty](#api-33f9ceaa138e1fafedd9)
 - [Rope.lineCount](#api-95a964dfd6c7ceb1f587)
 - [Rope.concat](#api-c879cf6c60cdbe967455)
@@ -30,7 +29,7 @@
 
 ## RopeSplit {#api-fb4e2e8d77645074d8b3}
 
-源码：`src/stdlib/text/rope.el:69` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/rope.el#L69)
+源码：`src/stdlib/text/rope.el:260` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/rope.el#L260)
 
 表示 `Rope.split` 返回的左右两段绳索。
 
@@ -43,14 +42,14 @@ export class RopeSplit
 
 ```el
 import { Rope } from "el:text/rope.el"
-let parts = Rope.fromText("hello world").split(5)
+let parts = Rope("hello world").split(5)
 let leftText = parts.left.toText()
 let rightText = parts.right.toText()
 ```
 
 ## Rope {#api-4e805555612944f5e5a5}
 
-源码：`src/stdlib/text/rope.el:88` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/rope.el#L88)
+源码：`src/stdlib/text/rope.el:279` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/rope.el#L279)
 
 不可变、结构共享的 AVL 平衡二叉树文本结构。
 叶节点保存分块 `Text`，内部节点维护子树长度、换行数与树高，保证 $O(\log n)$ 深度。
@@ -64,13 +63,13 @@ export class Rope
 
 ```el
 import { Rope } from "el:text/rope.el"
-let rope: Rope = Rope.fromText("hello world").insert(5, ",")
+let rope: Rope = Rope("hello world").insert(5, ",")
 let text = rope.toText()
 ```
 
 ## Rope.empty {#api-b79b5f6298e2e2de9c8c}
 
-源码：`src/stdlib/text/rope.el:225` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/rope.el#L225)
+源码：`src/stdlib/text/rope.el:306` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/rope.el#L306)
 
 返回空绳索。
 
@@ -89,52 +88,29 @@ import { Rope } from "el:text/rope.el"
 let rope = Rope.empty()
 ```
 
-## Rope.fromText {#api-36f27bfc8c269c5ad8dc}
+## Rope.count {#api-ec9fad74a3c4c14b700b}
 
-源码：`src/stdlib/text/rope.el:237` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/rope.el#L237)
+源码：`src/stdlib/text/rope.el:317` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/rope.el#L317)
 
-从 `Text` 构造平衡绳索；大文本自动切分为合理大小的叶块。
+绳索中的 Unicode 标量数，与 `Text.count` 一致。
 
 ```el-signature
-static fn fromText(text: Text): Rope
+get count(): Natural
 ```
 
-**返回类型**：[`Rope`](rope.md#api-4e805555612944f5e5a5)
+**返回类型**：[`Natural`](../number/integer-types.md#api-463502a3ebd53d95a880)
 
-**参数**：text 源文本。
-
-**返回值**：包含 `text` 内容的 `Rope`。
-
-### 示例：从文本构造绳索
+### 示例：读取绳索标量数
 
 ```el
 import { Rope } from "el:text/rope.el"
-let rope = Rope.fromText("hello\nworld")
-```
-
-## Rope.length {#api-4a41a96a909f408646b3}
-
-源码：`src/stdlib/text/rope.el:251` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/rope.el#L251)
-
-绳索中的 Unicode 标量数，与 `Text` 索引一致。
-
-```el-signature
-get length(): Number
-```
-
-**返回类型**：[`Number`](../number/number.md#api-3cc24d3ef702e8652fb4)
-
-### 示例：读取绳索长度
-
-```el
-import { Rope } from "el:text/rope.el"
-let rope: Rope = Rope.fromText("hello")
-let len = rope.length
+let rope: Rope = Rope("hello")
+let len = rope.count
 ```
 
 ## Rope.isEmpty {#api-33f9ceaa138e1fafedd9}
 
-源码：`src/stdlib/text/rope.el:262` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/rope.el#L262)
+源码：`src/stdlib/text/rope.el:329` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/rope.el#L329)
 
 判断绳索是否为空。
 
@@ -148,33 +124,33 @@ get isEmpty(): Bool
 
 ```el
 import { Rope } from "el:text/rope.el"
-let rope: Rope = Rope.empty()
+let rope: Rope = Rope()
 let empty = rope.isEmpty
 ```
 
 ## Rope.lineCount {#api-95a964dfd6c7ceb1f587}
 
-源码：`src/stdlib/text/rope.el:273` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/rope.el#L273)
+源码：`src/stdlib/text/rope.el:343` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/rope.el#L343)
 
 绳索中的逻辑行数（换行符数加一）。
 
 ```el-signature
-get lineCount(): Number
+get lineCount(): Natural
 ```
 
-**返回类型**：[`Number`](../number/number.md#api-3cc24d3ef702e8652fb4)
+**返回类型**：[`Natural`](../number/integer-types.md#api-463502a3ebd53d95a880)
 
 ### 示例：读取绳索行数
 
 ```el
 import { Rope } from "el:text/rope.el"
-let rope: Rope = Rope.fromText("a\nb\nc")
+let rope: Rope = Rope("a\nb\nc")
 let lines = rope.lineCount
 ```
 
 ## Rope.concat {#api-c879cf6c60cdbe967455}
 
-源码：`src/stdlib/text/rope.el:286` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/rope.el#L286)
+源码：`src/stdlib/text/rope.el:357` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/rope.el#L357)
 
 将另一段绳索拼接到当前绳索末尾，返回新的平衡绳索。
 
@@ -192,13 +168,13 @@ fn concat(other: Rope): Rope
 
 ```el
 import { Rope } from "el:text/rope.el"
-let left: Rope = Rope.fromText("hello ")
-let joined = left.concat(Rope.fromText("world"))
+let left: Rope = Rope("hello ")
+let joined = left.concat(Rope("world"))
 ```
 
 ## Rope.split {#api-0c8651c45aab3ea1e2fd}
 
-源码：`src/stdlib/text/rope.el:320` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/rope.el#L320)
+源码：`src/stdlib/text/rope.el:371` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/rope.el#L371)
 
 在指定标量偏移处将绳索切分为左右两段。
 
@@ -208,7 +184,7 @@ fn split(index: Number): RopeSplit
 
 **返回类型**：[`RopeSplit`](rope.md#api-fb4e2e8d77645074d8b3)
 
-**参数**：index 切分位置，合法范围为 `0..=length`。
+**参数**：index 切分位置，合法范围为 `0..|count`。
 
 **返回值**：包含左右两段的 `RopeSplit`。
 
@@ -218,13 +194,13 @@ fn split(index: Number): RopeSplit
 
 ```el
 import { Rope } from "el:text/rope.el"
-let rope: Rope = Rope.fromText("abcdef")
+let rope: Rope = Rope("abcdef")
 let parts = rope.split(3)
 ```
 
 ## Rope.insert {#api-718f37b38641abdfda06}
 
-源码：`src/stdlib/text/rope.el:336` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/rope.el#L336)
+源码：`src/stdlib/text/rope.el:391` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/rope.el#L391)
 
 在指定标量偏移处插入文本，返回新绳索。
 
@@ -234,7 +210,7 @@ fn insert(index: Number, text: Text): Rope
 
 **返回类型**：[`Rope`](rope.md#api-4e805555612944f5e5a5)
 
-**参数**：index 插入位置，合法范围为 `0..=length`。
+**参数**：index 插入位置，合法范围为 `0..|count`。
 
 **参数**：text 要插入的文本。
 
@@ -246,69 +222,65 @@ fn insert(index: Number, text: Text): Rope
 
 ```el
 import { Rope } from "el:text/rope.el"
-let rope: Rope = Rope.fromText("helo")
+let rope: Rope = Rope("helo")
 let updated = rope.insert(3, "l")
 ```
 
 ## Rope.delete {#api-4f247e3a68190a5dbd9d}
 
-源码：`src/stdlib/text/rope.el:354` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/rope.el#L354)
+源码：`src/stdlib/text/rope.el:412` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/rope.el#L412)
 
-删除半开标量区间 `[start, end)` 内的文本，返回新绳索。
+删除指定标量区间内的文本，返回新绳索。
 
 ```el-signature
-fn delete(start: Number, end: Number): Rope
+fn delete(range): Rope
 ```
 
 **返回类型**：[`Rope`](rope.md#api-4e805555612944f5e5a5)
 
-**参数**：start 起始偏移。
-
-**参数**：end 结束偏移（不含）。
+**参数**：range 半开、闭区间、定长区间或开放终点区间。
 
 **返回值**：删除指定区间后的新 `Rope`。
 
-**失败与异常**：区间端点非有限整数、越界或 `start > end` 时抛出 `RangeError`。
+**失败与异常**：区间端点非有限整数、越界或反向时抛出 `RangeError`。
 
 ### 示例：删除指定区间文本
 
 ```el
 import { Rope } from "el:text/rope.el"
-let rope: Rope = Rope.fromText("hello world")
-let trimmed = rope.delete(5, 11)
+let rope: Rope = Rope("hello world")
+let trimmed = rope.delete(5..11)
 ```
 
 ## Rope.slice {#api-c2db8536a458ece21856}
 
-源码：`src/stdlib/text/rope.el:376` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/rope.el#L376)
+源码：`src/stdlib/text/rope.el:434` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/rope.el#L434)
 
-提取半开标量区间 `[start, end)` 对应的新绳索。
+提取指定标量区间对应的新绳索。
 
 ```el-signature
-fn slice(start: Number, end: Number): Rope
+fn slice(range): Rope
 ```
 
 **返回类型**：[`Rope`](rope.md#api-4e805555612944f5e5a5)
 
-**参数**：start 起始偏移。
-
-**参数**：end 结束偏移（不含）。
+**参数**：range 半开、闭区间、定长区间或开放终点区间。
 
 **返回值**：对应子区间的 `Rope`。
 
-**失败与异常**：区间端点非有限整数、越界或 `start > end` 时抛出 `RangeError`。
+**失败与异常**：区间端点非有限整数、越界或反向时抛出 `RangeError`。
 
 ### 示例：提取子区间绳索
 
 ```el
 import { Rope } from "el:text/rope.el"
-let rope: Rope = Rope.fromText("hello world")
-let sub = rope.slice(0, 5)
+let rope: Rope = Rope("hello world")
+let sub = rope.slice(0..5)
 ```
 
 ## Rope.charAt {#api-539d687850c93385ef45}
 
-源码：`src/stdlib/text/rope.el:396` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/rope.el#L396)
+源码：`src/stdlib/text/rope.el:456` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/rope.el#L456)
 
 返回指定标量下标处的单标量文本。
 
@@ -318,7 +290,7 @@ fn charAt(index: Number): Text
 
 **返回类型**：[`Text`](text.md#api-6116e54b075df026a90a)
 
-**参数**：index 标量下标，合法范围为 `0..<length`。
+**参数**：index 标量下标，合法范围为 `0..count`。
 
 **返回值**：单标量 `Text`。
 
@@ -328,13 +300,13 @@ fn charAt(index: Number): Text
 
 ```el
 import { Rope } from "el:text/rope.el"
-let rope: Rope = Rope.fromText("abc")
+let rope: Rope = Rope("abc")
 let ch = rope.charAt(1)
 ```
 
 ## Rope.lineOfOffset {#api-ae8ab42cde22830dd89f}
 
-源码：`src/stdlib/text/rope.el:424` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/rope.el#L424)
+源码：`src/stdlib/text/rope.el:485` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/rope.el#L485)
 
 计算指定标量偏移所在的 0-based 行号。
 
@@ -344,7 +316,7 @@ fn lineOfOffset(offset: Number): Number
 
 **返回类型**：[`Number`](../number/number.md#api-3cc24d3ef702e8652fb4)
 
-**参数**：offset 标量偏移，合法范围为 `0..=length`。
+**参数**：offset 标量偏移，合法范围为 `0..|count`。
 
 **返回值**：0-based 行号。
 
@@ -354,13 +326,13 @@ fn lineOfOffset(offset: Number): Number
 
 ```el
 import { Rope } from "el:text/rope.el"
-let rope: Rope = Rope.fromText("ab\ncd")
+let rope: Rope = Rope("ab\ncd")
 let line = rope.lineOfOffset(4)
 ```
 
 ## Rope.offsetOfLine {#api-015ee30c208260ff37f8}
 
-源码：`src/stdlib/text/rope.el:455` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/rope.el#L455)
+源码：`src/stdlib/text/rope.el:519` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/rope.el#L519)
 
 计算指定 0-based 行号对应的行首标量偏移。
 
@@ -370,7 +342,7 @@ fn offsetOfLine(lineIndex: Number): Number
 
 **返回类型**：[`Number`](../number/number.md#api-3cc24d3ef702e8652fb4)
 
-**参数**：lineIndex 0-based 行号，合法范围为 `0..<lineCount`。
+**参数**：lineIndex 0-based 行号，合法范围为 `0..lineCount`。
 
 **返回值**：该行起始标量偏移。
 
@@ -380,13 +352,13 @@ fn offsetOfLine(lineIndex: Number): Number
 
 ```el
 import { Rope } from "el:text/rope.el"
-let rope: Rope = Rope.fromText("ab\ncd")
+let rope: Rope = Rope("ab\ncd")
 let offset = rope.offsetOfLine(1)
 ```
 
 ## Rope.lineAt {#api-c5105d9dc7b12ad94f87}
 
-源码：`src/stdlib/text/rope.el:486` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/rope.el#L486)
+源码：`src/stdlib/text/rope.el:553` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/rope.el#L553)
 
 返回指定 0-based 行的文本内容，不含尾部换行符 `\n`。
 
@@ -396,7 +368,7 @@ fn lineAt(lineIndex: Number): Text
 
 **返回类型**：[`Text`](text.md#api-6116e54b075df026a90a)
 
-**参数**：lineIndex 0-based 行号，合法范围为 `0..<lineCount`。
+**参数**：lineIndex 0-based 行号，合法范围为 `0..lineCount`。
 
 **返回值**：该行文本。
 
@@ -406,13 +378,13 @@ fn lineAt(lineIndex: Number): Text
 
 ```el
 import { Rope } from "el:text/rope.el"
-let rope: Rope = Rope.fromText("first\nsecond")
+let rope: Rope = Rope("first\nsecond")
 let second = rope.lineAt(1)
 ```
 
 ## Rope.toText {#api-1c1dd2640a6d9fc77e5d}
 
-源码：`src/stdlib/text/rope.el:512` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/rope.el#L512)
+源码：`src/stdlib/text/rope.el:569` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/text/rope.el#L569)
 
 将整棵绳索物化为连续的 `Text`。
 
@@ -428,6 +400,6 @@ fn toText(): Text
 
 ```el
 import { Rope } from "el:text/rope.el"
-let rope: Rope = Rope.fromText("hello")
+let rope: Rope = Rope("hello")
 let text = rope.toText()
 ```

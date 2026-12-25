@@ -163,19 +163,19 @@ try {
 
 源码：`src/stdlib/filesystem/resource-operations.el:101` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/resource-operations.el#L101)
 
-将文件内容读入拥有其底层存储的 FileBuffer，可设置字节上限。
+将文件内容读入拥有其底层存储的 Buffer，可设置字节上限。
 
 ```el-signature
-export fn readFileBuffer(reference, maximumSize: FileSize | nil_t = nil): FileBuffer
+export fn readFileBuffer(reference, maximumSize: FileSize | nil_t = nil): Buffer
 ```
 
-**返回类型**：[`FileBuffer`](../../types.md#api-46bf41868bd77b4bb737)
+**返回类型**：[`Buffer`](../streams/buffer.md#api-80af2b4a017fc9c8d506)
 
 **参数**：reference 文件或 provider 位置引用。
 
 **参数**：maximumSize 可选最大字节数。
 
-**返回值**：调用方负责关闭的 FileBuffer。
+**返回值**：调用方负责关闭的 Buffer。
 
 **失败与异常**：读取失败、超出显式上限或 provider 违反上限时抛出异常。
 

@@ -87,7 +87,7 @@ let location = UsageLocation.ForeignAbi
 表示规划器可观察的上下文位置与用途分类。
 
 ```el-signature
-@value_record
+@assign(mode: "copy")
 export class UsageContext
 ```
 
@@ -106,7 +106,7 @@ let compact = usage.isCompactStorage()
 携带证明状态与溯源/反例/取消说明的只读证明结果记录。
 
 ```el-signature
-@value_record
+@assign(mode: "copy")
 export class ProofResult
 ```
 
@@ -124,7 +124,7 @@ let result = ProofResult(ProofStatus.Unknown, reason: "missing lower bound")
 携带区间状态、端点闭开性与溯源说明的只读值域结果记录。
 
 ```el-signature
-@value_record
+@assign(mode: "copy")
 export class BoundsResult
 ```
 
@@ -142,7 +142,7 @@ let interval = BoundsResult(BoundsStatus.Bounded, -3, 5, t, t)
 常量系数仿射编码 `x = a * scale + bias` 的商范围分解描述（不假设特定进制或位宽）。
 
 ```el-signature
-@value_record
+@assign(mode: "copy")
 export class AffineDecomposition
 ```
 

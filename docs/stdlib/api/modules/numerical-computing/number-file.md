@@ -12,7 +12,7 @@
 
 ## NumberFileParseError {#api-49aa8a5bc14ead4d1a59}
 
-源码：`src/stdlib/numerical-computing/number-file.el:43` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/number-file.el#L43)
+源码：`src/stdlib/numerical-computing/number-file.el:44` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/number-file.el#L44)
 
 数字文件中的无效 token。offset 是整个文件中该 token 起点的零基 UTF-8 字节偏移。
 
@@ -70,7 +70,7 @@ try { console.stdout.writeLine(values.count) } finally { values.close() }
 
 ## writeNumbers {#api-752a16b3c662614ea4d5}
 
-源码：`src/stdlib/numerical-computing/number-file.el:177` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/number-file.el#L177)
+源码：`src/stdlib/numerical-computing/number-file.el:176` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/number-file.el#L176)
 
 顺序写出有限精确值，每值一行。分母为一时写出整数，否则写出精确分数。
 
@@ -91,7 +91,7 @@ discard(writeNumbers("measurements.txt", @[Number(1) / 3, Number(2)]))
 
 ## writeSortedNumbers {#api-84a5552761407bbb7aae}
 
-源码：`src/stdlib/numerical-computing/number-file.el:188` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/number-file.el#L188)
+源码：`src/stdlib/numerical-computing/number-file.el:187` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/numerical-computing/number-file.el#L187)
 
 对数列创建稳定的排序副本，再按数字文本原子发布。
 

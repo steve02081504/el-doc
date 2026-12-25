@@ -6,8 +6,8 @@
 
 ## 成员总览
 
-- [Array.compact](#api-b5d526b100604be1a50c)
 - [Array.count](#api-dc53f1b7c7bb205456fe)
+- [ResizableArrayBase.compact](#api-2d0e6ad8ca92b1449b77)
 - [ResizableArrayBase.pushFront](#api-5a41fdce5f83509a922c)
 - [Array.any](#api-3e72c76a32bca390629b)
 - [Array.all](#api-8981ea4aa2a88e2d41b5)
@@ -32,6 +32,7 @@
 - [Array.reduceOr](#api-451e6974bf33b2ba3eb0)
 - [Array.has](#api-49c6f26fc5af0733e153)
 - [ResizableArray.push](#api-e350fd886f0f6440e62e)
+- [ResizableArray.pushFront](#api-700369383dbf0bcd7027)
 - [ResizableArray.pushIfAbsent](#api-0e88e5a16d979ae3c554)
 - [ResizableArray.pop](#api-bfa906633a204ece71ed)
 - [ResizableArray.popFront](#api-b4454d6a090b066a8f51)
@@ -44,32 +45,14 @@
 
 提供可变长数组类型及映射、过滤、查找、切片、排序和拼接操作。
 
-## Array.compact {#api-b5d526b100604be1a50c}
-
-源码：`src/stdlib/collections/arrays/dynamic.el:63` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L63)
-
-释放可回收的预留存储，保留元素及顺序；可能使物理元素引用失效。
-计算数组、定长数组和借用视图没有可释放的预留容量。
-
-```el-signature
-virtual fn compact()
-```
-
-### 示例：回收数组预留容量
-
-```el
-let values = @[1, 2, 3]
-values.compact()
-```
-
 ## Array.count {#api-dc53f1b7c7bb205456fe}
 
-源码：`src/stdlib/collections/arrays/dynamic.el:70` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L70)
+源码：`src/stdlib/collections/arrays/dynamic.el:63` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L63)
 
 返回数组中当前元素数量。
 
 ```el-signature
-@valueDomain(role: "sequence_count")
+@valueDomain(projection: "length")
 	virtual get count(): Natural
 ```
 
@@ -85,7 +68,7 @@ console.stdout.writeLine(@[10, 20, 30].count)
 
 ## ResizableArrayBase {#api-37042a7e6fdbd6a4ce4c}
 
-源码：`src/stdlib/collections/arrays/dynamic.el:97` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L97)
+源码：`src/stdlib/collections/arrays/dynamic.el:86` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L86)
 
 可变长数组的共享基类，供调用方在不指定元素类型时访问同一个数组。
 
@@ -108,15 +91,32 @@ console.stdout.writeLine(readings[1])
 21
 ```
 
+## ResizableArrayBase.compact {#api-2d0e6ad8ca92b1449b77}
+
+源码：`src/stdlib/collections/arrays/dynamic.el:94` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L94)
+
+释放可回收的预留存储，保留元素及顺序；可能使物理元素引用失效。
+
+```el-signature
+virtual fn compact()
+```
+
+### 示例：回收数组预留容量
+
+```el
+let values = @[1, 2, 3]
+values.compact()
+```
+
 ## ResizableArrayBase.pushFront {#api-5a41fdce5f83509a922c}
 
-源码：`src/stdlib/collections/arrays/dynamic.el:123` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L123)
+源码：`src/stdlib/collections/arrays/dynamic.el:122` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L122)
 
 将元素插入数组开头，并返回数组。
 
 ```el-signature
-@valueDomain(role: "prepend_element", returns: "receiver")
-	@discardable virtual fn pushFront(value: any): ResizableArrayBase
+@valueDomain(effect: "prepend_element", returns: "receiver")
+	@discardable fn pushFront(value): ResizableArrayBase
 ```
 
 **返回类型**：[`ResizableArrayBase`](dynamic.md#api-37042a7e6fdbd6a4ce4c)
@@ -136,7 +136,7 @@ console.stdout.writeLine(values[0])
 
 ## Array {#api-02f04934b15030edb96d}
 
-源码：`src/stdlib/collections/arrays/dynamic.el:161` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L161)
+源码：`src/stdlib/collections/arrays/dynamic.el:167` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L167)
 
 创建带元素类型的数组接口，实例支持索引读写和常用遍历操作。
 
@@ -161,7 +161,7 @@ console.stdout.writeLine(values.count)
 
 ## Array.any {#api-3e72c76a32bca390629b}
 
-源码：`src/stdlib/collections/arrays/dynamic.el:211` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L211)
+源码：`src/stdlib/collections/arrays/dynamic.el:204` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L204)
 
 判断是否至少有一个元素满足谓词；找到首个匹配项后即停止遍历。
 
@@ -183,7 +183,7 @@ console.stdout.writeLine(@[1, 30, 2].any => it > 20)
 
 ## Array.all {#api-8981ea4aa2a88e2d41b5}
 
-源码：`src/stdlib/collections/arrays/dynamic.el:222` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L222)
+源码：`src/stdlib/collections/arrays/dynamic.el:215` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L215)
 
 判断所有元素是否都满足谓词；遇到首个不匹配项后即停止遍历。
 
@@ -205,7 +205,7 @@ console.stdout.writeLine(@[1, 2, 3].all => it > 0)
 
 ## Array.filter {#api-e9c5cd664038d0ffd435}
 
-源码：`src/stdlib/collections/arrays/dynamic.el:233` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L233)
+源码：`src/stdlib/collections/arrays/dynamic.el:226` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L226)
 
 保留谓词返回真的元素，并按原有顺序组成新数组。
 
@@ -227,7 +227,7 @@ console.stdout.writeLine(large.join(", "))
 
 ## Array.drop {#api-effa05c31b8b8f5e7352}
 
-源码：`src/stdlib/collections/arrays/dynamic.el:251` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L251)
+源码：`src/stdlib/collections/arrays/dynamic.el:240` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L240)
 
 返回跳过开头指定数量元素后的数组。
 
@@ -248,7 +248,7 @@ console.stdout.writeLine(@[1, 2, 3].drop(1).join(", "))
 
 ## Array.take {#api-c5fa66ab34cdd427c5c8}
 
-源码：`src/stdlib/collections/arrays/dynamic.el:260` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L260)
+源码：`src/stdlib/collections/arrays/dynamic.el:249` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L249)
 
 返回开头指定数量的元素组成的新数组。
 
@@ -269,7 +269,7 @@ console.stdout.writeLine(@[1, 2, 3].take(2).join(", "))
 
 ## Array.indexOf {#api-ecbded967606961a0653}
 
-源码：`src/stdlib/collections/arrays/dynamic.el:294` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L294)
+源码：`src/stdlib/collections/arrays/dynamic.el:277` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L277)
 
 查找与给定值相等的第一个元素位置。
 
@@ -291,7 +291,7 @@ console.stdout.writeLine(@[10, 20, 30].indexOf(20))
 
 ## Array.lastIndexOf {#api-cff140a5b29c28e662f2}
 
-源码：`src/stdlib/collections/arrays/dynamic.el:302` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L302)
+源码：`src/stdlib/collections/arrays/dynamic.el:285` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L285)
 
 从数组末尾向前查找与给定值相等的元素。
 
@@ -313,7 +313,7 @@ console.stdout.writeLine(@[10, 20, 10].lastIndexOf(10))
 
 ## Array.find {#api-866538ff33791d0ec19a}
 
-源码：`src/stdlib/collections/arrays/dynamic.el:310` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L310)
+源码：`src/stdlib/collections/arrays/dynamic.el:293` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L293)
 
 返回首个满足谓词的元素，未命中时返回 nil。可用 findEntry 区分命中 nil 与未命中。
 
@@ -331,7 +331,7 @@ console.stdout.writeLine(expenses.find(value => value > 20))
 
 ## Array.findEntry {#api-c718e98f90ab50a3db85}
 
-源码：`src/stdlib/collections/arrays/dynamic.el:318` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L318)
+源码：`src/stdlib/collections/arrays/dynamic.el:301` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L301)
 
 从头查找满足谓词的元素，返回包含零基 index 和 value 的记录。未命中时返回 nil。
 
@@ -352,7 +352,7 @@ if (entry isnot nil_t) console.stdout.writeLine(entry.index)
 
 ## Array.findLastEntry {#api-e4ccfe9a9287df56e11d}
 
-源码：`src/stdlib/collections/arrays/dynamic.el:326` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L326)
+源码：`src/stdlib/collections/arrays/dynamic.el:309` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L309)
 
 从尾查找满足谓词的元素。命中时返回包含零基下标和值的条目，即使值为 nil。未命中时返回 nil。
 
@@ -374,7 +374,7 @@ if (hit isnot nil_t) console.stdout.writeLine(hit.index, ": ", hit.value)
 
 ## Array.findIndex {#api-632fabd9f6338d6ce759}
 
-源码：`src/stdlib/collections/arrays/dynamic.el:332` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L332)
+源码：`src/stdlib/collections/arrays/dynamic.el:315` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L315)
 
 从头查找满足谓词的元素，返回从零开始的下标或 nil。
 
@@ -392,7 +392,7 @@ fn findIndex(predicate): Natural | nil_t
 
 ## Array.findLastIndex {#api-c3ff93098165e551ff0a}
 
-源码：`src/stdlib/collections/arrays/dynamic.el:338` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L338)
+源码：`src/stdlib/collections/arrays/dynamic.el:321` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L321)
 
 从尾查找满足谓词的元素，返回从零开始的下标或 nil。
 
@@ -410,7 +410,7 @@ fn findLastIndex(predicate): Natural | nil_t
 
 ## Array.findLast {#api-0c516e2b015251cfd317}
 
-源码：`src/stdlib/collections/arrays/dynamic.el:344` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L344)
+源码：`src/stdlib/collections/arrays/dynamic.el:327` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L327)
 
 从尾查找满足谓词的元素，返回匹配值或 nil。
 
@@ -426,7 +426,7 @@ fn findLast(predicate)
 
 ## Array.sorted {#api-a74159e47fec961f7db3}
 
-源码：`src/stdlib/collections/arrays/dynamic.el:355` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L355)
+源码：`src/stdlib/collections/arrays/dynamic.el:338` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L338)
 
 按比较函数排序并返回新数组，保留原数组不变。
 
@@ -449,7 +449,7 @@ console.stdout.writeLine(ordered.join(", "))
 
 ## Array.reverse {#api-87bcb7d8c6070a3515c9}
 
-源码：`src/stdlib/collections/arrays/dynamic.el:364` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L364)
+源码：`src/stdlib/collections/arrays/dynamic.el:347` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L347)
 
 返回元素顺序相反的新数组，不改变原数组。
 
@@ -468,7 +468,7 @@ console.stdout.writeLine(values.reverse().join(", "))
 
 ## Array.slice {#api-798006d6685ff5c33c0b}
 
-源码：`src/stdlib/collections/arrays/dynamic.el:373` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L373)
+源码：`src/stdlib/collections/arrays/dynamic.el:356` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L356)
 
 严格复制指定的下标区间，反向区间返回空数组。
 
@@ -489,7 +489,7 @@ console.stdout.writeLine(middle[0], middle[1])
 
 ## Array.sliceClamped {#api-e0a3a8d0e4a021feebae}
 
-源码：`src/stdlib/collections/arrays/dynamic.el:382` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L382)
+源码：`src/stdlib/collections/arrays/dynamic.el:365` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L365)
 
 将整数端点夹到有效下标范围，再复制区间。反向区间返回空数组。
 
@@ -514,7 +514,7 @@ console.stdout.writeLine(copy.join(", "))
 
 ## Array.join {#api-2f72f73fba18bd804573}
 
-源码：`src/stdlib/collections/arrays/dynamic.el:392` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L392)
+源码：`src/stdlib/collections/arrays/dynamic.el:375` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L375)
 
 将元素依次转换为文本并用分隔文本连接。
 
@@ -537,7 +537,7 @@ console.stdout.writeLine(words.join(", "))
 
 ## Array.map {#api-1721eda4a7e77ea6fcdc}
 
-源码：`src/stdlib/collections/arrays/dynamic.el:403` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L403)
+源码：`src/stdlib/collections/arrays/dynamic.el:386` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L386)
 
 按原顺序对每个元素调用转换函数，并返回转换结果数组。
 
@@ -558,7 +558,7 @@ console.stdout.writeLine(doubled.join(", "))
 
 ## Array.reduce {#api-28af2b38210f1ace265f}
 
-源码：`src/stdlib/collections/arrays/dynamic.el:410` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L410)
+源码：`src/stdlib/collections/arrays/dynamic.el:393` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L393)
 
 从 initial 开始，按元素顺序调用 reducer(累计值, 元素)。空数组返回 initial。
 
@@ -575,7 +575,7 @@ console.stdout.writeLine(expenses.reduce(5, (total, amount) => total + amount))
 
 ## Array.reduceOr {#api-451e6974bf33b2ba3eb0}
 
-源码：`src/stdlib/collections/arrays/dynamic.el:420` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L420)
+源码：`src/stdlib/collections/arrays/dynamic.el:403` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L403)
 
 从首项开始按顺序调用 combine 归约。如果数组为空，则返回零参数回调 empty 的结果。
 
@@ -595,7 +595,7 @@ console.stdout.writeLine(readings.reduceOr(larger, () => 0))
 
 ## Array.has {#api-49c6f26fc5af0733e153}
 
-源码：`src/stdlib/collections/arrays/dynamic.el:429` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L429)
+源码：`src/stdlib/collections/arrays/dynamic.el:412` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L412)
 
 判断数组是否含有与给定值相等的元素。
 
@@ -615,14 +615,37 @@ fn has(value: element): Bool
 console.stdout.writeLine(@["red", "blue"].has("blue"))
 ```
 
+## MutableArray {#api-a00f73da2c7805ca0529}
+
+源码：`src/stdlib/collections/arrays/dynamic.el:431` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L431)
+
+按元素类型构造支持下标写入的数组基类，在只读 Array<element> 上叠加原位写入能力。
+
+```el-signature
+export @assign(mode: "shared") class MutableArray<element: type> extends @shared Array<element: element>
+```
+
+### 示例：通过 MutableArray 修改数组元素
+
+```el
+import { MutableArray } from "el:collections/arrays/dynamic.el"
+let scores: MutableArray<element: Number> = @[10, 20]
+scores[0] = 30
+console.stdout.writeLine(scores[0])
+```
+
+```text
+30
+```
+
 ## ResizableArray {#api-14bf2452083fbf2cbefc}
 
 源码：`src/stdlib/collections/arrays/dynamic.el:448` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L448)
 
-按元素类型构造可变长数组的共享基类，供动态数组等实现提供保留元素类型的访问。
+按元素类型构造可变长数组的共享基类，供动态数组和文本等实现提供保留元素类型的可变长访问。
 
 ```el-signature
-export @assign(mode: "shared") class ResizableArray<element: type> extends @shared Array<element: element>, @shared ResizableArrayBase
+export @assign(mode: "shared") class ResizableArray<element: type> extends @shared MutableArray<element: element>, @shared ResizableArrayBase
 ```
 
 ### 示例：通过带元素类型的引用追加读数
@@ -640,16 +663,18 @@ console.stdout.writeLine(readings[1])
 
 ## ResizableArray.push {#api-e350fd886f0f6440e62e}
 
-源码：`src/stdlib/collections/arrays/dynamic.el:465` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L465)
+源码：`src/stdlib/collections/arrays/dynamic.el:459` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L459)
 
 将一个元素追加到数组末尾，并返回数组以便继续链式操作。
 
 ```el-signature
-@valueDomain(role: "append_element", returns: "receiver")
-	@discardable virtual fn push(value: element): ResizableArrayBase
+@valueDomain(effect: "append_element", returns: "receiver")
+	@discardable virtual fn push(value: element): ResizableArray<element: element>
 ```
 
-**返回类型**：[`ResizableArrayBase`](dynamic.md#api-37042a7e6fdbd6a4ce4c)
+**返回类型**：[`ResizableArray`](dynamic.md#api-14bf2452083fbf2cbefc)<element: `element`>
+
+未解析：`element`
 
 **参数**：value 要追加的元素。
 
@@ -664,9 +689,41 @@ values.push(2)
 console.stdout.writeLine(values[1])
 ```
 
+## ResizableArray.pushFront {#api-700369383dbf0bcd7027}
+
+源码：`src/stdlib/collections/arrays/dynamic.el:475` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L475)
+
+将一个元素插入数组开头，并返回数组以便继续链式操作。
+
+```el-signature
+@valueDomain(effect: "prepend_element", returns: "receiver")
+	@discardable virtual fn pushFront(value: element): ResizableArray<element: element>
+```
+
+**返回类型**：[`ResizableArray`](dynamic.md#api-14bf2452083fbf2cbefc)<element: `element`>
+
+未解析：`element`
+
+**参数**：value 要插入的元素。
+
+**返回值**：当前数组。
+
+### 示例：在数组开头插入元素
+
+```el
+import { ResizableArray } from "el:collections/arrays/dynamic.el"
+let values: ResizableArray<element: Number> = @[2, 3]
+values.pushFront(1)
+console.stdout.writeLine(values[0])
+```
+
+```text
+1
+```
+
 ## ResizableArray.pushIfAbsent {#api-0e88e5a16d979ae3c554}
 
-源码：`src/stdlib/collections/arrays/dynamic.el:479` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L479)
+源码：`src/stdlib/collections/arrays/dynamic.el:487` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L487)
 
 按 has 检查元素，缺失时追加到末尾。
 
@@ -692,7 +749,7 @@ values.pushIfAbsent(3)
 
 ## ResizableArray.pop {#api-bfa906633a204ece71ed}
 
-源码：`src/stdlib/collections/arrays/dynamic.el:494` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L494)
+源码：`src/stdlib/collections/arrays/dynamic.el:502` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L502)
 
 移除并返回数组末尾元素。
 
@@ -719,7 +776,7 @@ console.stdout.writeLine(last)
 
 ## ResizableArray.popFront {#api-b4454d6a090b066a8f51}
 
-源码：`src/stdlib/collections/arrays/dynamic.el:506` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L506)
+源码：`src/stdlib/collections/arrays/dynamic.el:514` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L514)
 
 移除并返回数组首元素。
 
@@ -746,7 +803,7 @@ console.stdout.writeLine(first)
 
 ## ResizableArray.clear {#api-a614e36ac0d263686cf2}
 
-源码：`src/stdlib/collections/arrays/dynamic.el:518` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L518)
+源码：`src/stdlib/collections/arrays/dynamic.el:526` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L526)
 
 原地移除全部元素；空数组调用后仍为空。
 
@@ -771,7 +828,7 @@ console.stdout.writeLine(values.count)
 
 ## ResizableArray.findOrAdd {#api-a54b44c3eea34dab6d75}
 
-源码：`src/stdlib/collections/arrays/dynamic.el:527` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L527)
+源码：`src/stdlib/collections/arrays/dynamic.el:535` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L535)
 
 返回首个满足谓词的元素。未命中时调用零参数回调 create，追加并返回所得元素。
 
@@ -790,7 +847,7 @@ console.stdout.writeLine(tags.count)
 
 ## DynamicArray {#api-1d30e7929db536315a31}
 
-源码：`src/stdlib/collections/arrays/dynamic.el:574` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L574)
+源码：`src/stdlib/collections/arrays/dynamic.el:576` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/dynamic.el#L576)
 
 构造可伸缩数组的类型，按元素类型约束读写。
 

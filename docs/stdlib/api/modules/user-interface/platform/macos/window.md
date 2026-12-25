@@ -12,7 +12,7 @@
 
 ## runWindow {#api-53fcc931b59bf0bc7698}
 
-源码：`src/stdlib/user-interface/platform/macos/window.el:810` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/platform/macos/window.el#L810)
+源码：`src/stdlib/user-interface/platform/macos/window.el:811` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/user-interface/platform/macos/window.el#L811)
 
 运行单个窗口的事件循环，并在退出时关闭窗口。
 

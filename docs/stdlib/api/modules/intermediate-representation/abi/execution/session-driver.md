@@ -17,7 +17,7 @@
 解释器会话失败或调用回执中的 `diagnosticLocation`。存有文件名、从 1 开始的行列和单行区间长度。行列未知时为 0，执行点的长度为 0。
 
 ```el-signature
-export @assign(mode: "copy") @readonly(fields: t) class ExecutionFailureLocation
+export @assign(mode: "copy") class ExecutionFailureLocation
 ```
 
 ### 示例：构造一个诊断位置

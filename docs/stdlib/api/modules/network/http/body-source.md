@@ -16,7 +16,7 @@
 
 ## HttpBodySource {#api-109e53e24f045ef65a0b}
 
-源码：`src/stdlib/network/http/body-source.el:96` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/body-source.el#L96)
+源码：`src/stdlib/network/http/body-source.el:97` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/body-source.el#L97)
 
 内部的 HTTP 正文运输基类。复制响应头元数据，具体读取与关闭由子类实现；调用方须串行访问。
 
@@ -31,14 +31,14 @@ class HttpBodySource
 ```el
 import { HttpBodySource } from "el:network/http/body-source.el"
 import { HttpResponse } from "el:network/http/model.el"
-let head = HttpResponse(200, @[], @[], "https://example.com/")
+let head = HttpResponse(200, @[], Buffer(), "https://example.com/")
 let source = HttpBodySource(head)
 console.stdout.writeLine(source.status)
 ```
 
 ## HttpBodySource.remainingBytesHint {#api-2f00435080e9cded2b3e}
 
-源码：`src/stdlib/network/http/body-source.el:120` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/body-source.el#L120)
+源码：`src/stdlib/network/http/body-source.el:121` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/network/http/body-source.el#L121)
 
 无需读取运输层即可取得尚未交付的 HTTP 正文字节提示。失败后的来源返回 nil。
 
@@ -53,7 +53,7 @@ fn remainingBytesHint(): RemainingCountHint | nil_t
 ```el
 import { HttpBodySource } from "el:network/http/body-source.el"
 import { HttpResponse } from "el:network/http/model.el"
-let head = HttpResponse(200, @[], @[], "https://example.com/")
+let head = HttpResponse(200, @[], Buffer(), "https://example.com/")
 let source = HttpBodySource(head)
 console.stdout.writeLine(source.remainingBytesHint() is nil_t)
 ```

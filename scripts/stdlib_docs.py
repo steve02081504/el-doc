@@ -17,7 +17,7 @@ from urllib.parse import quote
 
 
 SOURCE_URL = "https://github.com/steve02081504/el/blob/master/src/stdlib"
-DECLARATIONS = {"fn", "class", "interface", "let", "const", "get", "set", "constructor", "destructor", "operator", "syntax", "enum", "data"}
+DECLARATIONS = {"fn", "class", "interface", "let", "const", "get", "set", "constructor", "destructor", "operator", "syntax", "enum", "data", "macro"}
 
 
 class DocumentationError(ValueError):
@@ -364,7 +364,7 @@ def prelude_environment(sources, entries):
 						pass
 				else:
 					# Skip attributes, then capture a straightforward exported declaration.
-					match = re.match(r'export\s+(?:(?:lazy|extern)\s+)?(?:@\w+(?::\w+)*(?:\([^\n]*?\))?\s+)*(fn|class|interface|let|const|syntax|enum|data)\s+(\w+)', text[start:])
+					match = re.match(r'export\s+(?:(?:lazy|extern)\s+)?(?:@\w+(?::\w+)*(?:\([^\n]*?\))?\s+)*(fn|class|interface|let|const|syntax|enum|data|macro)\s+(?:adjacent\s+(?:\([^)\n]*\)\s*)?)?(\w+)', text[start:])
 					if match:
 						name = match[2]
 						items = declarations.setdefault(name, [])
@@ -975,7 +975,7 @@ def extract(source, path):
 				declaration = stream[index + (stream[index][0] == "space")][2]
 				if source[source.rfind("\n", 0, declaration) + 1:declaration] != indent:
 					raise DocumentationError("/// indentation must match its declaration")
-				declared = re.search(r"\b(?:fn|class|interface|let|const|get|set|syntax|enum|data)\s+(\w+)", entry["signature"])
+				declared = re.search(r"\b(?:fn|class|interface|let|const|get|set|syntax|enum|data|macro)\s+(?:adjacent\s+(?:\([^)\n]*\)\s*)?)?(\w+)", entry["signature"])
 				if declared and declared[1] != entry["name"].split("~")[0].split(".")[-1]:
 					raise DocumentationError(":api name does not match the following declaration")
 				entry["id"] = path.removesuffix(".el") + "::" + entry["name"]

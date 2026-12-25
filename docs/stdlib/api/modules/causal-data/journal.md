@@ -17,7 +17,7 @@
 标识一个分区中的事件流及其代次。不同流实例各自维护序号。
 
 ```el-signature
-export @assign(mode: "shared") @readonly(fields: t) class CausalStream
+export @assign(mode: "shared") class CausalStream
 ```
 
 ### 示例：标识流的第一代

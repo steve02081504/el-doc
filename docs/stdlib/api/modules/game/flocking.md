@@ -17,7 +17,7 @@
 群集个体某一时刻的位置和速度；推进时用旧状态计算新状态。
 
 ```el-signature
-export @assign(mode: "copy") @readonly(fields: t) class FlockAgent
+export @assign(mode: "copy") class FlockAgent
 ```
 
 ### 示例：构造沿 x 方向运动的个体
@@ -36,7 +36,7 @@ console.stdout.writeLine(agent.velocity.x)
 设定邻域半径、排斥／对齐／内聚强度和速度、加速度上限；各值必须有限且非负。
 
 ```el-signature
-export @assign(mode: "copy") @readonly(fields: t) class FlockRules
+export @assign(mode: "copy") class FlockRules
 ```
 
 ### 示例：扩展默认感知半径

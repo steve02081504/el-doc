@@ -12,15 +12,15 @@
 
 ## readBytes {#api-2e411e00afa30f4739c1}
 
-源码：`src/stdlib/filesystem/location-bytes.el:15` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/location-bytes.el#L15)
+源码：`src/stdlib/filesystem/location-bytes.el:14` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/filesystem/location-bytes.el#L14)
 
 从逻辑位置一次读出全部可寻址单元。若给出大小上限，超限时报告错误，不返回截短的结果。
 
 ```el-signature
-export fn readBytes(location: Location, maximumSize: FileSize | nil_t = nil): Number[]
+export fn readBytes(location: Location, maximumSize: FileSize | nil_t = nil): Buffer
 ```
 
-**返回类型**：[`Number`](../number/number.md#api-3cc24d3ef702e8652fb4)[]
+**返回类型**：[`Buffer`](../streams/buffer.md#api-80af2b4a017fc9c8d506)
 
 ### 示例：读取逻辑文件位置的内容
 

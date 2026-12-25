@@ -86,10 +86,10 @@ audio.setSample(0, 0, 12000)
 读取指定帧和声道的有符号 PCM16 整数样本。
 
 ```el-signature
-fn sample(frame: Number, channel: Number = 0): MathInteger
+fn sample(frame: Number, channel: Number = 0): Integer
 ```
 
-**返回类型**：[`MathInteger`](../../number/integer-types.md#api-e6464852a41e557da275)
+**返回类型**：[`Integer`](../../number/integer-types.md#api-e6464852a41e557da275)
 
 **参数**：frame 零起始帧索引。
 
@@ -105,7 +105,7 @@ let value = audio.sample(0)
 
 ## PcmAudio.setSample {#api-5d599038539e68d30f37}
 
-源码：`src/stdlib/multimedia/capture/model.el:190` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/capture/model.el#L190)
+源码：`src/stdlib/multimedia/capture/model.el:189` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/multimedia/capture/model.el#L189)
 
 设置指定帧和声道的有符号 PCM16 整数样本。
 

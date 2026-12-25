@@ -16,7 +16,7 @@
 
 ## QueryCursor {#api-07f5b1c3a189f0534a2d}
 
-源码：`src/stdlib/database/query.el:213` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/query.el#L213)
+源码：`src/stdlib/database/query.el:209` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/query.el#L209)
 
 拉取查询结果批次的游标。open 只取得游标；显式消费或关闭时才推进或清理它。
 
@@ -45,7 +45,7 @@ try {
 
 ## QueryCursor.remainingHint {#api-f57feb44b87938338909}
 
-源码：`src/stdlib/database/query.el:243` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/query.el#L243)
+源码：`src/stdlib/database/query.el:239` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/query.el#L239)
 
 以尚未交付的查询结果行计；不执行读取、筛选、投影或远程请求。
 
@@ -76,7 +76,7 @@ try {
 
 ## scanRelation {#api-1e38a3840bf2801bdeb5}
 
-源码：`src/stdlib/database/query.el:453` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/query.el#L453)
+源码：`src/stdlib/database/query.el:449` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/database/query.el#L449)
 
 从提供者和表编号构造关系扫描计划；此时不交付行批次。
 

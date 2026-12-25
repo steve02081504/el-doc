@@ -47,7 +47,7 @@ export @unsafeCall fn byte_load(pointer: ptr, byte_offset: Integer): Integer
 import { byte_load } from "el:memory/storage/raw.el"
 import { NativeSignedInteger as Integer } from "el:platform/machine/integer.el"
 fn readFirstByte(buffer: ptr): Number {
-	return unsafe { Number(byte_load(buffer, Integer(0))) }
+	unsafe { return Number(byte_load(buffer, Integer(0))) }
 }
 ```
 
@@ -89,7 +89,7 @@ export @unsafeCall fn scalar_load(pointer: ptr, byte_offset: Integer): Integer
 
 ```el
 import { scalar_load } from "el:memory/storage/raw.el"
-fn readScalar(pointer: ptr) { return unsafe { scalar_load(pointer, 0) } }
+fn readScalar(pointer: ptr) { unsafe { return scalar_load(pointer, 0) } }
 ```
 
 ## scalar_store {#api-fd0e9c100c89857ad579}
@@ -108,5 +108,5 @@ export @discardable @unsafeCall fn scalar_store(pointer: ptr, byte_offset: Integ
 
 ```el
 import { scalar_store } from "el:memory/storage/raw.el"
-fn writeScalar(pointer: ptr) { return unsafe { scalar_store(pointer, 0, 65) } }
+fn writeScalar(pointer: ptr) { unsafe { return scalar_store(pointer, 0, 65) } }
 ```

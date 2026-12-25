@@ -66,7 +66,7 @@ let corrected = solveDeformableMaterial(clothSpec, clothNext, clothWeights, 1 / 
 一对布料与体积软体在给定线性运动段上的首次刚性接触。
 
 ```el-signature
-export @assign(mode: "shared") @readonly(fields: t) class DeformableImpact
+export @assign(mode: "shared") class DeformableImpact
 ```
 
 ### 示例：读取调用方查得的接触时刻

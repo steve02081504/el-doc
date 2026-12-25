@@ -18,7 +18,7 @@
 每次运行是独立实例，属于发起运行的活动。
 
 ```el-signature
-export @assign(mode: "shared") @readonly(fields: t) @discardable class SchedulePlan
+export @assign(mode: "shared") @discardable class SchedulePlan
 ```
 
 ### 示例：构造一次性任务描述

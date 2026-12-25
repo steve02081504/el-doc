@@ -17,7 +17,7 @@
 相机局部 −Z 朝前，+Y 朝上。垂直视场角以弧度表示。
 
 ```el-signature
-export @assign(mode: "copy") @readonly(fields: t) class Camera3D
+export @assign(mode: "copy") class Camera3D
 ```
 
 ### 示例：建立看向负 Z 的相机

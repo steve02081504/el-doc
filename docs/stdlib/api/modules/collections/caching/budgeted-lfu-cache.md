@@ -30,7 +30,7 @@
 
 ## BudgetedLfuStats {#api-d7d677488c20e73e7c83}
 
-源码：`src/stdlib/collections/caching/budgeted-lfu-cache.el:41` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/caching/budgeted-lfu-cache.el#L41)
+源码：`src/stdlib/collections/caching/budgeted-lfu-cache.el:40` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/caching/budgeted-lfu-cache.el#L40)
 
 预算制 LFU 缓存的统计信息快照。
 
@@ -48,7 +48,7 @@ console.stdout.writeLine(snapshot.usedWeight)
 
 ## BudgetedLfuCache {#api-a300ee85dc8e2df94e59}
 
-源码：`src/stdlib/collections/caching/budgeted-lfu-cache.el:75` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/caching/budgeted-lfu-cache.el#L75)
+源码：`src/stdlib/collections/caching/budgeted-lfu-cache.el:74` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/caching/budgeted-lfu-cache.el#L74)
 
 创建以键和值类型参数化的严格权重预算 LFU 缓存类型。
 仅逐出未被固定（`pinCount == 0`）的条目，并在逐出前先核验可逐出总权重是否足够，防止无法容纳的写入冲毁缓存。
@@ -78,7 +78,7 @@ console.stdout.writeLine((cache.get("hot") ? 0))
 
 ## BudgetedLfuCache.budget {#api-5719f591fbf5dd67a975}
 
-源码：`src/stdlib/collections/caching/budgeted-lfu-cache.el:132` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/caching/budgeted-lfu-cache.el#L132)
+源码：`src/stdlib/collections/caching/budgeted-lfu-cache.el:131` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/caching/budgeted-lfu-cache.el#L131)
 
 返回当前缓存的权重上限。
 
@@ -100,7 +100,7 @@ console.stdout.writeLine(cache.budget)
 
 ## BudgetedLfuCache.usedWeight {#api-e66756634c82d459648d}
 
-源码：`src/stdlib/collections/caching/budgeted-lfu-cache.el:143` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/caching/budgeted-lfu-cache.el#L143)
+源码：`src/stdlib/collections/caching/budgeted-lfu-cache.el:142` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/caching/budgeted-lfu-cache.el#L142)
 
 返回当前已驻留条目的总权重。
 
@@ -123,7 +123,7 @@ console.stdout.writeLine(cache.usedWeight)
 
 ## BudgetedLfuCache.count {#api-bb8ced8d1b8695a95d69}
 
-源码：`src/stdlib/collections/caching/budgeted-lfu-cache.el:154` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/caching/budgeted-lfu-cache.el#L154)
+源码：`src/stdlib/collections/caching/budgeted-lfu-cache.el:153` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/caching/budgeted-lfu-cache.el#L153)
 
 返回当前缓存中的条目数量。
 
@@ -146,7 +146,7 @@ console.stdout.writeLine(cache.count)
 
 ## BudgetedLfuCache.isEmpty {#api-eeb85f35cc7ff495890a}
 
-源码：`src/stdlib/collections/caching/budgeted-lfu-cache.el:164` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/caching/budgeted-lfu-cache.el#L164)
+源码：`src/stdlib/collections/caching/budgeted-lfu-cache.el:163` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/caching/budgeted-lfu-cache.el#L163)
 
 返回缓存是否为空。
 
@@ -168,7 +168,7 @@ console.stdout.writeLine(cache.isEmpty)
 
 ## BudgetedLfuCache.has {#api-f7c5a6af1829e43e7d10}
 
-源码：`src/stdlib/collections/caching/budgeted-lfu-cache.el:268` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/caching/budgeted-lfu-cache.el#L268)
+源码：`src/stdlib/collections/caching/budgeted-lfu-cache.el:267` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/caching/budgeted-lfu-cache.el#L267)
 
 检查给定键是否驻留在缓存中（不改变命中统计或访问频次）。
 
@@ -193,7 +193,7 @@ console.stdout.writeLine(cache.has("a"))
 
 ## BudgetedLfuCache.get {#api-3055db3b3d829d5847dc}
 
-源码：`src/stdlib/collections/caching/budgeted-lfu-cache.el:282` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/caching/budgeted-lfu-cache.el#L282)
+源码：`src/stdlib/collections/caching/budgeted-lfu-cache.el:281` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/caching/budgeted-lfu-cache.el#L281)
 
 按键查找缓存值；命中时增加命中计数与条目频次，未命中时增加未命中计数并返回 `nil`。
 
@@ -220,7 +220,7 @@ console.stdout.writeLine((cache.get("a") ? 0))
 
 ## BudgetedLfuCache.put {#api-b245530fe43b248264d9}
 
-源码：`src/stdlib/collections/caching/budgeted-lfu-cache.el:306` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/caching/budgeted-lfu-cache.el#L306)
+源码：`src/stdlib/collections/caching/budgeted-lfu-cache.el:305` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/caching/budgeted-lfu-cache.el#L305)
 
 按指定权重写入或更新缓存条目。若超出预算且未固定条目总权重不足以腾出空间，则不逐出任何现有条目并返回 `f`。
 
@@ -249,7 +249,7 @@ console.stdout.writeLine(ok)
 
 ## BudgetedLfuCache.pin {#api-487985882847f0658fd3}
 
-源码：`src/stdlib/collections/caching/budgeted-lfu-cache.el:342` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/caching/budgeted-lfu-cache.el#L342)
+源码：`src/stdlib/collections/caching/budgeted-lfu-cache.el:341` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/caching/budgeted-lfu-cache.el#L341)
 
 为指定键增加一次固定引用计数；固定计数大于 0 的条目不会被逐出。
 
@@ -274,7 +274,7 @@ console.stdout.writeLine(cache.pin("hot"))
 
 ## BudgetedLfuCache.unpin {#api-845f4ea8a1d626d54168}
 
-源码：`src/stdlib/collections/caching/budgeted-lfu-cache.el:360` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/caching/budgeted-lfu-cache.el#L360)
+源码：`src/stdlib/collections/caching/budgeted-lfu-cache.el:359` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/caching/budgeted-lfu-cache.el#L359)
 
 为指定键减少一次固定引用计数。
 
@@ -300,7 +300,7 @@ console.stdout.writeLine(cache.unpin("hot"))
 
 ## BudgetedLfuCache.pinCount {#api-8fcf74d8be347331e98e}
 
-源码：`src/stdlib/collections/caching/budgeted-lfu-cache.el:378` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/caching/budgeted-lfu-cache.el#L378)
+源码：`src/stdlib/collections/caching/budgeted-lfu-cache.el:377` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/caching/budgeted-lfu-cache.el#L377)
 
 返回指定键当前的固定引用计数，键不存在时返回 0。
 
@@ -326,7 +326,7 @@ console.stdout.writeLine(cache.pinCount("hot"))
 
 ## BudgetedLfuCache.remove {#api-2c49efecb0acbb3722d5}
 
-源码：`src/stdlib/collections/caching/budgeted-lfu-cache.el:394` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/caching/budgeted-lfu-cache.el#L394)
+源码：`src/stdlib/collections/caching/budgeted-lfu-cache.el:393` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/caching/budgeted-lfu-cache.el#L393)
 
 显式移除指定键并扣减已用权重。
 
@@ -351,7 +351,7 @@ console.stdout.writeLine(cache.remove("a"))
 
 ## BudgetedLfuCache.clear {#api-606652b296e2526cfef6}
 
-源码：`src/stdlib/collections/caching/budgeted-lfu-cache.el:411` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/caching/budgeted-lfu-cache.el#L411)
+源码：`src/stdlib/collections/caching/budgeted-lfu-cache.el:410` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/caching/budgeted-lfu-cache.el#L410)
 
 清空缓存中的所有条目并将已用权重归零。
 
@@ -371,7 +371,7 @@ console.stdout.writeLine(cache.count)
 
 ## BudgetedLfuCache.setBudget {#api-267b4ddb41cd9f05a699}
 
-源码：`src/stdlib/collections/caching/budgeted-lfu-cache.el:427` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/caching/budgeted-lfu-cache.el#L427)
+源码：`src/stdlib/collections/caching/budgeted-lfu-cache.el:426` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/caching/budgeted-lfu-cache.el#L426)
 
 调整缓存权重预算；若当前已用权重超过新预算，则按 LFU 顺序尽量逐出未固定条目（不逐出固定条目）。
 
@@ -394,7 +394,7 @@ console.stdout.writeLine(cache.usedWeight)
 
 ## BudgetedLfuCache.stats {#api-09c0204548490281ed77}
 
-源码：`src/stdlib/collections/caching/budgeted-lfu-cache.el:452` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/caching/budgeted-lfu-cache.el#L452)
+源码：`src/stdlib/collections/caching/budgeted-lfu-cache.el:451` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/caching/budgeted-lfu-cache.el#L451)
 
 返回包含预算、已用/峰值权重、条目数、命中、未命中与逐出次数的统计快照。
 

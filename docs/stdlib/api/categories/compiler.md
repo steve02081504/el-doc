@@ -17,3 +17,8 @@
 | [compiler/proof/kernel.el](../modules/compiler/proof/kernel.md) | [KernelEnvironment](../modules/compiler/proof/kernel.md#api-8e328cd33d4187104a5b) |
 | [compiler/proof/term.el](../modules/compiler/proof/term.md) | [proof_sort](../modules/compiler/proof/term.md#api-667d64d582cac9f0f2ce)、[proof_constant](../modules/compiler/proof/term.md#api-cd0dce69eb7ed98f96cd)、[proof_pi](../modules/compiler/proof/term.md#api-b37052d536b90ae3014d) |
 | [compiler/proof/work.el](../modules/compiler/proof/work.md) | [ProofBudget](../modules/compiler/proof/work.md#api-294098eebbd742684492) |
+| [compiler/types/runtime-type-capabilities.el](../modules/compiler/types/runtime-type-capabilities.md) | 模块说明 |
+| [compiler/types/runtime-type-equality.el](../modules/compiler/types/runtime-type-equality.md) | 模块说明 |
+| [compiler/types/runtime-type-execution.el](../modules/compiler/types/runtime-type-execution.md) | 模块说明 |
+| [compiler/types/runtime-type-identity.el](../modules/compiler/types/runtime-type-identity.md) | 模块说明 |
+| [compiler/types/runtime-type-layout.el](../modules/compiler/types/runtime-type-layout.md) | 模块说明 |

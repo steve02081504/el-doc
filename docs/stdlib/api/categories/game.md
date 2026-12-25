@@ -39,6 +39,7 @@
 | [game/geometry-2d.el](../modules/game/geometry-2d.md) | 模块说明 |
 | [game/geometry-3d.el](../modules/game/geometry-3d.md) | [Rotation](../modules/game/geometry-3d.md#api-1aec5f9ef54dd1da4110)、[RotationPath](../modules/game/geometry-3d.md#api-4b6360e8321ff5f3f885)、[RotationPath.sample](../modules/game/geometry-3d.md#api-5620dbc0333c14593393)、[RotationPath.angularVelocity](../modules/game/geometry-3d.md#api-2004bf43dc97c05006e7)、[RotationPath.chordDeviation](../modules/game/geometry-3d.md#api-8e5c7d4ad8721a43c5a6)、[Pose](../modules/game/geometry-3d.md#api-eb5bcee154da09e0a13a)、[Ray](../modules/game/geometry-3d.md#api-e4b1fff82bc09b6b9e5d) |
 | [game/haptics.el](../modules/game/haptics.md) | 模块说明 |
+| [game/index.el](../modules/game/index.md) | 模块说明 |
 | [game/input-browser.el](../modules/game/input-browser.md) | 模块说明 |
 | [game/input-linux.el](../modules/game/input-linux.md) | 模块说明 |
 | [game/input-window.el](../modules/game/input-window.md) | 模块说明 |

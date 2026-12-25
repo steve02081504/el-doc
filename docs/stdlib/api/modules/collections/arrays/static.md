@@ -16,7 +16,7 @@
 
 ## StaticArray {#api-5865447413f68ab56e0c}
 
-源码：`src/stdlib/collections/arrays/static.el:66` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/static.el#L66)
+源码：`src/stdlib/collections/arrays/static.el:65` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/static.el#L65)
 
 创建元素类型和长度在编译期固定的数组类型。
 
@@ -41,7 +41,7 @@ let values: StaticArray<element: Number, length: 3> = @[3, 1, 2]
 
 ## StaticArray.sorted {#api-d71fe8ca4aac48cc2edb}
 
-源码：`src/stdlib/collections/arrays/static.el:153` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/static.el#L153)
+源码：`src/stdlib/collections/arrays/static.el:150` · [在 GitHub 查看源码](https://github.com/steve02081504/el/blob/master/src/stdlib/collections/arrays/static.el#L150)
 
 返回按比较函数排序的独立副本，保留原数组的顺序和元素槽。
 
