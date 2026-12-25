@@ -16,8 +16,7 @@
 import { native_allocate, native_release } from "el:memory/allocation/native.el"
 import { AllocationSize } from "el:memory/allocation/types.el"
 import { null_pointer } from "el:memory/storage/raw.el"
-let block: ptr = null_pointer()
-unsafe { block = native_allocate(AllocationSize(64), AllocationSize(8)) }
+let block: ptr = unsafe { native_allocate(AllocationSize(64), AllocationSize(8)) }
 if (block != null_pointer()) {
 	try {
 		// 在这里使用申请到的存储。

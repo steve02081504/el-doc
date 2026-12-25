@@ -32,7 +32,7 @@ unsafe {
 
 `Pid` 是本文件声明的 RIS 原生整数类，`bits: 32` 把它的机器宽度固定为 32 位；`Integer(...)` 把它转成目标最快整数，`Number(...)` 再转成普通 `Number` 供输出。普通 `Number` 是精确值，没有固定位宽，不能直接充当 C 的整数参数或返回值；标准库平台模块也会导出具名的同类本机整数类型，这里就地声明是为了让宽度与符号一眼可见。
 
-`unsafe` 不是“关掉检查”：它只表示这段代码接受原生侧的前提（地址有效、签名一致、资源配对释放），语言仍然检查类型、生命周期与清理。
+`unsafe { ... }` 是允许执行原生/底层操作的块表达式：它沿用普通块表达式的求值规则，取最后执行语句的值，可直接用在初始化、赋值与返回等表达式位置（例如 `let x = unsafe { ... }`、`x = unsafe { ... }`、`return unsafe { ... }`）。`unsafe` 不是“关掉检查”：它只表示这段代码接受原生侧的前提（地址有效、签名一致、资源配对释放），语言仍然检查类型、生命周期与清理。
 
 ??? question "先猜：为什么不直接写 `let pid = getpid()`？"
     因为 EL 不按名字猜原生函数：库身份、符号名和参数形状都要显式声明；C 的整数也没有固定位宽，调用还要放进 `unsafe`。
@@ -123,7 +123,7 @@ import extern {
 } from "libc.so.6"
 
 fn compare(left: ptr, right: ptr): CompareResult {
-	unsafe { return CompareResult(scalar_load(left, Integer(0)) - scalar_load(right, Integer(0))) }
+	return unsafe { CompareResult(scalar_load(left, Integer(0)) - scalar_load(right, Integer(0))) }
 }
 
 unsafe {

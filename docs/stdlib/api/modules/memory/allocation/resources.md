@@ -436,7 +436,7 @@ import { NativeStorageSize, NativeSignedWord as RuntimeWord } from "el:runtime/n
 import { sync } from "el:language/contracts.el"
 let resource = allocation_resource(
 	@sync fn(size: NativeStorageSize, alignment: NativeStorageSize): ptr {
-		unsafe { return native_allocate(AllocationSize(size), AllocationSize(alignment)) }
+		return unsafe { native_allocate(AllocationSize(size), AllocationSize(alignment)) }
 	},
 	@sync fn(pointer: ptr, size: NativeStorageSize, alignment: NativeStorageSize): RuntimeWord {
 		unsafe { native_release(pointer) }

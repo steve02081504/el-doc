@@ -38,6 +38,6 @@ export @unsafeCall fn octet_load(base: ptr, index: NativeStorageSize): Natural w
 import { octet_load } from "el:memory/storage/octets.el"
 import { NativeStorageSize } from "el:runtime/native-types.el"
 fn readSecondOctet(packet: ptr): Number {
-	unsafe { return octet_load(packet, NativeStorageSize(1)) }
+	return unsafe { octet_load(packet, NativeStorageSize(1)) }
 }
 ```
